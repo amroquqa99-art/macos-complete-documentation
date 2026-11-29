@@ -92,6 +92,68 @@
 
 ---
 
+## 🖼️ معرض صور (Screenshots Gallery)
+
+> صور من Wikipedia (fair use، لأغراض توثيق تعليمية) + صور رسمية من Apple. جميع صور Apple © Apple Inc.
+
+### العهد الكلاسيكي (Classic Mac OS)
+
+| الإصدار | الصورة |
+|---|---|
+| System 7.6.1 | ![System 7](https://upload.wikimedia.org/wikipedia/en/9/95/Mac_OS_7.6.1_emulated_inside_of_SheepShaver.png) |
+| Mac OS 8.1 | ![Mac OS 8](https://upload.wikimedia.org/wikipedia/en/5/59/Mac_OS_8.1_emulated_inside_of_SheepShaver.png) |
+| Mac OS 9.0.4 | ![Mac OS 9](https://upload.wikimedia.org/wikipedia/en/c/cd/Mac_OS_9.0.4_emulated_inside_of_the_SheepShaver_emulator.png) |
+
+### عهد Mac OS X / OS X
+
+| الإصدار | الصورة |
+|---|---|
+| Mac OS X 10.0 Cheetah | ![Cheetah](https://upload.wikimedia.org/wikipedia/en/d/d8/MacOSX10-0screenshot.png) |
+| Mac OS X 10.1 Puma | ![Puma](https://upload.wikimedia.org/wikipedia/en/9/92/Mac_OS_X_10.1_Puma_screenshot.png) |
+| Mac OS X 10.2 Jaguar | ![Jaguar](https://upload.wikimedia.org/wikipedia/en/4/4a/Jaguar_on_G4.png) |
+| Mac OS X 10.3 Panther | ![Panther](https://upload.wikimedia.org/wikipedia/en/5/54/AM_MacOSX_Panther.png) |
+| Mac OS X 10.4 Tiger | ![Tiger](https://upload.wikimedia.org/wikipedia/en/f/fe/TigerDesk.png) |
+| Mac OS X 10.5 Leopard | ![Leopard](https://upload.wikimedia.org/wikipedia/en/c/c0/Leopard_Desktop.png) |
+| Mac OS X 10.6 Snow Leopard | ![Snow Leopard](https://upload.wikimedia.org/wikipedia/en/8/82/Snow_Leopard_Desktop.png) |
+| Mac OS X 10.7 Lion | ![Lion](https://upload.wikimedia.org/wikipedia/en/8/80/Mac_OSX_Lion_screen.png) |
+| OS X 10.8 Mountain Lion | ![Mountain Lion](https://upload.wikimedia.org/wikipedia/en/7/70/OS_X_Mountain_Lion_Screenshot.jpg) |
+| OS X 10.9 Mavericks | ![Mavericks](https://upload.wikimedia.org/wikipedia/en/4/44/OS_X_Mavericks_Desktop.png) |
+| OS X 10.10 Yosemite | ![Yosemite](https://upload.wikimedia.org/wikipedia/en/1/17/OS_X_Yosemite_Desktop.png) |
+| OS X 10.11 El Capitan | ![El Capitan](https://upload.wikimedia.org/wikipedia/en/5/50/OS_X_El_Capitan_screenshot.png) |
+
+### عهد macOS الحديث
+
+| الإصدار | الصورة |
+|---|---|
+| macOS 10.12 Sierra | ![Sierra](https://upload.wikimedia.org/wikipedia/en/a/ad/MacOS_Sierra_Desktop.png) |
+| macOS 10.13 High Sierra | ![High Sierra](https://upload.wikimedia.org/wikipedia/en/9/94/MacOS_High_Sierra_Desktop.png) |
+| macOS 10.14 Mojave (Dark Mode) | ![Mojave](https://upload.wikimedia.org/wikipedia/en/2/28/MacOS_Mojave_screenshot_in_dark_mode.png) |
+| macOS 10.15 Catalina | ![Catalina](https://upload.wikimedia.org/wikipedia/en/4/42/MacOS_Catalina_Desktop.png) |
+| macOS 11 Big Sur | ![Big Sur](https://upload.wikimedia.org/wikipedia/en/6/63/MacOS_Big_Sur_Desktop.png) |
+| macOS 12 Monterey | ![Monterey](https://upload.wikimedia.org/wikipedia/en/9/98/MacOS_Monterey_Desktop.png) |
+| macOS 13 Ventura | ![Ventura](https://upload.wikimedia.org/wikipedia/en/7/70/MacOS_Ventura_Desktop.png) |
+| macOS 14 Sonoma | ![Sonoma](https://upload.wikimedia.org/wikipedia/en/f/f6/MacOS_Sonoma_Desktop.png) |
+| macOS 15 Sequoia | ![Sequoia](https://upload.wikimedia.org/wikipedia/en/7/7b/Screenshot_of_macOS_Sequoia.png) |
+| macOS 26 Tahoe | ![Tahoe](https://upload.wikimedia.org/wikipedia/en/f/fa/MacOS_Tahoe_screenshot.png) |
+| macOS 27 Golden Gate | ![Golden Gate](https://upload.wikimedia.org/wikipedia/en/1/1e/MacOS_Golden_Gate_screenshot.png) |
+
+### صور رسمية من Apple
+
+| الوصف | الصورة |
+|---|---|
+| macOS 27 Golden Gate — About This Mac | ![About This Mac](https://cdsassets.apple.com/live/7WUAS350/images/macos/golden-gate/macos-27-golden-gate-apple-menu-about-this-mac.png) |
+| macOS 26 Tahoe — Hero (Liquid Glass) | ![Tahoe Hero](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-hero-250609_big.jpg.large.jpg) |
+
+### 🎬 فيديوهات رسمية (WWDC)
+
+| الموضوع | الرابط |
+|---|---|
+| WWDC 2026 — macOS Golden Gate | https://developer.apple.com/wwdc26/ |
+| WWDC 2025 — Meet Liquid Glass | https://developer.apple.com/videos/play/wwdc2025/219/ |
+| WWDC 2025 — Build an AppKit app with the new design | https://developer.apple.com/videos/play/wwdc2025/310/ |
+
+---
+
 ## 🔗 مراجع
 
 - Apple —macOS 27 Golden Gate: https://www.apple.com/os/macos/
