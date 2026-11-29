@@ -27,7 +27,10 @@ docs/
 ├── history/
 │   └── macos-version-timeline.md
 ├── current-version/
-│   └── macos-27-golden-gate.md
+│   ├── macos-27-golden-gate.md
+│   ├── system-overview.md
+│   ├── architecture.md
+│   └── platform-security.md
 ├── features/
 │   ├── apple-intelligence.md
 │   ├── siri-ai.md
@@ -35,7 +38,8 @@ docs/
 ├── ui-design/
 │   ├── liquid-glass.md
 │   ├── icons-typography.md
-│   └── motion-accessibility.md
+│   ├── motion-accessibility.md
+│   └── linux-reference.md
 ├── upgrades-maintenance/
 │   ├── compatibility.md
 │   ├── update-channels.md
@@ -79,11 +83,15 @@ cd website && npm run start
 |---|---|---|
 | **المواصفات والتصميم** | `specs/2026-11-28-macos-27-golden-gate-design-doc.md` | وثيقة التصميم المعتمدة (per superpowers:brainstorming) |
 | **الجدول الزمني للإصدارات** | `history/macos-version-timeline.md` | من System 1.0 (1984) إلى macOS 27.2.1 — تواريخ، أسماء، ميزات بارزة |
-| **الإصدار الحالي بالتفصيل** | `current-version/macos-27-golden-gate.md` | macOS 27 Golden Gate 27.2.1 — ميزات، توافق، تغييرات عن Tahoe |
-| **Apple Intelligence و Siri AI** | `features/apple-intelligence.md`, `features/siri-ai.md` | كيف يعملان، APIs، خصوصية، حدود الاستخدام |
+| **الإصدار الحالي بالتفصيل** | `current-version/macos-27-golden-gate.md` | macOS 27 Golden Gate 27.2.1 — ميزات، توافق، تغييرات عن Tahoe (مع صور) |
+| **نظرة عامة شاملة** | `current-version/system-overview.md` | معمارية، تقنيات، أمان، أداء، توافق — everything |
+| **معمارية النظام** | `current-version/architecture.md` | kernel، ذاكرة، تخزين، شبكة، UI، app lifecycle |
+| **أمان المنصة** | `current-version/platform-security.md` | Secure Enclave، TCC، FileVault، PCC، CVEs 2026، MDM |
+| **Apple Intelligence و Siri AI** | `features/apple-intelligence.md`, `features/siri-ai.md` | كيف يعملان، APIs، خصوصية، حدود الاستخدام (مع صور) |
 | **Visual Intelligence** | `features/visual-intelligence.md` | التقاط الشاشة، تحليل المحتوى، إجراءات سياقية |
-| **Liquid Glass — مادة التصميم** | `ui-design/liquid-glass.md` | Lensing، المتغيرات (Regular/Clear)، شريط التخصيص، إمكانية الوصول |
+| **Liquid Glass — مادة التصميم** | `ui-design/liquid-glass.md` | Lensing، المتغيرات (Regular/Clear)، شريط التخصيص، إمكانية الوصول (مع صور) |
 | **الأيقونات، الخطوط، الحركة** | `ui-design/icons-typography.md` | SF Pro، SF Symbols، زوايا النوافذ، الظلال، إعدادات الحركة |
+| **مرجع محاكاة لينكس** | `ui-design/linux-reference.md` | خريطة سطح المكتب، مسار تصميم واختبار، أصول للتوزيع |
 | **إمكانية الوصول** | `ui-design/motion-accessibility.md` | تقليل الشفافية، زيادة التباين، تقليل الحركة، VoiceOver |
 | **التوافق والترقية** | `upgrades-maintenance/compatibility.md` | Apple Silicon فقط، قائمة الأجهزة المدعومة، مسارات الترقية |
 | **قنوات التحديث** | `upgrades-maintenance/update-channels.md` | System Settings، beta، Rapid Security Response |

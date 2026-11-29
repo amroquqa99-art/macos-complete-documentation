@@ -156,6 +156,41 @@ Apple تصدر تحديثات الأمان للإصدار الرئيسي الح�
 
 ---
 
+## 🖼️ صور ووسائط (Images & Media)
+
+> جميع الصور © Apple Inc.، تُستخدم لأغراض التوثيق التعليمي. للحصول على أحدث لقطات شاشة، راجع [apple.com/os/macos](https://www.apple.com/os/macos/) و[WWDC 2026](https://developer.apple.com/wwdc26/).
+
+### macOS 27 Golden Gate — لقطات رسمية
+
+| الوصف | الصورة |
+|---|---|
+| About This Mac (macOS 27 Golden Gate) | ![About This Mac — macOS 27 Golden Gate](https://cdsassets.apple.com/live/7WUAS350/images/macos/golden-gate/macos-27-golden-gate-apple-menu-about-this-mac.png) |
+
+### macOS 26 Tahoe — لقطات رسمية (Apple Newsroom)
+
+| الوصف | الصورة |
+|---|---|
+| Hero (macOS Tahoe 26) | ![macOS Tahoe 26 Hero](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-hero-250609_big.jpg.large.jpg) |
+| Lock Screen (Liquid Glass) | ![Lock Screen](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Lock-Screen-250609_big.jpg.large.jpg) |
+| Control Center | ![Control Center](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Control-Center-250609_big.jpg.large.jpg) |
+| Messages | ![Messages](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Messages-250609_big.jpg.large.jpg) |
+| Safari | ![Safari](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Safari-250609_big.jpg.large.jpg) |
+| Image Playground (Apple Intelligence) | ![Image Playground](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Image-Playground-with-ChatGPT-250609_big.jpg.large.jpg) |
+| Live Translation | ![Live Translation](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Live-Translation-250609_big.jpg.large.jpg) |
+| Shortcuts (Natural Language) | ![Shortcuts](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Shortcuts-Notes-250609_big.jpg.large.jpg) |
+
+### 🎬 فيديوهات رسمية (WWDC)
+
+| الموضوع | الرابط |
+|---|---|
+| WWDC 2026 — macOS Golden Gate | https://developer.apple.com/wwdc26/ |
+| WWDC 2025 — Meet Liquid Glass | https://developer.apple.com/videos/play/wwdc2025/219/ |
+| WWDC 2025 — Build an AppKit app with the new design | https://developer.apple.com/videos/play/wwdc2025/310/ |
+| Apple — macOS 27 Golden Gate page | https://www.apple.com/os/macos/ |
+| Apple — What's new in macOS 27 | https://support.apple.com/guide/mac-help/whats-new-in-macos-27-apd07d671600/mac |
+
+---
+
 ## 🔗 مراجع سريعة
 
 | المصدر | الرابط |

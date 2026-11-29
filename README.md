@@ -21,15 +21,19 @@ docs/
 ├── history/
 │   └── macos-version-timeline.md
 ├── current-version/
-│   └── macos-27-golden-gate.md
+│   ├── macos-27-golden-gate.md   ← تفاصيل الإصدار (مع صور)
+│   ├── system-overview.md        ← نظرة عامة شاملة (معمارية، تقنيات، أمان، أداء)
+│   ├── architecture.md           ← معمارية النظام (kernel، ذاكرة، تخزين، شبكة، UI)
+│   └── platform-security.md      ← أمان المنصة (Secure Enclave، TCC، FileVault، PCC، CVEs)
 ├── features/
-│   ├── apple-intelligence.md
+│   ├── apple-intelligence.md     ← Apple Intelligence (مع صور)
 │   ├── siri-ai.md
 │   └── visual-intelligence.md
 ├── ui-design/
-│   ├── liquid-glass.md
+│   ├── liquid-glass.md           ← Liquid Glass (مع صور)
 │   ├── icons-typography.md
-│   └── motion-accessibility.md
+│   ├── motion-accessibility.md
+│   └── linux-reference.md        ← مرجع محاكاة تجربة macOS على لينكس
 ├── upgrades-maintenance/
 │   ├── compatibility.md
 │   ├── update-channels.md
@@ -58,9 +62,12 @@ git push -u origin main
 |---|---|---|
 | `docs/specs/` | `2026-11-28-macos-27-golden-gate-design-doc.md` | وثيقة التصميم المعتمدة (per superpowers:brainstorming) |
 | `docs/history/` | `macos-version-timeline.md` | الجدول الزمني للإصدارات |
-| `docs/current-version/` | `macos-27-golden-gate.md` | تفاصيل الإصدار الحالي (macOS 27.2.1) |
+| `docs/current-version/` | `macos-27-golden-gate.md` | تفاصيل الإصدار الحالي (macOS 27.2.1) مع صور |
+| `docs/current-version/` | `system-overview.md` | نظرة عامة شاملة — معمارية، تقنيات، أمان، أداء |
+| `docs/current-version/` | `architecture.md` | معمارية النظام — kernel، ذاكرة، تخزين، شبكة، UI |
+| `docs/current-version/` | `platform-security.md` | أمان المنصة — Secure Enclave، TCC، FileVault، PCC، CVEs |
 | `docs/features/` | apple-intelligence.md، siri-ai.md، visual-intelligence.md | ميزات Apple Intelligence، Siri AI، Visual Intelligence |
-| `docs/ui-design/` | liquid-glass.md، icons-typography.md، motion-accessibility.md | تصميم الواجهة: Liquid Glass، الأيقونات، الخطوط، الحركة |
+| `docs/ui-design/` | liquid-glass.md، icons-typography.md، motion-accessibility.md، linux-reference.md | تصميم الواجهة: Liquid Glass، الأيقونات، الخطوط، الحركة، مرجع محاكاة لينكس |
 | `docs/upgrades-maintenance/` | compatibility.md، update-channels.md، security-updates.md | التوافق، قنوات التحديث، الأمان |
 | `docs/github-publish/` | repo-structure.md، ci-cd-workflows.md، contribution-guide.md | دليل النشر على GitHub، CI/CD، إرشادات المساهمة |
 

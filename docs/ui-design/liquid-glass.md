@@ -67,6 +67,21 @@ Liquid Glass هي مادة شفافة وزجاجية تُظهر تفاعلها �
 - **Dock**: في macOS 27، Dock له شفافية جزئية مع تدرجات، لكنه لا يُطبق Glass على العناصر الداخلية (مثل أيقونات التطبيقات) — تُستخدم ألوان عادية.
 - **Sidebars**: في macOS 27، sidebars أصبحت "edge-to-edge" (من الحافة إلى الحافة) مع تأثيرات انعكاس.
 
+## 🖼️ صور ووسائط (Images & Media)
+
+| الوصف | الصورة |
+|---|---|
+| macOS Tahoe 26 — Hero (Liquid Glass) | ![Hero](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-hero-250609_big.jpg.large.jpg) |
+| macOS Tahoe 26 — Lock Screen | ![Lock Screen](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Lock-Screen-250609_big.jpg.large.jpg) |
+| macOS Tahoe 26 — Control Center | ![Control Center](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Control-Center-250609_big.jpg.large.jpg) |
+
+### 🎬 فيديوهات
+
+| الموضوع | الرابط |
+|---|---|
+| WWDC 2025 — Meet Liquid Glass | https://developer.apple.com/videos/play/wwdc2025/219/ |
+| WWDC 2025 — Build an AppKit app with the new design | https://developer.apple.com/videos/play/wwdc2025/310/ |
+
 ## 8. المراجع
 
 - WWDC 2025 — WWDC25 — Liquid Glass: https://developer.apple.com/videos/play/wwdc2025/219/
