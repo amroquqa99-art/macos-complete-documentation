@@ -1,0 +1,154 @@
+# توثيق macOS الكامل — من البداية إلى macOS 27 Golden Gate
+
+> **مشروع مفتوح المصدر** يوثق نظام macOS منذ أول إصدار (1984) حتى أحدث إصدار macOS 27 Golden Gate (27.2.1، نوفمبر 2026)، ليكون مرجعاً شاملاً للمطورين والمصممين — خصوصاً من يريد بناء ثيم/توزيعة لينكس تحاكي macOS بدقة متناهية (الشكل، السلاسة، التجربة).
+
+---
+
+## 🎯 الهدف
+
+| ماذا يقدم هذا التوثيق؟ | لمن؟ |
+|---|---|
+| **التاريخ الكامل** — كل إصدار رئيسي/ثانوي، تواريخ، أسماء رمزية، تغييرات جوهرية | الباحثون، المؤرخون التقنيون |
+| **المعمارية الحالية** — Darwin، Apple Silicon، إدارة الذاكرة، النواة، نظام الملفات APFS | مطورو الأنظمة، مهندسو الكيرنل |
+| **نظام التصميم** — Liquid Glass، الأيقونات، الخطوط، الحركة، إمكانية الوصول | مصممو UI/UX، مطورو الثيمات |
+| **الميزات الذكية** — Siri AI، Apple Intelligence، Visual Intelligence، كتابة بمساعدة Siri | مطورو التطبيقات، باحثو AI |
+| **دليل الترقية والصيانة** — التوافق، قنوات التحديث، الأمان | مديرو الأنظمة، المستخدمون المتقدمون |
+| **آلية التحديث المستمرة** — كيفية إضافة إصدار جديد، سير عمل GitHub Actions | المساهمون في المشروع |
+
+---
+
+## 📂 هيكل المستودع
+
+```
+docs/
+├── README.md                      ← هذا الملف
+├── specs/
+│   └── 2026-11-28-macos-27-golden-gate-design-doc.md
+├── history/
+│   └── macos-version-timeline.md
+├── current-version/
+│   └── macos-27-golden-gate.md
+├── features/
+│   ├── apple-intelligence.md
+│   ├── siri-ai.md
+│   └── visual-intelligence.md
+├── ui-design/
+│   ├── liquid-glass.md
+│   ├── icons-typography.md
+│   └── motion-accessibility.md
+├── upgrades-maintenance/
+│   ├── compatibility.md
+│   ├── update-channels.md
+│   └── security-updates.md
+└── github-publish/
+    ├── repo-structure.md
+    ├── ci-cd-workflows.md
+    └── contribution-guide.md
+```
+
+---
+
+## 🚀 البدء السريع
+
+```bash
+# استنساخ المستودع (بعد رفعه على GitHub)
+git clone https://github.com/<your-user>/macos-complete-documentation.git
+cd macos-complete-documentation
+
+# عرض الملفات محلياً
+# يمكن استخدام أي عارض Markdown (VS Code، Obsidian، GitHub Pages، mkdocs، docusaurus)
+```
+
+### عرض كـ موقع توثيق (اختياري)
+
+```bash
+# باستخدام mkdocs (سهل وسريع)
+pip install mkdocs mkdocs-material
+mkdocs serve
+
+# أو Docusaurus (أكثر تخصيصاً)
+npx create-docusaurus@latest website classic
+cd website && npm run start
+```
+
+---
+
+## 📋 محتويات التوثيق الرئيسية
+
+| قسم | ملف | وصف مختصر |
+|---|---|---|
+| **المواصفات والتصميم** | `specs/2026-11-28-macos-27-golden-gate-design-doc.md` | وثيقة التصميم المعتمدة (per superpowers:brainstorming) |
+| **الجدول الزمني للإصدارات** | `history/macos-version-timeline.md` | من System 1.0 (1984) إلى macOS 27.2.1 — تواريخ، أسماء، ميزات بارزة |
+| **الإصدار الحالي بالتفصيل** | `current-version/macos-27-golden-gate.md` | macOS 27 Golden Gate 27.2.1 — ميزات، توافق، تغييرات عن Tahoe |
+| **Apple Intelligence و Siri AI** | `features/apple-intelligence.md`, `features/siri-ai.md` | كيف يعملان، APIs، خصوصية، حدود الاستخدام |
+| **Visual Intelligence** | `features/visual-intelligence.md` | التقاط الشاشة، تحليل المحتوى، إجراءات سياقية |
+| **Liquid Glass — مادة التصميم** | `ui-design/liquid-glass.md` | Lensing، المتغيرات (Regular/Clear)، شريط التخصيص، إمكانية الوصول |
+| **الأيقونات، الخطوط، الحركة** | `ui-design/icons-typography.md` | SF Pro، SF Symbols، زوايا النوافذ، الظلال، إعدادات الحركة |
+| **إمكانية الوصول** | `ui-design/motion-accessibility.md` | تقليل الشفافية، زيادة التباين، تقليل الحركة، VoiceOver |
+| **التوافق والترقية** | `upgrades-maintenance/compatibility.md` | Apple Silicon فقط، قائمة الأجهزة المدعومة، مسارات الترقية |
+| **قنوات التحديث** | `upgrades-maintenance/update-channels.md` | System Settings، beta، Rapid Security Response |
+| **تحديثات الأمان** | `upgrades-maintenance/security-updates.md` | سجل التصحيحات، CVE، جدول الإصدارات |
+| **نشر على GitHub** | `github-publish/repo-structure.md` | هيكل المجلدات، التسمية، README، تراخيص |
+| **CI/CD** | `github-publish/ci-cd-workflows.md` | GitHub Actions لإنشاء Changelog، فحص الروابط، نشر Pages |
+| **دليل المساهمة** | `github-publish/contribution-guide.md` | كيفية إضافة إصدار جديد، تنسيق، مراجعة |
+
+---
+
+## 🔄 آلية التحديث مع كل إصدار macOS جديد
+
+1. **عند إعلان Apple لإصدار جديد** (WWDC أو إصدار رسمي):
+   - إضافة ملف جديد في `current-version/` (مثل `macos-28-<name>.md`)
+   - تحديث `history/macos-version-timeline.md` بإضافة الصف الجديد
+   - تحديث `upgrades-maintenance/compatibility.md` بقائمة الأجهزة الجديدة
+   - تشغيل GitHub Action `generate-changelog` لتحديث `CHANGELOG.md` تلقائياً
+
+2. **سير عمل GitHub Actions المقترح** (انظر `github-publish/ci-cd-workflows.md`):
+   - `on: schedule` أسبوعي → يفحص صفحة Apple الرسمية / RSS للتحديثات
+   - `on: workflow_dispatch` يدوي → للمساهمين لإضافة إصدار
+   - ينشئ PR تلقائياً مع التغييرات المقترحة للمراجعة
+
+3. **إصدار رئيسي جديد** (مثل macOS 28):
+   - نقل محتويات `current-version/` إلى `history/versions/macos-27-golden-gate/`
+   - إنشاء `current-version/macos-28-<name>.md` جديد
+   - تحديث `README.md` بالإصدار الأحدث
+
+---
+
+## 📦 متطلبات المساهمة
+
+- **اللغة**: العربية (الرئيسية) + المصطلحات التقنية بالإنجليزية
+- **التنسيق**: Markdown (GFM) مع جداول، قوائم، روابط داخلية
+- **المراجع**: روابط رسمية (Apple.com، support.apple.com، developer.apple.com) + مصادر موثوقة (Ars Technica، MacRumors، 9to5Mac، Macworld، The Verge)
+- **الصور/الرسوم**: يُفضل روابط لصور Apple الرسمية أو لقطات شاشة من النسخة التجريبية (مع احترام حقوق النشر)
+- **الترخيص**: MIT License (للنصوص) — الصور تبقى ملكاً لـ Apple
+
+---
+
+## 📄 الترخيص
+
+هذا المشروع مرخص تحت **MIT License** — راجع ملف `LICENSE` للتفاصيل.
+محتوى Apple (أسماء، لقطات شاشة، أيقونات) يظل ملكاً لشركة Apple Inc. ويستخدم هنا لأغراض التوثيق التعليمي فقط.
+
+---
+
+## 🤝 المساهمة
+
+نرحب بالمساهمات! راجع [`github-publish/contribution-guide.md`](github-publish/contribution-guide.md) للبدء.
+لأي استفسار أو اقتراح، افتح [Issue](https://github.com/<your-user>/macos-complete-documentation/issues) أو [Discussion](https://github.com/<your-user>/macos-complete-documentation/discussions).
+
+---
+
+## 🔗 روابط مرجعية سريعة
+
+| مورد | رابط |
+|---|---|
+| صفحة macOS الرسمية | https://www.apple.com/os/macos/ |
+| ملاحظات إصدار macOS 27 | https://support.apple.com/en-us/127257 |
+| توافق الأجهزة | https://support.apple.com/en-us/127257#compatibility |
+| Apple Intelligence | https://www.apple.com/apple-intelligence/ |
+| Liquid Glass (مطورين) | https://developer.apple.com/videos/play/wwdc2025/219/ |
+| دليل Human Interface Guidelines | https://developer.apple.com/design/human-interface-guidelines/ |
+
+---
+
+*آخر تحديث: 28 نوفمبر 2026 — يتوافق مع macOS 27.2.1 Golden Gate*
