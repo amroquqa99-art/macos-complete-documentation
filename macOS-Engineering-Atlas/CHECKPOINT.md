@@ -64,3 +64,7 @@ PR12 merged at 365ab4253805f28a77661469874447f4651b9a74 after CI 46484219554 suc
 ## L08f — Preview image tools (partial)
 
 PR13 already merged at 578392a377946013829e0c4f8bda6415d6c68423; CI 46484956467 verified successful. Added eight sources and fourteen scoped claims, candidate geometry/export policy tests and unexecuted image fixtures. Evidence from indexed guides, including explicit 26 and 27 scopes; Pillow is independent backend evidence only. No runtime or independent reviewer. CI pending. Next: TextEdit and other native apps; retain Preview HDR, metadata, accessibility and error gaps.
+
+## L08g — TextEdit formats and encoding (partial)
+
+PR14 merged at e0f68630c995501c9e2ca4da2f815828ec9128ff after successful CI 46486516304. Added eight scoped sources, fifteen claims, independent format/codec policy tests and unexecuted reference fixtures. Three Apple direct fetches returned 429; limited indexed excerpts explicitly scoped. No reference runtime, independent reviewer or full Linux editor. CI pending. Next: TextEdit typography, tables, attachments, RTL, accessibility and autosave conflicts, then other apps. Earlier gaps remain open.
