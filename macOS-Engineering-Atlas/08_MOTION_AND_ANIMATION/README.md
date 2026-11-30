@@ -37,3 +37,5 @@
 - [Interruption](interruption.md)
 - [Gesture Driven Animation](gesture-driven-animation.md)
 - [Reduced Motion](reduced-motion.md)
+
+- [L07 independent transition model](../26_INTERACTIVE_EXAMPLES/motion_transition.py) · [Tests](../25_TEST_SCENARIOS/test_motion_transition.py)
