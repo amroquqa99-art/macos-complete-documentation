@@ -3055,6 +3055,60 @@
       "url": "https://arstechnica.com/gadgets/2022/10/macos-13-ventura-the-ars-technica-review/",
       "accessed": "2026-11-30",
       "version_scope": "October 26 2022; indexed excerpt, independent historical review"
+    },
+    {
+      "id": "messages-source.l08ab-group",
+      "url": "https://support.apple.com/en-bw/guide/messages/icht3268ad23/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide with 27 selector; direct lines 78–138"
+    },
+    {
+      "id": "messages-source.l08ab-receipts",
+      "url": "https://support.apple.com/en-au/guide/messages/ichtee6857f6/26.0/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "macOS 27; indexed full text"
+    },
+    {
+      "id": "messages-source.l08ab-poll",
+      "url": "https://support.apple.com/en-mide/guide/messages/ichtebf2188a/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "macOS Tahoe 26 onward; indexed full text"
+    },
+    {
+      "id": "messages-source.l08ab-spam",
+      "url": "https://support.apple.com/en-au/guide/messages/icht8358c854/26.0/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "macOS 27; indexed full text"
+    },
+    {
+      "id": "messages-source.l08ab-reply",
+      "url": "https://support.apple.com/en-mo/guide/messages/icht35827/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide; indexed excerpt"
+    },
+    {
+      "id": "messages-source.l08ab-filter",
+      "url": "https://support.apple.com/en-mide/guide/messages/icht1019/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide; indexed excerpt; direct HTTP 429"
+    },
+    {
+      "id": "messages-source.l08ab-notifications",
+      "url": "https://support.apple.com/en-ph/guide/messages/icht3a134ea1/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide; indexed excerpt; direct HTTP 429"
+    },
+    {
+      "id": "messages-source.l08ab-effects",
+      "url": "https://support.apple.com/en-mt/guide/messages/icht7316c157/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide; indexed excerpt; direct HTTP 429"
+    },
+    {
+      "id": "messages-source.l08ab-schedule",
+      "url": "https://support.apple.com/en-mide/guide/messages/icht113734b8/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Mac guide; indexed full text; macOS 15 onward; same document as prior L08aa source"
     }
   ],
   "claims": [
@@ -10753,6 +10807,150 @@
       ],
       "locator": "Indexed Messages review excerpt",
       "statement": "An independent 2022 Ventura review corroborates the introduction of iMessage edit and unsend and their lack of support for standard SMS."
+    },
+    {
+      "id": "messages.l08ab-group-add",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-group"
+      ],
+      "locator": "Lines 99–112",
+      "statement": "Adding a member is available for group conversations rather than one-to-one conversations."
+    },
+    {
+      "id": "messages.l08ab-group-remove-leave",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-group"
+      ],
+      "locator": "Lines 113–136",
+      "statement": "Removing a member or leaving requires at least three other participants before the operation."
+    },
+    {
+      "id": "messages.l08ab-collaboration",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-group"
+      ],
+      "locator": "Lines 112 and 126",
+      "statement": "A new group member needs separate project access; removing a member requires reviewing permissions in the collaborative app."
+    },
+    {
+      "id": "messages.l08ab-receipts-override",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-receipts"
+      ],
+      "locator": "Turn on/off read receipts; individual controls",
+      "statement": "Per-contact receipt choices override the global preference; changing the global default does not erase those exceptions."
+    },
+    {
+      "id": "messages.l08ab-receipts-owner",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-receipts"
+      ],
+      "locator": "Get read receipts when someone else sees your messages",
+      "statement": "Users can control only their own outgoing read receipts, not the other party's settings."
+    },
+    {
+      "id": "messages.l08ab-poll-options",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-poll"
+      ],
+      "locator": "Start a poll; Vote; Add an option",
+      "statement": "iMessage polls support up to twelve choices, multiple or zero votes, vote toggling, and participant-added options without an automatic vote."
+    },
+    {
+      "id": "messages.l08ab-poll-compat",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-poll"
+      ],
+      "locator": "Opening note; Check on the results",
+      "statement": "Poll participation requires OS 26 family or later; unsupported recipients receive an informational message. Poll Details exposes votes and nonvoters."
+    },
+    {
+      "id": "messages.l08ab-spam-report",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-spam"
+      ],
+      "locator": "Report spam messages",
+      "statement": "Reporting iMessage spam transmits the message and sender information to Apple; reporting is unavailable after replying and does not itself block the sender."
+    },
+    {
+      "id": "messages.l08ab-spam-filter",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-spam"
+      ],
+      "locator": "Recover messages in the Spam folder",
+      "statement": "Spam filtering is enabled by default; marking a false positive as Not Spam restores the conversation to the conversation list."
+    },
+    {
+      "id": "messages.l08ab-block-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-spam"
+      ],
+      "locator": "Block messages from a specific person or phone number",
+      "statement": "Contact blocking extends to Mail, Phone, FaceTime, Calendar and other apps; a whole group cannot be blocked using this operation."
+    },
+    {
+      "id": "messages.l08ab-inline-reply",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-reply"
+      ],
+      "locator": "Quote a specific message; Reply privately",
+      "statement": "Inline replies are visible to the group, whereas a private reply opens an individual conversation; clicking the blurred background exits the inline view."
+    },
+    {
+      "id": "messages.l08ab-tapback",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-reply"
+      ],
+      "locator": "React with emoji",
+      "statement": "The contextual message menu offers emoji reactions."
+    },
+    {
+      "id": "messages.l08ab-unknown",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-filter"
+      ],
+      "locator": "Indexed Mark as Known excerpt",
+      "statement": "With screening enabled, future messages from an unknown sender stay in the Unknown Senders category until marked known or added to contacts."
+    },
+    {
+      "id": "messages.l08ab-notifications",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-notifications"
+      ],
+      "locator": "Indexed introductory and Hide Alerts excerpts",
+      "statement": "Notification preferences distinguish incoming messages, mentions and unknown senders; a conversation can be muted via its details or a sidebar swipe."
+    },
+    {
+      "id": "messages.l08ab-effect-fallback",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-effects"
+      ],
+      "locator": "Indexed unsupported-device excerpt",
+      "statement": "Unsupported message-effect recipients receive a descriptive textual fallback."
+    },
+    {
+      "id": "messages.l08ab-schedule-server",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-schedule"
+      ],
+      "locator": "Opening note; Schedule; Reschedule",
+      "statement": "Since macOS 15, scheduling and modification require online iMessage; the scheduled item is held on a server and shown with a dashed outline, with immediate send or reschedule controls."
     }
   ]
 }
