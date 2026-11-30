@@ -11,4 +11,4 @@
 | Translation | احتفظ بهوية المستند منفصلة عن النافذة المضيفة؛ أعد الإسناد بدل إعادة فتحه كملف جديد. / Reparent the document view without assuming a reopen. |
 | Verification | `WIN-18`: ادمج نوافذ من نوعين، ثم افصل تبويبًا وراجع المستندات وهوياتها. / Use a mixed-type fixture and verify membership and document continuity. |
 
-**Evidence / الدليل:** `windows.tab-operations`, `apple.windows.tabs`. Focus restoration and animation are unmeasured / استعادة التركيز والحركة غير مقاستين.
+**Evidence / الدليل:** `windows.tab-operations`, `app.feature.tabs-policy`, `apple.windows.tabs`. Focus restoration and animation are unmeasured / استعادة التركيز والحركة غير مقاستين.

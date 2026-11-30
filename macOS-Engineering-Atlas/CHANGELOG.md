@@ -6,9 +6,15 @@
 - في قياس المضيف حُذفت قيم لا تدعمها البصمات (`GNOME Shell 51.1`/`Mutter 51.1` كانت إصدار PipeWire مكتوبًا بجوار العميل، و`pipewire-pulse` غير ظاهر، و«ثلاث كاميرات v4l2» كانت عقدة `libcamera`)، وسُجّلت أوامر إعادة الإنتاج كاملة. / Removed values the digests don't support and completed the reproduce list.
 - أُزيلت الأعداد المثبّتة يدويًا من `TASKS.md` و`CHECKPOINT.md` و`CHANGELOG.md`؛ عدد الحواف يقرأ من `relations.csv`. / Stopped hardcoding the derived edge count in prose.
 
-## App record depth batch
+## App record depth batch, corrected after review
 
-- نُقلت سجلات Safari وMail وMessages وNotes وCalendar وReminders إلى قالب المكوّن الكامل مع مطالبات جديدة موثّقة. أُعيد تسجيل ثلاث مطالبات Messages فُقدت أثرها من `SOURCES.json` بسبب `git checkout` مسرّب؛ الحزمة الآن 250 مصدرًا و326 مطالبة. / Six app records moved to the full component template; three Messages claims were restored after a stray checkout removed them from the registry.
+- نُقلت سجلات Safari وMail وMessages وNotes وCalendar وReminders إلى قالب المكوّن الكامل مع مطالبات جديدة موثّقة. سجّلتُ هذه المطالبات بلا `git checkout` مسرّب؛ أي وصف سابق بأنها «أُعيد تسجيلها» غير صحيح، وقد أُزيل. / Six app records moved to the full component template with new sourced claims. They were newly registered, not restored; the earlier "restored after a stray checkout" wording was wrong and has been removed.
+- **تصحيح معرّفات.** كانت المطالبات الجديدة تُسجَّل `app.<موضوع>` بينما تستشهد بها السجلات `app.feature.<موضوع>`. وُحّد النظام على `app.feature.<موضوع>` لكل مطالبات التطبيقات (62 مطالبة قديمة + الجديدة)، وسُجّلت خمس مطالبات كانت مكتوبة في السجلات بلا وجود في السجل (`calendar-description/text-size/badge` و`reminders-description/organize`). / Unified the app claim ID scheme on `app.feature.*` and registered five claims that records cited but the registry lacked.
+- **تصحيح نطاق.** أُضيف مصدر صفحة ميزات iCloud لدعم مزامنة Tab Groups في `safari-sync`، ومصدر صفحة التنظيم لدعم نطاق «غير المقروء» في `messages-summaries`، وصُحّح رابط أُعيد توجيهه (301) إلى هدفه. / Added sources for the Tab Groups sync and "unread" scope and fixed a redirected URL.
+- **تصحيح فهارس.** استُبدل الفهرسان غير الموجودين («Step 3» و«Steps 1–4») بعناوين حقيقية، وصُحّح تعبير «Add a account from an app». / Replaced two non-existent locators with real headings and fixed a typo.
+- **تناظر لغوي.** حُذفت من النصف العربي عبارات لا يحملها النصف الإنجليزي (تلخيص/اقتراح Mail في صف 6–9، Echo في صف 17–19)، وأُضيفت إلى الإنجليزي تحفّظات كان يحملها العربي فقط (عدم استنتاج الأهلية من الإصدار، وعودة السلوك بعد الاستعادة). / Removed Arabic-only assertions and restored English-only hedges so both halves match.
+- **حالات بيئية.** أُضيفت خطوات استعادة صريحة لخمسة صفوف، وبوابة أهلية Apple Intelligence لصفّي Notes وMessages، وتصريح بأن حالتي «جهازان موقّعان» و«قبل/بعد ترقية» خارج نطاق مضيف مرجعي واحد. / Added restore steps, an eligibility gate, and out-of-scope notes for two-device and cross-build cases.
+- **مساحات المعرّفات.** أُضيفت قاعدة في بروتوكول البحث تميّز معرّف المكوّن (`app.safari`) من معرّف المطالبة (`app.feature.safari`) بعد تشابه البادئات. / Documented the component-vs-claim ID namespaces.
 
 
 ## Review corrections

@@ -29,3 +29,7 @@
 - نداء بصري معنون مثل `Important` يُوسم `(callout)` ولا يُعدّ عنوانًا. / A labelled callout such as `Important` is marked `(callout)` and never counted as a heading.
 
 لا تقبل الأوصاف المُعاد صياغتها أو العناوين التي لا يوجد مقابل لها في الصفحة؛ فإن لم يوجد عنوانٌ صالح، استخدم H1 أو المسار مع `(body)`. / Paraphrases and absent headings are rejected; when no heading applies, use the H1 or the page path with `(body)`.
+
+## مساحات المعرّفات / ID namespaces
+
+مساحة معرّفات المكوّنات (`components.csv`) ومساحة معرّفات المطالبات (`SOURCES.json`) مستقلّتان، وقد تتشابه بادئاتهما: `app.safari` مكوّن، و`app.feature.safari` مطالبة. المرجع بين قوسين خلفيتين داخل صف العلاقات أو الحقل 18 يعني مكوّنًا؛ وداخل سطر **الأدلة / Evidence:** يعني مطالبة. عند تعارض النصين، سطر الأدلة هو الحاكم. / The component namespace and the claim namespace are independent and share prefixes: `app.safari` is a component, `app.feature.safari` a claim. A backticked ID in a relations row or field 18 names a component; in an Evidence line it names a claim. The Evidence line governs.

@@ -4,4 +4,4 @@
 
 **رصد مرجعي / Reference fixture.** قارن نفس المهمة قبل وبعد التكبير وافحص نقطة التركيز وموقع العرض. / Compare target access and viewport/focus with zoom on/off.
 
-**الأدلة / Evidence:** `ax.zoom-options`. [سجل الأدلة / Registry](../SOURCES.json).
+**الأدلة / Evidence:** `ax.zoom-options`, `app.feature.accessibility-reader`. [سجل الأدلة / Registry](../SOURCES.json).
