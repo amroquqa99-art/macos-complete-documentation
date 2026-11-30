@@ -11,3 +11,19 @@
 ## Acceptance / القبول
 
 القياس الصالح يذكر المكوّن والبناء والعينة والإعداد وطريقة الاستخراج والوحدة وعدم اليقين. إذا لم يمكن عزل المؤثر من العينات يبقى `UNKNOWN`. / A valid result specifies component, build, fixture, settings, extraction method, unit and uncertainty. If the samples do not isolate an effect, keep it `UNKNOWN`.
+
+## L07b — Material fixtures (not run)
+
+Use original lossless captures; retain foreground and backdrop frames separately when the host permits. Each comparison needs named build, app, display, ICC/HDR, scale, backdrop, material variant, geometry, focus, accessibility toggles and timestamps.
+
+| ID | Setup | Oracle or observation |
+|---|---|---|
+| GLASS-01 | Fixed capsule over calibrated grid, enter and exit | Map apparent displacement versus position and time; no assumed optical coefficient. |
+| GLASS-02 | Same control over text and uniform light backdrop | Compare outer shadow response with the unoccluded backdrop; verify qualitative direction, not numeric alpha. |
+| GLASS-03 | Small control and large sidebar, bright then dark backdrop, active/inactive window | Log appearance adaptation and focus separately; measure actual thresholds only from samples. |
+| GLASS-04 | Clear glass over bright and dark synthetic media, with and without author dimming | Compare readability and composite luminance. The 0.35 overlay is HIG advice, not a reference measurement. |
+| GLASS-05 | Two custom views in container; vary spacing, union IDs and insertion/removal | Record merge/split and selection targets; distinguish shape identity from visual proximity. |
+| GLASS-06 | AppKit standard visual effect with independent inside/outside patterns; leaf vs parent vibrancy | Identify backdrop domain and foreground inheritance; no Apple shader claim. |
+| GLASS-07 | Repeat with all eight combinations of three accessibility settings | Preserve semantic action and compare visual changes; no precedence assumed. |
+
+All seven are unexecuted reference procedures. The Python model below only tests a candidate design policy.

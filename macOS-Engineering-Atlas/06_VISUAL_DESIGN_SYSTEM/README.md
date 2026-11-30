@@ -39,3 +39,5 @@
 - [Layout Grid](layout-grid.md)
 - [Line Heights](line-heights.md)
 - [Focus Indicator](focus-indicator.md)
+
+- [L07b glass material fixtures](../22_MEASUREMENTS/visual-system.md#l07b--material-fixtures-not-run) · [Independent policy](../26_INTERACTIVE_EXAMPLES/material_policy.py)

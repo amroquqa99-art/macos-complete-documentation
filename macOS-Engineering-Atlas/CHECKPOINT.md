@@ -36,3 +36,7 @@ L05 merged after CI success (46413230817). Deepened window.resize with eight pub
 ## L07 — motion interruption and preference policy (partial)
 
 L06 merged after CI success (run 46418288234). Added six Apple sources and eight scoped claims; deepened interruption and reduced-motion records, updated derived relations, added an independent linear transition model with eight tests and seven proposed reference fixtures. Read three archived Core Animation pages and two API search results with full discussion; Reduce Motion notification evidence is from indexed Apple text (direct page yielded only shell content). No macOS runtime, calibrated timings or independent review. CI pending. Continue L07 visual materials, geometry and motion evidence; L08 can proceed without declaring L07 complete.
+
+## L07b — Liquid Glass material contracts (partial)
+
+L07 merged after CI success (46419209845). Reviewed WWDC25 session 219 transcript, SwiftUI custom-glass and AppKit standard-material Markdown, and HIG Materials. Added 3 sources, reused the existing HIG source, and registered 13 scoped claims across six records. Added seven unexecuted visual fixtures, a candidate Linux material policy and executable tests. Reference tokens remain unknown; no actual Mac capture, shader or independent reviewer. Continue L07 geometry/material calibration and L08 app behavior without claiming completeness. CI pending.
