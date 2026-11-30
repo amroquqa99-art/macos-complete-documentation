@@ -28,3 +28,5 @@
 [مسار سطح المكتب / Desktop shell translation](desktop-shell.md) يغطي قوائم التطبيقات والإشعارات والتحكم ومداخل الجلسة. / Covers app menus, notifications, controls and session entry points.
 
 [النظام البصري / Visual system](visual-system.md) يغطي أدوار اللون والمواد والخطوط وهندسة الواجهة. / Covers color roles, materials, typography and geometry.
+
+[الحركة / Motion](motion.md) تغطي مسؤولية التطبيق أو compositor وسياسات الإلغاء وتقليل الحركة. / Covers ownership, cancellation and reduced-motion policy.

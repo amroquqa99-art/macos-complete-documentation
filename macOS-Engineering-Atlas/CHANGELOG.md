@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Motion initial coverage
+
+- 31 سجلًا أوليًا يفصل عقود المدخلات من التوقيت غير المقاس؛ أُضيف بروتوكول للإطارات والإلغاء وترجمة Linux. / 31 initial motion records, a frame and cancellation protocol, and a Linux translation.
+
 ## Visual design initial coverage
 
 - 33 سجلًا جديدًا وبروتوكول معايرة وقيم تصميمية تفصل عقود API عن القياسات المعلّقة. / 33 initial records and a capture protocol, with API tokens kept separate from pending measurements.

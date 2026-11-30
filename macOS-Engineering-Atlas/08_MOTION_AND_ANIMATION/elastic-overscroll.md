@@ -1,0 +1,9 @@
+# `motion.elastic-overscroll` — Elastic Overscroll
+
+**المحفّز والسلوك / Trigger and behavior.** يدعم `NSScrollView` تجاوز الحدود مرنًا؛ `automatic` يتأثر بمحتوى وأشرطة التمرير. هذا ليس قياس spring. / AppKit supports elastic scrolling past bounds; automatic eligibility is conditional, not a measured spring.
+
+**سيناريو الرصد / Observation fixture.** قارن محتوى أقصر وأطول من العرض مع وضع elasticity مختلف، وقيّد الرصد بمحور واحد. / Compare short/long content and elasticity modes on one axis.
+
+**القياس / Measurement.** حركة البناء `26B131` غير مرصودة؛ استخدم [بروتوكول الإطارات](../22_MEASUREMENTS/motion.md) وأعد الاختبار مع Reduce Motion. / Reference-build timing and trajectories are unobserved. Repeat with Reduce Motion.
+
+**الأدلة / Evidence:** `motion.scroll-elasticity`. [سجل الأدلة / Registry](../SOURCES.json).

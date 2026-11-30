@@ -1,0 +1,9 @@
+# `motion.cursor-change` — Cursor Change
+
+**المحفّز والسلوك / Trigger and behavior.** يمكن أن ترسل منطقة AppKit تحديث مؤشر؛ تظهر خيارات إتاحة الحجم واللون. المؤشر ليس caret النص. / Tracking can issue cursor updates; pointer appearance is independent of insertion caret behavior.
+
+**سيناريو الرصد / Observation fixture.** اعبر حدود نص وعرض قابل للسحب، وبدّل خيار حجم دون تغيير شكل النافذة. / Capture semantic shape changes at view boundaries and one appearance toggle.
+
+**القياس / Measurement.** حركة البناء `26B131` غير مرصودة؛ استخدم [بروتوكول الإطارات](../22_MEASUREMENTS/motion.md) وأعد الاختبار مع Reduce Motion. / Reference-build timing and trajectories are unobserved. Repeat with Reduce Motion.
+
+**الأدلة / Evidence:** `motion.tracking`, `shell.cursor-appearance`. [سجل الأدلة / Registry](../SOURCES.json).

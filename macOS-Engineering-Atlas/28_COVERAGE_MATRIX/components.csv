@@ -110,37 +110,37 @@ window.floating-panels,Floating Panels,07_WINDOW_MANAGEMENT,specified,07_WINDOW_
 window.utility-windows,Utility Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/utility-windows.md
 window.multiple-displays,Multiple Displays,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/multiple-displays.md
 window.restoration,Restoration,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/restoration.md
-motion.hover,Hover,08_MOTION_AND_ANIMATION,discovered,
-motion.pointer-enter,Pointer Enter,08_MOTION_AND_ANIMATION,discovered,
-motion.pointer-leave,Pointer Leave,08_MOTION_AND_ANIMATION,discovered,
-motion.pressed-state,Pressed State,08_MOTION_AND_ANIMATION,discovered,
-motion.button-feedback,Button Feedback,08_MOTION_AND_ANIMATION,discovered,
-motion.focus-change,Focus Change,08_MOTION_AND_ANIMATION,discovered,
-motion.dock-magnification,Dock Magnification,08_MOTION_AND_ANIMATION,discovered,
-motion.app-launch-bounce,App Launch Bounce,08_MOTION_AND_ANIMATION,discovered,
-motion.minimize,Minimize,08_MOTION_AND_ANIMATION,discovered,
-motion.window-opening,Window Opening,08_MOTION_AND_ANIMATION,discovered,
-motion.window-closing,Window Closing,08_MOTION_AND_ANIMATION,discovered,
-motion.genie-effect,Genie Effect,08_MOTION_AND_ANIMATION,discovered,
-motion.scale-effect,Scale Effect,08_MOTION_AND_ANIMATION,discovered,
-motion.full-screen,Full Screen,08_MOTION_AND_ANIMATION,discovered,
-motion.space-switching,Space Switching,08_MOTION_AND_ANIMATION,discovered,
-motion.mission-control,Mission Control,08_MOTION_AND_ANIMATION,discovered,
-motion.menu-expansion,Menu Expansion,08_MOTION_AND_ANIMATION,discovered,
-motion.notification-appearance,Notification Appearance,08_MOTION_AND_ANIMATION,discovered,
-motion.widget-transition,Widget Transition,08_MOTION_AND_ANIMATION,discovered,
-motion.scroll-physics,Scroll Physics,08_MOTION_AND_ANIMATION,discovered,
-motion.elastic-overscroll,Elastic Overscroll,08_MOTION_AND_ANIMATION,discovered,
-motion.drag-and-drop,Drag and Drop,08_MOTION_AND_ANIMATION,discovered,
-motion.selection,Selection,08_MOTION_AND_ANIMATION,discovered,
-motion.loading,Loading,08_MOTION_AND_ANIMATION,discovered,
-motion.progress,Progress,08_MOTION_AND_ANIMATION,discovered,
-motion.cursor-change,Cursor Change,08_MOTION_AND_ANIMATION,discovered,
-motion.wallpaper-transition,Wallpaper Transition,08_MOTION_AND_ANIMATION,discovered,
-motion.idle,Idle,08_MOTION_AND_ANIMATION,discovered,
-motion.interruption,Interruption,08_MOTION_AND_ANIMATION,discovered,
-motion.gesture-driven-animation,Gesture Driven Animation,08_MOTION_AND_ANIMATION,discovered,
-motion.reduced-motion,Reduced Motion,08_MOTION_AND_ANIMATION,discovered,
+motion.hover,Hover,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/hover.md
+motion.pointer-enter,Pointer Enter,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/pointer-enter.md
+motion.pointer-leave,Pointer Leave,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/pointer-leave.md
+motion.pressed-state,Pressed State,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/pressed-state.md
+motion.button-feedback,Button Feedback,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/button-feedback.md
+motion.focus-change,Focus Change,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/focus-change.md
+motion.dock-magnification,Dock Magnification,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/dock-magnification.md
+motion.app-launch-bounce,App Launch Bounce,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/app-launch-bounce.md
+motion.minimize,Minimize,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/minimize.md
+motion.window-opening,Window Opening,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/window-opening.md
+motion.window-closing,Window Closing,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/window-closing.md
+motion.genie-effect,Genie Effect,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/genie-effect.md
+motion.scale-effect,Scale Effect,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/scale-effect.md
+motion.full-screen,Full Screen,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/full-screen.md
+motion.space-switching,Space Switching,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/space-switching.md
+motion.mission-control,Mission Control,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/mission-control.md
+motion.menu-expansion,Menu Expansion,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/menu-expansion.md
+motion.notification-appearance,Notification Appearance,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/notification-appearance.md
+motion.widget-transition,Widget Transition,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/widget-transition.md
+motion.scroll-physics,Scroll Physics,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/scroll-physics.md
+motion.elastic-overscroll,Elastic Overscroll,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/elastic-overscroll.md
+motion.drag-and-drop,Drag and Drop,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/drag-and-drop.md
+motion.selection,Selection,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/selection.md
+motion.loading,Loading,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/loading.md
+motion.progress,Progress,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/progress.md
+motion.cursor-change,Cursor Change,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/cursor-change.md
+motion.wallpaper-transition,Wallpaper Transition,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/wallpaper-transition.md
+motion.idle,Idle,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/idle.md
+motion.interruption,Interruption,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/interruption.md
+motion.gesture-driven-animation,Gesture Driven Animation,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/gesture-driven-animation.md
+motion.reduced-motion,Reduced Motion,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/reduced-motion.md
 input.keyboard,Keyboard,09_INPUT_AND_GESTURES,discovered,
 input.mouse,Mouse,09_INPUT_AND_GESTURES,discovered,
 input.trackpad,Trackpad,09_INPUT_AND_GESTURES,discovered,
