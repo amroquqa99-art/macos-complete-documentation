@@ -17,3 +17,5 @@
 ## Feature-level changes / تغييرات المميزات
 
 - [Batch 01: feature lineage and engineering fixtures](feature-lineage-01.md) · [JSON](feature-lineage-01.json)
+
+- [Batch 02: classic Macintosh archaeology](feature-lineage-02.md) · [JSON](feature-lineage-02.json)
