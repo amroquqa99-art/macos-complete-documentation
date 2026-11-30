@@ -60,3 +60,7 @@ PR11 merged at 22984c1e4ba20baf3b2512dac0c783b24105599c after successful CI 4647
 ## L08e — Preview pages and signature lifecycle (partial)
 
 PR12 merged at 365ab4253805f28a77661469874447f4651b9a74 after CI 46484219554 succeeded. Added five sources and twelve scoped claims, proposed reference scenarios and candidate page-transaction tests. No runtime or independent reviewer. CI pending. Next: Preview image tools and shortcuts, then other native apps; retain earlier gaps.
+
+## L08f — Preview image tools (partial)
+
+PR13 already merged at 578392a377946013829e0c4f8bda6415d6c68423; CI 46484956467 verified successful. Added eight sources and fourteen scoped claims, candidate geometry/export policy tests and unexecuted image fixtures. Evidence from indexed guides, including explicit 26 and 27 scopes; Pillow is independent backend evidence only. No runtime or independent reviewer. CI pending. Next: TextEdit and other native apps; retain Preview HDR, metadata, accessibility and error gaps.
