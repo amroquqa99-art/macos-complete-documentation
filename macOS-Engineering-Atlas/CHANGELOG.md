@@ -6,7 +6,7 @@
 
 ## Evidence relation graph
 
-- أُضيف سجل `relations.csv` يشتق 559 حافة بين المكوّنات ومطالبات الأدلة من نص السجلات، مع عقد اختباري يعيد الاشتقاق ويفحص الاتساق. / Added a derived relations file (559 edges) plus a contract test that re-derives it from the records and enforces consistency.
+- أُضيف سجل `relations.csv` يشتق 564 حافة بين المكوّنات ومطالبات الأدلة من نص السجلات، مع عقد اختباري يعيد الاشتقاق ويفحص الاتساق. / Added a derived relations file (564 edges) plus a contract test that re-derives it from the records and enforces consistency.
 
 ## Display transition specification
 
@@ -84,4 +84,4 @@
 
 ## Architecture initial coverage
 
-- 26 سجلًا أوليًا يوثّق نطاق كل طبقة ومصدره، مع تعليمات صريحة بعدم نسب سلوك غير موثق. / 26 initial architecture records scoped to their sources.
+- 27 سجلًا أوليًا يوثّق نطاق كل طبقة ومصدره، مع تعليمات صريحة بعدم نسب سلوك غير موثق. / 27 initial architecture records scoped to their sources.

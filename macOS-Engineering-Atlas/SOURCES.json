@@ -32,7 +32,7 @@
     {"id": "apple.security.privacy-settings", "url": "https://support.apple.com/guide/mac-help/change-privacy-security-settings-on-mac-mchl211c911f/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.security.indicator-policy", "url": "https://support.apple.com/guide/mac-help/quickly-change-settings-mchl50f94f8f/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.security.auth-policy", "url": "https://developer.apple.com/documentation/localauthentication/lapolicy/deviceownerauthentication", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.recovery", "url": "https://support.apple.com/or-in/guide/mac-help/mchl82829c17/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.security.recovery", "url": "https://support.apple.com/en-us/guide/mac-help/mchl82829c17/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.security.volume-seal", "url": "https://support.apple.com/guide/security/signed-system-volume-security-secd698747c9/web", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.ecosystem.continuity", "url": "https://support.apple.com/en-us/108046", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.ecosystem.handoff", "url": "https://support.apple.com/guide/mac-help/hand-off-tasks-between-devices-mchl732d3c0a/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},

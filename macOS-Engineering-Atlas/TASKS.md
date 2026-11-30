@@ -40,4 +40,4 @@
 
 - [x] **السجلات الأولية للملفات / Initial filesystem records:** 26 سجلًا لسلوك الملفات والنسخ والوسائط الخارجية. / 26 initial filesystem, backup and external-storage records.
 - [x] **السجلات الأولية للخدمات / Initial services records:** 13 سجلًا لسلوك الخدمات العامة. / 13 initial system-services records with public behavior.
-- [x] **السجلات الأولية للمعمارية / Initial architecture records:** 26 سجلًا بنطاق وحدود موثقة. / 26 initial architecture records with documented scope and boundaries.
+- [x] **السجلات الأولية للمعمارية / Initial architecture records:** 27 سجلًا بنطاق وحدود موثقة. / 27 initial architecture records with documented scope and boundaries.
