@@ -1,5 +1,18 @@
 {
   "sources": [
+    {"id": "apple.service.login-items", "url": "https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
+    {"id": "apple.service.update", "url": "https://support.apple.com/guide/mac-help/keep-your-mac-up-to-date-mchlpx1065/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
+    {"id": "apple.service.bg-activity", "url": "https://support.apple.com/guide/mac-help/open-items-automatically-when-you-log-in-mh15189/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
+    {"id": "apple.service.focus-silence", "url": "https://support.apple.com/guide/mac-help/change-focus-settings-mchlff5da36d/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
+    {"id": "apple.service.wifi", "url": "https://support.apple.com/guide/mac-help/wi-fi-settings-on-mac-mh11935/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
+    {"id": "apple.service.print", "url": "https://support.apple.com/guide/mac-help/add-and-manage-printers-mh14004/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
+    {"id": "apple.service.screen-sharing", "url": "https://support.apple.com/guide/mac-help/share-the-screen-of-another-mac-mh14066/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
+    {"id": "apple.service.xpc", "url": "https://developer.apple.com/documentation/foundation/nsxpcconnection.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.service.logging", "url": "https://developer.apple.com/documentation/os/logging.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.service.process", "url": "https://developer.apple.com/documentation/foundation/processinfo.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.service.bg-framework", "url": "https://developer.apple.com/documentation/backgroundtasks.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.service.nete", "url": "https://developer.apple.com/documentation/networkextension.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.service.audio-hardware", "url": "https://developer.apple.com/documentation/coreaudio.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {
       "id": "apple.fs.trash",
       "url": "https://support.apple.com/guide/mac-help/delete-files-and-folders-on-mac-mchlp1093/27/mac/27",
@@ -832,6 +845,19 @@
     }
   ],
   "claims": [
+    {"id": "service.login-items", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.login-items"], "locator": "Login Items settings table", "statement": "Login Items lists apps, documents, folders or connections that open at login and separates app background activity permissions."},
+    {"id": "service.update", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.update"], "locator": "Introduction and steps", "statement": "Apple releases software updates for macOS with improvements and security updates."},
+    {"id": "service.bg-activity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.bg-activity"], "locator": "Allow apps to run in the background; temporarily suppress", "statement": "Login items can be suppressed by holding Shift at login; background activity is a separate toggle."},
+    {"id": "service.focus-silence", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.focus-silence"], "locator": "Focus settings; Focus details", "statement": "Focus can allow or silence notifications by app and person and can share status; Intelligent Breakthrough & Silencing is an Apple Intelligence-dependent option with stated availability limits."},
+    {"id": "service.wifi", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.wifi"], "locator": "Wi-Fi settings table; Details button settings", "statement": "Wi-Fi settings expose known networks, auto-join, private address choices, TCP/IP and DNS configuration."},
+    {"id": "service.print", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.print"], "locator": "Introduction", "statement": "Printers must be added in Printers & Scanners; Apple mentions AirPrint connectivity for printers."},
+    {"id": "service.screen-sharing", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.screen-sharing"], "locator": "Introduction; Open the Screen Sharing app", "statement": "Screen Sharing views or controls another Mac on the network with the remote Mac's permission setting."},
+    {"id": "service.xpc", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.xpc"], "locator": "Summary and Overview", "statement": "NSXPCConnection is a bidirectional interprocess channel configured per process."},
+    {"id": "service.logging", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.logging"], "locator": "Summary and Overview", "statement": "Unified logging records events for debugging and performance analysis."},
+    {"id": "service.process", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.process"], "locator": "Overview", "statement": "ProcessInfo exposes per-process information such as arguments and environment variables."},
+    {"id": "service.bg-framework", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.bg-framework"], "locator": "Overview", "statement": "Background Tasks framework schedules background processing that may require external power and network conditions."},
+    {"id": "service.nete", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.nete"], "locator": "Overview", "statement": "NetworkExtension lets apps change system Wi-Fi configuration and integrate with other networking subsystems."},
+    {"id": "service.audio-hardware", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.audio-hardware"], "locator": "Overview; Drivers", "statement": "Core Audio interacts with the device's audio hardware and documents server plug-in driver concepts."},
     {
       "id": "fs.trash",
       "status": "VERIFIED_OFFICIAL",

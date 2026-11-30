@@ -251,19 +251,19 @@ fs.backup,Backup,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/backup.md
 fs.recovery,Recovery,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/recovery.md
 fs.external-storage,External Storage,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/external-storage.md
 fs.icloud-drive,iCloud Drive,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/icloud-drive.md
-service.launchd,launchd,12_SYSTEM_SERVICES,discovered,
-service.daemons,Daemons,12_SYSTEM_SERVICES,discovered,
-service.agents,Agents,12_SYSTEM_SERVICES,discovered,
-service.launch-services,Launch Services,12_SYSTEM_SERVICES,discovered,
-service.user-notifications,User Notifications,12_SYSTEM_SERVICES,discovered,
-service.background-tasks,Background Tasks,12_SYSTEM_SERVICES,discovered,
-service.login-items,Login Items,12_SYSTEM_SERVICES,discovered,
-service.printing,Printing,12_SYSTEM_SERVICES,discovered,
-service.screen-sharing,Screen Sharing,12_SYSTEM_SERVICES,discovered,
-service.software-update,Software Update,12_SYSTEM_SERVICES,discovered,
-service.network-configuration,Network Configuration,12_SYSTEM_SERVICES,discovered,
-service.time-synchronization,Time Synchronization,12_SYSTEM_SERVICES,discovered,
-service.power-management,Power Management,12_SYSTEM_SERVICES,discovered,
+service.launchd,launchd,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/launchd.md
+service.daemons,Daemons,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/daemons.md
+service.agents,Agents,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/agents.md
+service.launch-services,Launch Services,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/launch-services.md
+service.user-notifications,User Notifications,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/user-notifications.md
+service.background-tasks,Background Tasks,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/background-tasks.md
+service.login-items,Login Items,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/login-items.md
+service.printing,Printing,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/printing.md
+service.screen-sharing,Screen Sharing,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/screen-sharing.md
+service.software-update,Software Update,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/software-update.md
+service.network-configuration,Network Configuration,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/network-configuration.md
+service.time-synchronization,Time Synchronization,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/time-synchronization.md
+service.power-management,Power Management,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/power-management.md
 hw.boot,Boot,13_HARDWARE_INTEGRATION,discovered,
 hw.sleep,Sleep,13_HARDWARE_INTEGRATION,discovered,
 hw.wake,Wake,13_HARDWARE_INTEGRATION,discovered,

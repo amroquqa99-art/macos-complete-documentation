@@ -37,3 +37,7 @@
 ## File system initial coverage
 
 - 26 سجلًا أوليًا من مصادر Apple لسلوك الملفات والصيانة، مع مصدر لكل ادعاء. / 26 initial filesystem records citing scoped Apple sources.
+
+## System services initial coverage
+
+- 13 سجلًا أوليًا لخدمات النظام من مصادر Apple. / 13 initial system-services records citing scoped Apple sources.

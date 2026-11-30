@@ -14,6 +14,7 @@
 - [النظام البصري والقيم التصميمية / Visual design and tokens](06_VISUAL_DESIGN_SYSTEM/README.md)
 - [الحركة والتفاعلات الدقيقة / Motion and microinteractions](08_MOTION_AND_ANIMATION/README.md)
 - [الملفات والبيانات / File system and data](11_FILE_SYSTEM/README.md)
+- [خدمات النظام / System services](12_SYSTEM_SERVICES/README.md)
 - [الإدخال والإيماءات / Input and gestures](09_INPUT_AND_GESTURES/README.md)
 - [الإتاحة والتوطين / Accessibility and localization](16_ACCESSIBILITY/README.md)
 - [اختصارات وإيماءات النوافذ / Window shortcuts and gestures (CSV)](09_INPUT_AND_GESTURES/window-shortcuts.csv)
