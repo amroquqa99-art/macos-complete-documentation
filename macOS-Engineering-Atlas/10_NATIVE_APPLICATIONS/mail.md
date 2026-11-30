@@ -13,3 +13,23 @@
 | 30–32 | confidence, unknowns, limitations | `VERIFIED_OFFICIAL` لسلوك الحسابات والاقتراحات والتلخيص كما وثّقته Apple. لا تُنسب نتائج بحث أو ترتيب أو جودة تلخيص إلى بناء محدد قبل قياسه. / Account, suggestion and summary behavior are sourced; search ranking and summary quality are unmeasured. |
 
 **الأدلة / Evidence:** `app.feature.mail`, `app.feature.mail-accounts`, `app.feature.mail-suggestions`, `app.feature.mail-priority`, `app.feature.mail-markup`, `app.feature.mail-search`. [سجل الأدلة / Registry](../SOURCES.json).
+
+## L08p — Message projections, rule ordering and send/privacy boundaries (partial)
+
+- `mail.l08p-smart-query`: Smart Mailboxes select messages across storage mailboxes using any/all predicates and optional Sent/Trash inclusion; deleting the query preserves underlying messages.
+- `mail.l08p-category`: Sender recategorization applies to current and future messages; time-sensitive messages in non-primary categories also appear in Primary, subject to regional availability.
+- `mail.l08p-rule-order`: Enabled rules are evaluated in list order, which can be changed; disabling preserves the rule.
+- `mail.l08p-rule-sync`: Rules synchronize through configured iCloud Drive, but associated scripts and sound files do not.
+- `mail.l08p-rule-conditions`: Rules support multiple predicates with any/all matching and multiple configured actions.
+- `mail.l08p-search-filters`: Search tokens combine conjunctively; users can search headers, date ranges and message attributes, or use uppercase Boolean operators.
+- `mail.l08p-search-ranking`: Top Results ranking considers recent reading and replies, VIPs and contacts among other factors.
+- `mail.l08p-send-later`: Scheduled messages appear in the Send Later mailbox.
+- `mail.l08p-undo-delay`: The undo-send interval is configurable or can be disabled.
+- `mail.l08p-privacy-fetch`: Privacy protection masks IP and privately fetches remote content in the background on receipt rather than on viewing.
+- `mail.l08p-privacy-block`: With protection off, remote-content blocking and IP hiding can be configured separately; junk messages never display remote content. Network tracking settings can affect IP hiding.
+- `mail.l08p-outbox`: If configured, unavailable SMTP causes messages to remain in Outbox for subsequent retry.
+- `mail.l08p-smtp-accept`: A successful final DATA response transfers delivery responsibility to the receiving SMTP server, not proof of recipient receipt.
+
+Independent Linux design: model Smart Mailboxes as read-only queries over identities; distinguish category projections from physical moves. Evaluate ordered rules with explicit action permissions and prevent imported rules from automatically executing scripts or sending mail. Implement a durable outgoing queue with cancellable pre-submission state, uncertain submission state (e.g. lost final reply), and accepted state. Never advertise SMTP acceptance as delivery or cancellation after submission as recall. Default to blocking remote content absent explicit consent; Apple-style private prefetch needs independently validated infrastructure and threat model. See [fixtures](../25_TEST_SCENARIOS/mail-l08p.md).
+
+Research 2026-11-30: queries site:support.apple.com/guide/mail send later undo send, rules smart mailboxes, search privacy, RFC 5321 DATA acceptance. Direct smart-mailbox guide lines 91–147 and search lines 69–146 inspected; direct send, Rules (regional copy) and privacy requests returned HTTP 429, indexed excerpts/table used. Protocol indexed text corroborates independent delivery contract only. No reference Mac, independent reviewer, or actual mail transport. Unknown: offline scheduled-send timing, undo race, rules stop behavior, attachments, search indexing, account sync, privacy proxy internals and accessibility.
