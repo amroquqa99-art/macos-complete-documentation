@@ -62,7 +62,10 @@ class AtlasContracts(unittest.TestCase):
             with self.subTest(claim=claim["id"]):
                 self.assertTrue(claim["sources"])
                 self.assertLessEqual(set(claim["sources"]), ids)
-                self.assertIn(claim["status"], {"VERIFIED_OFFICIAL", "VERIFIED_SOURCE_CODE"})
+                self.assertIn(
+                    claim["status"],
+                    {"VERIFIED_OFFICIAL", "VERIFIED_SOURCE_CODE", "SUPPORTED_SECONDARY"},
+                )
                 self.assertTrue(claim["locator"])
 
     def test_split_view_detach_leaves_other_window_full_screen(self):

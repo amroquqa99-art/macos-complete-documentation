@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Historical evolution initial coverage
+
+- تسعة سجلات تاريخية تميز الإطلاق والشحن ومسارات توافق التطبيقات، وتغلق مرحلة السجل الأولي للمداخل الـ378. / Nine historical records distinguish announcement, shipping and compatibility paths, completing first-record coverage for 378 catalogued entries.
+
 ## Edge-case initial coverage
 
 - 17 سجلًا جديدًا للحالات الطرفية تشمل تعطل التطبيقات وفصل الشاشات والإيماءات المتعارضة وحالات الفراغ والاتصال. / 17 new records cover hangs, display loss, competing gestures, empty states and connectivity.

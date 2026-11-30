@@ -368,12 +368,12 @@ edge.weak-connectivity,Weak Connectivity,18_EDGE_CASES,specified,18_EDGE_CASES/w
 edge.low-battery,Low Battery,18_EDGE_CASES,specified,18_EDGE_CASES/low-battery.md
 edge.user-privileges,User Privileges,18_EDGE_CASES,specified,18_EDGE_CASES/user-privileges.md
 edge.screen-size-and-accessibility,Screen Size and Accessibility,18_EDGE_CASES,specified,18_EDGE_CASES/screen-size-and-accessibility.md
-history.system-1-0,System 1.0,20_HISTORICAL_EVOLUTION,discovered,
-history.classic-mac-os,Classic Mac OS,20_HISTORICAL_EVOLUTION,discovered,
-history.nextstep,NeXTSTEP,20_HISTORICAL_EVOLUTION,discovered,
-history.mac-os-x,Mac OS X,20_HISTORICAL_EVOLUTION,discovered,
-history.os-x,OS X,20_HISTORICAL_EVOLUTION,discovered,
-history.macos,macOS,20_HISTORICAL_EVOLUTION,discovered,
-history.powerpc-to-intel,PowerPC to Intel,20_HISTORICAL_EVOLUTION,discovered,
-history.intel-to-apple-silicon,Intel to Apple Silicon,20_HISTORICAL_EVOLUTION,discovered,
-history.golden-gate,Golden Gate,20_HISTORICAL_EVOLUTION,discovered,
+history.system-1-0,System 1.0,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/system-1-0.md
+history.classic-mac-os,Classic Mac OS,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/classic-mac-os.md
+history.nextstep,NeXTSTEP,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/nextstep.md
+history.mac-os-x,Mac OS X,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/mac-os-x.md
+history.os-x,OS X,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/os-x.md
+history.macos,macOS,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/macos.md
+history.powerpc-to-intel,PowerPC to Intel,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/powerpc-to-intel.md
+history.intel-to-apple-silicon,Intel to Apple Silicon,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/intel-to-apple-silicon.md
+history.golden-gate,Golden Gate,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/golden-gate.md
