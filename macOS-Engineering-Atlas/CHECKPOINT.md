@@ -88,3 +88,7 @@ Stacked on PR18 head 8beafe6f966c5ba757a7241d7fdd526cfa309a2c while its CI 46489
 ## L08l — Reminders list views and template privacy (partial)
 
 PR19 merged at 8cabd58ee60bc5aac21f74e5b6aad21ed41ac0e4 after successful CI 46489735730. Added six sources, thirteen scoped claims, candidate view/snapshot tests and proposed reference fixtures. Two Apple direct guides read and five other direct opens returned 429; indexed evidence scoped. No Mac runtime or independent reviewer. CI pending. Next: Calendar native-app behavior; retain Reminders notification, accessibility, classifier and recovery gaps.
+
+## L08m — Calendar time and recurrence (partial)
+
+PR20 merged at e5e9c867645c9b90dfd29d01800f79ae328dc78b after CI 46491470437 succeeded. Added eight sources, fifteen scoped claims, reference fixtures and candidate interchange-policy tests. Three Apple direct opens returned 429; indexed evidence scoped; RFC 5545 inspected directly, separate from Apple behavior. No reference Mac or independent reviewer. CI pending. Next: Calendar sharing, subscriptions, views, alerts and import/export restore; retain earlier gaps.
