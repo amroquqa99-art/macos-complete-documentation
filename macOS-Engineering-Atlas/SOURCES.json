@@ -1,5 +1,10 @@
 {
   "sources": [
+    {"id": "apple.app.safari-navigation", "url": "https://support.apple.com/guide/mac-help/browse-the-web-mchlgtd_web01/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.app.safari-intelligence", "url": "https://support.apple.com/guide/mac-help/apple-intelligence-stay-organized-dom122pp864g/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.app.mail-search", "url": "https://support.apple.com/guide/mac-help/whats-new-in-macos-27-apd07d671600/mac", "accessed": "2026-11-30", "version_scope": "27 family"},
+    {"id": "apple.app.mail-markup", "url": "https://support.apple.com/guide/mac-help/mark-up-files-mchl1fd88863/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.app.mail-accounts", "url": "https://support.apple.com/guide/mac-help/add-your-email-and-other-accounts-mh35565/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "chm.history.mac-launch", "url": "https://computerhistory.org/exhibits/hello-the-mac-at-40/", "accessed": "2026-11-30", "version_scope": "1984 Macintosh museum exhibit"},
     {"id": "community.history.system-disk", "url": "https://www.macintoshrepository.org/34467-macintosh-system-software-1-0-redump-", "accessed": "2026-11-30", "version_scope": "modified community redump of early Macintosh System Software"},
     {"id": "apple.history.classic-coexistence", "url": "https://www.apple.com/newsroom/2001/05/21Apple-to-Pre-Install-Mac-OS-X-Ahead-of-Schedule/", "accessed": "2026-11-30", "version_scope": "public documentation"},
@@ -932,6 +937,16 @@
     }
   ],
   "claims": [
+    {"id": "app.safari-navigation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-navigation"], "locator": "Search and navigate", "statement": "Safari's Smart Search field accepts search terms or web addresses and shows suggestions; Apple documents Command-N, Shift-Command-N, back/forward and zoom shortcuts."},
+    {"id": "app.safari-organize", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-navigation"], "locator": "Tabs and bookmarks", "statement": "Tab Groups save named tab collections; pinned tabs stay open, shrink to the site icon and reopen at launch; bookmarks and Reading List live in the sidebar."},
+    {"id": "app.safari-reading", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-navigation"], "locator": "Read and find", "statement": "Safari can find text on a page, present Reader view and show visited history; Apple distinguishes these from tab organization."},
+    {"id": "app.safari-sync", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.find-my"], "locator": "Safari", "statement": "iCloud can store open tabs, Reading List, bookmarks and Tab Groups for Safari across devices signed in to the same Apple Account."},
+    {"id": "app.safari-intelligence", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-intelligence"], "locator": "Customize how you browse in Safari", "statement": "Apple Intelligence on macOS 27 can generate summaries and support custom extensions, tab organization by topic and page-change notifications in Safari."},
+    {"id": "app.mail-search", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.mail-search"], "locator": "Find whatever you are looking for in Mail", "statement": "Apple describes improved search ranking in Mail for macOS 27."},
+    {"id": "app.mail-suggestions", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.mail-search"], "locator": "Get suggestions in Mail", "statement": "Apple describes context-based suggestions that can create a calendar event or a reminder from an email conversation."},
+    {"id": "app.mail-priority", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-intelligence"], "locator": "Prioritize your emails", "statement": "Apple documents Priority Messages for surfacing urgent email in the inbox."},
+    {"id": "app.mail-markup", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.mail-markup"], "locator": "Markup availability", "statement": "Markup is available in Mail among other apps and supports Revert after editing."},
+    {"id": "app.mail-accounts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.mail-accounts"], "locator": "Add a account from an app", "statement": "Accounts can be added from Mail and shared with other apps; iCloud setup also appears in Internet Accounts settings."},
     {"id": "history.mac-launch", "status": "SUPPORTED_SECONDARY", "sources": ["chm.history.mac-launch"], "locator": "Original Macintosh; The GUI", "statement": "The 1984 Macintosh used a graphical interface, icons, and a mouse; the museum catalogs the original Macintosh as 102633564."},
     {"id": "history.system-disk", "status": "SUPPORTED_SECONDARY", "sources": ["community.history.system-disk"], "locator": "Description; System .97, Finder 1.0 disk listing", "statement": "A community redump labeled System Software 1.0 identifies its System file as .97 and Finder as 1.0; the submitter reports modifications."},
     {"id": "history.classic-coexistence", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.classic-coexistence"], "locator": "Dual Boot; factory defaults", "statement": "In May 2001 Apple announced new factory Macs would include both Mac OS X and Mac OS 9.1 and default to booting 9.1."},

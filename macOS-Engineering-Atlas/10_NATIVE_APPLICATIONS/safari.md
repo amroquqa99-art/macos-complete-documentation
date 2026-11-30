@@ -1,9 +1,15 @@
 # `app.safari` — Safari
 
-**السلوك الموثّق / Documented scope.** المتصفح يعرض مواقع الويب. / Browser for web pages.
+| # | Field | العربية / English |
+|---|---|---|
+| 1–5 | identity, purpose, location, history | المتصفح المدمج في macOS، يفتح صفحات الويب والخدمات المرتبطة. يتضمّن القسمَ السابق لهذا السجل وصفًا مختصرًا فقط؛ هذا السجل يحمل التفصيل. / Built-in web browser; the catalog entry's one-line description is superseded by this record. |
+| 6–9 | appearance, geometry, materials, layers | شريط أدوات أعلى النافذة وحقل «Smart Search» أعلى المحتوى؛ الشريط الجانبي يعرض Bookmarks وReading List وTab Groups. لا قياسات هندسية في هذا السجل؛ تقرأ من البناء المرجعي عند التوفّر. / Toolbar with a Smart Search field and an optional sidebar. Geometries are unmeasured here; capture them on the reference build. |
+| 10–14 | states, triggers, transitions, inputs, outputs | مفتاح نافذة عادية `Command-N`، ومتصفح خاص `Shift-Command-N` لا يحفظ السجل أو الكوكيز أو الإكمال التلقائي للجلسة. `Command-T` يفتح تبويبًا و`Command-W` يغلقه؛ `Command-Shift-T` يعيد آخر تبويب مغلق. الانتقال بين التبويبات بـ`Command-Shift-]`/`[`. التكبير بـ`Command-+`/`-` و`Command-0` يعيد الحجم الافتراضي. / Normal and private windows are distinct; tab open/close/reopen and navigation are documented along with zoom. |
+| 15–16 | motion, sound | لا حركة ولا صوتًا منسوبًا إلى Safari في المصادر المستشهدة. / No animation or sound is attributed in the cited sources. |
+| 17–19 | dependencies, relations, public APIs | تخدم المزامنة عبر Apple Account: التبويبات المفتوحة وReading List والمواقع المرجعية وTab Groups. يتفاعل مع Spotlight للبحث في الإشارات المرجعية، ومع Markup عند التعليق على الملفات. / iCloud sync covers tabs, Reading List, bookmarks and Tab Groups; Search and Markup are separate integration surfaces. |
+| 20–23 | edge cases, preferences, accessibility, variants | التبويب المثبَّت يبقى مفتوحًا ويصغر إلى أيقونة الموقع ويعاد فتحه عند التشغيل؛ Reader يجرّد الإعلانات والأشرطة الجانبية والتنقّل دون تغيير عنوان الصفحة؛ البحث داخل الصفحة يسلّم «كل تطابق» ثم `Return` يتنقل بينها. عدم اتّصال الشبكة يمنع تحميل الصفحة لكن قائمة القراءة تبقى متاحة دون اتصال. / Pinned tabs, Reader view, in-page find and offline Reading List have separate conditions. |
+| 24–25 | implementation requirements, algorithms | إن أُعيد التنفيذ: حفظ هوية التبويب/المجموعة منفصلةً عن محتوى الصفحة؛ عدم خلط حالة الجلسة الخاصة بحالة المزامنة؛ إظهار سبب الفشل للشبكة منفصلاً عن خطأ الصفحة. / Separate per-tab identity, session privacy and sync state; surface network failures apart from page errors. |
+| 26–29 | evidence, verification, acceptance, sources | اختبر التنقل والأداء على `26B131`: افتح صفحة محلية، وصفحة عبر الشبكة، ثم عطّل الشبكة وسجّل رسالة الفشل. قارن نافذة عادية وأخرى خاصة بنفس الموقع. افحص ظهور التبويب المثبَّت بعد إعادة التشغيل. / Compare local, network and offline failures; compare normal with private windows; verify pinned-tab persistence. |
+| 30–32 | confidence, unknowns, limitations | `VERIFIED_OFFICIAL` للسلوك الموصوف في مصادر Apple؛ الأرقام والهندسة وأي ميزة تعتمد على Apple Intelligence أو iCloud+ تظلّ بانتظار رصد على البناء المرجعي. / Documented behavior is sourced; metrics, geometry, intelligence and iCloud+ features await reference capture. |
 
-**اختبار قبول غير منفّذ / Planned acceptance fixture.** افتح صفحة محلية وأخرى عبر الشبكة، وقارن رسائل الفشل عند الانقطاع. / Compare local and network pages with the network unavailable.
-
-**حدود السجل / Limits.** جرد الشاشات والإعدادات والنسخة المثبتة وسلوك الحالات الطرفية على `26B131` معلّق. / Screen, settings, installed-version and edge-case inventory on `26B131` remains pending.
-
-**الأدلة / Evidence:** `app.feature.safari`. [سجل الأدلة / Registry](../SOURCES.json).
+**الأدلة / Evidence:** `app.feature.safari`, `app.feature.safari-navigation`, `app.feature.safari-organize`, `app.feature.safari-reading`, `app.feature.safari-sync`, `app.feature.safari-intelligence`. [سجل الأدلة / Registry](../SOURCES.json).

@@ -1,9 +1,15 @@
 # `app.mail` — Mail
 
-**السلوك الموثّق / Documented scope.** يجمع البريد من حسابات المستخدم. / Manages email in one place.
+| # | Field | العربية / English |
+|---|---|---|
+| 1–5 | identity, purpose, location, history | تطبيق بريد Apple، يتعامل مع حسابات البريد عبر الإعدادات وواجهة التطبيق. / Apple's mail client; accounts live in Internet Accounts settings and in the app. |
+| 6–9 | appearance, geometry, materials, layers | قائمة صناديق بريدية، لوحة رسائل، ولوحة قراءة؛ على macOS 27 تظهر «Priority Messages» في صندوق الوارد وبريد مقترح/ملخّص حسب الأهلية. الهندسة غير مقيسة هنا. / Mailbox list, message list and reading pane; macOS 27 surfaces Priority Messages. Geometry unmeasured. |
+| 10–14 | states, triggers, transitions, inputs, outputs | يمكن إضافة حساب من داخل التطبيق (Mail → Add Account) ليظهر في Internet Accounts؛ وحساب iCloud المُعد في إعدادات Apple Account يظهر هناك أيضًا. تعطيل ميزة الحساب أو حذفه قد يحذف بيانات مخزّنة في التطبيقات. / Accounts can be added from the app; disabling or deleting an account may remove app-stored data. |
+| 15–16 | motion, sound | لا حركة ولا صوتًا منسوبًا إلى Mail في المصادر المستشهدة. / No animation or sound is attributed in the cited sources. |
+| 17–19 | dependencies, relations, public APIs | يقترح التطبيق إجراءات سريعة من سياق المحادثة، مثل إنشاء حدث في التقويم أو تذكير. يتكامل مع Markup للتعليق على المرفقات، ومع Hide My Email لتوليد عنوان بديل في حقل «From». / Suggestions can create calendar events or reminders; Markup and Hide My Email are separate integrations. |
+| 20–23 | edge cases, preferences, accessibility, variants | إضافة حساب من مزوّد غير مُدرج تمرّ عبر «Other Account» وتحتاج بيانات المزوّد. ميزات Apple Intelligence غير متاحة بكل اللغات والمناطق وقد تخضع لحدود استخدام؛ لا يُستدلّ على أهليتها من إصدار النظام وحده. / Provider-specific flows are documented; Apple Intelligence availability depends on language and region and may have usage limits. |
+| 24–25 | implementation requirements, algorithms | إن أُعيد التنفيذ: افصل هوية الحساب عن هوية الصندوق والرسالة؛ لا تخلط ترتيب نتائج البحث بترتيب الاستلام؛ اجعل الاقتراحات عرضًا لا يعدّل الحالة قبل موافقة صريحة. / Separate account, mailbox and message identity; rankings are not receive order; suggestions are proposals until accepted. |
+| 26–29 | evidence, verification, acceptance, sources | على `26B131` وبتطبيق اختباري: أضف حسابًا من داخل التطبيق ثم عطّل ميزةً واحدة وسجّل ما يظهر؛ قارن بحثًا بكلمة معروفة في صندوق صغير قبل/بعد macOS 27؛ جرّب إنشاء تذكير من رسالة اصطناعية وألغِ الاقتراح. / Add and disable a test account; compare search on a small mailbox; exercise and cancel a suggestion. |
+| 30–32 | confidence, unknowns, limitations | `VERIFIED_OFFICIAL` لسلوك الحسابات والاقتراحات والتلخيص كما وثّقته Apple. لا تُنسب نتائج بحث أو ترتيب أو جودة تلخيص إلى بناء محدد قبل قياسه. / Account, suggestion and summary behavior are sourced; search ranking and summary quality are unmeasured. |
 
-**اختبار قبول غير منفّذ / Planned acceptance fixture.** استخدم حساب اختبار وقارن وجود المسودة بنتيجة الإرسال تحت الانقطاع. / Compare draft persistence with send outcome while offline.
-
-**حدود السجل / Limits.** جرد الشاشات والإعدادات والنسخة المثبتة وسلوك الحالات الطرفية على `26B131` معلّق. / Screen, settings, installed-version and edge-case inventory on `26B131` remains pending.
-
-**الأدلة / Evidence:** `app.feature.mail`. [سجل الأدلة / Registry](../SOURCES.json).
+**الأدلة / Evidence:** `app.feature.mail`, `app.feature.mail-accounts`, `app.feature.mail-suggestions`, `app.feature.mail-priority`, `app.feature.mail-markup`, `app.feature.mail-search`. [سجل الأدلة / Registry](../SOURCES.json).
