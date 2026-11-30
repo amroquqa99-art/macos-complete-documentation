@@ -1,253 +1,2122 @@
 {
   "sources": [
-    {"id": "apple.ax.voiceover-navigation", "url": "https://support.apple.com/guide/voiceover/get-started-with-voiceover-vo4be8816d70/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ax.zoom-options", "url": "https://support.apple.com/guide/mac-help/zoom-in-on-your-mac-screen-mchl779716b8/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.ax.switch-scan", "url": "https://support.apple.com/guide/mac-help/use-switch-control-mh43607/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.ax.keyboard-access", "url": "https://support.apple.com/guide/mac-help/use-full-keyboard-access-mchlc06d1059/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.ax.caption-scope", "url": "https://support.apple.com/guide/mac-help/get-captions-of-spoken-and-computer-audio-mchldd11f4fd/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.ax.rtl-guidance", "url": "https://developer.apple.com/design/human-interface-guidelines/right-to-left.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ax.localization-tools", "url": "https://developer.apple.com/documentation/xcode/localization.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ax.language-priority", "url": "https://support.apple.com/guide/mac-help/change-the-system-language-mh26684/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.ax.region-options", "url": "https://support.apple.com/guide/mac-help/change-language-region-settings-on-mac-intl163/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.input.devices", "url": "https://support.apple.com/guide/mac-help/keyboard-and-trackpad-mchlgtd_kbdtrk01/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.input.mouse-settings", "url": "https://support.apple.com/guide/mac-help/mouse-settings-mh29222/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.input.trackpad-settings", "url": "https://support.apple.com/guide/mac-help/change-trackpad-settings-mchlp1226/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.input.key-routing", "url": "https://support.apple.com/guide/mac-help/keyboard-shortcuts-mchlp2262/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.input.voice-mode", "url": "https://support.apple.com/guide/mac-help/use-voice-control-commands-mh40719/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.input.dictation-mode", "url": "https://support.apple.com/guide/mac-help/use-dictation-mh40584/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.input.input-source-switch", "url": "https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.input.pasteboard-api", "url": "https://developer.apple.com/documentation/appkit/nspasteboard.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.input.modifiers-api", "url": "https://developer.apple.com/documentation/appkit/nsevent/modifierflags-swift.property.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.input.double-click-api", "url": "https://developer.apple.com/documentation/appkit/nsevent/doubleclickinterval.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.input.long-press-api", "url": "https://developer.apple.com/documentation/swiftui/longpressgesture.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.input.haptics-api", "url": "https://developer.apple.com/documentation/appkit/nshapticfeedbackmanager.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.input.selection-api", "url": "https://developer.apple.com/documentation/appkit/nstextview/selectedranges.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.tracking", "url": "https://developer.apple.com/documentation/appkit/nstrackingarea.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.highlight", "url": "https://developer.apple.com/documentation/appkit/nscell/ishighlighted.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.window-order-animation", "url": "https://developer.apple.com/documentation/appkit/nswindow/animationbehavior-swift.property.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.gesture-phase", "url": "https://developer.apple.com/documentation/appkit/nsevent/phase-swift.property.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.scroll-momentum", "url": "https://developer.apple.com/documentation/appkit/nsevent/momentumphase.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.scroll-elasticity", "url": "https://developer.apple.com/documentation/appkit/nsscrollview/verticalscrollelasticity.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.drag-destination", "url": "https://developer.apple.com/documentation/appkit/nsdraggingdestination.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.table-selection", "url": "https://developer.apple.com/documentation/appkit/nstableview/selectedrowindexes.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.progress-kind", "url": "https://developer.apple.com/documentation/appkit/nsprogressindicator/isindeterminate.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.spring-overlap", "url": "https://developer.apple.com/documentation/swiftui/animation/interpolatingspring(mass:stiffness:damping:initialvelocity:).md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.drag-gesture", "url": "https://developer.apple.com/documentation/swiftui/draggesture.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.menu-opening", "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate/menuwillopen(_:).md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.guidance", "url": "https://developer.apple.com/design/human-interface-guidelines/motion.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.motion.dock-effect-names", "url": "https://support.apple.com/guide/deployment/dock-payload-settings-depef1fdf19/web", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.visual.materials", "url": "https://developer.apple.com/design/human-interface-guidelines/materials.md", "accessed": "2026-11-30", "version_scope": "design guidance"},
-    {"id": "apple.visual.color", "url": "https://developer.apple.com/design/human-interface-guidelines/color.md", "accessed": "2026-11-30", "version_scope": "design guidance"},
-    {"id": "apple.visual.layout", "url": "https://developer.apple.com/design/human-interface-guidelines/layout.md", "accessed": "2026-11-30", "version_scope": "design guidance"},
-    {"id": "apple.visual.typography", "url": "https://developer.apple.com/design/human-interface-guidelines/typography.md", "accessed": "2026-11-30", "version_scope": "design guidance"},
-    {"id": "apple.visual.icons", "url": "https://developer.apple.com/design/human-interface-guidelines/icons.md", "accessed": "2026-11-30", "version_scope": "design guidance"},
-    {"id": "apple.visual.dark", "url": "https://developer.apple.com/design/human-interface-guidelines/dark-mode.md", "accessed": "2026-11-30", "version_scope": "design guidance"},
-    {"id": "apple.visual.accessibility", "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility.md", "accessed": "2026-11-30", "version_scope": "design guidance"},
-    {"id": "apple.visual.adopt", "url": "https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass.md", "accessed": "2026-11-30", "version_scope": "platform adoption guidance"},
-    {"id": "apple.visual.glass", "url": "https://developer.apple.com/documentation/swiftui/view/glasseffect(_:in:).md", "accessed": "2026-11-30", "version_scope": "public SwiftUI API"},
-    {"id": "apple.visual.appearance", "url": "https://support.apple.com/guide/mac-help/change-appearance-settings-mchlp1225/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.visual.display", "url": "https://support.apple.com/guide/mac-help/change-display-settings-for-accessibility-unac089/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.visual.label", "url": "https://developer.apple.com/documentation/appkit/nscolor/labelcolor.md", "accessed": "2026-11-30", "version_scope": "public AppKit API"},
-    {"id": "apple.visual.accent", "url": "https://developer.apple.com/documentation/appkit/nscolor/controlaccentcolor.md", "accessed": "2026-11-30", "version_scope": "public AppKit API"},
-    {"id": "apple.visual.symbols", "url": "https://developer.apple.com/sf-symbols/", "accessed": "2026-11-30", "version_scope": "symbol catalog"},
-    {"id": "apple.visual.distortion", "url": "https://developer.apple.com/documentation/swiftui/view/distortioneffect(_:maxsampleoffset:isenabled:).md", "accessed": "2026-11-30", "version_scope": "public SwiftUI API"},
-    {"id": "apple.visual.gradient", "url": "https://developer.apple.com/documentation/swiftui/lineargradient.md", "accessed": "2026-11-30", "version_scope": "public SwiftUI API"},
-    {"id": "apple.visual.grid", "url": "https://developer.apple.com/documentation/swiftui/grid.md", "accessed": "2026-11-30", "version_scope": "public SwiftUI API"},
-    {"id": "apple.visual.line", "url": "https://developer.apple.com/documentation/appkit/nslayoutmanager/defaultlineheight(for:).md", "accessed": "2026-11-30", "version_scope": "public AppKit API"},
-    {"id": "apple.visual.focus", "url": "https://developer.apple.com/documentation/appkit/nsview/focusringtype.md", "accessed": "2026-11-30", "version_scope": "public AppKit API"},
-    {"id": "apple.latest", "url": "https://support.apple.com/en-us/109033", "accessed": "2026-11-29"},
-    {"id": "apple.releases", "url": "https://developer.apple.com/news/releases/", "accessed": "2026-11-29"},
-    {"id": "apple.compatibility", "url": "https://support.apple.com/en-us/127255", "accessed": "2026-11-29"},
-    {"id": "apple.dock.settings", "url": "https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.dock.guide", "url": "https://support.apple.com/guide/mac-help/open-apps-from-the-dock-mh35859/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.motion.guide", "url": "https://support.apple.com/guide/mac-help/customize-onscreen-motion-mchlc03f57a1/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.display.ax", "url": "https://support.apple.com/guide/mac-help/change-display-settings-for-accessibility-unac089/mac", "accessed": "2026-11-29"},
-    {"id": "apple.docktile", "url": "https://developer.apple.com/documentation/appkit/nsdocktile", "accessed": "2026-11-29"},
-    {"id": "apple.apps.guide", "url": "https://support.apple.com/guide/mac-help/apps-on-your-mac-mchl110b00b7/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.finder.guide", "url": "https://support.apple.com/guide/mac-help/organize-your-files-in-the-finder-mchle9f0a1b2/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.spotlight.guide", "url": "https://support.apple.com/guide/mac-help/find-what-you-need-with-spotlight-mchlp1008/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.settings.guide", "url": "https://support.apple.com/guide/mac-help/change-system-settings-mh15217/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.windows.guide", "url": "https://support.apple.com/guide/mac-help/work-with-app-windows-mchlp2469/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.windows.tiling", "url": "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.windows.full-screen", "url": "https://support.apple.com/guide/mac-help/use-apps-in-full-screen-mchl9c21d2be/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.windows.split-view", "url": "https://support.apple.com/guide/mac-help/use-apps-in-split-view-mchl4fbe2921/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.windows.quit", "url": "https://support.apple.com/guide/mac-help/quit-apps-mchl834d18c2/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.spaces.guide", "url": "https://support.apple.com/guide/mac-help/work-in-multiple-spaces-mh14112/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.stage-manager.guide", "url": "https://support.apple.com/guide/mac-help/use-stage-manager-mchl534ba392/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.appkit.zoom", "url": "https://developer.apple.com/documentation/appkit/nswindow/zoom(_:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.perform-close", "url": "https://developer.apple.com/documentation/appkit/nswindow/performclose(_:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.terminate-last-window", "url": "https://developer.apple.com/documentation/appkit/nsapplicationdelegate/applicationshouldterminateafterlastwindowclosed(_:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.order-front", "url": "https://developer.apple.com/documentation/appkit/nswindow/orderfront(_:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.key-order-front", "url": "https://developer.apple.com/documentation/appkit/nswindow/makekeyandorderfront(_:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-level", "url": "https://developer.apple.com/documentation/appkit/nswindow/level-swift.property.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.begin-sheet", "url": "https://developer.apple.com/documentation/appkit/nswindow/beginsheet(_:completionhandler:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.run-modal", "url": "https://developer.apple.com/documentation/appkit/nsapplication/runmodal(for:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.popover", "url": "https://developer.apple.com/documentation/appkit/nspopover.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.panel-key", "url": "https://developer.apple.com/documentation/appkit/nspanel/becomeskeyonlyifneeded.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.panel", "url": "https://developer.apple.com/documentation/appkit/nspanel.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.child-window", "url": "https://developer.apple.com/documentation/appkit/nswindow/addchildwindow(_:ordered:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.app-active", "url": "https://developer.apple.com/documentation/appkit/nsapplication/isactive.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-main", "url": "https://developer.apple.com/documentation/appkit/nswindow/ismainwindow.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-buttons", "url": "https://developer.apple.com/documentation/appkit/nswindow/standardwindowbutton(_:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-title", "url": "https://developer.apple.com/documentation/appkit/nswindow/titlevisibility-swift.property.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.toolbar", "url": "https://developer.apple.com/documentation/appkit/nstoolbar.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-shadow", "url": "https://developer.apple.com/documentation/appkit/nswindow/hasshadow.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-resize", "url": "https://developer.apple.com/documentation/appkit/nswindow/stylemask-swift.struct/resizable.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-min-size", "url": "https://developer.apple.com/documentation/appkit/nswindow/minsize.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-max-size", "url": "https://developer.apple.com/documentation/appkit/nswindow/maxsize.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-drag", "url": "https://developer.apple.com/documentation/appkit/nswindow/performdrag(with:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.utility-window", "url": "https://developer.apple.com/documentation/appkit/nswindow/stylemask-swift.struct/utilitywindow.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.screen-parameters", "url": "https://developer.apple.com/documentation/appkit/nsapplication/didchangescreenparametersnotification.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.visible-frame", "url": "https://developer.apple.com/documentation/appkit/nsscreen/visibleframe.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.window-restoration", "url": "https://developer.apple.com/documentation/appkit/nswindowrestoration.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.windows.tabs", "url": "https://support.apple.com/guide/mac-help/use-tabs-in-windows-mchla4695cce/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.windows.displays", "url": "https://support.apple.com/guide/mac-help/connect-an-external-display-mchl7c7ebe08/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.mission-control", "url": "https://support.apple.com/guide/mac-help/view-open-windows-spaces-mission-control-mh35798/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.menu-bar", "url": "https://support.apple.com/guide/mac-help/whats-in-the-menu-bar-mchlp1446/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.control-center", "url": "https://support.apple.com/guide/mac-help/quickly-change-settings-mchl50f94f8f/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.notifications", "url": "https://support.apple.com/guide/mac-help/get-notifications-mchle7f8a9b0/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.widgets", "url": "https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.desktop", "url": "https://support.apple.com/guide/mac-help/work-on-the-desktop-mh40612/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.stacks", "url": "https://support.apple.com/guide/mac-help/organize-files-on-your-desktop-mh35846/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.hot-corners", "url": "https://support.apple.com/guide/mac-help/perform-quick-actions-with-hot-corners-mchlp3000/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.wallpaper", "url": "https://support.apple.com/guide/mac-help/choose-your-desktop-picture-mchlp3013/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.screen-saver", "url": "https://support.apple.com/guide/mac-help/use-a-screen-saver-mchl4b68853d/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.pointer", "url": "https://support.apple.com/guide/mac-help/make-the-pointer-easier-to-see-mchlp2920/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.launcher", "url": "https://support.apple.com/guide/mac-help/open-apps-mchlp1014/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.appkit.status-bar", "url": "https://developer.apple.com/documentation/appkit/nsstatusbar.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.main-menu", "url": "https://developer.apple.com/documentation/appkit/nsapplication/mainmenu.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.context-menu", "url": "https://developer.apple.com/documentation/appkit/nsmenu/popupcontextmenu(_:with:for:).md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.appkit.cursor", "url": "https://developer.apple.com/documentation/appkit/nscursor.md", "accessed": "2026-11-29", "version_scope": "public AppKit API"},
-    {"id": "apple.shell.lock", "url": "https://support.apple.com/guide/mac-help/lock-the-screen-of-your-mac-mchl8e8b6a34/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.lock-settings", "url": "https://support.apple.com/guide/mac-help/change-lock-screen-settings-on-mac-mh11784/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.login-accessibility", "url": "https://support.apple.com/guide/mac-help/turn-accessibility-options-login-window-mchlaa57f797/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.shell.accessibility-shortcuts", "url": "https://support.apple.com/guide/mac-help/quickly-turn-accessibility-features-on-or-off-mchlp2975/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
-    {"id": "apple.xnu", "url": "https://github.com/apple-oss-distributions/xnu/tree/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea", "accessed": "2026-11-29", "revision": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea", "shipping_build_mapping": null}
+    {
+      "id": "apple.fs.trash",
+      "url": "https://support.apple.com/guide/mac-help/delete-files-and-folders-on-mac-mchlp1093/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.quicklook",
+      "url": "https://support.apple.com/guide/mac-help/preview-a-file-mh14119/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.quickactions",
+      "url": "https://support.apple.com/guide/mac-help/perform-quick-actions-in-the-finder-on-mac-mchl97ff9142/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.previewpane",
+      "url": "https://support.apple.com/guide/mac-help/use-the-preview-pane-in-the-finder-on-mac-mchl1e4644c2/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.findersettings",
+      "url": "https://support.apple.com/guide/mac-help/change-finder-settings-on-mac-mchlp2803/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.hierarchy",
+      "url": "https://support.apple.com/guide/mac-help/folders-that-come-with-your-mac-mchlp1143/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.tags",
+      "url": "https://support.apple.com/guide/mac-help/tag-files-and-folders-mchlp15236/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.timemachine",
+      "url": "https://support.apple.com/guide/mac-help/back-up-files-mh35860/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.icloud",
+      "url": "https://support.apple.com/guide/mac-help/store-files-in-icloud-drive-mchle5a61431/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.storage",
+      "url": "https://support.apple.com/guide/mac-help/change-storage-settings-mchl3d437fbc/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.apfs",
+      "url": "https://support.apple.com/guide/mac-help/types-of-disks-you-can-use-with-time-machine-mh15139/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.external",
+      "url": "https://support.apple.com/guide/mac-help/connect-storage-devices-mac-mchl027f1d66/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.fs.filemanager",
+      "url": "https://developer.apple.com/documentation/foundation/filemanager.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.fs.metadataquery",
+      "url": "https://developer.apple.com/documentation/foundation/nsmetadataquery.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.fs.open",
+      "url": "https://developer.apple.com/documentation/appkit/nsworkspace/open(_:).md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.fs.bundle",
+      "url": "https://developer.apple.com/documentation/foundation/bundle.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ax.voiceover-navigation",
+      "url": "https://support.apple.com/guide/voiceover/get-started-with-voiceover-vo4be8816d70/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ax.zoom-options",
+      "url": "https://support.apple.com/guide/mac-help/zoom-in-on-your-mac-screen-mchl779716b8/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.ax.switch-scan",
+      "url": "https://support.apple.com/guide/mac-help/use-switch-control-mh43607/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.ax.keyboard-access",
+      "url": "https://support.apple.com/guide/mac-help/use-full-keyboard-access-mchlc06d1059/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.ax.caption-scope",
+      "url": "https://support.apple.com/guide/mac-help/get-captions-of-spoken-and-computer-audio-mchldd11f4fd/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.ax.rtl-guidance",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/right-to-left.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ax.localization-tools",
+      "url": "https://developer.apple.com/documentation/xcode/localization.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ax.language-priority",
+      "url": "https://support.apple.com/guide/mac-help/change-the-system-language-mh26684/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.ax.region-options",
+      "url": "https://support.apple.com/guide/mac-help/change-language-region-settings-on-mac-intl163/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.input.devices",
+      "url": "https://support.apple.com/guide/mac-help/keyboard-and-trackpad-mchlgtd_kbdtrk01/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.input.mouse-settings",
+      "url": "https://support.apple.com/guide/mac-help/mouse-settings-mh29222/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.input.trackpad-settings",
+      "url": "https://support.apple.com/guide/mac-help/change-trackpad-settings-mchlp1226/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.input.key-routing",
+      "url": "https://support.apple.com/guide/mac-help/keyboard-shortcuts-mchlp2262/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.input.voice-mode",
+      "url": "https://support.apple.com/guide/mac-help/use-voice-control-commands-mh40719/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.input.dictation-mode",
+      "url": "https://support.apple.com/guide/mac-help/use-dictation-mh40584/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.input.input-source-switch",
+      "url": "https://support.apple.com/guide/mac-help/write-in-another-language-on-mac-mchlp1406/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.input.pasteboard-api",
+      "url": "https://developer.apple.com/documentation/appkit/nspasteboard.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.input.modifiers-api",
+      "url": "https://developer.apple.com/documentation/appkit/nsevent/modifierflags-swift.property.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.input.double-click-api",
+      "url": "https://developer.apple.com/documentation/appkit/nsevent/doubleclickinterval.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.input.long-press-api",
+      "url": "https://developer.apple.com/documentation/swiftui/longpressgesture.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.input.haptics-api",
+      "url": "https://developer.apple.com/documentation/appkit/nshapticfeedbackmanager.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.input.selection-api",
+      "url": "https://developer.apple.com/documentation/appkit/nstextview/selectedranges.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.tracking",
+      "url": "https://developer.apple.com/documentation/appkit/nstrackingarea.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.highlight",
+      "url": "https://developer.apple.com/documentation/appkit/nscell/ishighlighted.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.window-order-animation",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/animationbehavior-swift.property.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.gesture-phase",
+      "url": "https://developer.apple.com/documentation/appkit/nsevent/phase-swift.property.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.scroll-momentum",
+      "url": "https://developer.apple.com/documentation/appkit/nsevent/momentumphase.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.scroll-elasticity",
+      "url": "https://developer.apple.com/documentation/appkit/nsscrollview/verticalscrollelasticity.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.drag-destination",
+      "url": "https://developer.apple.com/documentation/appkit/nsdraggingdestination.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.table-selection",
+      "url": "https://developer.apple.com/documentation/appkit/nstableview/selectedrowindexes.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.progress-kind",
+      "url": "https://developer.apple.com/documentation/appkit/nsprogressindicator/isindeterminate.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.spring-overlap",
+      "url": "https://developer.apple.com/documentation/swiftui/animation/interpolatingspring(mass:stiffness:damping:initialvelocity:).md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.drag-gesture",
+      "url": "https://developer.apple.com/documentation/swiftui/draggesture.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.menu-opening",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate/menuwillopen(_:).md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.guidance",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/motion.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.motion.dock-effect-names",
+      "url": "https://support.apple.com/guide/deployment/dock-payload-settings-depef1fdf19/web",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.visual.materials",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/materials.md",
+      "accessed": "2026-11-30",
+      "version_scope": "design guidance"
+    },
+    {
+      "id": "apple.visual.color",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color.md",
+      "accessed": "2026-11-30",
+      "version_scope": "design guidance"
+    },
+    {
+      "id": "apple.visual.layout",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout.md",
+      "accessed": "2026-11-30",
+      "version_scope": "design guidance"
+    },
+    {
+      "id": "apple.visual.typography",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography.md",
+      "accessed": "2026-11-30",
+      "version_scope": "design guidance"
+    },
+    {
+      "id": "apple.visual.icons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/icons.md",
+      "accessed": "2026-11-30",
+      "version_scope": "design guidance"
+    },
+    {
+      "id": "apple.visual.dark",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/dark-mode.md",
+      "accessed": "2026-11-30",
+      "version_scope": "design guidance"
+    },
+    {
+      "id": "apple.visual.accessibility",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility.md",
+      "accessed": "2026-11-30",
+      "version_scope": "design guidance"
+    },
+    {
+      "id": "apple.visual.adopt",
+      "url": "https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass.md",
+      "accessed": "2026-11-30",
+      "version_scope": "platform adoption guidance"
+    },
+    {
+      "id": "apple.visual.glass",
+      "url": "https://developer.apple.com/documentation/swiftui/view/glasseffect(_:in:).md",
+      "accessed": "2026-11-30",
+      "version_scope": "public SwiftUI API"
+    },
+    {
+      "id": "apple.visual.appearance",
+      "url": "https://support.apple.com/guide/mac-help/change-appearance-settings-mchlp1225/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.visual.display",
+      "url": "https://support.apple.com/guide/mac-help/change-display-settings-for-accessibility-unac089/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.visual.label",
+      "url": "https://developer.apple.com/documentation/appkit/nscolor/labelcolor.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.visual.accent",
+      "url": "https://developer.apple.com/documentation/appkit/nscolor/controlaccentcolor.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.visual.symbols",
+      "url": "https://developer.apple.com/sf-symbols/",
+      "accessed": "2026-11-30",
+      "version_scope": "symbol catalog"
+    },
+    {
+      "id": "apple.visual.distortion",
+      "url": "https://developer.apple.com/documentation/swiftui/view/distortioneffect(_:maxsampleoffset:isenabled:).md",
+      "accessed": "2026-11-30",
+      "version_scope": "public SwiftUI API"
+    },
+    {
+      "id": "apple.visual.gradient",
+      "url": "https://developer.apple.com/documentation/swiftui/lineargradient.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public SwiftUI API"
+    },
+    {
+      "id": "apple.visual.grid",
+      "url": "https://developer.apple.com/documentation/swiftui/grid.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public SwiftUI API"
+    },
+    {
+      "id": "apple.visual.line",
+      "url": "https://developer.apple.com/documentation/appkit/nslayoutmanager/defaultlineheight(for:).md",
+      "accessed": "2026-11-30",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.visual.focus",
+      "url": "https://developer.apple.com/documentation/appkit/nsview/focusringtype.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.latest",
+      "url": "https://support.apple.com/en-us/109033",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "apple.releases",
+      "url": "https://developer.apple.com/news/releases/",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "apple.compatibility",
+      "url": "https://support.apple.com/en-us/127255",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "apple.dock.settings",
+      "url": "https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.dock.guide",
+      "url": "https://support.apple.com/guide/mac-help/open-apps-from-the-dock-mh35859/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.motion.guide",
+      "url": "https://support.apple.com/guide/mac-help/customize-onscreen-motion-mchlc03f57a1/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.display.ax",
+      "url": "https://support.apple.com/guide/mac-help/change-display-settings-for-accessibility-unac089/mac",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "apple.docktile",
+      "url": "https://developer.apple.com/documentation/appkit/nsdocktile",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "apple.apps.guide",
+      "url": "https://support.apple.com/guide/mac-help/apps-on-your-mac-mchl110b00b7/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.finder.guide",
+      "url": "https://support.apple.com/guide/mac-help/organize-your-files-in-the-finder-mchle9f0a1b2/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.spotlight.guide",
+      "url": "https://support.apple.com/guide/mac-help/find-what-you-need-with-spotlight-mchlp1008/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.settings.guide",
+      "url": "https://support.apple.com/guide/mac-help/change-system-settings-mh15217/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.windows.guide",
+      "url": "https://support.apple.com/guide/mac-help/work-with-app-windows-mchlp2469/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.windows.tiling",
+      "url": "https://support.apple.com/guide/mac-help/tile-app-windows-mchlef287e5d/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.windows.full-screen",
+      "url": "https://support.apple.com/guide/mac-help/use-apps-in-full-screen-mchl9c21d2be/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.windows.split-view",
+      "url": "https://support.apple.com/guide/mac-help/use-apps-in-split-view-mchl4fbe2921/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.windows.quit",
+      "url": "https://support.apple.com/guide/mac-help/quit-apps-mchl834d18c2/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.spaces.guide",
+      "url": "https://support.apple.com/guide/mac-help/work-in-multiple-spaces-mh14112/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.stage-manager.guide",
+      "url": "https://support.apple.com/guide/mac-help/use-stage-manager-mchl534ba392/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.appkit.zoom",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/zoom(_:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.perform-close",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/performclose(_:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.terminate-last-window",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplicationdelegate/applicationshouldterminateafterlastwindowclosed(_:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.order-front",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/orderfront(_:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.key-order-front",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/makekeyandorderfront(_:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-level",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/level-swift.property.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.begin-sheet",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/beginsheet(_:completionhandler:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.run-modal",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplication/runmodal(for:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.popover",
+      "url": "https://developer.apple.com/documentation/appkit/nspopover.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.panel-key",
+      "url": "https://developer.apple.com/documentation/appkit/nspanel/becomeskeyonlyifneeded.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.panel",
+      "url": "https://developer.apple.com/documentation/appkit/nspanel.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.child-window",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/addchildwindow(_:ordered:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.app-active",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplication/isactive.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-main",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/ismainwindow.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-buttons",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/standardwindowbutton(_:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-title",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/titlevisibility-swift.property.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.toolbar",
+      "url": "https://developer.apple.com/documentation/appkit/nstoolbar.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-shadow",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/hasshadow.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-resize",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/stylemask-swift.struct/resizable.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-min-size",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/minsize.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-max-size",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/maxsize.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-drag",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/performdrag(with:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.utility-window",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/stylemask-swift.struct/utilitywindow.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.screen-parameters",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplication/didchangescreenparametersnotification.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.visible-frame",
+      "url": "https://developer.apple.com/documentation/appkit/nsscreen/visibleframe.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.window-restoration",
+      "url": "https://developer.apple.com/documentation/appkit/nswindowrestoration.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.windows.tabs",
+      "url": "https://support.apple.com/guide/mac-help/use-tabs-in-windows-mchla4695cce/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.windows.displays",
+      "url": "https://support.apple.com/guide/mac-help/connect-an-external-display-mchl7c7ebe08/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.mission-control",
+      "url": "https://support.apple.com/guide/mac-help/view-open-windows-spaces-mission-control-mh35798/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.menu-bar",
+      "url": "https://support.apple.com/guide/mac-help/whats-in-the-menu-bar-mchlp1446/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.control-center",
+      "url": "https://support.apple.com/guide/mac-help/quickly-change-settings-mchl50f94f8f/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.notifications",
+      "url": "https://support.apple.com/guide/mac-help/get-notifications-mchle7f8a9b0/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.widgets",
+      "url": "https://support.apple.com/guide/mac-help/add-and-customize-widgets-mchl52be5da5/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.desktop",
+      "url": "https://support.apple.com/guide/mac-help/work-on-the-desktop-mh40612/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.stacks",
+      "url": "https://support.apple.com/guide/mac-help/organize-files-on-your-desktop-mh35846/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.hot-corners",
+      "url": "https://support.apple.com/guide/mac-help/perform-quick-actions-with-hot-corners-mchlp3000/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.wallpaper",
+      "url": "https://support.apple.com/guide/mac-help/choose-your-desktop-picture-mchlp3013/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.screen-saver",
+      "url": "https://support.apple.com/guide/mac-help/use-a-screen-saver-mchl4b68853d/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.pointer",
+      "url": "https://support.apple.com/guide/mac-help/make-the-pointer-easier-to-see-mchlp2920/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.launcher",
+      "url": "https://support.apple.com/guide/mac-help/open-apps-mchlp1014/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.appkit.status-bar",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusbar.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.main-menu",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplication/mainmenu.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.context-menu",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenu/popupcontextmenu(_:with:for:).md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.appkit.cursor",
+      "url": "https://developer.apple.com/documentation/appkit/nscursor.md",
+      "accessed": "2026-11-29",
+      "version_scope": "public AppKit API"
+    },
+    {
+      "id": "apple.shell.lock",
+      "url": "https://support.apple.com/guide/mac-help/lock-the-screen-of-your-mac-mchl8e8b6a34/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.lock-settings",
+      "url": "https://support.apple.com/guide/mac-help/change-lock-screen-settings-on-mac-mh11784/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.login-accessibility",
+      "url": "https://support.apple.com/guide/mac-help/turn-accessibility-options-login-window-mchlaa57f797/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.shell.accessibility-shortcuts",
+      "url": "https://support.apple.com/guide/mac-help/quickly-turn-accessibility-features-on-or-off-mchlp2975/27/mac/27",
+      "accessed": "2026-11-29",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.xnu",
+      "url": "https://github.com/apple-oss-distributions/xnu/tree/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea",
+      "accessed": "2026-11-29",
+      "revision": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea",
+      "shipping_build_mapping": null
+    }
   ],
   "claims": [
-    {"id": "ax.voiceover-navigation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.voiceover-navigation"], "locator": "Turn on VoiceOver; Enter VoiceOver commands; Navigate the screen", "statement": "VoiceOver has a navigation cursor and configurable commands; the guide lists Command-F5 and default modifiers."},
-    {"id": "ax.zoom-options", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.zoom-options"], "locator": "Zoom in on your screen; Choose a zoom style", "statement": "Zoom supports configured keyboard and gesture controls and multiple screen zoom styles."},
-    {"id": "ax.switch-scan", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.switch-scan"], "locator": "Set up switches; Scan and select items", "statement": "Switch Control scans panels and UI targets and differentiates automatic and manual scanning."},
-    {"id": "ax.keyboard-access", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.keyboard-access"], "locator": "Navigate using Full Keyboard Access", "statement": "Full Keyboard Access shows keyboard focus and defines defaults for traversal and shell entry points."},
-    {"id": "ax.caption-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.caption-scope"], "locator": "Introduction and Turn Live Captions on or off", "statement": "Live Captions runs on eligible Apple silicon Macs, processes audio on device and needs an initial language download; availability varies."},
-    {"id": "ax.rtl-guidance", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.rtl-guidance"], "locator": "Discussion; Text alignment", "statement": "Apple's design guidance discusses directional layout and Arabic/Hebrew; system components can adapt, and special symbols and formats need care."},
-    {"id": "ax.localization-tools", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.localization-tools"], "locator": "Overview", "statement": "Xcode distinguishes localizable APIs, translation catalogs and adaptable resources."},
-    {"id": "ax.language-priority", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.language-priority"], "locator": "Change the system language; Choose language for individual apps", "statement": "Language priority, fallback, app overrides and login-window scope are distinct."},
-    {"id": "ax.region-options", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ax.region-options"], "locator": "Options > Region, Calendar, Date format and Number format", "statement": "Region affects format defaults for times, dates, numbers and currencies; other settings can specify calendar or formats separately."},
-    {"id": "ax.filters", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.display"], "locator": "Color Filters option table", "statement": "Accessibility Display supports selectable color filters, distinct from the Increase Contrast and Reduce Transparency controls."},
-    {"id": "input.devices", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.devices"], "locator": "Introduction and connect an accessory", "statement": "Apple documents wired and Bluetooth paths and adjustable input settings."},
-    {"id": "input.mouse-settings", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.mouse-settings"], "locator": "Point & Click; More Gestures; Advanced", "statement": "Mouse settings include tracking speed, natural scrolling, secondary click and pointer acceleration, subject to hardware."},
-    {"id": "input.trackpad-settings", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.trackpad-settings"], "locator": "Point & Click; Scroll & Zoom; More Gestures", "statement": "Trackpad options vary by device and include click force, Force Click, haptics, scrolling and gestures."},
-    {"id": "input.key-routing", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.key-routing"], "locator": "Introduction and Explore macOS keyboard shortcuts", "statement": "Shortcuts can vary by keyboard layout and language; app menus show the current commands."},
-    {"id": "input.voice-mode", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.voice-mode"], "locator": "Start using commands; Pause or resume; Dictation note", "statement": "Voice Control navigates and dictates; when enabled, standard Dictation is unavailable."},
-    {"id": "input.dictation-mode", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.dictation-mode"], "locator": "Introduction and Dictation note", "statement": "Dictation enters text. Availability and processing vary; the macOS 27 enhanced on-device mode described is English on eligible M3-or-later Macs with at least 12 GB unified memory."},
-    {"id": "input.input-source-switch", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.input-source-switch"], "locator": "Switch between languages when writing; View the keyboard layout", "statement": "Input menu and configurable key paths switch layouts, including Control-Space for last source and Control-Option-Space for next source."},
-    {"id": "input.pasteboard-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.pasteboard-api"], "locator": "Overview", "statement": "NSPasteboard transfers multiple typed items and distinguishes the drag pasteboard from general clipboard use."},
-    {"id": "input.modifiers-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.modifiers-api"], "locator": "Discussion", "statement": "NSEvent.modifierFlags identifies pressed modifier keys with flags and device-specific bits."},
-    {"id": "input.double-click-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.double-click-api"], "locator": "Summary and Discussion", "statement": "doubleClickInterval is a system setting expressed in seconds."},
-    {"id": "input.long-press-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.long-press-api"], "locator": "Overview", "statement": "SwiftUI LongPressGesture documents a default minimum duration of 0.5 seconds for that recognizer."},
-    {"id": "input.haptics-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.haptics-api"], "locator": "Summary and Default Feedback Performer", "statement": "Haptic feedback performer considers input device and accessibility and user settings."},
-    {"id": "input.selection-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.input.selection-api"], "locator": "Discussion", "statement": "NSTextView.selectedRanges returns sorted, non-overlapping ranges, with a single range allowed to have zero length."},
-    {"id": "motion.tracking", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.tracking"], "locator": "Overview", "statement": "AppKit tracking regions can deliver enter, move, exit and cursor-update event messages depending on options."},
-    {"id": "motion.highlight", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.highlight"], "locator": "Discussion", "statement": "NSButtonCell implements highlighted rendering; changing the base NSCell property does not normally change behavior by itself."},
-    {"id": "motion.window-order-animation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.window-order-animation"], "locator": "Discussion", "statement": "AppKit automatic orderFront and orderOut animation depends on animationBehavior; default infers window type, none disables it."},
-    {"id": "motion.gesture-phase", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.gesture-phase"], "locator": "Discussion", "statement": "AppKit gesture phases include began and ended or cancelled; trackpad scroll may issue mayBegin and Magic Mouse does not issue that phase."},
-    {"id": "motion.scroll-momentum", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.scroll-momentum"], "locator": "Discussion", "statement": "Momentum phase describes the post-flick scroll-event stream; events remain attached to the view under the cursor when flick begins."},
-    {"id": "motion.scroll-elasticity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.scroll-elasticity"], "locator": "Discussion", "statement": "NSScrollView can scroll past its bounds; automatic vertical elasticity depends on content height and scroller visibility."},
-    {"id": "motion.drag-destination", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.drag-destination"], "locator": "Overview; Managing a Dragging Session", "statement": "Registered destinations receive lifecycle callbacks and declare accepted operations."},
-    {"id": "motion.table-selection", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.table-selection"], "locator": "Summary", "statement": "NSTableView exposes an index set of selected rows."},
-    {"id": "motion.progress-kind", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.progress-kind"], "locator": "Discussion", "statement": "Determinate progress reports an amount; indeterminate indicates that the app is busy."},
-    {"id": "motion.spring-overlap", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.spring-overlap"], "locator": "Summary; Parameters", "statement": "SwiftUI documents velocity preservation across overlapping interpolatingSpring animations."},
-    {"id": "motion.drag-gesture", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.drag-gesture"], "locator": "Overview and Creating a drag gesture", "statement": "SwiftUI DragGesture delivers changes and an end callback and can specify minimum distance and coordinate space."},
-    {"id": "motion.menu-opening", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.menu-opening"], "locator": "Summary and Discussion", "statement": "AppKit invokes menuWillOpen before opening; it warns against modifying menu structure or items there."},
-    {"id": "motion.guidance", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.guidance"], "locator": "Discussion and Best practices", "statement": "Apple recommends purposeful optional motion with alternatives for important feedback."},
-    {"id": "motion.dock-effect-names", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.dock-effect-names"], "locator": "Minimize effect", "statement": "Apple’s Dock management payload names Genie effect and Scale effect."},
-    {"id": "motion.reduced", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.guide"], "locator": "Introduction; Reduce motion; Prefer non-blinking cursor", "statement": "Reduce Motion applies to some interface elements. Caret blinking and animated image autoplay have separate preferences."},
-    {"id": "visual.material-usage", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.materials"], "locator": "Liquid Glass; Standard materials", "statement": "Regular glass blurs and adapts background luminosity; scroll edges can reduce background opacity. HIG distinguishes content materials, foreground vibrancy, and glass variants."},
-    {"id": "visual.color-adaptivity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.color"], "locator": "Best practices", "statement": "Apple recommends testing color across light, dark and increased contrast and using system-defined colors where appropriate."},
-    {"id": "visual.layout-adaptivity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.layout"], "locator": "Visual hierarchy; Adaptability; Guides and safe areas", "statement": "Apple recommends aligning related elements, adapting to resized windows and locales, and respecting safe areas and applicable guides."},
-    {"id": "visual.macos-fonts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.typography"], "locator": "Using system fonts; Platform considerations > macOS", "statement": "SF Pro is the macOS system font; role-specific AppKit fonts and variable optical sizing are documented."},
-    {"id": "visual.interface-icons", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.icons"], "locator": "Discussion; Best practices", "statement": "Interface icons communicate individual concepts and differ from more detailed app icons."},
-    {"id": "visual.dark-legibility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.dark"], "locator": "Best practices", "statement": "Apple recommends testing Increased Contrast and Reduce Transparency separately and together in Dark Mode."},
-    {"id": "visual.padding-guidance", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.accessibility"], "locator": "Mobility > spacing between controls", "statement": "Apple offers approximate padding guidance around controls to reduce ambiguity; this is not measured component geometry."},
-    {"id": "visual.app-icon-layers", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.adopt"], "locator": "App icons > Design using layers", "statement": "Apple describes reflection, refraction, shadow, blur and highlights applied to app icon layers."},
-    {"id": "visual.glass-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.glass"], "locator": "Discussion", "statement": "SwiftUI glassEffect defaults to regular and capsule, anchors to view bounds including preceding padding, and applies background and foreground effects."},
-    {"id": "visual.appearance-modes", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.appearance"], "locator": "Appearance; Liquid Glass; Color; Text highlight color", "statement": "Light, Dark and Auto are selectable. Color and text highlight are separate options, and the Liquid Glass slider is described for app icons."},
-    {"id": "visual.display-settings", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.display"], "locator": "Display > Increase contrast; Reduce transparency", "statement": "Increase Contrast affects UI item contrast and Reduce Transparency makes some backgrounds solid."},
-    {"id": "visual.semantic-label", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.label"], "locator": "Summary and Discussion", "statement": "NSColor.labelColor is the primary color for text labels."},
-    {"id": "visual.accent-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.accent"], "locator": "Summary and Discussion", "statement": "NSColor.controlAccentColor reads the user's accent choice; do not assume its color space."},
-    {"id": "visual.symbol-catalog", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.symbols"], "locator": "SF Symbols introduction", "statement": "The catalog documents nine weights, three scales, and alignment with text."},
-    {"id": "visual.distortion-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.distortion"], "locator": "Parameters; Discussion", "statement": "The shader maps a destination pixel to source coordinates; maximum sample offset declares bounds."},
-    {"id": "visual.gradient-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.gradient"], "locator": "Overview", "statement": "LinearGradient maps unit-space endpoints into the filled shape and applies color along their axis."},
-    {"id": "visual.grid-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.grid"], "locator": "Overview", "statement": "SwiftUI Grid lays out rows and columns jointly, applying alignment and spacing to cells."},
-    {"id": "visual.line-height-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.line"], "locator": "Discussion", "statement": "NSLayoutManager.defaultLineHeight(for:) returns a font-dependent value that can vary with typesetter behavior."},
-    {"id": "visual.focus-ring-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.focus"], "locator": "Discussion", "statement": "NSView.focusRingType selects the focus-ring type; changing it does not itself draw a custom view's ring."},
-    {"id": "release.public", "status": "VERIFIED_OFFICIAL", "sources": ["apple.latest"], "locator": "Which macOS is the latest?", "statement": "The latest version listed for macOS Golden Gate is 27.2.1."},
-    {"id": "release.build", "status": "VERIFIED_OFFICIAL", "sources": ["apple.releases"], "locator": "macOS 27.2.1 (26B131)", "statement": "Apple lists build 26B131 for macOS 27.2.1."},
-    {"id": "release.beta", "status": "VERIFIED_OFFICIAL", "sources": ["apple.releases"], "locator": "macOS 27.3 beta 2 (26C5047e)", "statement": "Apple separately lists build 26C5047e as macOS 27.3 beta 2."},
-    {"id": "release.compatibility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.compatibility"], "locator": "Complete MacBook Pro through Mac Pro model list, published November 5, 2026", "statement": "Golden Gate compatibility lists Apple silicon Mac models only."},
-    {"id": "dock.geometry-controls", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Dock → Size, Magnification, Dock position on screen", "statement": "The Dock exposes size and icon magnification controls and can be positioned on the left, bottom or right."},
-    {"id": "dock.visibility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Dock → Automatically hide and show the Dock", "statement": "Auto-hide hides the unused Dock; moving to its configured screen edge reveals it."},
-    {"id": "dock.presentation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Dock → Minimized windows animation; Minimize windows into application icon; Animate opening applications; Show indicators for open applications; Show suggested and recent apps in Dock", "statement": "Settings control minimize effect and destination, launch bounce, running indicators, and suggested or recent apps."},
-    {"id": "dock.display-availability", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Mission Control → Displays have separate Spaces", "statement": "With separate Spaces the Dock is available on all displays; without it the Dock appears on the main display."},
-    {"id": "dock.ax-settings", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.guide", "apple.display.ax"], "locator": "Customize onscreen motion; Display → Reduce transparency", "statement": "Apple documents accessibility settings for reducing onscreen motion and replacing transparency on some backgrounds."},
-    {"id": "dock.public-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.docktile"], "locator": "NSDockTile → Overview, badgeLabel, contentView", "statement": "AppKit exposes application and window Dock tile customization, including a badge label and custom content."},
-    {"id": "finder.views", "status": "VERIFIED_OFFICIAL", "sources": ["apple.finder.guide"], "locator": "Browse and preview your files", "statement": "Toolbar view buttons switch among Icon, List, Column and Gallery; View > Show Preview shows selected content without opening the file."},
-    {"id": "finder.smart-folders", "status": "VERIFIED_OFFICIAL", "sources": ["apple.finder.guide"], "locator": "Folders, tags, and Smart Folders", "statement": "Smart Folders display matching files without moving them; Finder tags are searchable through Spotlight."},
-    {"id": "spotlight.actions", "status": "VERIFIED_OFFICIAL", "sources": ["apple.spotlight.guide"], "locator": "Opening section; Use Spotlight search results", "statement": "Command-Space opens Spotlight, Return opens a selected result, Space previews supported files, and Tab reveals result-specific Quick Actions."},
-    {"id": "spotlight.variants", "status": "VERIFIED_OFFICIAL", "sources": ["apple.spotlight.guide"], "locator": "Opening section; Tip; Siri AI footnote", "statement": "Spotlight remembers a dragged position; a Dynamic Island gesture is documented for MacBook Pro with PROLED XDR Display. Siri AI has separate beta eligibility."},
-    {"id": "settings.navigation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.settings.guide"], "locator": "Sidebar steps; red badge; Mail or Safari app settings", "statement": "System Settings groups options in sidebar panes, varies by Mac and installed apps, and may show a Dock badge for pending action. App-specific settings are available from the respective app menu where supported."},
-    {"id": "windows.commands", "status": "VERIFIED_OFFICIAL", "sources": ["apple.windows.guide", "apple.windows.quit"], "locator": "Maximize or minimize app windows; Close one or all windows for an app; Quit apps", "statement": "The guide distinguishes window minimize (Command-M), close (Command-W), and app quit (Command-Q)."},
-    {"id": "windows.close-veto", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.perform-close"], "locator": "Discussion", "statement": "performClose consults windowShouldClose when provided; false declines the close and produces an alert sound."},
-    {"id": "windows.last-close-policy", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.terminate-last-window"], "locator": "Return Value; Discussion", "statement": "An AppKit app delegate can request termination after its last window closes; the app then consults applicationShouldTerminate."},
-    {"id": "windows.title-bar-actions", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Dock → Window title bar double-click action", "statement": "Title-bar double-click can be configured as Fill, Zoom, Minimize, or No Action."},
-    {"id": "windows.fill-work-area", "status": "VERIFIED_OFFICIAL", "sources": ["apple.windows.guide", "apple.windows.full-screen", "apple.dock.settings"], "locator": "Maximize or minimize app windows; Full screen guide maximize tip; Window title bar double-click action", "statement": "Fill expands to the desktop area allowed by the menu bar and Dock; maximization does not enter Full Screen."},
-    {"id": "windows.zoom-standard-frame", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.zoom"], "locator": "Summary; Discussion steps 1–6", "statement": "NSWindow.zoom switches between an app-standard and saved user frame, may consult the window delegate, and can be declined."},
-    {"id": "windows.tile-entry", "status": "VERIFIED_OFFICIAL", "sources": ["apple.windows.tiling", "apple.dock.settings"], "locator": "Tile a window by dragging; pressing Option; Change window tiling settings", "statement": "Desktop tiling can use drag-to-edge, Option-assisted drag, menu or green-button layouts; edge drag and margins are configurable. Passing through the upper edge can open Mission Control."},
-    {"id": "windows.full-screen-controls", "status": "VERIFIED_OFFICIAL", "sources": ["apple.windows.full-screen", "apple.spaces.guide"], "locator": "Enter or exit full screen; Show or hide controls; Spaces bar thumbnails", "statement": "Supported apps enter Full Screen with the green control, appear in the Spaces bar, and expose menu bar and Dock through screen-edge interaction subject to settings."},
-    {"id": "windows.split-setup", "status": "VERIFIED_OFFICIAL", "sources": ["apple.windows.split-view"], "locator": "Opening steps; Make one side bigger; Change sides; Use on other displays", "statement": "Split View pairs supported windows in a new space; its separator can be dragged or double-clicked to restore original sizes. Use on other displays requires separate Spaces."},
-    {"id": "windows.split-detach", "status": "VERIFIED_OFFICIAL", "sources": ["apple.windows.split-view"], "locator": "Move an app window to the desktop", "statement": "Moving one Split View window to the desktop leaves the other full screen in its own space."},
-    {"id": "windows.spaces-routing", "status": "VERIFIED_OFFICIAL", "sources": ["apple.spaces.guide", "apple.dock.settings"], "locator": "Move between spaces; Move an app window; Assign apps to spaces; Delete a space", "statement": "Windows can move between spaces; Dock options can route app opens to specified desktops; deleting a desktop space rehomes its windows."},
-    {"id": "windows.stage-groups", "status": "VERIFIED_OFFICIAL", "sources": ["apple.stage-manager.guide"], "locator": "Turn Stage Manager on or off; Use Stage Manager; Change Stage Manager settings", "statement": "Stage Manager groups apps with their windows, switches groups and supports optional recent apps and one-at-a-time window display. Its setup depends on separate Spaces."},
-    {"id": "windows.focus-separation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.order-front", "apple.appkit.key-order-front"], "locator": "Method summaries", "statement": "orderFront moves the window to the front of its level without changing key or main window; makeKeyAndOrderFront also requests key-window status."},
-    {"id": "windows.level-order", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.window-level"], "locator": "Discussion", "statement": "Window levels order groups in front of preceding groups; floating-level windows appear in front of normal-level windows."},
-    {"id": "windows.sheet-queue", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.begin-sheet"], "locator": "Discussion; handler parameter", "statement": "beginSheet displays a document-modal sheet or queues it behind the current sheet, suppresses most events for the receiver while a sheet is visible, and calls the handler when the sheet session ends."},
-    {"id": "windows.modal-loop", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.run-modal"], "locator": "Parameters; Discussion", "statement": "runModal(for:) synchronously runs a modal event loop, makes its window key and returns a response when stopped or aborted."},
-    {"id": "windows.popover-anchor", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.popover"], "locator": "Overview; Managing a Popover’s Position and Size", "statement": "A popover follows its positioning view; dismissal depends on transient, semitransient or application-defined behavior. Delegate-supported dragging can detach it."},
-    {"id": "windows.panel-key-policy", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.panel", "apple.appkit.panel-key"], "locator": "Configuring Panels; becomesKeyOnlyIfNeeded Discussion", "statement": "NSPanel has independently configurable floating and key-on-demand behavior; becomesKeyOnlyIfNeeded defaults to false, and nonactivating panel views can indicate the need for key status."},
-    {"id": "windows.child-order", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.child-window"], "locator": "Parameters; Discussion", "statement": "A child window retains its relative above or below order; it follows moves of its parent, but moving the child does not move the parent. Avoid cycles."},
-    {"id": "windows.app-and-window-identity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.app-active", "apple.appkit.window-main", "apple.windows.guide"], "locator": "isActive; isMainWindow; Move and arrange app windows introduction", "statement": "App activation and the app's main-window identity are separate properties. The menu bar shows the active app's name and menus."},
-    {"id": "windows.optional-controls", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.window-buttons"], "locator": "Return Value", "statement": "Looking up a standard window button returns nil if the requested button is absent from the view hierarchy."},
-    {"id": "windows.title-visibility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.window-title"], "locator": "Discussion and Note", "statement": "Window title visibility defaults to visible in AppKit; a sheet never displays a title regardless of the configured visibility."},
-    {"id": "windows.toolbar-items", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.toolbar"], "locator": "Summary and Overview", "statement": "NSToolbar manages items below or integrated with the title bar, supports customization, and can synchronize items and state of toolbars sharing an identifier."},
-    {"id": "windows.shadow-toggle", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.window-shadow"], "locator": "Discussion", "statement": "Changing NSWindow.hasShadow invalidates the window shadow, forcing recomputation."},
-    {"id": "windows.resize-constraints", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.window-resize", "apple.appkit.window-min-size", "apple.appkit.window-max-size"], "locator": "resizable; minSize and maxSize Discussion", "statement": "The resizable style permits user resizing. AppKit documents frame constraints for user resize and exceptions for two setFrame overloads."},
-    {"id": "windows.drag-handoff", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.window-drag"], "locator": "Parameters; Discussion", "statement": "performDrag uses the original mouse-down to hand the drag to Window Server, returns immediately and may not deliver mouse-up to the app."},
-    {"id": "windows.tab-operations", "status": "VERIFIED_OFFICIAL", "sources": ["apple.windows.tabs"], "locator": "Show and navigate tabs; Merge an app’s windows into one tabbed window", "statement": "Supporting apps can reorder, detach and merge tabs. Merge All Windows limits merging to the currently used window type when an app has multiple types."},
-    {"id": "windows.utility-panel-type", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.utility-window", "apple.appkit.panel"], "locator": "utilityWindow symbol; NSPanel summary and configuration", "statement": "The utilityWindow style denotes an NSPanel or subclass, an auxiliary window type with separately configurable panel properties."},
-    {"id": "windows.display-work-area", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.screen-parameters", "apple.appkit.visible-frame", "apple.windows.displays"], "locator": "Notification Discussion; visibleFrame Discussion; Step 2", "statement": "Display support is Mac-model specific. AppKit notifies display configuration changes; visibleFrame is a settings-dependent work area and must not be cached."},
-    {"id": "windows.restore-identity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.window-restoration", "apple.windows.quit"], "locator": "NSWindowRestoration Overview; Quit apps tip", "statement": "AppKit recreates a preserved window via a restoration class and identifier. The user-facing close-on-quit preference can suppress reopening windows."},
-    {"id": "shell.mission-control-entry-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.mission-control"], "locator": "Introduction; Enter or leave Mission Control", "statement": "Mission Control shows an overview and Spaces bar, supports multiple configurable entry gestures, and limits the overview entered on a second display to that display's windows and spaces."},
-    {"id": "shell.menu-bar-regions", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.menu-bar"], "locator": "Introduction; Apple menu; App menus; Status menus; Notification Center", "statement": "The menu bar combines system commands, active app menus and status items; date and time opens Notification Center. The bar can be set to reveal at the top edge."},
-    {"id": "shell.apple-menu-commands", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.menu-bar", "apple.shell.launcher"], "locator": "Apple menu; Recently used apps", "statement": "The Apple menu exposes system actions such as opening Settings, locking and shutting down. Recent Items can open a recently used app."},
-    {"id": "shell.app-main-menu", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.menu-bar", "apple.appkit.main-menu"], "locator": "App menus; mainMenu Discussion", "statement": "Active app menus appear next to the Apple menu; AppKit lets the app access or assign its main menu."},
-    {"id": "shell.status-items", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.menu-bar", "apple.appkit.status-bar"], "locator": "Status menus; NSStatusBar Overview", "statement": "Command-drag can rearrange or remove status menu items as documented. AppKit warns that limited space means status items are not always available."},
-    {"id": "shell.control-interaction", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.control-center"], "locator": "Use Control Center; Customize Control Center", "statement": "Control Center supports sliders, toggles and drill-down options; Edit Controls supports adding, removing, reordering and resizing items."},
-    {"id": "shell.control-privacy", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.control-center", "apple.shell.menu-bar"], "locator": "Privacy indicators and Privacy window", "statement": "Only one privacy indicator dot is shown at a time. Control Center can expose a field identifying apps using microphone, location, camera or system audio."},
-    {"id": "shell.notification-actions", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.notifications"], "locator": "Open or close Notification Center; Act on notifications", "statement": "Date/time or the two-finger right-edge trackpad gesture opens Notification Center. The center groups notifications by app and exposes supported inline actions and dismissal."},
-    {"id": "shell.widget-placements", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.widgets"], "locator": "Add widgets to the desktop; Add widgets to Notification Center; Use iPhone widgets", "statement": "Widgets have distinct desktop and Notification Center placement paths. iPhone widgets require iOS 17 or later, the same Apple Account and a nearby phone or shared Wi-Fi."},
-    {"id": "shell.desktop-reveal", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.desktop", "apple.shell.widgets"], "locator": "Find a window on the desktop; wallpaper-click tip", "statement": "Mission Control can move windows aside to reveal the desktop. The wallpaper-click behavior can be scoped to Stage Manager."},
-    {"id": "shell.desktop-stack-rules", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.stacks"], "locator": "Turn on desktop stacks; Expand or collapse; Change how desktop stacks are grouped", "statement": "New desktop files join the appropriate stack; stacks expand and collapse and can be grouped by kind, date or Finder tags."},
-    {"id": "shell.dock-tile-content", "status": "VERIFIED_OFFICIAL", "sources": ["apple.docktile"], "locator": "Application Dock Tiles; Window Dock Tiles", "statement": "An application tile defaults to its app icon. A window tile defaults to miniaturized content with an app-icon badge; custom window content suppresses that icon badge and can show text."},
-    {"id": "shell.hot-corner-binding", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.hot-corners"], "locator": "Use hot corners; configure corners and modifier keys", "statement": "A screen corner can dispatch a selected action, optionally with one or more modifier keys. The user guide lists Quick Note as the bottom-right default."},
-    {"id": "shell.wallpaper-kinds", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.wallpaper"], "locator": "Choose a built-in wallpaper; Add custom wallpaper; Remove custom wallpaper", "statement": "Wallpaper can be built-in or sourced from the user's photos/files. Dynamic Wallpapers track local time of day; aerial animations and shuffles are separate options. A currently selected custom photo cannot be removed from Your Photos."},
-    {"id": "shell.saver-lifecycle", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.screen-saver"], "locator": "Start or stop the screen saver", "statement": "The saver can start at an idle timeout unless the display is off, or via a configured hot corner. Input stops the saver; password protection is a separate setting."},
-    {"id": "shell.cursor-appearance", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.pointer", "apple.appkit.cursor"], "locator": "Pointer accessibility options; NSCursor Overview", "statement": "AppKit exposes semantic cursor shapes. Accessibility settings can alter size, outline and fill and enable shake-to-locate."},
-    {"id": "shell.context-menu-event", "status": "VERIFIED_OFFICIAL", "sources": ["apple.appkit.context-menu", "apple.shell.stacks"], "locator": "popUpContextMenu parameters; desktop Control-click instructions", "statement": "AppKit can present a contextual menu for an event over a view. Desktop Control-click exposes stack-related commands."},
-    {"id": "shell.app-entry-points", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.launcher"], "locator": "Open apps on Mac", "statement": "Apps can be opened through Dock, the apps view, Spotlight, Siri, Apple menu Recent Items or Finder Applications."},
-    {"id": "shell.lock-unlock", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.lock", "apple.shell.lock-settings"], "locator": "Immediately lock; Unlock your Mac; Require password settings", "statement": "The guide describes immediate lock actions, password and eligible device-based unlock, and separate idle password timing."},
-    {"id": "shell.login-presentation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.lock-settings", "apple.shell.login-accessibility"], "locator": "Login window shows; Accessibility Options; login accessibility steps", "statement": "Login presentation can show a user list or name-and-password fields. Administrator-configured accessibility options apply to all users at the login window; continued use after login is set separately."},
-    {"id": "shell.overlay-shortcut-branch", "status": "VERIFIED_OFFICIAL", "sources": ["apple.shell.accessibility-shortcuts"], "locator": "Use a keyboard shortcut; Add or remove features", "statement": "Option-Command-F5 opens Accessibility Shortcuts when multiple features are selected; when only one is selected the shortcut toggles that feature without showing the panel."},
-    {"id": "xnu.subsystems", "status": "VERIFIED_OFFICIAL", "sources": ["apple.xnu"], "locator": "README.md → What is XNU?; The XNU Source Tree", "statement": "The published tree describes XNU as a Darwin hybrid kernel combining Mach, FreeBSD components and IOKit; osfmk and bsd identify distinct source areas."}
+    {
+      "id": "fs.trash",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.trash"
+      ],
+      "locator": "Delete an item; Empty the Trash; iCloud note",
+      "statement": "Items stay in Trash until emptied; iCloud Drive items auto-empty after 30 days; Put Back and Delete Immediately apply to local staging."
+    },
+    {
+      "id": "fs.quicklook",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.quicklook"
+      ],
+      "locator": "Introduction; window controls; Note",
+      "statement": "Quick Look previews supported files without opening an app and supports selection, Markup, trim and grid browsing; editing and closing may make changes final."
+    },
+    {
+      "id": "fs.quickactions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.quickactions"
+      ],
+      "locator": "Introduction",
+      "statement": "Quick Actions availability depends on file type and enabled Finder extensions."
+    },
+    {
+      "id": "fs.previewpane",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.previewpane"
+      ],
+      "locator": "Introduction",
+      "statement": "Finder Preview pane shows a small preview with a comprehensive list of file metadata and Quick Actions buttons."
+    },
+    {
+      "id": "fs.findersettings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.findersettings"
+      ],
+      "locator": "Finder Settings sections",
+      "statement": "Finder settings cover window behavior, file extensions and Trash warning or 30-day removal options."
+    },
+    {
+      "id": "fs.hierarchy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.hierarchy"
+      ],
+      "locator": "Important note; Applications; Library",
+      "statement": "Some standard folders cannot be renamed and have special uses; dragging an app out of Applications creates an alias."
+    },
+    {
+      "id": "fs.tags",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.tags"
+      ],
+      "locator": "Tag files and folders; Rename tags; Find tagged items",
+      "statement": "Tags apply to files and folders and are usable in Finder and Spotlight, whether local or in iCloud."
+    },
+    {
+      "id": "fs.timemachine",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.timemachine"
+      ],
+      "locator": "Introduction; Local snapshots note",
+      "statement": "Time Machine performs scheduled backups; APFS-only local snapshots are created hourly and retained for up to 24 hours or until space is needed."
+    },
+    {
+      "id": "fs.icloud",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.icloud"
+      ],
+      "locator": "Introduction and requirements",
+      "statement": "iCloud Drive requires the same Apple Account on supported systems; devices with iCloud Drive off don't stay in sync."
+    },
+    {
+      "id": "fs.storage",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.storage"
+      ],
+      "locator": "Empty Trash automatically; Storage recommendations",
+      "statement": "Storage settings can automatically remove files that have stayed in Trash more than 30 days."
+    },
+    {
+      "id": "fs.apfs",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.apfs"
+      ],
+      "locator": "APFS preference; volume sharing note",
+      "statement": "Apple describes APFS as Time Machine's preferred format and describes shared container volumes."
+    },
+    {
+      "id": "fs.external",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.external"
+      ],
+      "locator": "Erase an external storage device",
+      "statement": "External storage supports erase-and-format flows through Finder and Disk Utility with selectable formats."
+    },
+    {
+      "id": "fs.filemanager",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.filemanager"
+      ],
+      "locator": "Overview",
+      "statement": "FileManager inspects and changes file system contents and attributes using URLs."
+    },
+    {
+      "id": "fs.metadataquery",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.metadataquery"
+      ],
+      "locator": "Overview",
+      "statement": "NSMetadataQuery queries Spotlight metadata and can group and collect distinct values."
+    },
+    {
+      "id": "fs.open",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.open"
+      ],
+      "locator": "Summary and Parameters",
+      "statement": "NSWorkspace.open(_:) reports whether a location was successfully opened."
+    },
+    {
+      "id": "fs.bundle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.bundle"
+      ],
+      "locator": "Overview",
+      "statement": "Bundle represents code and resources in a bundle directory, used for apps, frameworks and plug-ins."
+    },
+    {
+      "id": "ax.voiceover-navigation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.voiceover-navigation"
+      ],
+      "locator": "Turn on VoiceOver; Enter VoiceOver commands; Navigate the screen",
+      "statement": "VoiceOver has a navigation cursor and configurable commands; the guide lists Command-F5 and default modifiers."
+    },
+    {
+      "id": "ax.zoom-options",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.zoom-options"
+      ],
+      "locator": "Zoom in on your screen; Choose a zoom style",
+      "statement": "Zoom supports configured keyboard and gesture controls and multiple screen zoom styles."
+    },
+    {
+      "id": "ax.switch-scan",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.switch-scan"
+      ],
+      "locator": "Set up switches; Scan and select items",
+      "statement": "Switch Control scans panels and UI targets and differentiates automatic and manual scanning."
+    },
+    {
+      "id": "ax.keyboard-access",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.keyboard-access"
+      ],
+      "locator": "Navigate using Full Keyboard Access",
+      "statement": "Full Keyboard Access shows keyboard focus and defines defaults for traversal and shell entry points."
+    },
+    {
+      "id": "ax.caption-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.caption-scope"
+      ],
+      "locator": "Introduction and Turn Live Captions on or off",
+      "statement": "Live Captions runs on eligible Apple silicon Macs, processes audio on device and needs an initial language download; availability varies."
+    },
+    {
+      "id": "ax.rtl-guidance",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.rtl-guidance"
+      ],
+      "locator": "Discussion; Text alignment",
+      "statement": "Apple's design guidance discusses directional layout and Arabic/Hebrew; system components can adapt, and special symbols and formats need care."
+    },
+    {
+      "id": "ax.localization-tools",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.localization-tools"
+      ],
+      "locator": "Overview",
+      "statement": "Xcode distinguishes localizable APIs, translation catalogs and adaptable resources."
+    },
+    {
+      "id": "ax.language-priority",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.language-priority"
+      ],
+      "locator": "Change the system language; Choose language for individual apps",
+      "statement": "Language priority, fallback, app overrides and login-window scope are distinct."
+    },
+    {
+      "id": "ax.region-options",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.region-options"
+      ],
+      "locator": "Options > Region, Calendar, Date format and Number format",
+      "statement": "Region affects format defaults for times, dates, numbers and currencies; other settings can specify calendar or formats separately."
+    },
+    {
+      "id": "ax.filters",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.display"
+      ],
+      "locator": "Color Filters option table",
+      "statement": "Accessibility Display supports selectable color filters, distinct from the Increase Contrast and Reduce Transparency controls."
+    },
+    {
+      "id": "input.devices",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.devices"
+      ],
+      "locator": "Introduction and connect an accessory",
+      "statement": "Apple documents wired and Bluetooth paths and adjustable input settings."
+    },
+    {
+      "id": "input.mouse-settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.mouse-settings"
+      ],
+      "locator": "Point & Click; More Gestures; Advanced",
+      "statement": "Mouse settings include tracking speed, natural scrolling, secondary click and pointer acceleration, subject to hardware."
+    },
+    {
+      "id": "input.trackpad-settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.trackpad-settings"
+      ],
+      "locator": "Point & Click; Scroll & Zoom; More Gestures",
+      "statement": "Trackpad options vary by device and include click force, Force Click, haptics, scrolling and gestures."
+    },
+    {
+      "id": "input.key-routing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.key-routing"
+      ],
+      "locator": "Introduction and Explore macOS keyboard shortcuts",
+      "statement": "Shortcuts can vary by keyboard layout and language; app menus show the current commands."
+    },
+    {
+      "id": "input.voice-mode",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.voice-mode"
+      ],
+      "locator": "Start using commands; Pause or resume; Dictation note",
+      "statement": "Voice Control navigates and dictates; when enabled, standard Dictation is unavailable."
+    },
+    {
+      "id": "input.dictation-mode",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.dictation-mode"
+      ],
+      "locator": "Introduction and Dictation note",
+      "statement": "Dictation enters text. Availability and processing vary; the macOS 27 enhanced on-device mode described is English on eligible M3-or-later Macs with at least 12 GB unified memory."
+    },
+    {
+      "id": "input.input-source-switch",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.input-source-switch"
+      ],
+      "locator": "Switch between languages when writing; View the keyboard layout",
+      "statement": "Input menu and configurable key paths switch layouts, including Control-Space for last source and Control-Option-Space for next source."
+    },
+    {
+      "id": "input.pasteboard-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.pasteboard-api"
+      ],
+      "locator": "Overview",
+      "statement": "NSPasteboard transfers multiple typed items and distinguishes the drag pasteboard from general clipboard use."
+    },
+    {
+      "id": "input.modifiers-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.modifiers-api"
+      ],
+      "locator": "Discussion",
+      "statement": "NSEvent.modifierFlags identifies pressed modifier keys with flags and device-specific bits."
+    },
+    {
+      "id": "input.double-click-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.double-click-api"
+      ],
+      "locator": "Summary and Discussion",
+      "statement": "doubleClickInterval is a system setting expressed in seconds."
+    },
+    {
+      "id": "input.long-press-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.long-press-api"
+      ],
+      "locator": "Overview",
+      "statement": "SwiftUI LongPressGesture documents a default minimum duration of 0.5 seconds for that recognizer."
+    },
+    {
+      "id": "input.haptics-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.haptics-api"
+      ],
+      "locator": "Summary and Default Feedback Performer",
+      "statement": "Haptic feedback performer considers input device and accessibility and user settings."
+    },
+    {
+      "id": "input.selection-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.input.selection-api"
+      ],
+      "locator": "Discussion",
+      "statement": "NSTextView.selectedRanges returns sorted, non-overlapping ranges, with a single range allowed to have zero length."
+    },
+    {
+      "id": "motion.tracking",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.tracking"
+      ],
+      "locator": "Overview",
+      "statement": "AppKit tracking regions can deliver enter, move, exit and cursor-update event messages depending on options."
+    },
+    {
+      "id": "motion.highlight",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.highlight"
+      ],
+      "locator": "Discussion",
+      "statement": "NSButtonCell implements highlighted rendering; changing the base NSCell property does not normally change behavior by itself."
+    },
+    {
+      "id": "motion.window-order-animation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.window-order-animation"
+      ],
+      "locator": "Discussion",
+      "statement": "AppKit automatic orderFront and orderOut animation depends on animationBehavior; default infers window type, none disables it."
+    },
+    {
+      "id": "motion.gesture-phase",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.gesture-phase"
+      ],
+      "locator": "Discussion",
+      "statement": "AppKit gesture phases include began and ended or cancelled; trackpad scroll may issue mayBegin and Magic Mouse does not issue that phase."
+    },
+    {
+      "id": "motion.scroll-momentum",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.scroll-momentum"
+      ],
+      "locator": "Discussion",
+      "statement": "Momentum phase describes the post-flick scroll-event stream; events remain attached to the view under the cursor when flick begins."
+    },
+    {
+      "id": "motion.scroll-elasticity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.scroll-elasticity"
+      ],
+      "locator": "Discussion",
+      "statement": "NSScrollView can scroll past its bounds; automatic vertical elasticity depends on content height and scroller visibility."
+    },
+    {
+      "id": "motion.drag-destination",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.drag-destination"
+      ],
+      "locator": "Overview; Managing a Dragging Session",
+      "statement": "Registered destinations receive lifecycle callbacks and declare accepted operations."
+    },
+    {
+      "id": "motion.table-selection",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.table-selection"
+      ],
+      "locator": "Summary",
+      "statement": "NSTableView exposes an index set of selected rows."
+    },
+    {
+      "id": "motion.progress-kind",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.progress-kind"
+      ],
+      "locator": "Discussion",
+      "statement": "Determinate progress reports an amount; indeterminate indicates that the app is busy."
+    },
+    {
+      "id": "motion.spring-overlap",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.spring-overlap"
+      ],
+      "locator": "Summary; Parameters",
+      "statement": "SwiftUI documents velocity preservation across overlapping interpolatingSpring animations."
+    },
+    {
+      "id": "motion.drag-gesture",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.drag-gesture"
+      ],
+      "locator": "Overview and Creating a drag gesture",
+      "statement": "SwiftUI DragGesture delivers changes and an end callback and can specify minimum distance and coordinate space."
+    },
+    {
+      "id": "motion.menu-opening",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.menu-opening"
+      ],
+      "locator": "Summary and Discussion",
+      "statement": "AppKit invokes menuWillOpen before opening; it warns against modifying menu structure or items there."
+    },
+    {
+      "id": "motion.guidance",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.guidance"
+      ],
+      "locator": "Discussion and Best practices",
+      "statement": "Apple recommends purposeful optional motion with alternatives for important feedback."
+    },
+    {
+      "id": "motion.dock-effect-names",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.dock-effect-names"
+      ],
+      "locator": "Minimize effect",
+      "statement": "Apple’s Dock management payload names Genie effect and Scale effect."
+    },
+    {
+      "id": "motion.reduced",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.guide"
+      ],
+      "locator": "Introduction; Reduce motion; Prefer non-blinking cursor",
+      "statement": "Reduce Motion applies to some interface elements. Caret blinking and animated image autoplay have separate preferences."
+    },
+    {
+      "id": "visual.material-usage",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.materials"
+      ],
+      "locator": "Liquid Glass; Standard materials",
+      "statement": "Regular glass blurs and adapts background luminosity; scroll edges can reduce background opacity. HIG distinguishes content materials, foreground vibrancy, and glass variants."
+    },
+    {
+      "id": "visual.color-adaptivity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.color"
+      ],
+      "locator": "Best practices",
+      "statement": "Apple recommends testing color across light, dark and increased contrast and using system-defined colors where appropriate."
+    },
+    {
+      "id": "visual.layout-adaptivity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.layout"
+      ],
+      "locator": "Visual hierarchy; Adaptability; Guides and safe areas",
+      "statement": "Apple recommends aligning related elements, adapting to resized windows and locales, and respecting safe areas and applicable guides."
+    },
+    {
+      "id": "visual.macos-fonts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.typography"
+      ],
+      "locator": "Using system fonts; Platform considerations > macOS",
+      "statement": "SF Pro is the macOS system font; role-specific AppKit fonts and variable optical sizing are documented."
+    },
+    {
+      "id": "visual.interface-icons",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.icons"
+      ],
+      "locator": "Discussion; Best practices",
+      "statement": "Interface icons communicate individual concepts and differ from more detailed app icons."
+    },
+    {
+      "id": "visual.dark-legibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.dark"
+      ],
+      "locator": "Best practices",
+      "statement": "Apple recommends testing Increased Contrast and Reduce Transparency separately and together in Dark Mode."
+    },
+    {
+      "id": "visual.padding-guidance",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.accessibility"
+      ],
+      "locator": "Mobility > spacing between controls",
+      "statement": "Apple offers approximate padding guidance around controls to reduce ambiguity; this is not measured component geometry."
+    },
+    {
+      "id": "visual.app-icon-layers",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.adopt"
+      ],
+      "locator": "App icons > Design using layers",
+      "statement": "Apple describes reflection, refraction, shadow, blur and highlights applied to app icon layers."
+    },
+    {
+      "id": "visual.glass-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.glass"
+      ],
+      "locator": "Discussion",
+      "statement": "SwiftUI glassEffect defaults to regular and capsule, anchors to view bounds including preceding padding, and applies background and foreground effects."
+    },
+    {
+      "id": "visual.appearance-modes",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.appearance"
+      ],
+      "locator": "Appearance; Liquid Glass; Color; Text highlight color",
+      "statement": "Light, Dark and Auto are selectable. Color and text highlight are separate options, and the Liquid Glass slider is described for app icons."
+    },
+    {
+      "id": "visual.display-settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.display"
+      ],
+      "locator": "Display > Increase contrast; Reduce transparency",
+      "statement": "Increase Contrast affects UI item contrast and Reduce Transparency makes some backgrounds solid."
+    },
+    {
+      "id": "visual.semantic-label",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.label"
+      ],
+      "locator": "Summary and Discussion",
+      "statement": "NSColor.labelColor is the primary color for text labels."
+    },
+    {
+      "id": "visual.accent-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.accent"
+      ],
+      "locator": "Summary and Discussion",
+      "statement": "NSColor.controlAccentColor reads the user's accent choice; do not assume its color space."
+    },
+    {
+      "id": "visual.symbol-catalog",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.symbols"
+      ],
+      "locator": "SF Symbols introduction",
+      "statement": "The catalog documents nine weights, three scales, and alignment with text."
+    },
+    {
+      "id": "visual.distortion-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.distortion"
+      ],
+      "locator": "Parameters; Discussion",
+      "statement": "The shader maps a destination pixel to source coordinates; maximum sample offset declares bounds."
+    },
+    {
+      "id": "visual.gradient-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.gradient"
+      ],
+      "locator": "Overview",
+      "statement": "LinearGradient maps unit-space endpoints into the filled shape and applies color along their axis."
+    },
+    {
+      "id": "visual.grid-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.grid"
+      ],
+      "locator": "Overview",
+      "statement": "SwiftUI Grid lays out rows and columns jointly, applying alignment and spacing to cells."
+    },
+    {
+      "id": "visual.line-height-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.line"
+      ],
+      "locator": "Discussion",
+      "statement": "NSLayoutManager.defaultLineHeight(for:) returns a font-dependent value that can vary with typesetter behavior."
+    },
+    {
+      "id": "visual.focus-ring-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.focus"
+      ],
+      "locator": "Discussion",
+      "statement": "NSView.focusRingType selects the focus-ring type; changing it does not itself draw a custom view's ring."
+    },
+    {
+      "id": "release.public",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.latest"
+      ],
+      "locator": "Which macOS is the latest?",
+      "statement": "The latest version listed for macOS Golden Gate is 27.2.1."
+    },
+    {
+      "id": "release.build",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.releases"
+      ],
+      "locator": "macOS 27.2.1 (26B131)",
+      "statement": "Apple lists build 26B131 for macOS 27.2.1."
+    },
+    {
+      "id": "release.beta",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.releases"
+      ],
+      "locator": "macOS 27.3 beta 2 (26C5047e)",
+      "statement": "Apple separately lists build 26C5047e as macOS 27.3 beta 2."
+    },
+    {
+      "id": "release.compatibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.compatibility"
+      ],
+      "locator": "Complete MacBook Pro through Mac Pro model list, published November 5, 2026",
+      "statement": "Golden Gate compatibility lists Apple silicon Mac models only."
+    },
+    {
+      "id": "dock.geometry-controls",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.dock.settings"
+      ],
+      "locator": "Dock → Size, Magnification, Dock position on screen",
+      "statement": "The Dock exposes size and icon magnification controls and can be positioned on the left, bottom or right."
+    },
+    {
+      "id": "dock.visibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.dock.settings"
+      ],
+      "locator": "Dock → Automatically hide and show the Dock",
+      "statement": "Auto-hide hides the unused Dock; moving to its configured screen edge reveals it."
+    },
+    {
+      "id": "dock.presentation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.dock.settings"
+      ],
+      "locator": "Dock → Minimized windows animation; Minimize windows into application icon; Animate opening applications; Show indicators for open applications; Show suggested and recent apps in Dock",
+      "statement": "Settings control minimize effect and destination, launch bounce, running indicators, and suggested or recent apps."
+    },
+    {
+      "id": "dock.display-availability",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.dock.settings"
+      ],
+      "locator": "Mission Control → Displays have separate Spaces",
+      "statement": "With separate Spaces the Dock is available on all displays; without it the Dock appears on the main display."
+    },
+    {
+      "id": "dock.ax-settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.motion.guide",
+        "apple.display.ax"
+      ],
+      "locator": "Customize onscreen motion; Display → Reduce transparency",
+      "statement": "Apple documents accessibility settings for reducing onscreen motion and replacing transparency on some backgrounds."
+    },
+    {
+      "id": "dock.public-api",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.docktile"
+      ],
+      "locator": "NSDockTile → Overview, badgeLabel, contentView",
+      "statement": "AppKit exposes application and window Dock tile customization, including a badge label and custom content."
+    },
+    {
+      "id": "finder.views",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.finder.guide"
+      ],
+      "locator": "Browse and preview your files",
+      "statement": "Toolbar view buttons switch among Icon, List, Column and Gallery; View > Show Preview shows selected content without opening the file."
+    },
+    {
+      "id": "finder.smart-folders",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.finder.guide"
+      ],
+      "locator": "Folders, tags, and Smart Folders",
+      "statement": "Smart Folders display matching files without moving them; Finder tags are searchable through Spotlight."
+    },
+    {
+      "id": "spotlight.actions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.spotlight.guide"
+      ],
+      "locator": "Opening section; Use Spotlight search results",
+      "statement": "Command-Space opens Spotlight, Return opens a selected result, Space previews supported files, and Tab reveals result-specific Quick Actions."
+    },
+    {
+      "id": "spotlight.variants",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.spotlight.guide"
+      ],
+      "locator": "Opening section; Tip; Siri AI footnote",
+      "statement": "Spotlight remembers a dragged position; a Dynamic Island gesture is documented for MacBook Pro with PROLED XDR Display. Siri AI has separate beta eligibility."
+    },
+    {
+      "id": "settings.navigation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.settings.guide"
+      ],
+      "locator": "Sidebar steps; red badge; Mail or Safari app settings",
+      "statement": "System Settings groups options in sidebar panes, varies by Mac and installed apps, and may show a Dock badge for pending action. App-specific settings are available from the respective app menu where supported."
+    },
+    {
+      "id": "windows.commands",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.windows.guide",
+        "apple.windows.quit"
+      ],
+      "locator": "Maximize or minimize app windows; Close one or all windows for an app; Quit apps",
+      "statement": "The guide distinguishes window minimize (Command-M), close (Command-W), and app quit (Command-Q)."
+    },
+    {
+      "id": "windows.close-veto",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.perform-close"
+      ],
+      "locator": "Discussion",
+      "statement": "performClose consults windowShouldClose when provided; false declines the close and produces an alert sound."
+    },
+    {
+      "id": "windows.last-close-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.terminate-last-window"
+      ],
+      "locator": "Return Value; Discussion",
+      "statement": "An AppKit app delegate can request termination after its last window closes; the app then consults applicationShouldTerminate."
+    },
+    {
+      "id": "windows.title-bar-actions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.dock.settings"
+      ],
+      "locator": "Dock → Window title bar double-click action",
+      "statement": "Title-bar double-click can be configured as Fill, Zoom, Minimize, or No Action."
+    },
+    {
+      "id": "windows.fill-work-area",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.windows.guide",
+        "apple.windows.full-screen",
+        "apple.dock.settings"
+      ],
+      "locator": "Maximize or minimize app windows; Full screen guide maximize tip; Window title bar double-click action",
+      "statement": "Fill expands to the desktop area allowed by the menu bar and Dock; maximization does not enter Full Screen."
+    },
+    {
+      "id": "windows.zoom-standard-frame",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.zoom"
+      ],
+      "locator": "Summary; Discussion steps 1–6",
+      "statement": "NSWindow.zoom switches between an app-standard and saved user frame, may consult the window delegate, and can be declined."
+    },
+    {
+      "id": "windows.tile-entry",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.windows.tiling",
+        "apple.dock.settings"
+      ],
+      "locator": "Tile a window by dragging; pressing Option; Change window tiling settings",
+      "statement": "Desktop tiling can use drag-to-edge, Option-assisted drag, menu or green-button layouts; edge drag and margins are configurable. Passing through the upper edge can open Mission Control."
+    },
+    {
+      "id": "windows.full-screen-controls",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.windows.full-screen",
+        "apple.spaces.guide"
+      ],
+      "locator": "Enter or exit full screen; Show or hide controls; Spaces bar thumbnails",
+      "statement": "Supported apps enter Full Screen with the green control, appear in the Spaces bar, and expose menu bar and Dock through screen-edge interaction subject to settings."
+    },
+    {
+      "id": "windows.split-setup",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.windows.split-view"
+      ],
+      "locator": "Opening steps; Make one side bigger; Change sides; Use on other displays",
+      "statement": "Split View pairs supported windows in a new space; its separator can be dragged or double-clicked to restore original sizes. Use on other displays requires separate Spaces."
+    },
+    {
+      "id": "windows.split-detach",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.windows.split-view"
+      ],
+      "locator": "Move an app window to the desktop",
+      "statement": "Moving one Split View window to the desktop leaves the other full screen in its own space."
+    },
+    {
+      "id": "windows.spaces-routing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.spaces.guide",
+        "apple.dock.settings"
+      ],
+      "locator": "Move between spaces; Move an app window; Assign apps to spaces; Delete a space",
+      "statement": "Windows can move between spaces; Dock options can route app opens to specified desktops; deleting a desktop space rehomes its windows."
+    },
+    {
+      "id": "windows.stage-groups",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.stage-manager.guide"
+      ],
+      "locator": "Turn Stage Manager on or off; Use Stage Manager; Change Stage Manager settings",
+      "statement": "Stage Manager groups apps with their windows, switches groups and supports optional recent apps and one-at-a-time window display. Its setup depends on separate Spaces."
+    },
+    {
+      "id": "windows.focus-separation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.order-front",
+        "apple.appkit.key-order-front"
+      ],
+      "locator": "Method summaries",
+      "statement": "orderFront moves the window to the front of its level without changing key or main window; makeKeyAndOrderFront also requests key-window status."
+    },
+    {
+      "id": "windows.level-order",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.window-level"
+      ],
+      "locator": "Discussion",
+      "statement": "Window levels order groups in front of preceding groups; floating-level windows appear in front of normal-level windows."
+    },
+    {
+      "id": "windows.sheet-queue",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.begin-sheet"
+      ],
+      "locator": "Discussion; handler parameter",
+      "statement": "beginSheet displays a document-modal sheet or queues it behind the current sheet, suppresses most events for the receiver while a sheet is visible, and calls the handler when the sheet session ends."
+    },
+    {
+      "id": "windows.modal-loop",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.run-modal"
+      ],
+      "locator": "Parameters; Discussion",
+      "statement": "runModal(for:) synchronously runs a modal event loop, makes its window key and returns a response when stopped or aborted."
+    },
+    {
+      "id": "windows.popover-anchor",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.popover"
+      ],
+      "locator": "Overview; Managing a Popover’s Position and Size",
+      "statement": "A popover follows its positioning view; dismissal depends on transient, semitransient or application-defined behavior. Delegate-supported dragging can detach it."
+    },
+    {
+      "id": "windows.panel-key-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.panel",
+        "apple.appkit.panel-key"
+      ],
+      "locator": "Configuring Panels; becomesKeyOnlyIfNeeded Discussion",
+      "statement": "NSPanel has independently configurable floating and key-on-demand behavior; becomesKeyOnlyIfNeeded defaults to false, and nonactivating panel views can indicate the need for key status."
+    },
+    {
+      "id": "windows.child-order",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.child-window"
+      ],
+      "locator": "Parameters; Discussion",
+      "statement": "A child window retains its relative above or below order; it follows moves of its parent, but moving the child does not move the parent. Avoid cycles."
+    },
+    {
+      "id": "windows.app-and-window-identity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.app-active",
+        "apple.appkit.window-main",
+        "apple.windows.guide"
+      ],
+      "locator": "isActive; isMainWindow; Move and arrange app windows introduction",
+      "statement": "App activation and the app's main-window identity are separate properties. The menu bar shows the active app's name and menus."
+    },
+    {
+      "id": "windows.optional-controls",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.window-buttons"
+      ],
+      "locator": "Return Value",
+      "statement": "Looking up a standard window button returns nil if the requested button is absent from the view hierarchy."
+    },
+    {
+      "id": "windows.title-visibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.window-title"
+      ],
+      "locator": "Discussion and Note",
+      "statement": "Window title visibility defaults to visible in AppKit; a sheet never displays a title regardless of the configured visibility."
+    },
+    {
+      "id": "windows.toolbar-items",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.toolbar"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "NSToolbar manages items below or integrated with the title bar, supports customization, and can synchronize items and state of toolbars sharing an identifier."
+    },
+    {
+      "id": "windows.shadow-toggle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.window-shadow"
+      ],
+      "locator": "Discussion",
+      "statement": "Changing NSWindow.hasShadow invalidates the window shadow, forcing recomputation."
+    },
+    {
+      "id": "windows.resize-constraints",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.window-resize",
+        "apple.appkit.window-min-size",
+        "apple.appkit.window-max-size"
+      ],
+      "locator": "resizable; minSize and maxSize Discussion",
+      "statement": "The resizable style permits user resizing. AppKit documents frame constraints for user resize and exceptions for two setFrame overloads."
+    },
+    {
+      "id": "windows.drag-handoff",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.window-drag"
+      ],
+      "locator": "Parameters; Discussion",
+      "statement": "performDrag uses the original mouse-down to hand the drag to Window Server, returns immediately and may not deliver mouse-up to the app."
+    },
+    {
+      "id": "windows.tab-operations",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.windows.tabs"
+      ],
+      "locator": "Show and navigate tabs; Merge an app’s windows into one tabbed window",
+      "statement": "Supporting apps can reorder, detach and merge tabs. Merge All Windows limits merging to the currently used window type when an app has multiple types."
+    },
+    {
+      "id": "windows.utility-panel-type",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.utility-window",
+        "apple.appkit.panel"
+      ],
+      "locator": "utilityWindow symbol; NSPanel summary and configuration",
+      "statement": "The utilityWindow style denotes an NSPanel or subclass, an auxiliary window type with separately configurable panel properties."
+    },
+    {
+      "id": "windows.display-work-area",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.screen-parameters",
+        "apple.appkit.visible-frame",
+        "apple.windows.displays"
+      ],
+      "locator": "Notification Discussion; visibleFrame Discussion; Step 2",
+      "statement": "Display support is Mac-model specific. AppKit notifies display configuration changes; visibleFrame is a settings-dependent work area and must not be cached."
+    },
+    {
+      "id": "windows.restore-identity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.window-restoration",
+        "apple.windows.quit"
+      ],
+      "locator": "NSWindowRestoration Overview; Quit apps tip",
+      "statement": "AppKit recreates a preserved window via a restoration class and identifier. The user-facing close-on-quit preference can suppress reopening windows."
+    },
+    {
+      "id": "shell.mission-control-entry-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.mission-control"
+      ],
+      "locator": "Introduction; Enter or leave Mission Control",
+      "statement": "Mission Control shows an overview and Spaces bar, supports multiple configurable entry gestures, and limits the overview entered on a second display to that display's windows and spaces."
+    },
+    {
+      "id": "shell.menu-bar-regions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.menu-bar"
+      ],
+      "locator": "Introduction; Apple menu; App menus; Status menus; Notification Center",
+      "statement": "The menu bar combines system commands, active app menus and status items; date and time opens Notification Center. The bar can be set to reveal at the top edge."
+    },
+    {
+      "id": "shell.apple-menu-commands",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.menu-bar",
+        "apple.shell.launcher"
+      ],
+      "locator": "Apple menu; Recently used apps",
+      "statement": "The Apple menu exposes system actions such as opening Settings, locking and shutting down. Recent Items can open a recently used app."
+    },
+    {
+      "id": "shell.app-main-menu",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.menu-bar",
+        "apple.appkit.main-menu"
+      ],
+      "locator": "App menus; mainMenu Discussion",
+      "statement": "Active app menus appear next to the Apple menu; AppKit lets the app access or assign its main menu."
+    },
+    {
+      "id": "shell.status-items",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.menu-bar",
+        "apple.appkit.status-bar"
+      ],
+      "locator": "Status menus; NSStatusBar Overview",
+      "statement": "Command-drag can rearrange or remove status menu items as documented. AppKit warns that limited space means status items are not always available."
+    },
+    {
+      "id": "shell.control-interaction",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.control-center"
+      ],
+      "locator": "Use Control Center; Customize Control Center",
+      "statement": "Control Center supports sliders, toggles and drill-down options; Edit Controls supports adding, removing, reordering and resizing items."
+    },
+    {
+      "id": "shell.control-privacy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.control-center",
+        "apple.shell.menu-bar"
+      ],
+      "locator": "Privacy indicators and Privacy window",
+      "statement": "Only one privacy indicator dot is shown at a time. Control Center can expose a field identifying apps using microphone, location, camera or system audio."
+    },
+    {
+      "id": "shell.notification-actions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.notifications"
+      ],
+      "locator": "Open or close Notification Center; Act on notifications",
+      "statement": "Date/time or the two-finger right-edge trackpad gesture opens Notification Center. The center groups notifications by app and exposes supported inline actions and dismissal."
+    },
+    {
+      "id": "shell.widget-placements",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.widgets"
+      ],
+      "locator": "Add widgets to the desktop; Add widgets to Notification Center; Use iPhone widgets",
+      "statement": "Widgets have distinct desktop and Notification Center placement paths. iPhone widgets require iOS 17 or later, the same Apple Account and a nearby phone or shared Wi-Fi."
+    },
+    {
+      "id": "shell.desktop-reveal",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.desktop",
+        "apple.shell.widgets"
+      ],
+      "locator": "Find a window on the desktop; wallpaper-click tip",
+      "statement": "Mission Control can move windows aside to reveal the desktop. The wallpaper-click behavior can be scoped to Stage Manager."
+    },
+    {
+      "id": "shell.desktop-stack-rules",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.stacks"
+      ],
+      "locator": "Turn on desktop stacks; Expand or collapse; Change how desktop stacks are grouped",
+      "statement": "New desktop files join the appropriate stack; stacks expand and collapse and can be grouped by kind, date or Finder tags."
+    },
+    {
+      "id": "shell.dock-tile-content",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.docktile"
+      ],
+      "locator": "Application Dock Tiles; Window Dock Tiles",
+      "statement": "An application tile defaults to its app icon. A window tile defaults to miniaturized content with an app-icon badge; custom window content suppresses that icon badge and can show text."
+    },
+    {
+      "id": "shell.hot-corner-binding",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.hot-corners"
+      ],
+      "locator": "Use hot corners; configure corners and modifier keys",
+      "statement": "A screen corner can dispatch a selected action, optionally with one or more modifier keys. The user guide lists Quick Note as the bottom-right default."
+    },
+    {
+      "id": "shell.wallpaper-kinds",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.wallpaper"
+      ],
+      "locator": "Choose a built-in wallpaper; Add custom wallpaper; Remove custom wallpaper",
+      "statement": "Wallpaper can be built-in or sourced from the user's photos/files. Dynamic Wallpapers track local time of day; aerial animations and shuffles are separate options. A currently selected custom photo cannot be removed from Your Photos."
+    },
+    {
+      "id": "shell.saver-lifecycle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.screen-saver"
+      ],
+      "locator": "Start or stop the screen saver",
+      "statement": "The saver can start at an idle timeout unless the display is off, or via a configured hot corner. Input stops the saver; password protection is a separate setting."
+    },
+    {
+      "id": "shell.cursor-appearance",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.pointer",
+        "apple.appkit.cursor"
+      ],
+      "locator": "Pointer accessibility options; NSCursor Overview",
+      "statement": "AppKit exposes semantic cursor shapes. Accessibility settings can alter size, outline and fill and enable shake-to-locate."
+    },
+    {
+      "id": "shell.context-menu-event",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.appkit.context-menu",
+        "apple.shell.stacks"
+      ],
+      "locator": "popUpContextMenu parameters; desktop Control-click instructions",
+      "statement": "AppKit can present a contextual menu for an event over a view. Desktop Control-click exposes stack-related commands."
+    },
+    {
+      "id": "shell.app-entry-points",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.launcher"
+      ],
+      "locator": "Open apps on Mac",
+      "statement": "Apps can be opened through Dock, the apps view, Spotlight, Siri, Apple menu Recent Items or Finder Applications."
+    },
+    {
+      "id": "shell.lock-unlock",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.lock",
+        "apple.shell.lock-settings"
+      ],
+      "locator": "Immediately lock; Unlock your Mac; Require password settings",
+      "statement": "The guide describes immediate lock actions, password and eligible device-based unlock, and separate idle password timing."
+    },
+    {
+      "id": "shell.login-presentation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.lock-settings",
+        "apple.shell.login-accessibility"
+      ],
+      "locator": "Login window shows; Accessibility Options; login accessibility steps",
+      "statement": "Login presentation can show a user list or name-and-password fields. Administrator-configured accessibility options apply to all users at the login window; continued use after login is set separately."
+    },
+    {
+      "id": "shell.overlay-shortcut-branch",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.accessibility-shortcuts"
+      ],
+      "locator": "Use a keyboard shortcut; Add or remove features",
+      "statement": "Option-Command-F5 opens Accessibility Shortcuts when multiple features are selected; when only one is selected the shortcut toggles that feature without showing the panel."
+    },
+    {
+      "id": "xnu.subsystems",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.xnu"
+      ],
+      "locator": "README.md → What is XNU?; The XNU Source Tree",
+      "statement": "The published tree describes XNU as a Darwin hybrid kernel combining Mach, FreeBSD components and IOKit; osfmk and bsd identify distinct source areas."
+    }
   ]
 }

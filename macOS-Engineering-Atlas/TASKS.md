@@ -27,3 +27,5 @@
 - [ ] **مراجعة مستقلة / Independent review:** أكمل مراجعة الأدلة وقابلية التنفيذ واكتشاف التفاصيل الناقصة، وسجّل التصحيحات وإعادة التحقق. اختبار Nemotron متعدد الوسائط ما زال معلقًا. / Complete independent evidence, gap and implementation-readiness review; the requested multimodal model has not been run.
 
 انظر أيضًا [مصفوفة القبول](ACCEPTANCE_MATRIX.md) و[الفجوات المحددة](29_KNOWN_UNKNOWNS/README.md). / See also the acceptance matrix and specific known unknowns.
+
+- [x] **السجلات الأولية للملفات / Initial filesystem records:** 26 سجلًا لسلوك الملفات والنسخ والوسائط الخارجية. / 26 initial filesystem, backup and external-storage records.

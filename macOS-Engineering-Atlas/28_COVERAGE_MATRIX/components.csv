@@ -225,32 +225,32 @@ app.bluetooth-file-exchange,Bluetooth File Exchange,10_NATIVE_APPLICATIONS,disco
 app.voiceover-utility,VoiceOver Utility,10_NATIVE_APPLICATIONS,discovered,
 app.feedback-assistant,Feedback Assistant,10_NATIVE_APPLICATIONS,discovered,
 app.print-center,Print Center,10_NATIVE_APPLICATIONS,discovered,
-fs.apfs,APFS,11_FILE_SYSTEM,discovered,
-fs.hierarchy,Hierarchy,11_FILE_SYSTEM,discovered,
-fs.permissions,Permissions,11_FILE_SYSTEM,discovered,
-fs.metadata,Metadata,11_FILE_SYSTEM,discovered,
-fs.extended-attributes,Extended Attributes,11_FILE_SYSTEM,discovered,
-fs.tags,Tags,11_FILE_SYSTEM,discovered,
-fs.finder-search,Finder Search,11_FILE_SYSTEM,discovered,
-fs.spotlight-indexing,Spotlight Indexing,11_FILE_SYSTEM,discovered,
-fs.quick-look,Quick Look,11_FILE_SYSTEM,discovered,
-fs.file-previews,File Previews,11_FILE_SYSTEM,discovered,
-fs.file-associations,File Associations,11_FILE_SYSTEM,discovered,
-fs.trash,Trash,11_FILE_SYSTEM,discovered,
-fs.aliases,Aliases,11_FILE_SYSTEM,discovered,
-fs.symbolic-links,Symbolic Links,11_FILE_SYSTEM,discovered,
-fs.copy,Copy,11_FILE_SYSTEM,discovered,
-fs.move,Move,11_FILE_SYSTEM,discovered,
-fs.conflicts,Conflicts,11_FILE_SYSTEM,discovered,
-fs.packages,Packages,11_FILE_SYSTEM,discovered,
-fs.bundles,Bundles,11_FILE_SYSTEM,discovered,
-fs.dmg,DMG,11_FILE_SYSTEM,discovered,
-fs.pkg,PKG,11_FILE_SYSTEM,discovered,
-fs.snapshots,Snapshots,11_FILE_SYSTEM,discovered,
-fs.backup,Backup,11_FILE_SYSTEM,discovered,
-fs.recovery,Recovery,11_FILE_SYSTEM,discovered,
-fs.external-storage,External Storage,11_FILE_SYSTEM,discovered,
-fs.icloud-drive,iCloud Drive,11_FILE_SYSTEM,discovered,
+fs.apfs,APFS,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/apfs.md
+fs.hierarchy,Hierarchy,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/hierarchy.md
+fs.permissions,Permissions,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/permissions.md
+fs.metadata,Metadata,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/metadata.md
+fs.extended-attributes,Extended Attributes,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/extended-attributes.md
+fs.tags,Tags,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/tags.md
+fs.finder-search,Finder Search,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/finder-search.md
+fs.spotlight-indexing,Spotlight Indexing,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/spotlight-indexing.md
+fs.quick-look,Quick Look,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/quick-look.md
+fs.file-previews,File Previews,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/file-previews.md
+fs.file-associations,File Associations,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/file-associations.md
+fs.trash,Trash,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/trash.md
+fs.aliases,Aliases,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/aliases.md
+fs.symbolic-links,Symbolic Links,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/symbolic-links.md
+fs.copy,Copy,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/copy.md
+fs.move,Move,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/move.md
+fs.conflicts,Conflicts,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/conflicts.md
+fs.packages,Packages,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/packages.md
+fs.bundles,Bundles,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/bundles.md
+fs.dmg,DMG,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/dmg.md
+fs.pkg,PKG,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/pkg.md
+fs.snapshots,Snapshots,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/snapshots.md
+fs.backup,Backup,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/backup.md
+fs.recovery,Recovery,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/recovery.md
+fs.external-storage,External Storage,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/external-storage.md
+fs.icloud-drive,iCloud Drive,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/icloud-drive.md
 service.launchd,launchd,12_SYSTEM_SERVICES,discovered,
 service.daemons,Daemons,12_SYSTEM_SERVICES,discovered,
 service.agents,Agents,12_SYSTEM_SERVICES,discovered,
