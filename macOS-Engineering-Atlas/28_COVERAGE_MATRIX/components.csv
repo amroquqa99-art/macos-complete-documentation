@@ -264,34 +264,34 @@ service.software-update,Software Update,12_SYSTEM_SERVICES,specified,12_SYSTEM_S
 service.network-configuration,Network Configuration,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/network-configuration.md
 service.time-synchronization,Time Synchronization,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/time-synchronization.md
 service.power-management,Power Management,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/power-management.md
-hw.boot,Boot,13_HARDWARE_INTEGRATION,discovered,
-hw.sleep,Sleep,13_HARDWARE_INTEGRATION,discovered,
-hw.wake,Wake,13_HARDWARE_INTEGRATION,discovered,
-hw.shutdown,Shutdown,13_HARDWARE_INTEGRATION,discovered,
-hw.restart,Restart,13_HARDWARE_INTEGRATION,discovered,
-hw.battery-management,Battery Management,13_HARDWARE_INTEGRATION,discovered,
-hw.thermal-management,Thermal Management,13_HARDWARE_INTEGRATION,discovered,
-hw.fan-behavior,Fan Behavior,13_HARDWARE_INTEGRATION,discovered,
-hw.power-modes,Power Modes,13_HARDWARE_INTEGRATION,discovered,
-hw.display-scaling,Display Scaling,13_HARDWARE_INTEGRATION,discovered,
-hw.retina-rendering,Retina Rendering,13_HARDWARE_INTEGRATION,discovered,
-hw.hdr,HDR,13_HARDWARE_INTEGRATION,discovered,
-hw.true-tone,True Tone,13_HARDWARE_INTEGRATION,discovered,
-hw.night-shift,Night Shift,13_HARDWARE_INTEGRATION,discovered,
-hw.adaptive-refresh-rate,Adaptive Refresh Rate,13_HARDWARE_INTEGRATION,discovered,
-hw.external-displays,External Displays,13_HARDWARE_INTEGRATION,discovered,
-hw.bluetooth,Bluetooth,13_HARDWARE_INTEGRATION,discovered,
-hw.wi-fi,Wi-Fi,13_HARDWARE_INTEGRATION,discovered,
-hw.audio-devices,Audio Devices,13_HARDWARE_INTEGRATION,discovered,
-hw.microphone,Microphone,13_HARDWARE_INTEGRATION,discovered,
-hw.camera,Camera,13_HARDWARE_INTEGRATION,discovered,
-hw.touch-id,Touch ID,13_HARDWARE_INTEGRATION,discovered,
-hw.notch-aware-layout,Notch-aware Layout,13_HARDWARE_INTEGRATION,discovered,
-hw.keyboard-backlight,Keyboard Backlight,13_HARDWARE_INTEGRATION,discovered,
-hw.charging,Charging,13_HARDWARE_INTEGRATION,discovered,
-hw.lid,Lid,13_HARDWARE_INTEGRATION,discovered,
-hw.device-connection,Device Connection,13_HARDWARE_INTEGRATION,discovered,
-hw.device-disconnection,Device Disconnection,13_HARDWARE_INTEGRATION,discovered,
+hw.boot,Boot,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/boot.md
+hw.sleep,Sleep,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/sleep.md
+hw.wake,Wake,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/wake.md
+hw.shutdown,Shutdown,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/shutdown.md
+hw.restart,Restart,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/restart.md
+hw.battery-management,Battery Management,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/battery-management.md
+hw.thermal-management,Thermal Management,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/thermal-management.md
+hw.fan-behavior,Fan Behavior,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/fan-behavior.md
+hw.power-modes,Power Modes,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/power-modes.md
+hw.display-scaling,Display Scaling,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/display-scaling.md
+hw.retina-rendering,Retina Rendering,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/retina-rendering.md
+hw.hdr,HDR,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/hdr.md
+hw.true-tone,True Tone,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/true-tone.md
+hw.night-shift,Night Shift,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/night-shift.md
+hw.adaptive-refresh-rate,Adaptive Refresh Rate,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/adaptive-refresh-rate.md
+hw.external-displays,External Displays,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/external-displays.md
+hw.bluetooth,Bluetooth,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/bluetooth.md
+hw.wi-fi,Wi-Fi,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/wi-fi.md
+hw.audio-devices,Audio Devices,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/audio-devices.md
+hw.microphone,Microphone,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/microphone.md
+hw.camera,Camera,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/camera.md
+hw.touch-id,Touch ID,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/touch-id.md
+hw.notch-aware-layout,Notch-aware Layout,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/notch-aware-layout.md
+hw.keyboard-backlight,Keyboard Backlight,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/keyboard-backlight.md
+hw.charging,Charging,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/charging.md
+hw.lid,Lid,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/lid.md
+hw.device-connection,Device Connection,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/device-connection.md
+hw.device-disconnection,Device Disconnection,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/device-disconnection.md
 security.secure-boot,Secure Boot,14_SECURITY_AND_PRIVACY,discovered,
 security.filevault,FileVault,14_SECURITY_AND_PRIVACY,discovered,
 security.gatekeeper,Gatekeeper,14_SECURITY_AND_PRIVACY,discovered,

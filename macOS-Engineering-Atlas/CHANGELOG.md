@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Hardware integration initial coverage
+
+- 28 سجلًا أوليًا للعتاد، من الإقلاع والطاقة إلى العرض والاتصال والأجهزة الطرفية. / 28 initial records for startup, power, display, connectivity and peripherals.
+
 ## Sound initial coverage
 
 - سبعة سجلات أولية للمؤثرات ومسارات الصوت والإتاحة، مع خطة مقارنة منفصلة عن إعدادات العرض. / Seven initial sound records with route, effect and accessibility fixtures.

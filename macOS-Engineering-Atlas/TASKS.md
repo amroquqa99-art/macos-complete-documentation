@@ -18,6 +18,7 @@
 - [ ] **المعمارية والملفات والخدمات / Architecture, files and services:** وثّق حدود Darwin وXNU وأطر الواجهة ومسار الإدخال، وAPFS وSpotlight Indexing والنسخ الاحتياطي وخدمات المستخدم. اربط تفاصيل الشيفرة بإصدار منشور قبل نسبتها للبناء المشحون. / Trace documented subsystem boundaries and version-scope any code claims.
 - [ ] **العتاد والأمان والصوت والمنظومة / Hardware, security, sound and ecosystem:** وثّق الاعتماد على الجهاز والمنطقة واللغة والحساب، وحالات الرفض والانقطاع والاسترداد وبدائل Linux المشروعة. / Cover feature constraints, denial, disconnect, recovery and independent Linux equivalents.
 - [x] **السجلات الأولية للصوت / Initial sound records:** سبعة سجلات تربط الأحداث والمخرجات والإعدادات بالدليل. تسجيل الصوت والقياس ما زالا معلّقين. / Seven records tie triggers, routes and preferences to sources; capture is pending.
+- [x] **السجلات الأولية للعتاد / Initial hardware records:** 28 سجلًا تشمل الإقلاع والطاقة والعرض والأجهزة الخارجية، مع شروط العتاد حيث وثّقتها Apple. / 28 records with Apple-documented capability scope where available.
 - [ ] **التاريخ والحالات الطرفية / History and edge cases:** حوّل التسلسل الزمني إلى فروق هندسية على مستوى المكوّنات، وثّق التعارضات، ووسّع حالات انقطاع الشاشة والأخطاء والنوافذ غير المستجيبة. / Turn the timeline into component-level deltas; document conflicts and failure paths.
 
 ## أعمال تحتاج بيئة أو أدلة إضافية / Work needing a runtime or additional evidence
