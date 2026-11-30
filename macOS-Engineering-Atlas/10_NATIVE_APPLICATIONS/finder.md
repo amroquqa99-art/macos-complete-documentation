@@ -17,3 +17,22 @@
 | 24–25: implementation | افصل موفّر المواقع وواجهة العرض ومحرّك الاستعلام. احفظ قواعد Smart Folder كمواصفة استعلام وافصلها عن عمليات نقل الملفات؛ هذا تصميم مرشح. / Separate location, view and query state. Store Smart Folder criteria separately from file mutation; candidate design. |
 | 26–29: evidence, tests, acceptance, sources | `apple.finder.guide`. اختبر عرض مجلد ثابت عبر الأنماط الأربعة، معاينة ملف دون فتح تطبيق، وإضافة ثم إزالة وسم مع مطابقة Smart Folder. تحقّق من ثبات موقع الملف ومحتواه. / Check four views, preview without launch, then add/remove a matching tag; assert original file path and content persist. |
 | 30–32: confidence, unknowns, limits | `VERIFIED_OFFICIAL` لمسارات الدليل؛ قياسات وبنية داخلية وجرد كامل للشاشات والاختصارات غير متاحة لهذه الدورة. / Official for cited behavior; measurements, internals and exhaustive screens/shortcuts are pending. |
+
+## L08a — Detailed interaction contracts / عقود التفاعل
+
+| State / الحالة | Trigger and observable outcome / المحفز والنتيجة |
+|---|---|
+| Folder presentation | Store sorting and arrangement per location; reopening the folder retains them. `finder.l08-sort-persist` |
+| List header | Select attribute via header; repeat reverses direction. Initial direction for a new attribute is not established. `finder.l08-sort-reverse` |
+| Folder priority | Name sorting has an optional folders-first preference. Other sort keys and descending interaction need observation. `finder.l08-folders-first` |
+| Column geometry | Drag divider to resize; double-click to fit names. List column visibility is independently configurable. Exact width limits unknown. `finder.l08-columns` |
+| Saved query | Save criteria, name and destination; sidebar pin is optional. Reopen criteria through Action menu. `finder.l08-smart-save`, `finder.l08-smart-edit` |
+| Query refresh | File creation, modification and deletion affect membership automatically; latency and indexing exclusions remain unknown. `finder.l08-smart-live` |
+| Rename | Return begins and commits single-item editing. Multi-item dialog supports replace, add before/after and formatted numbering/date. Collision handling, extension preservation and undo require reference tests. `finder.l08-rename-single`, `finder.l08-rename-modes` |
+| Conditional AI | Filename suggestions have a Finder preference; do not assume model access, supported language or availability. `finder.l08-suggest-names` |
+
+Historical anchors: Panther consolidated navigation destinations; Mavericks added tabs and tags (`lineage.finder-favorites`, `lineage.finder-tabs-tags`). These are release-scoped announcements, not claims about unchanged behavior.
+
+Independent Linux proposal: separate persistent per-location presentation from query membership and filesystem mutations. Treat rename as a previewable operation; refuse collisions in the candidate planner rather than silently overwrite. This is a safety choice, not observed Finder collision behavior.
+
+[Reference fixtures and research log](../25_TEST_SCENARIOS/finder-l08.md). [Candidate model](../26_INTERACTIVE_EXAMPLES/finder_policy.py).

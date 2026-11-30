@@ -40,3 +40,7 @@ L06 merged after CI success (run 46418288234). Added six Apple sources and eight
 ## L07b — Liquid Glass material contracts (partial)
 
 L07 merged after CI success (46419209845). Reviewed WWDC25 session 219 transcript, SwiftUI custom-glass and AppKit standard-material Markdown, and HIG Materials. Added 3 sources, reused the existing HIG source, and registered 13 scoped claims across six records. Added seven unexecuted visual fixtures, a candidate Linux material policy and executable tests. Reference tokens remain unknown; no actual Mac capture, shader or independent reviewer. Continue L07 geometry/material calibration and L08 app behavior without claiming completeness. CI pending.
+
+## L08a — Finder interaction contracts (partial)
+
+L07b merged into main at 5f776ed6abc5f1ffc728944d067624a897c4ce97. L01 CI 46406746974 rechecked successful. Added 3 Apple guide sources and 10 claims, two historical links, a candidate policy and tests, and reference fixtures. Sources read via indexed full guide sections; two rolling guides not pinned to a build. No runtime or independent review. CI pending. Continue Finder collision, accessibility, keyboard and cloud failure cases, then Preview and other apps; earlier historical gaps remain open.
