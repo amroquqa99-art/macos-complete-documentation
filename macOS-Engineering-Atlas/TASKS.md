@@ -21,6 +21,7 @@
 - [x] **السجلات الأولية للعتاد / Initial hardware records:** 28 سجلًا تشمل الإقلاع والطاقة والعرض والأجهزة الخارجية، مع شروط العتاد حيث وثّقتها Apple. / 28 records with Apple-documented capability scope where available.
 - [x] **السجلات الأولية للمنظومة / Initial ecosystem records:** 19 سجلًا وخريطة بدائل وظيفية. / 19 records and a functional alternatives map.
 - [x] **السجلات الأولية للأمان والخصوصية / Initial security and privacy records:** 17 سجلًا تميّز الثقة وسلامة النظام والأذونات والمصادقة. / 17 records distinguish trust, system integrity, permissions and authentication.
+- [x] **السجلات الأولية للحالات الطرفية / Initial edge-case records:** 18 مدخلًا تشمل سجل Close vs Quit السابق. / 18 entries including the existing Close vs Quit record.
 - [ ] **التاريخ والحالات الطرفية / History and edge cases:** حوّل التسلسل الزمني إلى فروق هندسية على مستوى المكوّنات، وثّق التعارضات، ووسّع حالات انقطاع الشاشة والأخطاء والنوافذ غير المستجيبة. / Turn the timeline into component-level deltas; document conflicts and failure paths.
 
 ## أعمال تحتاج بيئة أو أدلة إضافية / Work needing a runtime or additional evidence

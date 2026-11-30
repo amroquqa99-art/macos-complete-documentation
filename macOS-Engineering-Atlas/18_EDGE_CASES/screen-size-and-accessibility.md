@@ -1,0 +1,7 @@
+# `edge.screen-size-and-accessibility` — Screen Size and Accessibility
+
+**السلوك الموثّق / Documented behavior.** تغيّر مساحة العرض أو Zoom ليسا مترادفين؛ وصول لوحة المفاتيح لمستهدف قد يختلف عن ظهوره في اللقطة. / Display work area and accessibility zoom differ; visible geometry and keyboard reachability need separate checks.
+
+**رصد مرجعي / Reference fixture.** اختبر حوارًا طويلًا على مساحة صغيرة، ثم أعده مع Zoom وFull Keyboard Access؛ سجّل الوصول إلى الإلغاء والتأكيد. / On a small work area, verify reachability of Cancel and Confirm with and without Zoom and Full Keyboard Access.
+
+**الأدلة / Evidence:** `windows.display-work-area`, `ax.zoom-options`, `ax.keyboard-access`. [سجل الأدلة / Registry](../SOURCES.json).

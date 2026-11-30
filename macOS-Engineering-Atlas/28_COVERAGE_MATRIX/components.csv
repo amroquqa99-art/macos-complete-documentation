@@ -350,24 +350,24 @@ sound.trash-sound,Trash Sound,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/trash-so
 sound.notifications,Notifications,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/notifications.md
 sound.device-audio-routing,Device Audio Routing,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/device-audio-routing.md
 sound.accessibility-audio,Accessibility Audio,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/accessibility-audio.md
-edge.no-windows,No Windows,18_EDGE_CASES,discovered,
-edge.active-application-menu,Active Application Menu,18_EDGE_CASES,discovered,
+edge.no-windows,No Windows,18_EDGE_CASES,specified,18_EDGE_CASES/no-windows.md
+edge.active-application-menu,Active Application Menu,18_EDGE_CASES,specified,18_EDGE_CASES/active-application-menu.md
 edge.close-vs-quit,Close vs Quit,18_EDGE_CASES,specified,18_EDGE_CASES/close-vs-quit.md
-edge.contextual-cursor,Contextual Cursor,18_EDGE_CASES,discovered,
-edge.unresponsive-window,Unresponsive Window,18_EDGE_CASES,discovered,
-edge.menu-at-screen-edge,Menu at Screen Edge,18_EDGE_CASES,discovered,
-edge.restore-window-position,Restore Window Position,18_EDGE_CASES,discovered,
-edge.backdrop-appearance,Backdrop Appearance,18_EDGE_CASES,discovered,
-edge.display-disconnect,Display Disconnect,18_EDGE_CASES,discovered,
-edge.gesture-conflict,Gesture Conflict,18_EDGE_CASES,discovered,
-edge.concurrent-animations,Concurrent Animations,18_EDGE_CASES,discovered,
-edge.invalid-drop,Invalid Drop,18_EDGE_CASES,discovered,
-edge.error-recovery,Error Recovery,18_EDGE_CASES,discovered,
-edge.empty-state,Empty State,18_EDGE_CASES,discovered,
-edge.weak-connectivity,Weak Connectivity,18_EDGE_CASES,discovered,
-edge.low-battery,Low Battery,18_EDGE_CASES,discovered,
-edge.user-privileges,User Privileges,18_EDGE_CASES,discovered,
-edge.screen-size-and-accessibility,Screen Size and Accessibility,18_EDGE_CASES,discovered,
+edge.contextual-cursor,Contextual Cursor,18_EDGE_CASES,specified,18_EDGE_CASES/contextual-cursor.md
+edge.unresponsive-window,Unresponsive Window,18_EDGE_CASES,specified,18_EDGE_CASES/unresponsive-window.md
+edge.menu-at-screen-edge,Menu at Screen Edge,18_EDGE_CASES,specified,18_EDGE_CASES/menu-at-screen-edge.md
+edge.restore-window-position,Restore Window Position,18_EDGE_CASES,specified,18_EDGE_CASES/restore-window-position.md
+edge.backdrop-appearance,Backdrop Appearance,18_EDGE_CASES,specified,18_EDGE_CASES/backdrop-appearance.md
+edge.display-disconnect,Display Disconnect,18_EDGE_CASES,specified,18_EDGE_CASES/display-disconnect.md
+edge.gesture-conflict,Gesture Conflict,18_EDGE_CASES,specified,18_EDGE_CASES/gesture-conflict.md
+edge.concurrent-animations,Concurrent Animations,18_EDGE_CASES,specified,18_EDGE_CASES/concurrent-animations.md
+edge.invalid-drop,Invalid Drop,18_EDGE_CASES,specified,18_EDGE_CASES/invalid-drop.md
+edge.error-recovery,Error Recovery,18_EDGE_CASES,specified,18_EDGE_CASES/error-recovery.md
+edge.empty-state,Empty State,18_EDGE_CASES,specified,18_EDGE_CASES/empty-state.md
+edge.weak-connectivity,Weak Connectivity,18_EDGE_CASES,specified,18_EDGE_CASES/weak-connectivity.md
+edge.low-battery,Low Battery,18_EDGE_CASES,specified,18_EDGE_CASES/low-battery.md
+edge.user-privileges,User Privileges,18_EDGE_CASES,specified,18_EDGE_CASES/user-privileges.md
+edge.screen-size-and-accessibility,Screen Size and Accessibility,18_EDGE_CASES,specified,18_EDGE_CASES/screen-size-and-accessibility.md
 history.system-1-0,System 1.0,20_HISTORICAL_EVOLUTION,discovered,
 history.classic-mac-os,Classic Mac OS,20_HISTORICAL_EVOLUTION,discovered,
 history.nextstep,NeXTSTEP,20_HISTORICAL_EVOLUTION,discovered,

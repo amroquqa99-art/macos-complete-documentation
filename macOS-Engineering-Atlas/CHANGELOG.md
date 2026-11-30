@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Edge-case initial coverage
+
+- 17 سجلًا جديدًا للحالات الطرفية تشمل تعطل التطبيقات وفصل الشاشات والإيماءات المتعارضة وحالات الفراغ والاتصال. / 17 new records cover hangs, display loss, competing gestures, empty states and connectivity.
+
 ## Security and privacy initial coverage
 
 - 17 سجلًا للإقلاع والتشفير والثقة بالتطبيقات والخصوصية والاسترداد. تبقى حماية النظام مفعّلة؛ تتغيّر أذونات تطبيق الاختبار مؤقتًا في السيناريوهات المعنية. / 17 records cover boot, encryption, app trust, privacy and recovery. System protections stay enabled; relevant fixtures can temporarily change test-app consent.
