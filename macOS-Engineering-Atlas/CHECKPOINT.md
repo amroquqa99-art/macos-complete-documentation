@@ -4,4 +4,7 @@
 - 378 من 378 مدخلًا مفهرسًا لها سجل أولي، بعد إضافة تسعة سجلات تاريخية. هذا عدّ للسجلات الأولية؛ اكتمال المواصفات والقياس يتبع مصفوفة القبول. / All 378 catalogued entries have an initial record after nine historical additions. Specification depth and measurements are tracked separately in the acceptance matrix.
 - لا تتوفر جلسة macOS لرصد `26B131`. / This environment cannot capture `26B131`.
 - نموذج `nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b` ظهر في فهرس المزوّد. لم يظهر مسار `delegate_task` في الجلسة، فلم يُشغّل النموذج ولم تُختبر قدراته. أسفرت محاولات التوكيل السابقة عن HTTP 429؛ لم تُنجز مراجعة مستقلة ولا عمل D_AI منفّذ. / The model was listed, but no delegation route was exposed and no capability run occurred. Earlier delegate attempts were rate-limited; no independent or D_AI review was completed.
-- أولوية الاستكمال: تعميق مواصفات المكوّنات وإغلاق فجوات الأدلة ثم قياسها عند توفر العتاد. / Priorities: deepen specifications, resolve evidence gaps and measure on reference hardware when available. See [tasks](TASKS.md).
+- جميع المداخل الـ378 لها سجل أولي، وكل سجل يربط حقل الأدلة بسجل SOURCES.json؛ جرى فرض ذلك آليًا. / All catalogued entries have an initial record, each tied to the evidence registry by contract.
+- سجلات العلاقات تستمد 564 حافة؛ اختبارات العقد تتحقق من تطابقها. / A derived relations log carries 564 edges, checked by contract tests.
+- لم تُنفّذ أي حاسة (fixture) على `26B131`؛ سجّلت كلها كبروتوكول وبروابطها. / No fixture ran on `26B131`; each is recorded as a protocol with links.
+- أولوية الاستكمال: تعميق مواصفات المكوّنات وقياس السيناريوهات عند توفر العتاد. / Priorities: deepen specifications and measure fixtures when reference hardware is available. See [tasks](TASKS.md).
