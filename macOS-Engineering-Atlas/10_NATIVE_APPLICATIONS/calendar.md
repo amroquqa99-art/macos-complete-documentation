@@ -54,3 +54,22 @@ Research 2026-11-30: queries Apple Calendar different time zones floating events
 Independent Linux design: enforce read-only subscription capabilities at the mutation boundary, not only in the UI. Keep view preferences separate from event storage. Stage archive restoration, preview destructive scope, require explicit confirmation and a recoverable backup; do not infer Apple's archive internals. See [reference fixtures](../25_TEST_SCENARIOS/calendar-l08n.md).
 
 Research 2026-11-30: indexed Apple guides for sharing, subscription, general settings and import/export; sharing cross-checked against separate subscription guide. No direct page fetch or independent runtime. Unknown: archive format, sync conflicts, notification delivery, geometry, accessibility, provider-specific restore scope and historical introduction dates.
+
+## L08o — Calendar alerts, travel and notification backend (partial)
+
+- `calendar.l08o-map-selection`: Choosing a recognized location adds map and weather details; verbatim entry may not.
+- `calendar.l08o-travel-threshold`: Travel departure notifications cover preparation, departure and lateness; destinations requiring more than three hours are excluded.
+- `calendar.l08o-travel-fixed`: Changing event location does not automatically update the chosen travel duration.
+- `calendar.l08o-origin`: The starting-point lookup considers events within the preceding three hours, then time-appropriate contact addresses, then current device location if those addresses are absent.
+- `calendar.l08o-location-permission`: Location Services is required for device location determination and departure alerts.
+- `calendar.l08o-defaults`: Default alert settings are per account and event category, with an option to limit defaults to the current Mac.
+- `calendar.l08o-actions`: Event alerts can use onscreen notifications, email or file opening; notification actions include snoozing, navigation and joining meetings.
+- `calendar.l08o-exchange`: Exchange calendar events are limited to a single alert.
+- `calendar.l08o-diagnose`: Calendar alerts, OS notification permission, Focus state, alert timing and contact email are separate troubleshooting checks.
+- `calendar.l08o-keyboard`: Tab and Shift-Tab traverse events; Control-Option with vertical arrows moves selected events by fifteen minutes in Day and Week views.
+- `calendar.l08o-xdg-actions`: A freedesktop notification client should discover action support; the server may ignore actions.
+- `calendar.l08o-xdg-lifecycle`: The notification server allocates a session-scoped ID and allows replacement of an existing notification.
+
+Independent Linux design: separate event time, travel estimate, alert schedule and actual notification delivery. Use a D-Bus capability probe, persistent app-owned alarm identity and a nonintrusive in-app fallback; server IDs are ephemeral. Recalculate estimated departure only with consent and available location/route data. Do not execute files or send email merely because an imported event contains an action. Model the three-hour limit as a candidate gate, not an assertion of measured scheduler behavior. See [fixtures](../25_TEST_SCENARIOS/calendar-l08o.md).
+
+Research 2026-11-30: searched Apple Calendar alerts, travel time, keyboard and failure diagnosis; freedesktop desktop notification specification. Read indexed 26 travel guide, indexed alert settings/notifications/Exchange excerpts, troubleshooting and keyboard table; four direct Apple requests returned HTTP 429 (notification guide, defaults, Exchange, search). Freedesktop 1.3 indexed sections support backend interface only. No Mac capture, independent Apple behavior source or reviewer. Unknown: exact dispatch timing, route estimation, Focus interactions, action UI, sleep/resume and accessibility.
