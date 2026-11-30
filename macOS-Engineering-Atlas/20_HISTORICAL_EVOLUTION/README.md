@@ -21,3 +21,5 @@
 - [Batch 02: classic Macintosh archaeology](feature-lineage-02.md) · [JSON](feature-lineage-02.json)
 
 - [Batch 03: NeXTSTEP to Aqua](feature-lineage-03.md) · [JSON](feature-lineage-03.json)
+
+- [Batch 04: Less-visible behavior and legacy features](feature-lineage-04.md) · [JSON](feature-lineage-04.json)
