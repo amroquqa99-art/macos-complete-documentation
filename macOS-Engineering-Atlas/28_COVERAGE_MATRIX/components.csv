@@ -309,25 +309,25 @@ security.authentication-dialogs,Authentication Dialogs,14_SECURITY_AND_PRIVACY,d
 security.system-updates,System Updates,14_SECURITY_AND_PRIVACY,discovered,
 security.recovery-environment,Recovery Environment,14_SECURITY_AND_PRIVACY,discovered,
 security.signed-system-volume,Signed System Volume,14_SECURITY_AND_PRIVACY,discovered,
-ecosystem.continuity,Continuity,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.handoff,Handoff,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.universal-clipboard,Universal Clipboard,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.airdrop,AirDrop,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.airplay,AirPlay,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.sidecar,Sidecar,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.universal-control,Universal Control,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.iphone-mirroring,iPhone Mirroring,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.continuity-camera,Continuity Camera,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.instant-hotspot,Instant Hotspot,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.icloud,iCloud,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.apple-account,Apple Account,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.find-my,Find My,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.siri,Siri,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.apple-intelligence,Apple Intelligence,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.writing-tools,Writing Tools,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.notification-intelligence,Notification Intelligence,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.visual-intelligence,Visual Intelligence,15_APPLE_ECOSYSTEM,discovered,
-ecosystem.private-cloud-compute,Private Cloud Compute,15_APPLE_ECOSYSTEM,discovered,
+ecosystem.continuity,Continuity,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/continuity.md
+ecosystem.handoff,Handoff,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/handoff.md
+ecosystem.universal-clipboard,Universal Clipboard,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/universal-clipboard.md
+ecosystem.airdrop,AirDrop,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/airdrop.md
+ecosystem.airplay,AirPlay,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/airplay.md
+ecosystem.sidecar,Sidecar,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/sidecar.md
+ecosystem.universal-control,Universal Control,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/universal-control.md
+ecosystem.iphone-mirroring,iPhone Mirroring,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/iphone-mirroring.md
+ecosystem.continuity-camera,Continuity Camera,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/continuity-camera.md
+ecosystem.instant-hotspot,Instant Hotspot,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/instant-hotspot.md
+ecosystem.icloud,iCloud,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/icloud.md
+ecosystem.apple-account,Apple Account,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/apple-account.md
+ecosystem.find-my,Find My,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/find-my.md
+ecosystem.siri,Siri,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/siri.md
+ecosystem.apple-intelligence,Apple Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/apple-intelligence.md
+ecosystem.writing-tools,Writing Tools,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/writing-tools.md
+ecosystem.notification-intelligence,Notification Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/notification-intelligence.md
+ecosystem.visual-intelligence,Visual Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/visual-intelligence.md
+ecosystem.private-cloud-compute,Private Cloud Compute,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/private-cloud-compute.md
 ax.voiceover,VoiceOver,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/voiceover.md
 ax.voice-control,Voice Control,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/voice-control.md
 ax.zoom,Zoom,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/zoom.md
