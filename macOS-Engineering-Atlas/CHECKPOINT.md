@@ -44,3 +44,7 @@ L07 merged after CI success (46419209845). Reviewed WWDC25 session 219 transcrip
 ## L08a — Finder interaction contracts (partial)
 
 L07b merged into main at 5f776ed6abc5f1ffc728944d067624a897c4ce97. L01 CI 46406746974 rechecked successful. Added 3 Apple guide sources and 10 claims, two historical links, a candidate policy and tests, and reference fixtures. Sources read via indexed full guide sections; two rolling guides not pinned to a build. No runtime or independent review. CI pending. Continue Finder collision, accessibility, keyboard and cloud failure cases, then Preview and other apps; earlier historical gaps remain open.
+
+## L08b — Finder transfer and collision (partial)
+
+PR9 merged at 9f2a7aed248fb29057207c5a52fe5aaf60081cd3. L01 CI rechecked successful. Added one rolling Apple guide source, five scoped claims, six unexecuted fixtures and a candidate transfer policy test. Regional copies agree but independent evidence and runtime remain pending. Next: undo, accessibility, cloud errors and Preview. CI pending.

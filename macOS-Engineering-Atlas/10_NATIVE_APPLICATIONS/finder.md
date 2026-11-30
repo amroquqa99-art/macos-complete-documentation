@@ -36,3 +36,13 @@ Historical anchors: Panther consolidated navigation destinations; Mavericks adde
 Independent Linux proposal: separate persistent per-location presentation from query membership and filesystem mutations. Treat rename as a previewable operation; refuse collisions in the candidate planner rather than silently overwrite. This is a safety choice, not observed Finder collision behavior.
 
 [Reference fixtures and research log](../25_TEST_SCENARIOS/finder-l08.md). [Candidate model](../26_INTERACTIVE_EXAMPLES/finder_policy.py).
+
+## L08b — Transfer and collision contracts
+
+- `finder.l08b-copy`: distinguish cross-volume default copy, explicit Command move and Option copy. Modifier conflicts beyond the documented combinations remain unknown.
+- `finder.l08b-alias`: Option-Command drag creates an alias; do not equate its persistence or resolution with a Linux symbolic link.
+- `finder.l08b-merge`: for the documented same-name folder Option-drag workflow, additional items permit a merge choice; differing versions of identically named files restrict the dialog to stop/replace. The guide does not establish version comparison, recursive collision handling, atomicity or undo semantics.
+- `finder.l08b-new-folder`: disabled New Folder is a capability signal, not proof of a specific permission error.
+- `finder.l08b-group`: selection context action creates a containing folder. Partial failure and rollback are unverified.
+
+Independent implementation: plan intent before mutation, require explicit approval for replacement, and revalidate destination identity before committing. Never infer file equality from names alone. See [transfer fixtures](../25_TEST_SCENARIOS/finder-l08.md#l08b--transfer-fixtures-not-run).

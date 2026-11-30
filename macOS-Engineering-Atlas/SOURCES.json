@@ -1012,7 +1012,8 @@
     {"id":"apple.visual.l07b-appkit","url":"https://developer.apple.com/documentation/appkit/nsvisualeffectview.md","accessed":"2026-11-30","version_scope":"public AppKit standard material API; availability macOS 10.10+"},
     {"id":"apple.finder.l08-sort","url":"https://support.apple.com/en-mt/guide/mac-help/-mchlp1745/mac","version_scope":"current rolling guide; exact build unverified","accessed":"2026-11-30"},
     {"id":"apple.finder.l08-smart","url":"https://support.apple.com/en-lamr/guide/mac-help/mchlp2804/mac","version_scope":"current rolling guide; exact build unverified","accessed":"2026-11-30"},
-    {"id":"apple.finder.l08-rename","url":"https://support.apple.com/en-gb/guide/mac-help/mchlp1144/27/mac/27","version_scope":"27 family","accessed":"2026-11-30"}
+    {"id":"apple.finder.l08-rename","url":"https://support.apple.com/en-gb/guide/mac-help/mchlp1144/27/mac/27","version_scope":"27 family","accessed":"2026-11-30"},
+    {"id":"apple.finder.l08-transfer","url":"https://support.apple.com/en-euro/guide/mac-help/mh26885/mac","accessed":"2026-11-30","version_scope":"rolling Mac user guide; exact build unverified"}
   ],
   "claims": [
     {"id": "app.feature.calendar-description", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.stay-organized"], "locator": "Describe a calendar event (H2)", "statement": "A calendar event can be added and edited from a description; changing the description updates the event details."},
@@ -2658,6 +2659,11 @@
     {"id":"finder.l08-smart-save","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-smart"],"locator":"Create a Smart Folder","statement":"Saving a query requires a name and location; sidebar inclusion is optional."},
     {"id":"finder.l08-rename-modes","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-rename"],"locator":"Rename multiple items","statement":"Batch rename supports replacement, prefix or suffix insertion, and formatted names with index, counter or date."},
     {"id":"finder.l08-rename-single","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-rename"],"locator":"Rename one item","statement":"Return on a selected item initiates renaming; Return commits the entered name."},
-    {"id":"finder.l08-suggest-names","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-rename"],"locator":"Introductory note","statement":"macOS 27 documents optional Apple Intelligence filename suggestions, subject to availability."}
+    {"id":"finder.l08-suggest-names","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-rename"],"locator":"Introductory note","statement":"macOS 27 documents optional Apple Intelligence filename suggestions, subject to availability."},
+    {"id":"finder.l08b-copy","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Move items into folders","statement":"Option-drag requests a copy; ordinary drag to another disk copies, while Command-drag to another disk requests a move."},
+    {"id":"finder.l08b-alias","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Move items into folders","statement":"Option-Command-drag creates an alias without relocating the original."},
+    {"id":"finder.l08b-merge","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Merge two folders with the same name","statement":"For same-name folders at distinct locations, Option-drag exposes a merge choice when one contains additional items; differing versions of same-name files restrict choices to stopping or replacing."},
+    {"id":"finder.l08b-new-folder","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Create a folder","statement":"Shift-Command-N creates a folder when permitted; a disabled command indicates creation is unavailable at that location."},
+    {"id":"finder.l08b-group","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Quickly group multiple items into a new folder","statement":"The selection context menu supports creating a folder containing the selected items."}
   ]
 }
