@@ -17,3 +17,19 @@
 | `end_state`, `cancel`, `reduce_motion` | categorical | سجّل الحالات وظروف الإدخال حتى من دون حركة ظاهرة. / Preserve outcomes even when nothing animates. |
 
 ثبّت ملف المصدر وبصمته واربط النتيجة بمعرّف `motion.*`. الأعمدة غير المتاحة تبقى `UNKNOWN`. / Bind results to a local source, digest and `motion.*` ID; unavailable observations remain `UNKNOWN`.
+
+## L07 — Interruption fixtures (not run)
+
+Use a named app-owned Core Animation layer fixture and separate shell fixtures. Record input timestamp, animation ID, model target, presentation sample, display frame timestamp and callback flag. Use synthetic scalar or position changes; no personal data.
+
+| ID | Stimulus | Oracle / observation |
+|---|---|---|
+| MOT-L07-01 | Explicit animation with and without model update | Compare stored and displayed endpoints; log return to stored model separately. |
+| MOT-L07-02 | Remove active animation, then repeat while preserving presented value | Compare discontinuity at removal; measure C0 position error; don't infer velocity. |
+| MOT-L07-03 | Retarget twice mid-flight | Log old/new IDs, presented position, velocity estimate and completion callbacks. No default C1 tolerance. |
+| MOT-L07-04 | Parent/child timing, pause then resume | Log both local clocks; measure elapsed pause and progress before/after. |
+| MOT-L07-05 | Remove active animation with delegate and transaction completion installed | Distinguish callback invocation and successful completion. |
+| MOT-L07-06 | Change Reduce Motion during owned layer and Dock movement separately | Record preference notification, endpoint and policy; do not assume identical adaptation. |
+| MOT-L07-07 | Repeat L07-03 for Dock and window transitions | Capture both directions and frame drop intervals; actual trajectories remain unknown. |
+
+The scalar Python tests establish the independent proposed model only. They cannot validate any of these runtime or fidelity fixtures.

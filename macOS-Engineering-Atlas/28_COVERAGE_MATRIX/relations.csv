@@ -378,6 +378,13 @@ motion.gesture-driven-animation,motion.drag-gesture,motion
 motion.gesture-driven-animation,motion.gesture-phase,motion
 motion.hover,motion.tracking,motion
 motion.idle,shell.saver-lifecycle,shell
+motion.interruption,motion.l07-completion,motion
+motion.interruption,motion.l07-explicit,motion
+motion.interruption,motion.l07-local-time,motion
+motion.interruption,motion.l07-pause,motion
+motion.interruption,motion.l07-remove,motion
+motion.interruption,motion.l07-stop,motion
+motion.interruption,motion.l07-trees,motion
 motion.interruption,motion.spring-overlap,motion
 motion.loading,motion.progress-kind,motion
 motion.menu-expansion,motion.menu-opening,motion
@@ -391,6 +398,7 @@ motion.pointer-leave,motion.tracking,motion
 motion.pressed-state,motion.highlight,motion
 motion.progress,motion.progress-kind,motion
 motion.reduced-motion,motion.guidance,motion
+motion.reduced-motion,motion.l07-reduce,motion
 motion.reduced-motion,motion.reduced,motion
 motion.scale-effect,dock.presentation,dock
 motion.scale-effect,motion.dock-effect-names,motion

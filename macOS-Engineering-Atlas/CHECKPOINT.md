@@ -32,3 +32,7 @@ L04 merged after CI success (run 46411804831). Added 26 scoped events, 10 source
 ## L06 — window resize behavior (partial)
 
 L05 merged after CI success (46413230817). Deepened window.resize with eight public AppKit sources and eight claims, updated derived relations, added an independent policy model, six model/evidence tests and eight unexecuted reference fixtures. Reviewed Apple documentation Markdown; two regional tiling pages were rate-limited and not used. No runtime/independent review; further focus, placement, window switching, accessibility and geometry remain open. Continue L06 and L07 after CI.
+
+## L07 — motion interruption and preference policy (partial)
+
+L06 merged after CI success (run 46418288234). Added six Apple sources and eight scoped claims; deepened interruption and reduced-motion records, updated derived relations, added an independent linear transition model with eight tests and seven proposed reference fixtures. Read three archived Core Animation pages and two API search results with full discussion; Reduce Motion notification evidence is from indexed Apple text (direct page yielded only shell content). No macOS runtime, calibrated timings or independent review. CI pending. Continue L07 visual materials, geometry and motion evidence; L08 can proceed without declaring L07 complete.
