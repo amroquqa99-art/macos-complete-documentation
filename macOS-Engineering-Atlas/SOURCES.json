@@ -1013,7 +1013,9 @@
     {"id":"apple.finder.l08-sort","url":"https://support.apple.com/en-mt/guide/mac-help/-mchlp1745/mac","version_scope":"current rolling guide; exact build unverified","accessed":"2026-11-30"},
     {"id":"apple.finder.l08-smart","url":"https://support.apple.com/en-lamr/guide/mac-help/mchlp2804/mac","version_scope":"current rolling guide; exact build unverified","accessed":"2026-11-30"},
     {"id":"apple.finder.l08-rename","url":"https://support.apple.com/en-gb/guide/mac-help/mchlp1144/27/mac/27","version_scope":"27 family","accessed":"2026-11-30"},
-    {"id":"apple.finder.l08-transfer","url":"https://support.apple.com/en-euro/guide/mac-help/mh26885/mac","accessed":"2026-11-30","version_scope":"rolling Mac user guide; exact build unverified"}
+    {"id":"apple.finder.l08-transfer","url":"https://support.apple.com/en-euro/guide/mac-help/mh26885/mac","accessed":"2026-11-30","version_scope":"rolling Mac user guide; exact build unverified"},
+    {"id":"apple.finder.l08-cloud-actions","url":"https://support.apple.com/en-gb/guide/mac-help/mchl1a02d711/27/mac/27","accessed":"2026-11-30","version_scope":"macOS 27 guide; exact build unverified"},
+    {"id":"apple.finder.l08-cloud-status","url":"https://support.apple.com/en-gb/guide/mac-help/mchlc994344b/mac","accessed":"2026-11-30","version_scope":"rolling guide; exact build unverified"}
   ],
   "claims": [
     {"id": "app.feature.calendar-description", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.stay-organized"], "locator": "Describe a calendar event (H2)", "statement": "A calendar event can be added and edited from a description; changing the description updates the event details."},
@@ -2664,6 +2666,13 @@
     {"id":"finder.l08b-alias","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Move items into folders","statement":"Option-Command-drag creates an alias without relocating the original."},
     {"id":"finder.l08b-merge","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Merge two folders with the same name","statement":"For same-name folders at distinct locations, Option-drag exposes a merge choice when one contains additional items; differing versions of same-name files restrict choices to stopping or replacing."},
     {"id":"finder.l08b-new-folder","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Create a folder","statement":"Shift-Command-N creates a folder when permitted; a disabled command indicates creation is unavailable at that location."},
-    {"id":"finder.l08b-group","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Quickly group multiple items into a new folder","statement":"The selection context menu supports creating a folder containing the selected items."}
+    {"id":"finder.l08b-group","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-transfer"],"locator":"Quickly group multiple items into a new folder","statement":"The selection context menu supports creating a folder containing the selected items."},
+    {"id":"finder.l08c-download","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-actions"],"locator":"Download items stored only in iCloud Drive to your Mac","statement":"Downloading a cloud-only item enables offline use; Remove Download removes the local download."},
+    {"id":"finder.l08c-pin","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-actions"],"locator":"Keep items downloaded on your Mac","statement":"Keep Downloaded retains local availability despite storage optimization; toggling it off removes the preference."},
+    {"id":"finder.l08c-move-out","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-actions"],"locator":"Move items to your Mac and remove them from iCloud Drive","statement":"Moving an item from iCloud Drive into a local folder removes it from the synchronized cloud location across configured devices."},
+    {"id":"finder.l08c-status-column","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"Check your iCloud Drive file and folder status on Mac","statement":"List view can expose a dedicated iCloud Status column; most transfer indicators also appear beside item names."},
+    {"id":"finder.l08c-status-errors","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"View any of the following","statement":"Ineligible and Out of Space are distinct statuses; Waiting to Upload means the item is not yet stored remotely."},
+    {"id":"finder.l08c-status-progress","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"View any of the following","statement":"Transfer progress is represented by a pie indicator; sidebar progress can aggregate transfers."},
+    {"id":"finder.l08c-status-ready","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"View any of the following","statement":"Downloaded indicates synchronized local availability; cloud-only items require connectivity or a download."}
   ]
 }
