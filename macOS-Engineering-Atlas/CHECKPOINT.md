@@ -136,3 +136,7 @@ PR30 merged at 5dc567cd1f7806a7505b08ab8f6d367889ae83c4 after CI 46507610837 suc
 ## L08x — Contacts identity and interchange (partial)
 
 PR31 merged at fc13f2aa706f93da065bd2077770fddc8602d5d6 after CI 46508662522 succeeded. Added eleven source records and sixteen scoped claims, candidate policy tests and unexecuted reference fixtures. Four direct Apple requests returned 429; indexed sections scoped. RFC 6350 direct text is vCard 4.0 protocol evidence only, not Apple support. No Mac runtime or independent reviewer. CI pending. Next: Contacts My Card, directory, printing and Calendar/Mail integration; retain earlier gaps.
+
+## L08y — Contacts printing (partial)
+
+PR32 merged at 1c49c7ff9cd13f086fbc1095179913d616513f90 after CI 46513204621 succeeded. Added one scoped source and six claims from indexed Apple guide, reference fixtures. No runtime or independent reviewer. Next: My Card, directory lookup, address formats and system integration. CI pending.
