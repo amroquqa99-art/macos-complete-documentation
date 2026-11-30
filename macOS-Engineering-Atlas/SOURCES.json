@@ -1015,7 +1015,13 @@
     {"id":"apple.finder.l08-rename","url":"https://support.apple.com/en-gb/guide/mac-help/mchlp1144/27/mac/27","version_scope":"27 family","accessed":"2026-11-30"},
     {"id":"apple.finder.l08-transfer","url":"https://support.apple.com/en-euro/guide/mac-help/mh26885/mac","accessed":"2026-11-30","version_scope":"rolling Mac user guide; exact build unverified"},
     {"id":"apple.finder.l08-cloud-actions","url":"https://support.apple.com/en-gb/guide/mac-help/mchl1a02d711/27/mac/27","accessed":"2026-11-30","version_scope":"macOS 27 guide; exact build unverified"},
-    {"id":"apple.finder.l08-cloud-status","url":"https://support.apple.com/en-gb/guide/mac-help/mchlc994344b/mac","accessed":"2026-11-30","version_scope":"rolling guide; exact build unverified"}
+    {"id":"apple.finder.l08-cloud-status","url":"https://support.apple.com/en-gb/guide/mac-help/mchlc994344b/mac","accessed":"2026-11-30","version_scope":"rolling guide; exact build unverified"},
+    {"id":"apple.preview.l08-annotate27","url":"https://support.apple.com/en-gb/guide/preview/prvw11580/11.0/mac/27","version_scope":"macOS 27 guide; exact build unverified","accessed":"2026-11-30"},
+    {"id":"apple.preview.l08-annotate26","url":"https://support.apple.com/en-gb/guide/preview/prvw11580/11.0/mac/26","version_scope":"macOS 26 guide; exact build unverified","accessed":"2026-11-30"},
+    {"id":"apple.preview.l08-view","url":"https://support.apple.com/en-mide/guide/preview/prvw11470/mac","version_scope":"rolling guide","accessed":"2026-11-30"},
+    {"id":"apple.preview.l08-permissions","url":"https://support.apple.com/guide/preview/password-protect-a-pdf-prvw587dd90f/mac","version_scope":"rolling guide","accessed":"2026-11-30"},
+    {"id":"apple.preview.l08-sign","url":"https://support.apple.com/en-ie/guide/preview/prvw35725/mac","version_scope":"rolling guide; indexed text","accessed":"2026-11-30"},
+    {"id":"qpdf.preview.l08-permissions","url":"https://qpdf.readthedocs.io/en/11.5/cli.html","version_scope":"qpdf 11.5; not macOS evidence","accessed":"2026-11-30"}
   ],
   "claims": [
     {"id": "app.feature.calendar-description", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.stay-organized"], "locator": "Describe a calendar event (H2)", "statement": "A calendar event can be added and edited from a description; changing the description updates the event details."},
@@ -2673,6 +2679,15 @@
     {"id":"finder.l08c-status-column","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"Check your iCloud Drive file and folder status on Mac","statement":"List view can expose a dedicated iCloud Status column; most transfer indicators also appear beside item names."},
     {"id":"finder.l08c-status-errors","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"View any of the following","statement":"Ineligible and Out of Space are distinct statuses; Waiting to Upload means the item is not yet stored remotely."},
     {"id":"finder.l08c-status-progress","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"View any of the following","statement":"Transfer progress is represented by a pie indicator; sidebar progress can aggregate transfers."},
-    {"id":"finder.l08c-status-ready","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"View any of the following","statement":"Downloaded indicates synchronized local availability; cloud-only items require connectivity or a download."}
+    {"id":"finder.l08c-status-ready","status":"VERIFIED_OFFICIAL","sources":["apple.finder.l08-cloud-status"],"locator":"View any of the following","statement":"Downloaded indicates synchronized local availability; cloud-only items require connectivity or a download."},
+    {"id":"preview.l08-redact","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-annotate27","apple.preview.l08-annotate26"],"locator":"Redaction Selection","statement":"Text redaction can be adjusted during editing and becomes permanent when the document is closed."},
+    {"id":"preview.l08-outline","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-annotate27"],"locator":"Redaction Selection note","statement":"The macOS 27 guide says outline entries linking to redacted text are retained."},
+    {"id":"preview.l08-annotations","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-annotate27","apple.preview.l08-annotate26"],"locator":"Markup toolbar save note","statement":"Ordinary saving and PDF export retain editable annotations; printing to PDF flattens them."},
+    {"id":"preview.l08-crop","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-annotate27"],"locator":"Crop","statement":"Crop hides a portion of the PDF using a repositionable rectangular frame."},
+    {"id":"preview.l08-view","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-view"],"locator":"View PDFs or images","statement":"The view menu supports continuous scrolling, one-page and facing-page modes, thumbnails and an outline when present."},
+    {"id":"preview.l08-permissions","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-permissions"],"locator":"Set a password for opening, printing, or changing a PDF","statement":"Opening password and owner password are distinct settings; selected permissions allow corresponding actions without the owner password. Changes apply on reopening."},
+    {"id":"preview.l08-sign","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-sign"],"locator":"Create and use signatures","statement":"Signature capture supports trackpad, built-in camera and compatible iPhone or iPad."},
+    {"id":"preview.l08-reader-limits","status":"SUPPORTED_SECONDARY","sources":["qpdf.preview.l08-permissions"],"locator":"Encryption options","statement":"Reader implementations need not enforce PDF permission restrictions; these restrictions alone are not a confidentiality guarantee."},
+    {"id":"preview.l08-force-touch","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-annotate27"],"locator":"Draw","statement":"Draw is available on Force Touch trackpads; firmer pressure produces a heavier darker line."}
   ]
 }

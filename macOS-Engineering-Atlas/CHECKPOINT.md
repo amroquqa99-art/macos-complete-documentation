@@ -52,3 +52,7 @@ PR9 merged at 9f2a7aed248fb29057207c5a52fe5aaf60081cd3. L01 CI rechecked success
 ## L08c — Finder cloud states (partial)
 
 PR10 merged after CI 46460415003 at c03ae20cae5507ee7f427ef6efa0ee78e750b885. L01 CI rechecked successful. Added two Apple guide sources, seven scoped claims, seven unexecuted fixtures and independent policy tests. No runtime, independent review or measured retry timing. CI pending. Next: Preview, then remaining Finder undo and accessibility gaps.
+
+## L08d — Preview PDF contracts (partial)
+
+PR11 merged at 22984c1e4ba20baf3b2512dac0c783b24105599c after successful CI 46470098894. Added six sources, nine scoped claims, candidate disclosure-policy tests and proposed reference fixtures. Direct annotation guide verified; signature evidence indexed, crop direct page rate-limited. qpdf 11.5 supports the independent permission caveat only. No macOS runtime or independent reviewer. CI must be checked before merging. Next: signature lifecycle, accessibility and page operations, then remaining native apps.
