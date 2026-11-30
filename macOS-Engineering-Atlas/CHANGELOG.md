@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Review corrections
+
+- فُصل الاستنتاج عن السلوك الموثّق في أربعة سجلات أمان، وعُدّلت فهارس 26 مطالبة إلى عناوين أو نص متحقق منه، وأُضيفت خطوات استعادة لثلاث عشرة حالة رصد، وبوابة أهلية لخمسة سجلات عتاد. / Split inference from documented behavior in four security records, corrected 26 locators to verifiable heading text, added restore steps to 13 fixtures and an eligibility gate to five hardware records.
+
 ## Executable fixture set for new sections
 
 - أُضيفت ملفات سيناريوهات للعتاد (28) والصوت (7) والأمان والخصوصية (17) والمنظومة (19) والحالات الطرفية (16)، مشتقة من الرصد المرجعي في كل سجل ومرتبطة به. / Added fixture sets derived from each record's reference observation and linked back to it.

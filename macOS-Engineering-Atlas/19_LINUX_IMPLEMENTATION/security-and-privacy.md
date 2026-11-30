@@ -11,8 +11,10 @@
 | App containment | `service`: Flatpak or Snap with bubblewrap, or a MAC policy | Portal-mediated access is a permission handshake, not kernel-enforced capability scoping of a sandbox profile. Containment must be re-measured per host release. |
 | Consent for camera, microphone, screen | `service`: XDG portal plus PipeWire and its permission store | The portal grants a restricted PipeWire connection and its permission store gates roles. TCC decisions, indicators and attribution are Apple-specific. |
 | Biometric authentication | `service`: fprintd or equivalent | Match target and template handling differ; no macOS LocalAuthentication policy contract. |
-| Volume/trust state, kernel integrity, secure boot, security chips, macOS Security Updates, Apple keychain sync | `incomplete` for Apple semantics | Verified boot, measured boot and integrity reporting exist on Linux; macOS security policy, the SSV seal, notarization and platform entitlements are `exclusive`. |
+| Volume/trust state, kernel integrity, secure boot, security chips, macOS Security updates, Apple keychain sync | `incomplete` for Apple semantics | Verified boot, measured boot and integrity reporting exist on Linux; macOS security policy, the SSV seal, notarization and platform entitlements are `exclusive`. |
 | Historical system-of-record differences | `unassessed` | Do not translate an Apple-branded security label into a generic Linux term without checking that host's own policy sources. |
+
+Examples of dm-verity, measured boot and UEFI Secure Boot are illustrative host mechanisms for the `service` classes above; they are not cited as verified anchors in this file. Determine the exact mechanism, firmware mode and documentation revision on the target host before relying on it. / الأمثلة توضيحية وليست مرابط موثقة في هذا الملف.
 
 Sources: [cryptsetup FAQ (LUKS concepts)](https://gitlab.com/cryptsetup/cryptsetup/-/wikis/FrequentlyAskedQuestions) · [Flatpak Sandbox Permissions](https://docs.flatpak.org/en/latest/sandbox-permissions.html) · [PipeWire Portal Access Control](https://docs.pipewire.org/page_portal.html) ·
 [WirePlumber Client Access Control](https://pipewire.pages.freedesktop.org/wireplumber/policies/client_access.html) ·

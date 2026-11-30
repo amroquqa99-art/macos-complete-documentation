@@ -389,11 +389,13 @@ security.code-signing,security.signing,security
 security.filevault,security.volume-encryption,security
 security.gatekeeper,security.launch-policy,security
 security.keychain,security.keychain-implementations,security
+security.notarization,security.launch-policy,security
 security.notarization,security.malware-defense,security
 security.privacy-indicators,security.indicator-policy,security
 security.recovery-environment,security.boot-chain,security
 security.recovery-environment,security.recovery,security
 security.secure-boot,security.boot-chain,security
+security.secure-boot,security.volume-seal,security
 security.secure-enclave,security.biometric-boundary,security
 security.secure-enclave,security.enclave,security
 security.signed-system-volume,security.volume-encryption,security

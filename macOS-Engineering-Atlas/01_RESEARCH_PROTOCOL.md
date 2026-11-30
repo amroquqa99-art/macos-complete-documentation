@@ -17,3 +17,15 @@
 | `ESTIMATED` | تقريب بمنهج وحدود موثقة / Approximation with documented method and bounds. |
 | `UNKNOWN` | لا دليل يكفي؛ القيم الآلية `null` / Insufficient evidence; machine-readable value is `null`. |
 | `CONFLICTING` | الأدلة المتاحة متعارضة / Available evidence disagrees. |
+
+## قاعدة الفهرس / Locator rule
+
+`locator` هو نص يمكن لمدقّق التحقق منه على الصفحة نفسها، وليس وصفًا عامًا. تقبل الصيغ التالية فقط: / A locator is text an auditor can verify on the cited page, not a general description. Only these forms are accepted:
+
+- عنوان فرعي موجود في الصفحة، مكتوبًا كما هو ومعه مستواه بين قوسين، مثل `Notarization (H2)`. / A heading that exists on the page, quoted verbatim with its level in parentheses.
+- عنوان الصفحة الرئيسي (H1) إذا لم يكن للصفحة تقسيم داخلي؛ أكتبه مع `(H1)`. / The page's H1 when the page has no internal sub-structure.
+- معرّف مرساة أو مسار الصفحة نفسه، مثل `mchl9777ee30`. / An anchor ID or the page's own path/slug.
+- عبارة من متن الصفحة (ليست عنوانًا)، مكتوبة كما هي ولاحقتها `(body)` — ولا تُستخدم وحدها أبدًا. / A verbatim body phrase, suffixed `(body)`, never used alone.
+- نداء بصري معنون مثل `Important` يُوسم `(callout)` ولا يُعدّ عنوانًا. / A labelled callout such as `Important` is marked `(callout)` and never counted as a heading.
+
+لا تقبل الأوصاف المُعاد صياغتها أو العناوين التي لا يوجد مقابل لها في الصفحة؛ فإن لم يوجد عنوانٌ صالح، استخدم H1 أو المسار مع `(body)`. / Paraphrases and absent headings are rejected; when no heading applies, use the H1 or the page path with `(body)`.
