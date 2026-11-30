@@ -96,3 +96,7 @@ PR20 merged at e5e9c867645c9b90dfd29d01800f79ae328dc78b after CI 46491470437 suc
 ## L08n — Calendar sharing and restoration (partial)
 
 PR21 merged at f1074bd767d9af5107f7a605c0615607fef53283 after CI 46492043609 succeeded; L01 CI 46406746974 remains successful. Four indexed official sources, twelve claims, reference fixtures and candidate policy tests. No reference Mac or independent review. Next: Calendar alerts and accessibility, then remaining native apps. CI pending.
+
+## L08o — Calendar alerts and travel (partial)
+
+PR21 merged at f1074bd767d9af5107f7a605c0615607fef53283; PR22 merged at ef0e9142dbd5118d4bd8660e1851f6f1f5ab2e6b after CI 46493098038 succeeded. Added seven scoped sources and twelve claims, candidate alarm-policy tests and unexecuted fixtures. Four direct Apple requests returned 429; indexed evidence scoped. Freedesktop 1.3 documents candidate Linux interface only. No reference Mac or independent reviewer. CI pending. Next: Mail; retain Calendar and earlier gaps.
