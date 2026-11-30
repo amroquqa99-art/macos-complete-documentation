@@ -80,3 +80,7 @@ PR16 merged at 3361e0e1aca71874f20a429e86a31c54c07b17d3 after CI 46487793833 suc
 ## L08j — Notes editor and portability (partial)
 
 PR17 merged at ca5a14a883797560fc2c57b7e6aa4de295cc6b43 after CI 46488216056 succeeded. Added ten sources and eighteen claims, candidate checklist/privacy tests and unexecuted fixtures. Direct lists/search plus indexed Quick Note/audio; three direct opens rate-limited. Independent Tahoe review cross-checks Markdown, beta asset observation remains scoped. No runtime or independent reviewer. CI pending. Next: other native apps (Reminders), retain Notes internal links, accessibility, attachment fidelity, math and sync gaps.
+
+## L08k — Reminders scheduling and hierarchy (partial)
+
+Stacked on PR18 head 8beafe6f966c5ba757a7241d7fdd526cfa309a2c while its CI 46489260660 was still running; do not merge this batch until parent merges and this PR is retargeted to main and CI rechecked. Added nine sources and seventeen scoped claims, candidate policy tests and unexecuted reference fixtures. Direct date and smart-list guides plus indexed sections; direct Calendar guide returned 429. Independent Sequoia review corroborates Calendar integration. No runtime or independent reviewer. Next: Reminders templates, grocery lists, notifications and accessibility; preserve gaps.
