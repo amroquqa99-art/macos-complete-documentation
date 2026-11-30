@@ -4,4 +4,4 @@
 
 **رصد مرجعي / Reference fixture.** بدّل إلى جهاز صوت اختباري وتحقق من وصول إشارة اصطناعية. / Route a synthetic signal to a supported test device.
 
-**الأدلة / Evidence:** `sound.settings`. [سجل الأدلة / Registry](../SOURCES.json).
+**الأدلة / Evidence:** `sound.settings`, `service.audio-hardware`. [سجل الأدلة / Registry](../SOURCES.json).

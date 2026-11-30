@@ -98,6 +98,8 @@ arch.virtual-memory,arch.darwin,arch
 arch.windowserver,arch.appkit-scope,arch
 arch.windowserver,windows.focus-separation,windows
 arch.xnu,arch.darwin,arch
+arch.xnu,arch.libsyscall,arch
+arch.xnu,arch.xnu-osfmk,arch
 arch.xnu,release.compatibility,release
 arch.xnu,xnu.subsystems,xnu
 arch.xpc,arch.xpc-channel,arch
@@ -256,6 +258,7 @@ history.powerpc-to-intel,history.intel-shipping,history
 history.system-1-0,history.mac-launch,history
 history.system-1-0,history.system-disk,history
 hw.adaptive-refresh-rate,hw.displays,hw
+hw.audio-devices,service.audio-hardware,service
 hw.audio-devices,sound.settings,sound
 hw.battery-management,hw.battery,hw
 hw.bluetooth,input.devices,input
@@ -404,6 +407,7 @@ security.xprotect,security.malware-defense,security
 service.agents,service.bg-activity,service
 service.background-tasks,service.bg-framework,service
 service.daemons,service.logging,service
+service.daemons,service.process,service
 service.daemons,service.xpc,service
 service.launch-services,fs.open,fs
 service.launch-services,fs.trash,fs
@@ -412,6 +416,7 @@ service.launchd,service.bg-activity,service
 service.launchd,service.login-items,service
 service.login-items,service.bg-activity,service
 service.login-items,service.login-items,service
+service.network-configuration,service.nete,service
 service.network-configuration,service.wifi,service
 service.power-management,ax.zoom-options,ax
 service.power-management,shell.lock-unlock,shell

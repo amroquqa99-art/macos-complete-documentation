@@ -30,7 +30,7 @@
 | 26 | Evidence | [README المثبّت / Pinned README](https://github.com/apple-oss-distributions/xnu/blob/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/README.md). |
 | 27 | Verification | قارن الأقسام والمسارات بـ README المثبّت، واربط نتائج التشغيل ببناء موثوق عند توفره. / Check the cited tree descriptions at the pinned revision; verify runtime claims on a separately identified build. |
 | 28 | Acceptance | كل ادعاء عن المنتج المشحون يحتاج إلى ربط الإصدار أو ملاحظة تشغيل. / Shipping-kernel claims require a release mapping or an observation. |
-| 29 | Sources | `apple.xnu`, `apple.compatibility` in [registry](../SOURCES.json). |
+| 29 | Sources | `arch.xnu-osfmk`, `arch.libsyscall`, `apple.xnu`, `apple.compatibility` in [registry](../SOURCES.json). |
 | 30 | Confidence | `VERIFIED_OFFICIAL` لوصف الشجرة؛ `UNKNOWN` لتطابق المصدر مع بناء النظام. / Official descriptions for the published tree; build mapping unknown. |
 | 31 | Unknowns | ربط المصدر بالبناء، مسار HID حتى خادم النوافذ، وآليات جدولة GPU. / Build mapping, full HID-to-window-server path, and GPU scheduling. |
 | 32 | Limitations | README لا يثبت مسار تنفيذ بعينه. / README documents structure; it does not establish an execution trace. |
