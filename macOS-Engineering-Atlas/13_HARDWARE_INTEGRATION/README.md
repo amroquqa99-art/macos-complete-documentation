@@ -30,3 +30,5 @@
 - [Lid](lid.md)
 - [Device Connection](device-connection.md)
 - [Device Disconnection](device-disconnection.md)
+
+[مسار ترجمة العتاد / Hardware إلى Linux / Linux translation](../19_LINUX_IMPLEMENTATION/hardware.md)

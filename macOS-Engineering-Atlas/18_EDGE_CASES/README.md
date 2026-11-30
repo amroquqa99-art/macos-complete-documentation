@@ -20,3 +20,5 @@
 - [Low Battery](low-battery.md)
 - [User Privileges](user-privileges.md)
 - [Screen Size and Accessibility](screen-size-and-accessibility.md)
+
+[المسارات المتقاطعة / Cross-section paths](../19_LINUX_IMPLEMENTATION/window-management.md)

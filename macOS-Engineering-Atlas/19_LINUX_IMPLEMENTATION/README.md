@@ -30,3 +30,7 @@
 [النظام البصري / Visual system](visual-system.md) يغطي أدوار اللون والمواد والخطوط وهندسة الواجهة. / Covers color roles, materials, typography and geometry.
 
 [الحركة / Motion](motion.md) تغطي مسؤولية التطبيق أو compositor وسياسات الإلغاء وتقليل الحركة. / Covers ownership, cancellation and reduced-motion policy.
+
+[العتاد / Hardware](hardware.md) يحدد مسؤولية الطاقة والعرض والأجهزة والتخزين والموافقات على العتاد. / Assigns power, display, peripherals, storage and device-consent boundaries.
+
+[الأمان والخصوصية / Security and privacy](security-and-privacy.md) يفصل النسخ المحلية عن عقول Apple الحصرية. / Separates locally reproducible controls from Apple-exclusive mechanisms.

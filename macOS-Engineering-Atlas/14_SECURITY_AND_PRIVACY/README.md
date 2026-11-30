@@ -19,3 +19,5 @@
 - [System Updates](system-updates.md)
 - [Recovery Environment](recovery-environment.md)
 - [Signed System Volume](signed-system-volume.md)
+
+[مسار ترجمة الأمان والخصوصية / Security and privacy إلى Linux / Linux translation](../19_LINUX_IMPLEMENTATION/security-and-privacy.md)
