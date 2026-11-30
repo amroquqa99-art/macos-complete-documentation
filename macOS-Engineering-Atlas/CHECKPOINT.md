@@ -124,3 +124,7 @@ PR27 merged at d1ae7a8b429abf5d6b14658aea452b8b77c07f08 after CI 46502641588 suc
 ## L08u — Photos library and asset lifecycle (partial)
 
 PR28 merged at a862292490570af0c7065479f88c56e38e630e36 after CI 46504268799 succeeded. Added nine sources and seventeen scoped claims, independent policy tests and unexecuted reference fixtures. Direct Photos settings read; four other direct opens returned 429; indexed evidence scoped. No Mac runtime or independent reviewer. TASKS.md: 19 checked / 33 total, 14 unchecked; not weighted completion or empirical acceptance. Next: Photos nondestructive editing, Live Photo adjustments, search and shared-library permissions; retain earlier gaps.
+
+## L08v — Photos editing and motion assets (partial)
+
+PR29 merged at 3633e0da3bf7acfe3cad8e1b8cf60d118beebefc after CI 46506972791 succeeded. Added nine sources and fourteen claims, candidate policy tests and unexecuted fixtures. Three direct Apple requests returned 429; indexed guide sections scoped. darktable 5.6 comparison is independent candidate evidence only. No Mac runtime or independent reviewer. Next: Photos search, people, shared library and permissions; retain earlier gaps.
