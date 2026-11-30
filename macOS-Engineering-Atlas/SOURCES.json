@@ -3019,6 +3019,42 @@
       "url": "https://developer.apple.com/documentation/contacts/cncontactstore/unifiedcontacts(matching:keystofetch:).md",
       "accessed": "2026-11-30",
       "version_scope": "direct Markdown lines 2–8, 25–50; public API available macOS 10.11 onward"
+    },
+    {
+      "id": "messages-source.l08aa-edit",
+      "url": "https://support.apple.com/en-qa/guide/messages/ichtd68328c6/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide; indexed full sections; IE regional direct fetch HTTP 429"
+    },
+    {
+      "id": "messages-source.l08aa-schedule",
+      "url": "https://support.apple.com/en-mide/guide/messages/icht113734b8/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide; indexed excerpt; direct HTTP 429"
+    },
+    {
+      "id": "messages-source.l08aa-delete",
+      "url": "https://support.apple.com/en-euro/guide/messages/icht1035/26.0/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "macOS 27; direct lines 40–122"
+    },
+    {
+      "id": "messages-source.l08aa-setup",
+      "url": "https://support.apple.com/en-ph/guide/messages/ichte16154fb/26.0/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "macOS 27; indexed excerpt; direct HTTP 429"
+    },
+    {
+      "id": "messages-source.l08aa-organize",
+      "url": "https://support.apple.com/en-ie/guide/messages/ichtd3bb127f/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling guide describing macOS 27; direct lines 64–136"
+    },
+    {
+      "id": "messages-source.l08aa-ventura",
+      "url": "https://arstechnica.com/gadgets/2022/10/macos-13-ventura-the-ars-technica-review/",
+      "accessed": "2026-11-30",
+      "version_scope": "October 26 2022; indexed excerpt, independent historical review"
     }
   ],
   "claims": [
@@ -10591,6 +10627,132 @@
       ],
       "locator": "Lines 45–50",
       "statement": "Unification may return identifiers different from those supplied in the predicate; compound predicates are unsupported by this API."
+    },
+    {
+      "id": "messages.l08aa-unsend-window",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-edit"
+      ],
+      "locator": "Unsend a message",
+      "statement": "iMessage retraction is offered for up to two minutes after sending."
+    },
+    {
+      "id": "messages.l08aa-edit-window",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-edit"
+      ],
+      "locator": "Edit a sent message",
+      "statement": "A sent iMessage permits at most five edits in the first fifteen minutes; the transcript exposes prior versions to both parties."
+    },
+    {
+      "id": "messages.l08aa-legacy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-edit"
+      ],
+      "locator": "Compatibility note; Unsend a message",
+      "statement": "Recipients using older supported-family software may retain the original after retraction and receive edit updates as separate messages; the newer feature requires macOS 13, iOS 16, iPadOS 16.1 or visionOS 1 onward."
+    },
+    {
+      "id": "messages.l08aa-transport",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-edit"
+      ],
+      "locator": "Opening note",
+      "statement": "SMS, MMS and RCS do not support this editing/retraction operation; a mixed group with an iMessage recipient may receive an update."
+    },
+    {
+      "id": "messages.l08aa-schedule",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-schedule"
+      ],
+      "locator": "Indexed scheduling and deletion excerpt",
+      "statement": "Send Later permits a schedule up to fourteen days ahead; deletion before scheduled delivery cancels the pending message."
+    },
+    {
+      "id": "messages.l08aa-local-delete",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-delete"
+      ],
+      "locator": "Lines 42–56, 112–120",
+      "statement": "Ordinary removal affects the user's transcript rather than the recipient's; iCloud Messages propagates deletion among the user's enabled devices."
+    },
+    {
+      "id": "messages.l08aa-recover",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-delete"
+      ],
+      "locator": "Lines 101–120",
+      "statement": "Recently Deleted recovery is available up to thirty days; the guide describes removal across the user's devices after thirty days and permanent iCloud deletion after forty days. Undo Send deletions are not recoverable."
+    },
+    {
+      "id": "messages.l08aa-retention",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-delete"
+      ],
+      "locator": "Lines 89–100",
+      "statement": "A finite Keep Messages interval automatically removes old conversations and attachments."
+    },
+    {
+      "id": "messages.l08aa-audio-expiry",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-delete"
+      ],
+      "locator": "Lines 120–122",
+      "statement": "Unsaved audio messages expire two minutes after playback and cannot be recovered."
+    },
+    {
+      "id": "messages.l08aa-attachment-selection",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-delete"
+      ],
+      "locator": "Lines 57–65",
+      "statement": "Conversation details allow selecting and deleting multiple attachments within a content category."
+    },
+    {
+      "id": "messages.l08aa-forwarding",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-setup"
+      ],
+      "locator": "Indexed setup excerpt",
+      "statement": "Mac SMS/MMS/RCS forwarding requires iMessage on both iPhone and Mac with the same Apple Account."
+    },
+    {
+      "id": "messages.l08aa-pin",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-organize"
+      ],
+      "locator": "Lines 71–84",
+      "statement": "Dragging or the context menu pins and unpins conversations at the top of the sidebar."
+    },
+    {
+      "id": "messages.l08aa-unread",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08aa-organize"
+      ],
+      "locator": "Lines 94–122",
+      "statement": "Users can jump to the earliest unread message, mark conversations read or unread including bulk selection, and filter to unread conversations."
+    },
+    {
+      "id": "messages.l08aa-historic-ventura",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "messages-source.l08aa-ventura"
+      ],
+      "locator": "Indexed Messages review excerpt",
+      "statement": "An independent 2022 Ventura review corroborates the introduction of iMessage edit and unsend and their lack of support for standard SMS."
     }
   ]
 }
