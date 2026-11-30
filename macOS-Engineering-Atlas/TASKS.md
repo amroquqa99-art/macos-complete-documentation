@@ -4,8 +4,9 @@
 
 ## التوثيق والمواصفات / Documentation and specifications
 
-- [ ] **إدارة النوافذ / Window management:** تبقّى 12 سجلًا بلا مواصفة أولية، منها stacking، الحالات النشطة، عناصر العنوان، السحب والتحجيم، التبويبات، الشاشات المتعددة والاستعادة. افصل علاقة الأب والطفل عن مستوى النافذة، واربط كل انتقال بحدث ونتيجة قابلة للتحقق. / Specify the 12 remaining records; keep parent relationships, stacking levels and restore behavior independently testable.
-- [ ] **سطح المكتب / Desktop shell:** تبقّى 22 سجلًا. وثّق Mission Control وشريط القوائم وControl Center والإشعارات والودجات وشاشات الدخول والقفل وسلوك الحواف. / Specify the 22 remaining records, including shell controls, overlays, login and lock surfaces.
+- [x] **السجلات الأولية لإدارة النوافذ / Initial window-management records:** تغطية كل المداخل الـ25 المفهرسة لهذا القسم. / Initial coverage of all 25 catalogued records in this section.
+- [ ] **تعميق إدارة النوافذ / Deepen window management:** استكمل حالات الانتقال والإتاحة وحقول القالب حيث تنطبق، وطبّق اختبارات البناء المرجعي، خاصة الحركة والتركيز عبر الشاشات والاستعادة. / Fill applicable template and behavior gaps and run the reference fixtures.
+- [ ] **سطح المكتب / Desktop shell:** تبقّى 21 سجلًا بعد إضافة Mission Control. وثّق شريط القوائم وControl Center والإشعارات والودجات وشاشات الدخول والقفل وسلوك الحواف. / Specify the 21 remaining records, including shell controls, overlays, login and lock surfaces.
 - [ ] **النظام البصري والحركة / Visual system and motion:** صنّف الألوان والمواد والهندسة والطباعة وLiquid Glass، ثم افصل الحالات التفاعلية عن مسارات الحركة والإلغاء والنسخ منخفضة الحركة. اربط Design Tokens بمصادر أو عينات معايرة. / Specify materials, geometry and motion; tie tokens to sources or calibrated evidence.
 - [ ] **الإدخال وإمكانية الوصول / Input and accessibility:** وسّع جدول الاختصارات والإيماءات حسب العتاد والسياق، وغطِّ العربية وRTL وVoiceOver وFull Keyboard Access. / Expand fixture-aware shortcuts and gestures; verify Arabic/RTL, VoiceOver and keyboard traversal.
 - [ ] **التطبيقات / Native apps:** تبقّى 60 سجلًا بلا مواصفة أولية. طابق قائمة التثبيت النظيف، ثم وسّع السجلات الحالية لـ Finder وSystem Settings وSpotlight لتشمل الشاشات والمسارات الافتراضية والأخطاء. / Specify the 60 remaining records and deepen those already started; reconcile against the clean-install inventory.

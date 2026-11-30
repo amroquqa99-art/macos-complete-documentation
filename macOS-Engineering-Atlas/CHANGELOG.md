@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Window-management initial coverage
+
+- 12 سجلًا جديدًا تُكمل التغطية الأولية لمداخل قسم النوافذ، وسجل Mission Control، وعشر حالات تحقق وخيارات ترجمة Linux. / Twelve new records bring window management to full initial catalog coverage, plus a Mission Control record, ten fixtures and Linux translation candidates.
+
 ## Window focus and related surfaces
 
 - ستة سجلات لـ Focus وZ-order وSheets وModal Windows وPopovers وFloating Panels، وأربع حالات تحقق يدوية جديدة وقائمة مهام متبقية. / Six related-surface records, four manual verification fixtures and a remaining-task list.

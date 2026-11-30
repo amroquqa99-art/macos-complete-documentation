@@ -38,7 +38,7 @@ shell.control-center,Control Center,05_DESKTOP_SHELL,discovered,
 shell.notification-center,Notification Center,05_DESKTOP_SHELL,discovered,
 shell.widgets,Widgets,05_DESKTOP_SHELL,discovered,
 shell.spotlight,Spotlight,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spotlight.md
-shell.mission-control,Mission Control,05_DESKTOP_SHELL,discovered,
+shell.mission-control,Mission Control,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/mission-control.md
 shell.spaces,Spaces,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spaces.md
 shell.stage-manager,Stage Manager,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/stage-manager.md
 shell.application-launcher,Application Launcher,05_DESKTOP_SHELL,discovered,
@@ -88,28 +88,28 @@ visual.depth,Depth,06_VISUAL_DESIGN_SYSTEM,discovered,
 window.lifecycle,Lifecycle,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/lifecycle.md
 window.focus,Focus,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/focus.md
 window.z-order,Z-order,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/z-order.md
-window.stacking,Stacking,07_WINDOW_MANAGEMENT,discovered,
-window.active-and-inactive-windows,Active and Inactive Windows,07_WINDOW_MANAGEMENT,discovered,
-window.traffic-lights,Traffic Lights,07_WINDOW_MANAGEMENT,discovered,
-window.title-bar,Title Bar,07_WINDOW_MANAGEMENT,discovered,
-window.toolbar,Toolbar,07_WINDOW_MANAGEMENT,discovered,
-window.shadow,Shadow,07_WINDOW_MANAGEMENT,discovered,
-window.resize,Resize,07_WINDOW_MANAGEMENT,discovered,
-window.drag,Drag,07_WINDOW_MANAGEMENT,discovered,
+window.stacking,Stacking,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/stacking.md
+window.active-and-inactive-windows,Active and Inactive Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/active-and-inactive-windows.md
+window.traffic-lights,Traffic Lights,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/traffic-lights.md
+window.title-bar,Title Bar,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/title-bar.md
+window.toolbar,Toolbar,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/toolbar.md
+window.shadow,Shadow,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/shadow.md
+window.resize,Resize,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/resize.md
+window.drag,Drag,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/drag.md
 window.minimize,Minimize,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/minimize.md
 window.fill,Fill,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/fill.md
 window.zoom,Zoom,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/zoom.md
 window.full-screen,Full Screen,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/full-screen.md
 window.split-view,Split View,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/split-view.md
 window.tiling,Tiling,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/tiling.md
-window.tabs,Tabs,07_WINDOW_MANAGEMENT,discovered,
+window.tabs,Tabs,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/tabs.md
 window.sheets,Sheets,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/sheets.md
 window.modal-windows,Modal Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/modal-windows.md
 window.popovers,Popovers,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/popovers.md
 window.floating-panels,Floating Panels,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/floating-panels.md
-window.utility-windows,Utility Windows,07_WINDOW_MANAGEMENT,discovered,
-window.multiple-displays,Multiple Displays,07_WINDOW_MANAGEMENT,discovered,
-window.restoration,Restoration,07_WINDOW_MANAGEMENT,discovered,
+window.utility-windows,Utility Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/utility-windows.md
+window.multiple-displays,Multiple Displays,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/multiple-displays.md
+window.restoration,Restoration,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/restoration.md
 motion.hover,Hover,08_MOTION_AND_ANIMATION,discovered,
 motion.pointer-enter,Pointer Enter,08_MOTION_AND_ANIMATION,discovered,
 motion.pointer-leave,Pointer Leave,08_MOTION_AND_ANIMATION,discovered,

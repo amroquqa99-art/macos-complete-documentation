@@ -20,3 +20,12 @@
 - [Focus](focus.md) و[Z-order](z-order.md): تقديم إطار داخل مستوى لا يغيّر نافذة `key` أو `main`. / Raising a frame within its level does not itself change key or main window.
 - [Sheet](sheets.md) و[App-modal window](modal-windows.md): الحجب الموثق في `beginSheet` يستهدف النافذة المالكة؛ `runModal` يبدأ حلقة متزامنة للتطبيق. / A sheet targets its owner; `runModal` starts a synchronous app-modal loop.
 - [Popover](popovers.md) و[Floating panel](floating-panels.md): ارتباط بعنصر وسياسة إغلاق، أو نافذة معاونة ذات سياسة تركيز. / An anchored surface with dismissal behavior, or an auxiliary window with its own key policy.
+- [Stacking](stacking.md) و[Active/inactive](active-and-inactive-windows.md): علاقة التبعية والتنشيط وحالة التركيز تُسجّل كلٌ على حدة. / Separate parent ordering, app activation and window focus.
+
+## الإطار والتحكم والجلسة / Frame, controls and session
+
+- [Traffic lights](traffic-lights.md) · [Title bar](title-bar.md) · [Toolbar](toolbar.md) · [Shadow](shadow.md)
+- [Resize](resize.md) · [Drag](drag.md) · [Tabs](tabs.md) · [Utility windows](utility-windows.md)
+- [Multiple displays](multiple-displays.md) · [Restoration](restoration.md) · [Mission Control](../05_DESKTOP_SHELL/mission-control.md)
+
+[سيناريوهات التحقق / Verification fixtures](../25_TEST_SCENARIOS/window-management.md) — أوصاف تشغيل، لم تُنفّذ على macOS. / Procedures, not completed macOS runs.
