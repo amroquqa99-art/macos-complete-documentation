@@ -26,6 +26,11 @@ struct Device: Encodable {
     let isDefaultSystemOutput: Bool
 }
 
+struct Payload: Encodable {
+    let timestamp: String
+    let devices: [Device]
+}
+
 func stringProperty(_ device: AudioDeviceID, _ selector: AudioObjectPropertySelector) -> String {
     var address = AudioObjectPropertyAddress(mSelector: selector, mScope: kAudioObjectPropertyScopeGlobal, mElement: kAudioObjectPropertyElementMain)
     var value: CFString? = nil
@@ -49,11 +54,13 @@ func streamCount(_ device: AudioDeviceID, scope: AudioObjectPropertyScope) -> In
     return Int(size) / MemoryLayout<AudioStreamID>.size
 }
 
-func systemDefault(_ selector: AudioObjectPropertySelector) -> AudioDeviceID {
+func systemDefault(_ selector: AudioObjectPropertySelector) -> AudioDeviceID? {
     var address = AudioObjectPropertyAddress(mSelector: selector, mScope: kAudioObjectPropertyScopeGlobal, mElement: kAudioObjectPropertyElementMain)
     var id = AudioDeviceID(0)
     var size = UInt32(MemoryLayout<AudioDeviceID>.size)
-    AudioObjectGetPropertyData(AudioObjectID(kAudioObjectSystemObject), &address, 0, nil, &size, &id)
+    // Device IDs start at 1, so a failed read returning 0 must not be compared
+    // as if it were a device. Report the failure instead of guessing.
+    guard AudioObjectGetPropertyData(AudioObjectID(kAudioObjectSystemObject), &address, 0, nil, &size, &id) == noErr, id != 0 else { return nil }
     return id
 }
 
@@ -76,6 +83,9 @@ let count = Int(propertySize) / MemoryLayout<AudioDeviceID>.size
 var ids = [AudioDeviceID](repeating: 0, count: count)
 AudioObjectGetPropertyData(AudioObjectID(kAudioObjectSystemObject), &deviceAddress, 0, nil, &propertySize, &ids)
 
+let iso = ISO8601DateFormatter()
+iso.formatOptions = [.withInternetDateTime]
+
 let devices: [Device] = ids.map { id in
     Device(
         id: id,
@@ -91,9 +101,9 @@ let devices: [Device] = ids.map { id in
         isDefaultSystemOutput: id == defaultSystem)
 }
 
-let payload: [String: Any] = [
-    "timestamp": ISO8601DateFormatter.string(from: Date(), timeZone: .current, formatOptions: [.withInternetDateTime]),
-    "devices": devices,
-]
-let data = try! JSONSerialization.data(withJSONObject: payload, options: [.prettyPrinted, .sortedKeys])
-FileHandle.standardOutput.write(data)
+// JSONEncoder, not JSONSerialization: the payload is [String: [Encodable struct]],
+// which JSONSerialization cannot serialise and would abort on at runtime.
+let payload = Payload(timestamp: iso.string(from: Date()), devices: devices)
+let encoder = JSONEncoder()
+encoder.outputFormatting = [.prettyPrinted, .sortedKeys]
+FileHandle.standardOutput.write(try! encoder.encode(payload))

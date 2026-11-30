@@ -1,6 +1,6 @@
 # ترجمة تكامل العتاد إلى Linux / Linux hardware-integration translation
 
-`INFERRED` — حددت المصادر المسؤولية والواجهات؛ لم تُجرَ مقارنة على مضيف محدّد. / Component boundaries are sourced; no host comparison has been run.
+`INFERRED` — حدّدت المصادر حدود كل قدرة. لم تُجرَ مقارنة قدرات بين مضيفين: قياس واحد على مضيف واحد بسجل [`host-evidence`](host-evidence/fedora-45-gnome-measurements.md) يثبت التوزيع الطبقي لا التطابق. / Capability boundaries are sourced. No cross-host comparison has run; one named-host measurement covers layering only.
 
 | macOS capability / القدرة | Candidate / المرشح | Boundary / الحد |
 |---|---|---|
@@ -16,4 +16,6 @@
 
 Sources: [systemd `udev(7)` and udev rules](https://www.freedesktop.org/software/systemd/man/latest/udev.html) · [`logind.conf(5)`](https://www.freedesktop.org/software/systemd/man/latest/logind.conf.html) · [libinput: what libinput is](https://wayland.freedesktop.org/libinput/doc/latest/what-is-libinput.html) · [libinput: static device configuration via udev](https://wayland.freedesktop.org/libinput/doc/latest/device-configuration-via-udev.html) · [Wayland core protocol, `wl_output`](https://wayland.app/protocols/wayland) · [xdg-output protocol](https://wayland.app/protocols/xdg-output-unstable-v1) · [PipeWire: Portal Access Control](https://docs.pipewire.org/page_portal.html) · [WirePlumber: Client Access Control](https://pipewire.pages.freedesktop.org/wireplumber/policies/client_access.html) · [Udev — ArchWiki](https://wiki.archlinux.org/title/Udev).
 
-**قياس مضيف مُسمّى / Named-host measurement.** على Fedora 45 (GNOME Shell 51.1، Mutter 51.1، PipeWire 1.6.12 + WirePlumber، Wayland): `libinput list-devices` لم يستطع فتح أي من عقد `/dev/input/event*` (24 محاولة، `Permission denied`)، بينما عقد `/dev/snd/*` تحمل ACLs لمجموعة `audio`؛ الرسم يُظهر عملاء PipeWire المتعددين. التفاصيل والبصمات في [host-evidence](host-evidence/fedora-45-gnome-measurements.md). هذا قياس لمضيف واحد ولا يُعمَّم. / One host, one measurement; do not generalize.
+**قياس مضيف مُسمّى / Named-host measurement.** على مضيف واحد (Fedora 45، جلسة Wayland، PipeWire 1.6.12 + WirePlumber): لم يستطع `libinput list-devices` فتح أي من عقد `/dev/input/event*` (24 محاولة، `Permission denied`)، بينما عقد `/dev/snd/*` تحمل ACLs لمجموعة `audio`. التفاصيل والبصمات في [host-evidence](host-evidence/fedora-45-gnome-measurements.md). هذا قياس مضيف واحد؛ لا يُعمَّم. / One host, one measurement; do not generalize.
+
+هذا القياس **لا** يُثبت تطابقًا مع macOS: يثبت أن التوزيع الطبقي وضع التحكم في الوصول قائمان على هذا المضيف فقط. / It shows the layering and access control on this host only; it is not a macOS comparison.

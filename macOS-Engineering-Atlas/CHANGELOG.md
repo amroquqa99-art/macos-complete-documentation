@@ -1,8 +1,14 @@
 # سجل التغييرات / Changelog
 
+## Capture kit and host-evidence corrections
+
+- أُصلح عطل تسلسل JSON في `03-audio-devices.swift` (`JSONSerialization` على مصفوفة هياكل `Encodable` كان سيُسقط البرنامج قبل أي إخراج). أُضيفت بوابة VM حقيقية عبر `kern.hv_vmm_present` بدل عبارة تُرجع `false` دائمًا، وحُرست واجهتا macOS 12.0 داخل `#available`، واستُبدل `sha256sum` بـ`shasum -a 256`، وفُصّلت سلطة البصمة إلى `SHA256SUMS` واحد، وأُضيف مفتاح `displayID` وحجب المعرفات الشخصية. / Fixed a fatal JSON-encoding defect in the audio probe, replaced the always-false VM gate with `kern.hv_vmm_present`, moved macOS 12.0 APIs inside an availability guard, ported digests to `shasum -a 256`, unified digest authority, added `displayID` keying and a PII-redaction rule.
+- في قياس المضيف حُذفت قيم لا تدعمها البصمات (`GNOME Shell 51.1`/`Mutter 51.1` كانت إصدار PipeWire مكتوبًا بجوار العميل، و`pipewire-pulse` غير ظاهر، و«ثلاث كاميرات v4l2» كانت عقدة `libcamera`)، وسُجّلت أوامر إعادة الإنتاج كاملة. / Removed values the digests don't support and completed the reproduce list.
+- أُزيلت الأعداد المثبّتة يدويًا من `TASKS.md` و`CHECKPOINT.md` و`CHANGELOG.md`؛ عدد الحواف يقرأ من `relations.csv`. / Stopped hardcoding the derived edge count in prose.
+
 ## App record depth batch
 
-- نُقلت سجلات Safari وMail وMessages وNotes وCalendar وReminders إلى قالب المكوّن الكامل مع مطالبات جديدة موثّقة. أُعيد تسجيل ثلاث مطالبات Messages فُقدت أثرها من `SOURCES.json` بسبب `git checkout` مسرّب؛ الحزمة الآن 250 مصدرًا و326 مطالبة و569 حافة. / Six app records moved to the full component template; three Messages claims were restored after a stray checkout removed them from the registry.
+- نُقلت سجلات Safari وMail وMessages وNotes وCalendar وReminders إلى قالب المكوّن الكامل مع مطالبات جديدة موثّقة. أُعيد تسجيل ثلاث مطالبات Messages فُقدت أثرها من `SOURCES.json` بسبب `git checkout` مسرّب؛ الحزمة الآن 250 مصدرًا و326 مطالبة. / Six app records moved to the full component template; three Messages claims were restored after a stray checkout removed them from the registry.
 
 
 ## Review corrections
@@ -15,7 +21,7 @@
 
 ## Evidence relation graph
 
-- أُضيف سجل `relations.csv` يشتق 564 حافة بين المكوّنات ومطالبات الأدلة من نص السجلات، مع عقد اختباري يعيد الاشتقاق ويفحص الاتساق. / Added a derived relations file (564 edges) plus a contract test that re-derives it from the records and enforces consistency.
+- أُضيف سجل `relations.csv` يشتق حافةً لكل مرجع دليل في نص السجل بين المكوّنات ومطالبات الأدلة من نص السجلات، مع عقد اختباري يعيد الاشتقاق ويفحص الاتساق. / Added a derived relations file with one edge per evidence reference plus a contract test that re-derives it from the records and enforces consistency.
 
 ## Display transition specification
 

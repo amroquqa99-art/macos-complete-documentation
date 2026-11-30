@@ -8,7 +8,7 @@
 | `baseline.txt` → `hw.model`, `machdep.cpu.brand_string` | `variants` | `hw.*` | `VERIFIED_EMPIRICAL` | إن كان المضيف VM تُلصق الملاحظة بـ`host=VM` ولا تصف عتادًا فيزيائيًا / VM hosts are labelled and never describe physical hardware |
 | `baseline.txt` → `csrutil status` | `behavior` | `security.sip` | `VERIFIED_EMPIRICAL` | الحالة فقط، بلا تغيير / status only |
 | `baseline.txt` → `spctl --status` | `behavior` | `security.gatekeeper` | `VERIFIED_EMPIRICAL` | الحالة فقط / status only |
-| `screen-geometry.json` → `frame`, `visibleFrame`, `backingScaleFactor` | `geometry` | `hw.display-scaling`، `hw.retina-rendering` | `VERIFIED_EMPIRICAL` | قيمة لكل شاشة، مع اسمها / one value per screen, keyed by name |
+| `screen-geometry.json` → `frame`, `visibleFrame`, `backingScaleFactor` | `geometry` | `hw.display-scaling`، `hw.retina-rendering` | `VERIFIED_EMPIRICAL` | قيمة لكل شاشة، مفتاحها `displayID`؛ `localizedName` وسمٌ لا مفتاح، وقد يتكرر بين شاشتين متطابقتين / one value per screen keyed by `displayID`; the localized name is a label, not a key |
 | `screen-geometry.json` → `safeAreaInsets`, `auxiliary*` | `behavior` | `hw.notch-aware-layout` | `VERIFIED_EMPIRICAL` | لا تُشتق من اسم الطراز / never inferred from model name |
 | `screen-geometry.json` → `visibleFrame` مقابل Dock/الشريط | `work area` | `windows.display-work-area` | `VERIFIED_EMPIRICAL` | يُقاس في حالة إعداد واحدة مثبّتة / measured under one fixed setting |
 | `audio-devices.json` → قائمة الأجهزة والافتراضي | `behavior` | `hw.audio-devices` | `VERIFIED_EMPIRICAL` | لا يتضمن أي تشغيل أو تحويل / no playback or switching is performed |

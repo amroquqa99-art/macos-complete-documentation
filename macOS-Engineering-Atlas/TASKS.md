@@ -27,14 +27,14 @@
 
 ## أعمال تحتاج بيئة أو أدلة إضافية / Work needing a runtime or additional evidence
 
-- [x] **حزمة التقاط مرجعية / Reference capture kit:** سكربتات قراءة فقط + مخطط تحويل + التقاطات يدوية في [30_REFERENCE_CAPTURE](30_REFERENCE_CAPTURE/README.md). لم تُشغَّل بعد لغياب بيئة macOS. / Read-only scripts, mapping and manual captures; not yet run without a macOS host.
+- [x] **حزمة التقاط مرجعية / Reference capture kit:** سكربتات قراءة فقط + مخطط تحويل + التقاطات يدوية في [30_REFERENCE_CAPTURE](30_REFERENCE_CAPTURE/README.md). **الحالة:** مكتوبة، غير مُصرَّفة وغير مُنفَّذة. / Authored; uncompiled and unexecuted.
 - [ ] **تشغيل حزمة الالتقاط / Run the capture kit:** على مضيف Apple silicon مسجّل بـ`26B131`؛ ثم تحويل المخرجات إلى سجلات مصنّفة `VERIFIED_EMPIRICAL`. / Run on a 26B131 Apple silicon host and convert outputs to empirical records.
 - [ ] **Mac مرجعي نظيف / Clean reference Mac:** ثبّت جرد `26B131` قبل تغيير الإعدادات، وسجّل التهيئات والفروق بين الأجهزة والشاشات. / Record clean-install defaults and device/display variants. **العائق / Blocker:** لا بيئة macOS مرجعية متاحة في هذه الجلسة.
 - [ ] **التقاط الحركة والقياسات / Capture motion and geometry:** نفّذ [قياس Dock](22_MEASUREMENTS/dock.md) و[حالات النوافذ](25_TEST_SCENARIOS/window-management.md)، مع إطارات معايرة وسجل إدخال وبصمات ملفات. / Run the fixtures with calibrated captures, event logs and digests.
 - [ ] **تحقق من تغطية الوسائط / Reconcile media coverage:** اربط الصور والفيديو المرجعي بكل بناء أو ميزته، سجّل النطاق والترخيص، وعالج إصدارات التاريخ التي لا تتوفر لها صورة مثبتة. الفيديوهات الكاملة مرتبطة خارجيًا حاليًا؛ النسخ المحلية تحتاج مصدرًا وإذن توزيع حيث ينطبق. / Map visual evidence to feature/build scope and close missing historical coverage; full videos remain external.
 - [x] **حدود ترجمة Linux / Linux translation boundaries:** يصنّف الجدول القدرات لكل الأقسام. / The Linux table assigns capability classes across all sections.
 - [ ] **تنفيذ Linux والتحقق / Linux implementation and comparison:** شغّل نماذج على إصدارات GNOME/KDE محددة وحُدّث تقارير التطابق بالمقارنة الفعلية. **العائق / Blocker:** لا يحتوي هذا الجهاز إلا بيئة Linux واحدة، ولا تُثبت نجاعة مجموعة Fixtures هنا توافق الواجهات. / Prototype against named host versions and update fidelity reports after comparison.
-- [x] **سجل العلاقات المشتق / Derived relations log:** 564 حافة تستمد من سطور الأدلة، مع اختبار عقد يتأكد من الحداثة. / 564 edges derived from evidence lines with a freshness contract test.
+- [x] **سجل العلاقات المشتق / Derived relations log:** حافة مستمدة من كل مرجع دليل في نص السجل، مع اختبار عقد يعيد الاشتقاق ويمنع الجمود. العدد ليس مكتوبًا يدويًا؛ اقرأه من `relations.csv`. / One derived edge per evidence reference, with a contract test that re-derives it; read the count from the CSV rather than prose.
 - [x] **ملفات سيناريوهات قابلة للتنفيذ / Executable fixture sets:** العتاد والصوت والأمان والمنظومة والحالات الطرفية. / Hardware, sound, security, ecosystem and edge-case fixtures.
 - [ ] **مراجعة مستقلة / Independent review:** أكمل مراجعة الأدلة وقابلية التنفيذ واكتشاف التفاصيل الناقصة، وسجّل التصحيحات وإعادة التحقق. اختبار Nemotron متعدد الوسائط ما زال معلقًا. / Complete independent evidence, gap and implementation-readiness review; the requested multimodal model has not been run.
 

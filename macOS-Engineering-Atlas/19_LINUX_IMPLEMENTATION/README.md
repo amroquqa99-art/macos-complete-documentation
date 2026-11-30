@@ -34,3 +34,5 @@
 [العتاد / Hardware](hardware.md) يحدد مسؤولية الطاقة والعرض والأجهزة والتخزين والموافقات على العتاد. / Assigns power, display, peripherals, storage and device-consent boundaries.
 
 [الأمان والخصوصية / Security and privacy](security-and-privacy.md) يفصل النسخ المحلية عن عقول Apple الحصرية. / Separates locally reproducible controls from Apple-exclusive mechanisms.
+
+[قياسات مضيف مُسمّى / Named-host measurements](host-evidence/fedora-45-gnome-measurements.md) — قياس قراءة فقط على Fedora 45/GNOME/PipeWire، ببصمات. / Read-only measurement on one named Linux host with digests.

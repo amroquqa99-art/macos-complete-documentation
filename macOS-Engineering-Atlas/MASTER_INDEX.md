@@ -33,6 +33,7 @@
 - [سيناريوهات المنظومة / Ecosystem fixtures](25_TEST_SCENARIOS/ecosystem.md)
 - [حالات طرفية قابلة للتنفيذ / Edge-case fixtures](25_TEST_SCENARIOS/edge-cases.md)
 - [طبقة ترجمة Linux / Linux translation layer](19_LINUX_IMPLEMENTATION/README.md)
+- [قياسات مضيف Linux مُسمّاة / Named Linux host measurements](19_LINUX_IMPLEMENTATION/host-evidence/fedora-45-gnome-measurements.md)
 - [التطور التاريخي / Historical evolution](20_HISTORICAL_EVOLUTION/README.md)
 - [التاريخ حسب الإصدار / Release timeline](../docs/history/macos-version-timeline.md)
 - [الأدلة المرئية المحلية / Vendored visual evidence](21_EVIDENCE_LIBRARY/README.md)
