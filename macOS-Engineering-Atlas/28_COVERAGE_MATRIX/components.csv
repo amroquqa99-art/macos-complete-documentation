@@ -343,13 +343,13 @@ ax.arabic-support,Arabic Support,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/ara
 ax.internationalization,Internationalization,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/internationalization.md
 ax.language-switching,Language Switching,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/language-switching.md
 ax.regional-formatting,Regional Formatting,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/regional-formatting.md
-sound.startup-chime,Startup Chime,17_SOUND_DESIGN,discovered,
-sound.alert-sounds,Alert Sounds,17_SOUND_DESIGN,discovered,
-sound.volume-feedback,Volume Feedback,17_SOUND_DESIGN,discovered,
-sound.trash-sound,Trash Sound,17_SOUND_DESIGN,discovered,
-sound.notifications,Notifications,17_SOUND_DESIGN,discovered,
-sound.device-audio-routing,Device Audio Routing,17_SOUND_DESIGN,discovered,
-sound.accessibility-audio,Accessibility Audio,17_SOUND_DESIGN,discovered,
+sound.startup-chime,Startup Chime,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/startup-chime.md
+sound.alert-sounds,Alert Sounds,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/alert-sounds.md
+sound.volume-feedback,Volume Feedback,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/volume-feedback.md
+sound.trash-sound,Trash Sound,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/trash-sound.md
+sound.notifications,Notifications,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/notifications.md
+sound.device-audio-routing,Device Audio Routing,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/device-audio-routing.md
+sound.accessibility-audio,Accessibility Audio,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/accessibility-audio.md
 edge.no-windows,No Windows,18_EDGE_CASES,discovered,
 edge.active-application-menu,Active Application Menu,18_EDGE_CASES,discovered,
 edge.close-vs-quit,Close vs Quit,18_EDGE_CASES,specified,18_EDGE_CASES/close-vs-quit.md

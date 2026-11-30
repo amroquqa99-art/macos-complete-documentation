@@ -17,6 +17,7 @@
 - [ ] **تعميق التطبيقات والجرد / Native-app depth and inventory:** طابق دليل Apple بتثبيت نظيف وأضف التطبيقات المرشحة بعد تحديد نطاقها. وسّع السجلات لتشمل الشاشات والإعدادات والاختصارات والأخطاء والإتاحة. / Reconcile additional candidates with a clean installation and finish screens, settings, shortcuts, failure paths and availability.
 - [ ] **المعمارية والملفات والخدمات / Architecture, files and services:** وثّق حدود Darwin وXNU وأطر الواجهة ومسار الإدخال، وAPFS وSpotlight Indexing والنسخ الاحتياطي وخدمات المستخدم. اربط تفاصيل الشيفرة بإصدار منشور قبل نسبتها للبناء المشحون. / Trace documented subsystem boundaries and version-scope any code claims.
 - [ ] **العتاد والأمان والصوت والمنظومة / Hardware, security, sound and ecosystem:** وثّق الاعتماد على الجهاز والمنطقة واللغة والحساب، وحالات الرفض والانقطاع والاسترداد وبدائل Linux المشروعة. / Cover feature constraints, denial, disconnect, recovery and independent Linux equivalents.
+- [x] **السجلات الأولية للصوت / Initial sound records:** سبعة سجلات تربط الأحداث والمخرجات والإعدادات بالدليل. تسجيل الصوت والقياس ما زالا معلّقين. / Seven records tie triggers, routes and preferences to sources; capture is pending.
 - [ ] **التاريخ والحالات الطرفية / History and edge cases:** حوّل التسلسل الزمني إلى فروق هندسية على مستوى المكوّنات، وثّق التعارضات، ووسّع حالات انقطاع الشاشة والأخطاء والنوافذ غير المستجيبة. / Turn the timeline into component-level deltas; document conflicts and failure paths.
 
 ## أعمال تحتاج بيئة أو أدلة إضافية / Work needing a runtime or additional evidence

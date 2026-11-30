@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Sound initial coverage
+
+- سبعة سجلات أولية للمؤثرات ومسارات الصوت والإتاحة، مع خطة مقارنة منفصلة عن إعدادات العرض. / Seven initial sound records with route, effect and accessibility fixtures.
+
 ## Native apps initial coverage
 
 - 60 سجلًا جديدًا مع اختبارات قبول مخطط لها، وجرد مرشّح يميّز التطبيقات الموثّقة من التوفر الفعلي على البناء المرجعي. / 60 initial records, planned fixtures and clean-install reconciliation notes.

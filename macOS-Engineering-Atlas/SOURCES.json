@@ -1,5 +1,10 @@
 {
   "sources": [
+    {"id": "apple.sound.settings", "url": "https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.sound.chime", "url": "https://support.apple.com/en-us/102230", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.sound.alert", "url": "https://support.apple.com/guide/mac-help/change-the-alert-sounds-on-mac-mchlp2207/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.sound.notification", "url": "https://support.apple.com/guide/mac-help/notifications-settings-mh40583/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.sound.voiceover", "url": "https://support.apple.com/guide/voiceover/sound-category-cpvouaudio/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.app.keychain-access", "url": "https://support.apple.com/guide/keychain-access/welcome-kychn001/mac", "accessed": "2026-11-30", "version_scope": "Apple user guide"},
     {"id": "apple.app.wireless-diagnostics", "url": "https://support.apple.com/guide/mac-help/use-wireless-diagnostics-mchlf4de377f/mac", "accessed": "2026-11-30", "version_scope": "Apple user guide"},
     {"id": "apple.app.feedback-assistant", "url": "https://support.apple.com/guide/feedback-assistant/get-started-fbab81460adb/mac", "accessed": "2026-11-30", "version_scope": "Apple user guide"},
@@ -864,6 +869,11 @@
     }
   ],
   "claims": [
+    {"id": "sound.settings", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.settings"], "locator": "Sound Effects; Output and Input options", "statement": "Sound settings separate alert volume, effects and output routing from media volume, device balance and input level."},
+    {"id": "sound.chime", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.chime"], "locator": "macOS Ventura 13 or later", "statement": "The startup sound may play shortly after power-on, with a selectable startup-sound setting on supported releases and hardware."},
+    {"id": "sound.alert", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.alert"], "locator": "Choose an alert; change volume and effects route", "statement": "Selecting an alert previews it. Alert volume is relative to output volume; Shift can temporarily reverse volume feedback on suitable keyboards."},
+    {"id": "sound.notification", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.notification"], "locator": "Application Notifications → Play sound for notification", "statement": "Apps can have per-app notification sound settings where available."},
+    {"id": "sound.voiceover", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.voiceover"], "locator": "Mute sound effects; Enable audio ducking; Enable positional audio; Output Device", "statement": "VoiceOver effects, speech, positional cues, output route and other audio ducking can be controlled separately."},
     {"id": "app.feature.safari", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Safari", "statement": "Browser for web pages."},
     {"id": "app.feature.preview", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Preview", "statement": "Views and edits PDFs and images."},
     {"id": "app.feature.notes", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Notes", "statement": "Notes can include media, links and tables."},
