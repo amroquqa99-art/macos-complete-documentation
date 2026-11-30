@@ -12,6 +12,7 @@
 - [إدارة النوافذ وSpaces / Window management and Spaces](07_WINDOW_MANAGEMENT/README.md)
 - [سطح المكتب وشريط القوائم / Desktop Shell and menu bar](05_DESKTOP_SHELL/README.md)
 - [النظام البصري والقيم التصميمية / Visual design and tokens](06_VISUAL_DESIGN_SYSTEM/README.md)
+- [معمارية النظام / System architecture](04_SYSTEM_ARCHITECTURE/README.md)
 - [الحركة والتفاعلات الدقيقة / Motion and microinteractions](08_MOTION_AND_ANIMATION/README.md)
 - [الملفات والبيانات / File system and data](11_FILE_SYSTEM/README.md)
 - [خدمات النظام / System services](12_SYSTEM_SERVICES/README.md)

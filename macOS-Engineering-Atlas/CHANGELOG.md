@@ -41,3 +41,7 @@
 ## System services initial coverage
 
 - 13 سجلًا أوليًا لخدمات النظام من مصادر Apple. / 13 initial system-services records citing scoped Apple sources.
+
+## Architecture initial coverage
+
+- 26 سجلًا أوليًا يوثّق نطاق كل طبقة ومصدره، مع تعليمات صريحة بعدم نسب سلوك غير موثق. / 26 initial architecture records scoped to their sources.

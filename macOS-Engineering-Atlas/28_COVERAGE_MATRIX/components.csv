@@ -1,31 +1,31 @@
 id,name,section,state,record
-arch.darwin,Darwin,04_SYSTEM_ARCHITECTURE,discovered,
+arch.darwin,Darwin,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/darwin.md
 arch.xnu,XNU,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/xnu.md
-arch.mach,Mach,04_SYSTEM_ARCHITECTURE,discovered,
-arch.bsd,BSD,04_SYSTEM_ARCHITECTURE,discovered,
-arch.i-o-kit,I/O Kit,04_SYSTEM_ARCHITECTURE,discovered,
-arch.process-lifecycle,Process Lifecycle,04_SYSTEM_ARCHITECTURE,discovered,
-arch.virtual-memory,Virtual Memory,04_SYSTEM_ARCHITECTURE,discovered,
-arch.cpu-scheduling,CPU Scheduling,04_SYSTEM_ARCHITECTURE,discovered,
-arch.gpu-scheduling,GPU Scheduling,04_SYSTEM_ARCHITECTURE,discovered,
-arch.ipc,IPC,04_SYSTEM_ARCHITECTURE,discovered,
-arch.xpc,XPC,04_SYSTEM_ARCHITECTURE,discovered,
-arch.appkit,AppKit,04_SYSTEM_ARCHITECTURE,discovered,
-arch.swiftui,SwiftUI,04_SYSTEM_ARCHITECTURE,discovered,
-arch.foundation,Foundation,04_SYSTEM_ARCHITECTURE,discovered,
-arch.core-foundation,Core Foundation,04_SYSTEM_ARCHITECTURE,discovered,
-arch.core-graphics,Core Graphics,04_SYSTEM_ARCHITECTURE,discovered,
-arch.core-animation,Core Animation,04_SYSTEM_ARCHITECTURE,discovered,
-arch.core-image,Core Image,04_SYSTEM_ARCHITECTURE,discovered,
-arch.metal,Metal,04_SYSTEM_ARCHITECTURE,discovered,
-arch.windowserver,WindowServer,04_SYSTEM_ARCHITECTURE,discovered,
-arch.quartz,Quartz,04_SYSTEM_ARCHITECTURE,discovered,
-arch.core-text,Core Text,04_SYSTEM_ARCHITECTURE,discovered,
-arch.core-audio,Core Audio,04_SYSTEM_ARCHITECTURE,discovered,
-arch.core-media,Core Media,04_SYSTEM_ARCHITECTURE,discovered,
-arch.driverkit,DriverKit,04_SYSTEM_ARCHITECTURE,discovered,
-arch.mach-o,Mach-O,04_SYSTEM_ARCHITECTURE,discovered,
-arch.dyld,dyld,04_SYSTEM_ARCHITECTURE,discovered,
+arch.mach,Mach,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/mach.md
+arch.bsd,BSD,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/bsd.md
+arch.i-o-kit,I/O Kit,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/i-o-kit.md
+arch.process-lifecycle,Process Lifecycle,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/process-lifecycle.md
+arch.virtual-memory,Virtual Memory,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/virtual-memory.md
+arch.cpu-scheduling,CPU Scheduling,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/cpu-scheduling.md
+arch.gpu-scheduling,GPU Scheduling,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/gpu-scheduling.md
+arch.ipc,IPC,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/ipc.md
+arch.xpc,XPC,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/xpc.md
+arch.appkit,AppKit,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/appkit.md
+arch.swiftui,SwiftUI,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/swiftui.md
+arch.foundation,Foundation,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/foundation.md
+arch.core-foundation,Core Foundation,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-foundation.md
+arch.core-graphics,Core Graphics,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-graphics.md
+arch.core-animation,Core Animation,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-animation.md
+arch.core-image,Core Image,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-image.md
+arch.metal,Metal,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/metal.md
+arch.windowserver,WindowServer,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/windowserver.md
+arch.quartz,Quartz,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/quartz.md
+arch.core-text,Core Text,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-text.md
+arch.core-audio,Core Audio,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-audio.md
+arch.core-media,Core Media,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-media.md
+arch.driverkit,DriverKit,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/driverkit.md
+arch.mach-o,Mach-O,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/mach-o.md
+arch.dyld,dyld,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/dyld.md
 shell.desktop,Desktop,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/desktop.md
 shell.menu-bar,Menu Bar,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/menu-bar.md
 shell.apple-menu,Apple Menu,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/apple-menu.md
