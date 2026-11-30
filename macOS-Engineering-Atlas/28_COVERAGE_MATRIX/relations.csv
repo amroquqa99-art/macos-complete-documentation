@@ -36,6 +36,13 @@ app.finder,finder.l08b-copy,finder
 app.finder,finder.l08b-group,finder
 app.finder,finder.l08b-merge,finder
 app.finder,finder.l08b-new-folder,finder
+app.finder,finder.l08c-download,finder
+app.finder,finder.l08c-move-out,finder
+app.finder,finder.l08c-pin,finder
+app.finder,finder.l08c-status-column,finder
+app.finder,finder.l08c-status-errors,finder
+app.finder,finder.l08c-status-progress,finder
+app.finder,finder.l08c-status-ready,finder
 app.finder,finder.smart-folders,finder
 app.finder,finder.views,finder
 app.finder,fs.tags,fs

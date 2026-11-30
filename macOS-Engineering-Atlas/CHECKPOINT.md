@@ -48,3 +48,7 @@ L07b merged into main at 5f776ed6abc5f1ffc728944d067624a897c4ce97. L01 CI 464067
 ## L08b — Finder transfer and collision (partial)
 
 PR9 merged at 9f2a7aed248fb29057207c5a52fe5aaf60081cd3. L01 CI rechecked successful. Added one rolling Apple guide source, five scoped claims, six unexecuted fixtures and a candidate transfer policy test. Regional copies agree but independent evidence and runtime remain pending. Next: undo, accessibility, cloud errors and Preview. CI pending.
+
+## L08c — Finder cloud states (partial)
+
+PR10 merged after CI 46460415003 at c03ae20cae5507ee7f427ef6efa0ee78e750b885. L01 CI rechecked successful. Added two Apple guide sources, seven scoped claims, seven unexecuted fixtures and independent policy tests. No runtime, independent review or measured retry timing. CI pending. Next: Preview, then remaining Finder undo and accessibility gaps.

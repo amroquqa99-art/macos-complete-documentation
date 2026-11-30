@@ -46,3 +46,17 @@ Independent Linux proposal: separate persistent per-location presentation from q
 - `finder.l08b-group`: selection context action creates a containing folder. Partial failure and rollback are unverified.
 
 Independent implementation: plan intent before mutation, require explicit approval for replacement, and revalidate destination identity before committing. Never infer file equality from names alone. See [transfer fixtures](../25_TEST_SCENARIOS/finder-l08.md#l08b--transfer-fixtures-not-run).
+
+## L08c — Cloud availability and failure states
+
+Separate local availability, synchronization, retention preference and error state. The guide does not specify internal File Provider transitions or retry timing.
+
+- `finder.l08c-download`: Downloading a cloud-only item enables offline use; Remove Download removes the local download.
+- `finder.l08c-pin`: Keep Downloaded retains local availability despite storage optimization; toggling it off removes the preference.
+- `finder.l08c-move-out`: Moving an item from iCloud Drive into a local folder removes it from the synchronized cloud location across configured devices.
+- `finder.l08c-status-column`: List view can expose a dedicated iCloud Status column; most transfer indicators also appear beside item names.
+- `finder.l08c-status-errors`: Ineligible and Out of Space are distinct statuses; Waiting to Upload means the item is not yet stored remotely.
+- `finder.l08c-status-progress`: Transfer progress is represented by a pie indicator; sidebar progress can aggregate transfers.
+- `finder.l08c-status-ready`: Downloaded indicates synchronized local availability; cloud-only items require connectivity or a download.
+
+Independent Linux proposal: never infer successful remote upload from local availability; distinguish local eviction from synchronized removal. Require explicit confirmation for a move out of a synchronized namespace. Preserve pending local changes when offline or quota-blocked; actual provider conflict resolution remains unspecified. Expose status text to assistive technology rather than relying on icon color. See [cloud fixtures](../25_TEST_SCENARIOS/finder-l08.md#l08c--cloud-fixtures-not-run).

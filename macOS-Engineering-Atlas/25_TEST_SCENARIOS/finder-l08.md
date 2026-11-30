@@ -29,3 +29,19 @@ Use disposable volumes and files with known hashes. Record modifier state, desti
 | F14 | Group selected items; inject destination conflict | Group action documented; rollback unknown |
 
 Research log 2026-11-30: query: site:support.apple.com guide mac help Finder copy move files replace merge folders undo alias iCloud download keep downloaded keyboard shortcuts. Read indexed full sections of mh26885 in en-euro and en-bh; regional copies agree but are not independent sources. No independent archive/community evidence verified. Undo, cloud errors, accessibility and Preview remain open. No runtime capture.
+
+## L08c — Cloud fixtures (not run)
+
+Use disposable account data and two authorized test devices; never fill a real account or remove production files. Record provider, connectivity, local hash, remote visibility and status before/after.
+
+| ID | Procedure | Oracle |
+|---|---|---|
+| F15 | Cloud-only file, download, disconnect | Local access after completed download |
+| F16 | Toggle Keep Downloaded with optimization enabled | Retention preference changes; eviction timing unknown |
+| F17 | Remove Download on synchronized test file | Remote copy remains; compare local availability |
+| F18 | Move disposable file outside synchronized namespace | Verify remote removal and local hash |
+| F19 | Simulate quota failure and ineligible item separately | Distinct error indicators; retry policy unknown |
+| F20 | Disconnect during upload, reconnect | Record waiting/progress/ready transitions; no assumed timing |
+| F21 | Inspect status column and VoiceOver | Compare visible and spoken states; speech wording unknown |
+
+Research log 2026-11-30: query: site:support.apple.com guide mac help iCloud Drive download keep downloaded remove download Finder status icons. Read indexed sections of versioned mchl1a02d711 and rolling mchlc994344b; UK and Latin America status guides agree. Cross-check with existing fs.icloud and ecosystem.icloud-services; regional copies are not independent. No community or archive evidence verified. Undo and accessibility behavior remain open; next Preview.
