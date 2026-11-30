@@ -37,5 +37,6 @@
 - [التاريخ حسب الإصدار / Release timeline](../docs/history/macos-version-timeline.md)
 - [الأدلة المرئية المحلية / Vendored visual evidence](21_EVIDENCE_LIBRARY/README.md)
 - [الفجوات المعروفة / Known unknowns](29_KNOWN_UNKNOWNS/README.md)
+- [حزمة الالتقاط المرجعي / Reference capture kit](30_REFERENCE_CAPTURE/README.md)
 - [حالة التنفيذ / Checkpoint](CHECKPOINT.md)
 - [المهام المتبقية / Remaining tasks](TASKS.md)
