@@ -1,0 +1,248 @@
+{
+  "batch": "L02",
+  "as_of": "2026-11-30",
+  "runtime_verified": false,
+  "era_complete": false,
+  "events": [
+    {
+      "id": "L02-001",
+      "release": "1984 training",
+      "component": "fs.trash",
+      "feature": "trash-staging",
+      "claim": "classic.event-01",
+      "current_claim": "fs.trash",
+      "current_relation": "related-or-contrast",
+      "fixture": "Test restore destination, original-path conflicts, and cancellation separately."
+    },
+    {
+      "id": "L02-002",
+      "release": "1984 training",
+      "component": "fs.trash",
+      "feature": "trash-on-open-eject",
+      "claim": "classic.event-02",
+      "current_claim": "fs.trash",
+      "current_relation": "related-or-contrast",
+      "fixture": "Contrast old training semantics with modern explicit emptying and cloud retention. Use disposable files only."
+    },
+    {
+      "id": "L02-003",
+      "release": "1984 training",
+      "component": "app.finder",
+      "feature": "get-info-comments",
+      "claim": "classic.event-03",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Check modern metadata ownership, selection, multiple items and persistence."
+    },
+    {
+      "id": "L02-004",
+      "release": "1984 training",
+      "component": "app.finder",
+      "feature": "folder-creation",
+      "claim": "classic.event-04",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Do not infer this was the only creation method or retail default; investigate menu and keyboard alternatives."
+    },
+    {
+      "id": "L02-005",
+      "release": "1984 training",
+      "component": "app.finder",
+      "feature": "view-modes",
+      "claim": "classic.event-05",
+      "current_claim": "finder.views",
+      "current_relation": "related-or-contrast",
+      "fixture": "Distinguish arrangement and sorting from modern view types."
+    },
+    {
+      "id": "L02-006",
+      "release": "1984 training",
+      "component": "shell.apple-menu",
+      "feature": "desk-accessories",
+      "claim": "classic.event-06",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Compare accessory lifecycle and focus with modern apps and overlays, not presumed equivalent."
+    },
+    {
+      "id": "L02-007",
+      "release": "1984 training",
+      "component": "app.system-settings",
+      "feature": "control-panel",
+      "claim": "classic.event-07",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Separate preference model from its presentation and test changes under a controlled fixture."
+    },
+    {
+      "id": "L02-008",
+      "release": "2.1 (1985)",
+      "component": "history.classic-mac-os",
+      "feature": "hfs-support",
+      "claim": "classic.event-08",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Identify disk, ROM, System, Finder and filesystem before comparing hierarchy semantics."
+    },
+    {
+      "id": "L02-009",
+      "release": "3.1 (1986)",
+      "component": "history.classic-mac-os",
+      "feature": "printer-distribution",
+      "claim": "classic.event-09",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Distinguish an installer artifact from a generally shipped boot environment."
+    },
+    {
+      "id": "L02-010",
+      "release": "5.0 (1987)",
+      "component": "arch.process-lifecycle",
+      "feature": "multifinder-package",
+      "claim": "classic.event-10",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Verify launch/switching behavior and optionality against a version-specific manual."
+    },
+    {
+      "id": "L02-011",
+      "release": "6.0 (1988)",
+      "component": "history.classic-mac-os",
+      "feature": "system-finder-pair",
+      "claim": "classic.event-11",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Do not equate Finder and System version labels; resolve machine-specific media variants."
+    },
+    {
+      "id": "L02-012",
+      "release": "7 (1991)",
+      "component": "fs.aliases",
+      "feature": "alias",
+      "claim": "classic.event-12",
+      "current_claim": "classic.alias-modern",
+      "current_relation": "related-or-contrast",
+      "fixture": "Compare target move, stale target, deletion of the alias and mount changes."
+    },
+    {
+      "id": "L02-013",
+      "release": "7 (1991)",
+      "component": "app.finder",
+      "feature": "balloon-help",
+      "claim": "classic.event-13",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Investigate historical help activation and dismissal; do not equate all modern tooltips with Balloon Help."
+    },
+    {
+      "id": "L02-014",
+      "release": "7 (1991)",
+      "component": "arch.process-lifecycle",
+      "feature": "hide-app-windows",
+      "claim": "classic.event-14",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Trace app hide, quit, minimize, focus and reopen independently."
+    },
+    {
+      "id": "L02-015",
+      "release": "7 (1991)",
+      "component": "input.clipboard",
+      "feature": "publish-subscribe",
+      "claim": "classic.event-15",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Keep historical linked editions distinct from ordinary clipboard and modern cross-device clipboard."
+    },
+    {
+      "id": "L02-016",
+      "release": "8 (1997)",
+      "component": "shell.context-menus",
+      "feature": "context-menu",
+      "claim": "classic.event-16",
+      "current_claim": "shell.context-menu-event",
+      "current_relation": "related-or-contrast",
+      "fixture": "Test target selection, disabled commands, keyboard access and plugin isolation."
+    },
+    {
+      "id": "L02-017",
+      "release": "8 (1997)",
+      "component": "shell.context-menus",
+      "feature": "context-menu-plugins",
+      "claim": "classic.event-17",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Do not model historical plugins as current extensions; check architecture and restart prerequisites."
+    },
+    {
+      "id": "L02-018",
+      "release": "8 (1997)",
+      "component": "app.finder",
+      "feature": "spring-loaded-folders",
+      "claim": "classic.event-18",
+      "current_claim": "classic.spring-modern",
+      "current_relation": "related-or-contrast",
+      "fixture": "Full historical article blocked; corroborate via another archive. Compare hover and hold triggers."
+    },
+    {
+      "id": "L02-019",
+      "release": "27 (2026)",
+      "component": "app.finder",
+      "feature": "spring-loading-current",
+      "claim": "classic.event-19",
+      "current_claim": "classic.spring-modern",
+      "current_relation": "related-or-contrast",
+      "fixture": "Test enabled/disabled, two nested targets, delay adjustment, early exit, release and Esc. Numeric delay unknown."
+    },
+    {
+      "id": "L02-020",
+      "release": "9 (1999)",
+      "component": "edge.user-privileges",
+      "feature": "multiple-users",
+      "claim": "classic.event-20",
+      "current_claim": "classic.users-modern",
+      "current_relation": "related-or-contrast",
+      "fixture": "Compare modern account isolation separately from historical UI restrictions."
+    },
+    {
+      "id": "L02-021",
+      "release": "9 (1999)",
+      "component": "edge.user-privileges",
+      "feature": "panels-mode",
+      "claim": "classic.event-21",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Do not claim modern equivalent or security boundary; investigate launcher restrictions and policy enforcement."
+    },
+    {
+      "id": "L02-022",
+      "release": "9 (1999)",
+      "component": "security.keychain",
+      "feature": "keychain",
+      "claim": "classic.event-22",
+      "current_claim": "security.keychain-implementations",
+      "current_relation": "related-or-contrast",
+      "fixture": "Compare lock and unlock, authorization, storage backend, and account separation without reusing secrets."
+    },
+    {
+      "id": "L02-023",
+      "release": "9 (1999)",
+      "component": "service.software-update",
+      "feature": "software-update",
+      "claim": "classic.event-23",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Verify exact build and clean defaults; test update detection independently of installation."
+    },
+    {
+      "id": "L02-024",
+      "release": "9 (1999)",
+      "component": "shell.spotlight",
+      "feature": "sherlock-2",
+      "claim": "classic.event-24",
+      "current_claim": null,
+      "current_relation": "unresolved",
+      "fixture": "Compare local and remote search providers without assuming a direct Spotlight implementation lineage."
+    }
+  ]
+}
