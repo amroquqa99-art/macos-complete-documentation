@@ -3109,6 +3109,42 @@
       "url": "https://support.apple.com/en-mide/guide/messages/icht113734b8/mac",
       "accessed": "2026-11-30",
       "version_scope": "Mac guide; indexed full text; macOS 15 onward; same document as prior L08aa source"
+    },
+    {
+      "id": "messages-source.l08ac-background",
+      "url": "https://support.apple.com/guide/messages/add-backgrounds-icht80a80b42/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling guide; macOS 26+ backgrounds; direct lines 76–160"
+    },
+    {
+      "id": "messages-source.l08ac-location",
+      "url": "https://support.apple.com/en-gb/guide/messages/icht08e15ab7/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide; direct lines 84–143"
+    },
+    {
+      "id": "messages-source.l08ac-collaboration",
+      "url": "https://support.apple.com/en-mk/guide/messages/icht99c91ba3/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling Mac guide; direct lines 68–162; feature since macOS 13"
+    },
+    {
+      "id": "messages-source.l08ac-search",
+      "url": "https://support.apple.com/guide/messages/search-for-a-conversation-icht6d66aae3/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling guide; indexed full text; direct HTTP 429"
+    },
+    {
+      "id": "messages-source.l08ac-media",
+      "url": "https://support.apple.com/en-gb/guide/messages/ichtb967d30b/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling guide; indexed snippet; direct HTTP 429"
+    },
+    {
+      "id": "messages-source.l08ac-shared",
+      "url": "https://support.apple.com/en-is/guide/messages/ichtdc9ebc32/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Rolling guide; indexed snippet; direct HTTP 429"
     }
   ],
   "claims": [
@@ -10951,6 +10987,150 @@
       ],
       "locator": "Opening note; Schedule; Reschedule",
       "statement": "Since macOS 15, scheduling and modification require online iMessage; the scheduled item is held on a server and shown with a dashed outline, with immediate send or reschedule controls."
+    },
+    {
+      "id": "messages.l08ac-background-eligibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-background"
+      ],
+      "locator": "Lines 78–95",
+      "statement": "Conversation backgrounds require iMessage and OS 26-family clients or newer; participants can modify the shared selection."
+    },
+    {
+      "id": "messages.l08ac-background-options",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-background"
+      ],
+      "locator": "Lines 91–113",
+      "statement": "Dynamic backgrounds offer color, sky, water and aurora variants; a library image or a received image may be selected and styled."
+    },
+    {
+      "id": "messages.l08ac-background-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-background"
+      ],
+      "locator": "Lines 141–160",
+      "statement": "Removing a selected background changes it for the conversation, whereas disabling background display is a local preference."
+    },
+    {
+      "id": "messages.l08ac-background-generation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-background"
+      ],
+      "locator": "Lines 115–140",
+      "statement": "Eligible Apple Intelligence configurations support generating or editing a background, with a separate confirmation step and Screen Time restrictions."
+    },
+    {
+      "id": "messages.l08ac-location-permission",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-location"
+      ],
+      "locator": "Lines 86–88",
+      "statement": "Location sharing requires signed-in Apple Accounts and Messages location permission."
+    },
+    {
+      "id": "messages.l08ac-location-mode",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-location"
+      ],
+      "locator": "Lines 91–109",
+      "statement": "One-time location sending creates a static map; ongoing sharing exposes updated location for a selected period and has a stop control."
+    },
+    {
+      "id": "messages.l08ac-location-request",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-location"
+      ],
+      "locator": "Lines 118–128",
+      "statement": "Request Location sends an invitation to the other person rather than granting access automatically."
+    },
+    {
+      "id": "messages.l08ac-check-in",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-location"
+      ],
+      "locator": "Lines 129–143",
+      "statement": "Macs running macOS 14 or later can review iPhone Check In details; availability and the disclosed information depend on region and sender choice."
+    },
+    {
+      "id": "messages.l08ac-collab-eligibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-collaboration"
+      ],
+      "locator": "Lines 68–89",
+      "statement": "Project invitations require compatible iMessage clients and shared-access storage; Mac collaboration features require iCloud. Sharing options precede sending."
+    },
+    {
+      "id": "messages.l08ac-collab-activity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-collaboration"
+      ],
+      "locator": "Lines 89–110,114–119",
+      "statement": "Project changes surface as conversation activity updates that link back to the shared content."
+    },
+    {
+      "id": "messages.l08ac-collab-hide",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-collaboration"
+      ],
+      "locator": "Lines 124–127",
+      "statement": "Hiding a project removes its Collaboration listing, but the link remains and access privileges are unchanged."
+    },
+    {
+      "id": "messages.l08ac-collab-membership",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-collaboration"
+      ],
+      "locator": "Lines 139–162",
+      "statement": "Project participants and conversation participants may differ; access management is available through the owning app."
+    },
+    {
+      "id": "messages.l08ac-search",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-search"
+      ],
+      "locator": "Indexed search guide body",
+      "statement": "Search supports text, image contents and names; categories and filters can be combined, and selecting a result opens its transcript position."
+    },
+    {
+      "id": "messages.l08ac-save-media",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-media"
+      ],
+      "locator": "Indexed Save photos or videos excerpt",
+      "statement": "The adjacent save control imports received photos, photo stacks or videos into the photo library."
+    },
+    {
+      "id": "messages.l08ac-shared-pin",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ac-shared"
+      ],
+      "locator": "Indexed pin paragraph",
+      "statement": "Pinning eligible received content with Shared with You enabled promotes it in that feature, search and conversation information."
+    },
+    {
+      "id": "messages.l08ac-format-effects",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "messages-source.l08ab-effects"
+      ],
+      "locator": "Indexed full text retrieved in this round; Format and animate words",
+      "statement": "iMessage text formatting and per-span effects are displayed on macOS 15 and corresponding newer OS versions; older clients show plain text."
     }
   ]
 }
