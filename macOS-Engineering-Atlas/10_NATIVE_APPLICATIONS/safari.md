@@ -13,3 +13,27 @@
 | 30–32 | confidence, unknowns, limitations | `VERIFIED_OFFICIAL` للسلوك الموصوف في مصادر Apple؛ الأرقام والهندسة وأي ميزة تعتمد على Apple Intelligence أو iCloud+ تظلّ بانتظار رصد على البناء المرجعي. / Documented behavior is sourced; metrics, geometry, intelligence and iCloud+ features await reference capture. |
 
 **الأدلة / Evidence:** `app.feature.safari`, `app.feature.safari-navigation`, `app.feature.safari-organize`, `app.feature.safari-reading`, `app.feature.safari-sync`, `app.feature.safari-intelligence`. [سجل الأدلة / Registry](../SOURCES.json).
+
+## L08r — Profiles, private sessions and shared tab groups (partial)
+
+- `safari.l08r-profile-history`: From Safari 17, histories, site storage and tab groups are separated by profile.
+- `safari.l08r-profile-shared`: AutoFill, passwords, security, website and privacy settings are shared across profiles.
+- `safari.l08r-profile-bookmarks`: Bookmarks are generally accessible across profiles; the favorites bar depends on the selected folder, and private windows use the default profile's bar.
+- `safari.l08r-profile-extensions`: Installed extensions are available across profiles, with enablement separately controlled.
+- `safari.l08r-profile-focus`: A Focus filter can select a profile; profile sync requires Safari 17 or later, same Apple Account and Safari iCloud enabled.
+- `safari.l08r-profile-delete`: Deletion removes associated tabs, history and site data, and closes its open sites.
+- `safari.l08r-private-isolation`: Private browsing separates browsing initiated in different tabs and does not sync browsing details or hand off private windows.
+- `safari.l08r-private-downloads`: Private downloads are omitted from the browser download list; this does not imply deletion of saved files.
+- `safari.l08r-private-reload`: A page affected by privacy protection can be reloaded with reduced protections.
+- `safari.l08r-private-lock`: Optional password or Touch ID gating, manual lock-all, and automatic locking on screen lock or inactivity are documented; duration unspecified.
+- `safari.l08r-group-move`: A context menu moves a tab to a chosen group; the 27 guide also describes eligibility-gated topic organization.
+- `safari.l08r-group-pin`: Pinned sites are scoped to tab groups.
+- `safari.l08r-group-share`: Sharing requires Apple Account, Safari iCloud and two-factor authentication; participants can modify tabs, with a maximum of 100 participants.
+- `safari.l08r-group-revoke`: The sharing UI allows adding or removing participants and stopping sharing; Messages receives activity updates.
+- `safari.l08r-sync-settings`: The iCloud guide lists start-page and per-site preferences among synced settings but excludes sensitive camera and location permissions.
+- `safari.l08r-gtk-session`: WebKitGTK 6.0 migration guidance describes persistent and ephemeral NetworkSession instances assigned to views at construction; multiple views may share a session.
+- `safari.l08r-gtk-sandbox`: The migration guide describes mandatory web process sandboxing and cross-site process swapping for the new API.
+
+Independent Linux proposal: assign explicit persistent session identities and storage roots per profile; allocate an independent ephemeral session for each independently initiated private tab, without persisting app-owned history or session restore. Related windows/popups require separately tested origin and opener semantics. Keep credential sharing explicit; profile separation is not OS-user isolation. Preserve user-requested downloads separately from browser history. Gate shared-group writes at the service boundary and exclude private sessions from sync. WebKitGTK migration documentation is an API candidate, not a guarantee of Safari parity. See [fixtures](../25_TEST_SCENARIOS/safari-l08r.md).
+
+Research 2026-11-30: searches Apple Safari profiles cookies history tab groups private browsing lock windows; shared tab groups participants; WebKitGTK NetworkSession ephemeral. Apple profile and lock/share full indexed sections, remaining scoped excerpts; five direct Apple fetches returned HTTP 429. WebKitGTK 2.39.90 migration guide directly read, lines 30–48. Regional copies are not independent. No Mac runtime, independent reviewer or actual WebKitGTK integration. Unknown: exact timeout, popup/session boundaries, storage forensic behavior, profile deletion synchronization, shared-group conflict resolution, accessibility and visual geometry. Next: Safari extensions, web apps and tracking protections.
