@@ -19,3 +19,9 @@
 | Display topology, restoration, Mission Control | `shell` / `compositor`; app-owned document restoration | Refresh layout on topology change; don't imply document restoration from compositor geometry. Scope overview by output only where the host supports that policy. / حدّث المخطط عند تغيّر الشاشات وافصل استعادة التطبيق عن هندسة سطح المكتب. |
 
 [Wayland `xdg-shell` protocol](https://github.com/wayland-mirror/wayland-protocols/blob/main/stable/xdg-shell/xdg-shell.xml) defines these own-surface requests. GNOME Shell/Mutter and KDE Plasma/KWin are candidate hosts; no compatibility run occurred. / البروتوكول مرجع حدود الصلاحية؛ تكامل GNOME/KDE لم يُختبر.
+
+## Display disconnect
+
+**`INFERRED` — `compositor` for placement, `direct` for app state.** على Wayland، يمكن للتطبيق الاحتفاظ بهوية المستند وإعادة رسم سطحه حسب التهيئة التي يتلقاها. `xdg_surface.set_window_geometry` يصف حدود السطح محليًا؛ لا يوفّر تعيين موضع نافذة عليا عالميًا. تظل إعادة توزيع النوافذ مسؤولية compositor. / On Wayland, the app owns document continuity and surface rendering. `xdg_surface.set_window_geometry` describes surface-local bounds; top-level window relocation belongs to the compositor.
+
+قارن جلسة GNOME/Mutter وجلسة KDE/KWin بعد تسجيل إصداريهما، باستخدام شاشتين ممتدتين وبنفس تسلسل [`WIN-20`](../25_TEST_SCENARIOS/window-management.md). إذا لم يعرض مسار الرصد إحداثيات عالمية، سجّل عدم إتاحتها واستعمل اختبار الوصول للنافذة، دون تعويض الإحداثيات بقيمة مفترضة. / Run the `WIN-20` sequence separately on versioned GNOME/Mutter and KDE/KWin sessions. If the observation path lacks global coordinates, record them as unavailable and check window reachability instead. No host comparison has been run.

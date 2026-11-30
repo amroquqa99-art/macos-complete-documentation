@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Display transition specification
+
+- وُسّع سجل فصل الشاشة وفق قالب المكوّن، وفُصلت معالجة تغيير الطوبولوجيا في جلسة قائمة عن استعادة موضع النافذة بعد إعادة إطلاق التطبيق. أضيف مسار مقارنة لـ Wayland. / Expanded the display-disconnect record, separated live topology changes from relaunch restoration, and added a Wayland comparison path.
+
 ## Historical evolution initial coverage
 
 - تسعة سجلات تاريخية تميز الإطلاق والشحن ومسارات توافق التطبيقات، وتغلق مرحلة السجل الأولي للمداخل الـ378. / Nine historical records distinguish announcement, shipping and compatibility paths, completing first-record coverage for 378 catalogued entries.
