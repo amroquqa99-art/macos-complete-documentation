@@ -2971,6 +2971,54 @@
       "url": "https://support.apple.com/en-euro/guide/contacts/adrbab40ca1d/14.0/mac/27",
       "version_scope": "macOS 27; indexed guide sections",
       "accessed": "2026-11-30"
+    },
+    {
+      "id": "contacts-source.l08z-general",
+      "url": "https://support.apple.com/my-mm/guide/contacts/adrbk1511/14.0/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "macOS 27; indexed settings table"
+    },
+    {
+      "id": "contacts-source.l08z-directory",
+      "url": "https://support.apple.com/en-mide/guide/contacts/adrbk1564/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "rolling Mac guide; indexed full section"
+    },
+    {
+      "id": "contacts-source.l08z-mycard",
+      "url": "https://support.apple.com/is-is/guide/contacts/adrb3525ca49/14.0/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "macOS 27; indexed excerpt; direct HTTP 429"
+    },
+    {
+      "id": "contacts-source.l08z-address",
+      "url": "https://support.apple.com/guide/contacts/change-street-address-formats-adrbk1454/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "rolling Mac guide; indexed full text"
+    },
+    {
+      "id": "contacts-source.l08z-birthday",
+      "url": "https://support.apple.com/en-ie/guide/contacts/adrbk1453/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "rolling Mac guide; indexed excerpt; direct HTTP 429"
+    },
+    {
+      "id": "contacts-source.l08z-calendar",
+      "url": "https://support.apple.com/guide/calendar/show-or-hide-the-birthdays-calendar-icl1036/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "rolling Mac guide; indexed full text"
+    },
+    {
+      "id": "contacts-source.l08z-privacy",
+      "url": "https://support.apple.com/en-eg/guide/mac-help/mh43711/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "rolling Mac guide; indexed full text"
+    },
+    {
+      "id": "contacts-source.l08z-unified-api",
+      "url": "https://developer.apple.com/documentation/contacts/cncontactstore/unifiedcontacts(matching:keystofetch:).md",
+      "accessed": "2026-11-30",
+      "version_scope": "direct Markdown lines 2–8, 25–50; public API available macOS 10.11 onward"
     }
   ],
   "claims": [
@@ -10435,6 +10483,114 @@
       ],
       "locator": "Print lists",
       "statement": "Network directory entries cannot be printed directly; they must first be copied into another account."
+    },
+    {
+      "id": "contacts.l08z-name-order",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-general"
+      ],
+      "locator": "Show First Name; Sort By",
+      "statement": "Display name order and alphabetic sort key are separately configurable; name order also changes the contact-card template."
+    },
+    {
+      "id": "contacts.l08z-short-name",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-general"
+      ],
+      "locator": "Short Name Format; Prefer nicknames; Show Siri Suggestions",
+      "statement": "Short names affect apps such as Mail; nickname preference and suggestions from other apps are configurable."
+    },
+    {
+      "id": "contacts.l08z-directory-query",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-directory"
+      ],
+      "locator": "Opening note; Search a directory service",
+      "statement": "Network directory entries appear on search, require a server connection, and Exchange limits results to 100 contacts."
+    },
+    {
+      "id": "contacts.l08z-directory-copy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-directory"
+      ],
+      "locator": "Add a contact from a directory service to a list",
+      "statement": "A directory entry can be dragged to a non-directory list; direct printing from directory is unavailable."
+    },
+    {
+      "id": "contacts.l08z-mycard",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-mycard"
+      ],
+      "locator": "Indexed introductory and iCloud sections",
+      "statement": "Setup creates a personal card; the selected My Card is designated across devices using the same Apple Account and iCloud Contacts."
+    },
+    {
+      "id": "contacts.l08z-relationship",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-mycard"
+      ],
+      "locator": "Indexed Siri section",
+      "statement": "The Related Name field on My Card identifies relationships for Siri."
+    },
+    {
+      "id": "contacts.l08z-address-format",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-address"
+      ],
+      "locator": "Change the street address format for one contact; all contacts",
+      "statement": "Individual address labels allow a region-specific display format; General settings supply the default format."
+    },
+    {
+      "id": "contacts.l08z-lunar-birthday",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-birthday"
+      ],
+      "locator": "Indexed opening section",
+      "statement": "Contact birthdays may be expressed in Chinese, Hebrew or Islamic lunar calendars."
+    },
+    {
+      "id": "contacts.l08z-birthday-projection",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-calendar"
+      ],
+      "locator": "Birthdays calendar; final paragraphs",
+      "statement": "Calendar derives birthdays from Contacts, updates them automatically, and does not support editing them directly; Google accounts may expose a separate birthday calendar."
+    },
+    {
+      "id": "contacts.l08z-privacy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-privacy"
+      ],
+      "locator": "Steps 1–3",
+      "statement": "Privacy & Security > Contacts provides per-app access switches."
+    },
+    {
+      "id": "contacts.l08z-api-keys",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-unified-api"
+      ],
+      "locator": "Lines 2–8, 25–41",
+      "statement": "The public unifiedContacts method, available from macOS 10.11, takes a contact predicate and an explicit list of properties to fetch."
+    },
+    {
+      "id": "contacts.l08z-api-identity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "contacts-source.l08z-unified-api"
+      ],
+      "locator": "Lines 45–50",
+      "statement": "Unification may return identifiers different from those supplied in the predicate; compound predicates are unsupported by this API."
     }
   ]
 }
