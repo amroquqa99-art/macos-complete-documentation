@@ -152,3 +152,7 @@ PR34 merged at 25710e566e745e1ab408470b11ecba44fc9dcd79 after CI 46515303029 suc
 ## L08ab — Messages groups and interactions (partial)
 
 PR35 merged at 5c9db6700045e7b23cf7e186a56f3f60feadb862 after CI 46515952522 succeeded. Added nine source records (one repeated URL from L08aa), sixteen scoped claims, candidate tests and unexecuted fixtures. Group guide direct read; three other direct fetches returned 429; indexed evidence scoped. No Mac runtime or independent reviewer. CI pending. Next: Messages backgrounds, attachment gallery, location sharing, collaboration, accessibility, then remaining native apps. Preserve earlier gaps.
+
+## L08ac — Messages backgrounds, location and project surfaces (partial)
+
+PR36 merged at 486a4ecdb3b6b21fb18612585560a5e479e26402 after CI 46516562793 succeeded. Six new source records, sixteen claims, reuse of prior effects source, candidate tests and unexecuted reference fixtures. Three guides directly inspected; three direct requests returned 429; limited indexed evidence scoped. No Mac runtime or independent reviewer. Next: FaceTime and remaining native apps; retain Messages accessibility, visual timing, service and sync gaps.
