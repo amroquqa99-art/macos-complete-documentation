@@ -3253,6 +3253,108 @@
       "url": "https://support.apple.com/en-ie/105117",
       "version_scope": "Indexed support article excerpt, hardware and OS requirements; direct fetch returned HTTP 429",
       "accessed": "2026-11-30"
+    },
+    {
+      "id": "calculator-source.l08af-basic",
+      "url": "https://support.apple.com/en-lamr/guide/calculator/calc2c05fe23/12.0/mac/27",
+      "version_scope": "macOS 27, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "calculator-source.l08af-scientific",
+      "url": "https://support.apple.com/en-ae/guide/calculator/calcf964141e/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "calculator-source.l08af-programmer",
+      "url": "https://support.apple.com/guide/calculator/use-the-programmer-calculator-calc8990e3ee/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "calculator-source.l08af-rpn",
+      "url": "https://support.apple.com/en-mide/guide/calculator/calcc4fc3386/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "calculator-source.l08af-conversion",
+      "url": "https://support.apple.com/guide/calculator/convert-units-or-currency-calc2bbb5464/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "calculator-source.l08af-history",
+      "url": "https://support.apple.com/en-ca/guide/calculator/calceebf81c8/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "calculator-source.l08af-mode",
+      "url": "https://support.apple.com/en-lamr/guide/calculator/calc22d50970/12.0/mac/27",
+      "version_scope": "macOS 27, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "clock-source.l08af-world",
+      "url": "https://support.apple.com/guide/clock-mac/check-the-time-apdw7dec11e7/1.1/mac/27",
+      "version_scope": "macOS 27, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "clock-source.l08af-alarms",
+      "url": "https://support.apple.com/guide/clock-mac/set-alarms-apdwe31bfcbc/1.1/mac/27",
+      "version_scope": "macOS 27, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "clock-source.l08af-stopwatch",
+      "url": "https://support.apple.com/guide/clock-mac/use-a-stopwatch-apdwf3f9543b/mac",
+      "version_scope": "Tahoe 26/Sequoia 15 selector, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "clock-source.l08af-timers",
+      "url": "https://support.apple.com/guide/clock-mac/set-timers-apdw3d5aebf9/1.1/mac/27",
+      "version_scope": "macOS 27, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "weather-source.l08af-overview",
+      "url": "https://support.apple.com/en-ie/guide/weather-mac/welcome/mac",
+      "version_scope": "Tahoe 26 guide, indexed full overview",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "weather-source.l08af-map",
+      "url": "https://support.apple.com/en-me/guide/weather-mac/apdwb257a5d9/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "weather-source.l08af-notifications",
+      "url": "https://support.apple.com/en-lamr/guide/weather-mac/apdw91a682e7/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "weather-source.l08af-location",
+      "url": "https://support.apple.com/en-euro/guide/weather-mac/apdw702407f1/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "weather-source.l08af-menu",
+      "url": "https://support.apple.com/en-lamr/guide/weather-mac/apdwb2768d6e/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "weather-source.l08af-list",
+      "url": "https://support.apple.com/en-gw/guide/weather-mac/apdw6e8e3a44/mac",
+      "version_scope": "rolling guide, indexed full body",
+      "accessed": "2026-11-30"
     }
   ],
   "claims": [
@@ -11536,6 +11638,231 @@
       ],
       "locator": "Opening paragraph; Turn Live Captions on or off",
       "statement": "Live Captions audio processing is on-device; first activation downloads language data and requires internet."
+    },
+    {
+      "id": "calculator.l08af-clear",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-basic"
+      ],
+      "locator": "Clear digits, numbers, or the display",
+      "statement": "Delete removes the most recent digit, C clears the last entered number, and AC clears the expression."
+    },
+    {
+      "id": "calculator.l08af-repeat",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-basic"
+      ],
+      "locator": "Repeat the last operation",
+      "statement": "Equals repeats the previous operation on the displayed result or a new number."
+    },
+    {
+      "id": "calculator.l08af-rounding",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-basic"
+      ],
+      "locator": "Round results or increase precision",
+      "statement": "Decimal-place preferences affect displayed rounding rather than the stored value; trailing zeros are omitted."
+    },
+    {
+      "id": "calculator.l08af-precedence",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-scientific"
+      ],
+      "locator": "Opening note; Use radians",
+      "statement": "Scientific mode uses standard precedence with parentheses; the default angle unit is degrees and a control toggles radians."
+    },
+    {
+      "id": "calculator.l08af-memory",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-scientific"
+      ],
+      "locator": "Work with stored values",
+      "statement": "Memory controls add or subtract the displayed value, recall memory and clear memory."
+    },
+    {
+      "id": "calculator.l08af-programmer",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-programmer"
+      ],
+      "locator": "Adjust the binary value; final note",
+      "statement": "Programmer mode permits direct bit editing and base conversion; fractional results are truncated rather than rounded."
+    },
+    {
+      "id": "calculator.l08af-rpn",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-rpn"
+      ],
+      "locator": "Steps 2–3",
+      "statement": "RPN is available in basic or scientific mode, with Enter and stack exchange, roll and drop operations."
+    },
+    {
+      "id": "calculator.l08af-conversion",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-conversion"
+      ],
+      "locator": "Steps 2–5",
+      "statement": "Conversion is available in basic and scientific modes, with input in either field and swapping of units; current currency rates require internet."
+    },
+    {
+      "id": "calculator.l08af-history",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-history"
+      ],
+      "locator": "Steps 2–3",
+      "statement": "History in basic/scientific mode supports reopening an expression, copying its expression or result, and deleting an entry."
+    },
+    {
+      "id": "calculator.l08af-notes",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "calculator-source.l08af-mode"
+      ],
+      "locator": "Math Notes",
+      "statement": "Math Notes launches Notes to solve expressions and assign variables."
+    },
+    {
+      "id": "clock.l08af-world",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "clock-source.l08af-world"
+      ],
+      "locator": "See the time in cities worldwide; Customize City and World Clock widgets",
+      "statement": "World Clock presents city time and sunrise/sunset, supports reordering and deletion, and allows independently configured widgets."
+    },
+    {
+      "id": "clock.l08af-alarm-options",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "clock-source.l08af-alarms"
+      ],
+      "locator": "Set an alarm",
+      "statement": "Alarms accept weekday recurrence, label, sound, snooze enablement and snooze duration."
+    },
+    {
+      "id": "clock.l08af-alarm-stop",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "clock-source.l08af-alarms"
+      ],
+      "locator": "Turn off an alarm",
+      "statement": "Stopping an activated alarm dismisses it until its next scheduled occurrence; disabling an alarm prevents notifications until enabled again."
+    },
+    {
+      "id": "clock.l08af-stopwatch",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "clock-source.l08af-stopwatch"
+      ],
+      "locator": "Steps 2–6",
+      "statement": "Stopwatch offers analog/digital faces and lap recording; elapsed timing continues while another app is open or the Mac sleeps; Start after Stop resumes from the stored time."
+    },
+    {
+      "id": "clock.l08af-timer-state",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "clock-source.l08af-timers"
+      ],
+      "locator": "Set a custom timer",
+      "statement": "Timers can pause, resume or cancel; active countdown continues in other apps and during sleep."
+    },
+    {
+      "id": "clock.l08af-timer-media",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "clock-source.l08af-timers"
+      ],
+      "locator": "Set a timer to stop playing audio or video",
+      "statement": "Stop Playing is an alternative timer-end action for media playback."
+    },
+    {
+      "id": "clock.l08af-timer-multiple",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "clock-source.l08af-timers"
+      ],
+      "locator": "Set multiple timers; Stop, pause, or remove a timer",
+      "statement": "Multiple separately named timers support presets, recent starts, sound changes and repeat or stop from completion notifications."
+    },
+    {
+      "id": "weather.l08af-forecast",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "weather-source.l08af-overview"
+      ],
+      "locator": "Keep track of weather conditions",
+      "statement": "Weather shows hourly and ten-day forecasts and measurements including air quality, wind and UV."
+    },
+    {
+      "id": "weather.l08af-layers",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "weather-source.l08af-map"
+      ],
+      "locator": "Explore weather maps",
+      "statement": "Map overlays include temperature, precipitation, air quality and wind; precipitation forecast range is region-dependent."
+    },
+    {
+      "id": "weather.l08af-map-controls",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "weather-source.l08af-map"
+      ],
+      "locator": "Explore weather maps; Open a location in Maps",
+      "statement": "Map navigation supports panning, zooming, location pins, adding locations and opening a selected location in Maps."
+    },
+    {
+      "id": "weather.l08af-alert-gates",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "weather-source.l08af-notifications"
+      ],
+      "locator": "Turn Weather notifications on or off; Manage notifications by location",
+      "statement": "System-level notification permission precedes per-location alert preferences; severe-weather and next-hour precipitation availability vary by region."
+    },
+    {
+      "id": "weather.l08af-permission",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "weather-source.l08af-location"
+      ],
+      "locator": "Allow / Stop Weather from using current location",
+      "statement": "Weather requests location permission on first launch; global and per-app location permissions control access."
+    },
+    {
+      "id": "weather.l08af-menu-priority",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "weather-source.l08af-menu"
+      ],
+      "locator": "Change which location the weather status displays",
+      "statement": "The menu bar status uses the first location in the Weather app list."
+    },
+    {
+      "id": "weather.l08af-location-sync",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "weather-source.l08af-list"
+      ],
+      "locator": "Rearrange locations in your list",
+      "statement": "Saved locations can be reordered and removed, with list updates across devices using the same Apple Account."
+    },
+    {
+      "id": "weather.l08af-home-work",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "weather-source.l08af-list"
+      ],
+      "locator": "Add a location to your list",
+      "statement": "Home and Work search results require Weather location access."
     }
   ]
 }
