@@ -942,7 +942,21 @@
       "accessed": "2026-11-29",
       "revision": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea",
       "shipping_build_mapping": null
-    }
+    },
+    {"id": "archive.tour1984","url": "https://guidebookgallery.org/tutorials/mac1984/","accessed": "2026-11-30","version_scope": "1984 training disk; early Finder; not retail build"},
+    {"id": "apple.lineage.puma","url": "https://www.apple.com/newsroom/2001/07/18Apple-Previews-Next-Version-of-Mac-OS-X/","accessed": "2026-11-30","version_scope": "10.1 preview, 2001-07-18"},
+    {"id": "ars.lineage.puma","url": "https://archive.arstechnica.com/reviews/01q4/macosx-10.1/m-macosx-10.1-9.html","accessed": "2026-11-30","version_scope": "10.1 contemporary review"},
+    {"id": "apple.lineage.jaguar","url": "https://www.apple.com/newsroom/2002/07/17Apple-Introduces-Jaguar-the-Next-Major-Release-of-Mac-OS-X/","accessed": "2026-11-30","version_scope": "10.2 announcement, 2002-07-17"},
+    {"id": "apple.lineage.panther","url": "https://www.apple.com/newsroom/2003/10/08Apple-Announces-Mac-OS-X-Panther/","accessed": "2026-11-30","version_scope": "10.3 announcement, 2003-10-08"},
+    {"id": "apple.lineage.tiger","url": "https://www.apple.com/newsroom/2005/04/12Apple-to-Ship-Mac-OS-X-Tiger-on-April-29/","accessed": "2026-11-30","version_scope": "10.4 announcement, 2005-04-12"},
+    {"id": "apple.lineage.leopard","url": "https://www.apple.com/newsroom/2007/10/16Apple-to-Ship-Mac-OS-X-Leopard-on-October-26/","accessed": "2026-11-30","version_scope": "10.5 announcement, 2007-10-16"},
+    {"id": "apple.lineage.lion","url": "https://www.apple.com/newsroom/2011/07/20Mac-OS-X-Lion-Available-Today-From-the-Mac-App-Store/","accessed": "2026-11-30","version_scope": "10.7 release, 2011-07-20"},
+    {"id": "apple.lineage.mavericks","url": "https://www.apple.com/newsroom/2013/10/23OS-X-Mavericks-Available-Today-Free-from-the-Mac-App-Store/","accessed": "2026-11-30","version_scope": "10.9 release, 2013-10-22"},
+    {"id": "ars.lineage.catalina","url": "https://arstechnica.com/gadgets/2019/10/macos-10-15-catalina-the-ars-technica-review/","accessed": "2026-11-30","version_scope": "10.15 contemporary review; retrospective claim about 10.10"},
+    {"id": "apple.lineage.ventura","url": "https://www.apple.com/newsroom/2022/10/macos-ventura-is-now-available/","accessed": "2026-11-30","version_scope": "13 release, 2022-10-24"},
+    {"id": "apple.lineage.sequoia","url": "https://www.apple.com/newsroom/2024/09/macos-sequoia-is-available-today/","accessed": "2026-11-30","version_scope": "15 release, 2024-09-16"},
+    {"id": "apple.lineage.tahoe","url": "https://www.apple.com/newsroom/2025/09/new-versions-of-apples-software-platforms-are-available-today/","accessed": "2026-11-30","version_scope": "26 release, 2025-09-15"},
+    {"id": "apple.lineage.dock27","url": "https://support.apple.com/en-jo/guide/mac-help/mh35859/mac","accessed": "2026-11-30","version_scope": "27-family user guide; not build-specific runtime"}
   ],
   "claims": [
     {"id": "visual.macos-text-size", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Platform table", "statement": "Apple's typography guidance lists macOS default text size as 13 pt and minimum as 10 pt."},
@@ -2422,6 +2436,33 @@
       ],
       "locator": "README.md → What is XNU?; The XNU Source Tree",
       "statement": "The published tree describes XNU as a Darwin hybrid kernel combining Mach, FreeBSD components and IOKit; osfmk and bsd identify distinct source areas."
-    }
+    },
+    {"id": "lineage.tour-variant","status": "SUPPORTED_SECONDARY","sources": ["archive.tour1984"],"locator": "/tutorials/mac1984/","statement": "The archived 1984 Guided Tour uses an early Finder with differences in accessories, icons, dialogs and behavior."},
+    {"id": "lineage.dock-edge","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.puma"],"locator": "Apple Previews Next Version of Mac OS X (H1)","statement": "Apple previewed three Dock edge positions in 10.1."},
+    {"id": "lineage.dock-menu","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.puma"],"locator": "Apple Previews Next Version of Mac OS X (H1)","statement": "The 10.1 preview described menus supplied by running apps through their Dock icons."},
+    {"id": "lineage.menu-controls","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.puma"],"locator": "Apple Previews Next Version of Mac OS X (H1)","statement": "The 10.1 preview described menu-bar controls for battery, AirPort, display and sound."},
+    {"id": "lineage.docklings","status": "SUPPORTED_SECONDARY","sources": ["ars.lineage.puma"],"locator": "/reviews/01q4/macosx-10.1/m-macosx-10.1-9.html","statement": "The contemporary reviewer reported that the 10.1 installer removed Apple's earlier supplied docklings."},
+    {"id": "lineage.spring-return","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.jaguar"],"locator": "Apple Introduces “Jaguar,” the Next Major Release of Mac OS X (H1)","statement": "Apple described spring-loaded folders as returning in Jaguar Finder."},
+    {"id": "lineage.finder-favorites","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.panther"],"locator": "Apple Announces Mac OS X “Panther” (H1)","statement": "Panther's redesigned Finder consolidated favorite locations, storage and servers into a single access area."},
+    {"id": "lineage.expose","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.panther"],"locator": "Apple Announces Mac OS X “Panther” (H1)","statement": "Panther introduced a thumbnail overview for choosing open windows or reaching the desktop."},
+    {"id": "lineage.spotlight","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.tiger"],"locator": "Apple to Ship Mac OS X “Tiger” on April 29 (H1)","statement": "Tiger introduced Spotlight search across document content and metadata."},
+    {"id": "lineage.dashboard","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.tiger"],"locator": "Apple to Ship Mac OS X “Tiger” on April 29 (H1)","statement": "Tiger introduced Dashboard as an environment for small information widgets."},
+    {"id": "lineage.dock-stacks","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.leopard"],"locator": "Apple to Ship Mac OS X Leopard on October 26 (H1)","statement": "Leopard added Dock Stacks, including a Downloads stack and fan-style opening."},
+    {"id": "lineage.quick-look","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.leopard"],"locator": "Apple to Ship Mac OS X Leopard on October 26 (H1)","statement": "Leopard introduced Quick Look for previewing supported files without opening their application."},
+    {"id": "lineage.spaces","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.leopard"],"locator": "Apple to Ship Mac OS X Leopard on October 26 (H1)","statement": "Leopard introduced Spaces to switch between groups of applications."},
+    {"id": "lineage.time-machine","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.leopard"],"locator": "Apple to Ship Mac OS X Leopard on October 26 (H1)","statement": "Leopard introduced automated backup and restoration through Time Machine."},
+    {"id": "lineage.mission-control","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.lion"],"locator": "Mac OS X Lion Available Today From the Mac App Store (H1)","statement": "Lion introduced Mission Control as a system-wide overview."},
+    {"id": "lineage.launchpad","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.lion"],"locator": "Mac OS X Lion Available Today From the Mac App Store (H1)","statement": "Lion introduced Launchpad as an application browsing and launching surface."},
+    {"id": "lineage.fullscreen","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.lion"],"locator": "Mac OS X Lion Available Today From the Mac App Store (H1)","statement": "Lion announced system-wide support for full-screen applications."},
+    {"id": "lineage.resume","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.lion"],"locator": "Mac OS X Lion Available Today From the Mac App Store (H1)","statement": "Lion introduced Resume for restoring app state after restart or relaunch."},
+    {"id": "lineage.finder-tabs-tags","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.mavericks"],"locator": "OS X Mavericks Available Today Free from the Mac App Store (H1)","statement": "Mavericks introduced Finder Tabs and Tags and improved multi-display support."},
+    {"id": "lineage.dashboard-disabled","status": "SUPPORTED_SECONDARY","sources": ["ars.lineage.catalina"],"locator": "/gadgets/2019/10/macos-10-15-catalina-the-ars-technica-review/","statement": "The Catalina review retrospectively reports Dashboard was disabled by default starting in Yosemite."},
+    {"id": "lineage.dashboard-removed","status": "SUPPORTED_SECONDARY","sources": ["ars.lineage.catalina"],"locator": "/gadgets/2019/10/macos-10-15-catalina-the-ars-technica-review/","statement": "The Catalina review reports the removal of Dashboard in 10.15."},
+    {"id": "lineage.stage-manager","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.ventura"],"locator": "macOS Ventura is now available (H1)","statement": "The Ventura release introduced Stage Manager for focusing on and switching tasks."},
+    {"id": "lineage.tiling","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.sequoia"],"locator": "Easier Window Tiling (H2)","statement": "Sequoia introduced edge-drag tiling suggestions, corner and side-by-side layouts and associated shortcuts."},
+    {"id": "lineage.spotlight-actions","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.tahoe"],"locator": "macOS Tahoe Turbocharges Productivity on Mac (H2)","statement": "Tahoe expanded Spotlight with app and file browsing, actions and quick keys."},
+    {"id": "lineage.dock-current-stack","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.dock27"],"locator": "Add, remove, or rearrange Dock items (H2)","statement": "The 27-family guide documents folders as Dock stacks and a default Downloads folder; removal of a Dock alias leaves the underlying item intact."},
+    {"id": "lineage.dock-current-menu","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.dock27"],"locator": "Take other actions for items in the Dock (H2)","statement": "The 27-family guide documents contextual Dock actions, including forced quitting of an unresponsive app."},
+    {"id": "lineage.dock-current-resize","status": "VERIFIED_OFFICIAL","sources": ["apple.lineage.dock27"],"locator": "Customize the Dock (H2)","statement": "The guide documents resizing by dragging the separator, contextual actions on the separator and keyboard navigation."}
   ]
 }

@@ -8,3 +8,7 @@
 - سجل العلاقات مستمد آليًا من نص السجلات؛ اختبار العقد يعيد اشتقاقه ويقارنه بـ`relations.csv`. العدد يقرأ من الملف لا من هذا النص. / The relations log is derived from record text; a contract test re-derives and compares it. The count is read from the file, not from this prose.
 - لم تُنفّذ أي حاسة (fixture) على `26B131`؛ سجّلت كلها كبروتوكول وبروابطها. / No fixture ran on `26B131`; each is recorded as a protocol with links.
 - أولوية الاستكمال: تعميق مواصفات المكوّنات وقياس السيناريوهات عند توفر العتاد. / Priorities: deepen specifications and measure fixtures when reference hardware is available. See [tasks](TASKS.md).
+
+## Historical research batch L01 — 2026-11-30
+
+- 25 release-scoped events, 14 new sources and 27 new evidence claims; [lineage](20_HISTORICAL_EVOLUTION/feature-lineage-01.md). This is supplemental research, not an increase to the 378 catalogued components. Current evidence is explicitly scoped; no reference runtime tests or independent review performed. Added automated registry and lineage contract tests; execution result must be checked in CI.
