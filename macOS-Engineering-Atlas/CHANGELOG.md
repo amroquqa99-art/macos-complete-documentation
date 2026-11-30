@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Security and privacy initial coverage
+
+- 17 سجلًا للإقلاع والتشفير والثقة بالتطبيقات والخصوصية والاسترداد. تبقى حماية النظام مفعّلة؛ تتغيّر أذونات تطبيق الاختبار مؤقتًا في السيناريوهات المعنية. / 17 records cover boot, encryption, app trust, privacy and recovery. System protections stay enabled; relevant fixtures can temporarily change test-app consent.
+
 ## Apple ecosystem initial coverage
 
 - 19 سجلًا أوليًا للتكامل بين الأجهزة والخدمات وأهلية Apple Intelligence، مع فصل البدائل الوظيفية على Linux. / 19 ecosystem records with device/service eligibility and separate Linux alternatives.

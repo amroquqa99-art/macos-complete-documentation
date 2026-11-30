@@ -292,23 +292,23 @@ hw.charging,Charging,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/c
 hw.lid,Lid,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/lid.md
 hw.device-connection,Device Connection,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/device-connection.md
 hw.device-disconnection,Device Disconnection,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/device-disconnection.md
-security.secure-boot,Secure Boot,14_SECURITY_AND_PRIVACY,discovered,
-security.filevault,FileVault,14_SECURITY_AND_PRIVACY,discovered,
-security.gatekeeper,Gatekeeper,14_SECURITY_AND_PRIVACY,discovered,
-security.xprotect,XProtect,14_SECURITY_AND_PRIVACY,discovered,
-security.sip,SIP,14_SECURITY_AND_PRIVACY,discovered,
-security.app-sandbox,App Sandbox,14_SECURITY_AND_PRIVACY,discovered,
-security.tcc,TCC,14_SECURITY_AND_PRIVACY,discovered,
-security.keychain,Keychain,14_SECURITY_AND_PRIVACY,discovered,
-security.code-signing,Code Signing,14_SECURITY_AND_PRIVACY,discovered,
-security.notarization,Notarization,14_SECURITY_AND_PRIVACY,discovered,
-security.secure-enclave,Secure Enclave,14_SECURITY_AND_PRIVACY,discovered,
-security.app-permissions,App Permissions,14_SECURITY_AND_PRIVACY,discovered,
-security.privacy-indicators,Privacy Indicators,14_SECURITY_AND_PRIVACY,discovered,
-security.authentication-dialogs,Authentication Dialogs,14_SECURITY_AND_PRIVACY,discovered,
-security.system-updates,System Updates,14_SECURITY_AND_PRIVACY,discovered,
-security.recovery-environment,Recovery Environment,14_SECURITY_AND_PRIVACY,discovered,
-security.signed-system-volume,Signed System Volume,14_SECURITY_AND_PRIVACY,discovered,
+security.secure-boot,Secure Boot,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/secure-boot.md
+security.filevault,FileVault,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/filevault.md
+security.gatekeeper,Gatekeeper,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/gatekeeper.md
+security.xprotect,XProtect,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/xprotect.md
+security.sip,SIP,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/sip.md
+security.app-sandbox,App Sandbox,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/app-sandbox.md
+security.tcc,TCC,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/tcc.md
+security.keychain,Keychain,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/keychain.md
+security.code-signing,Code Signing,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/code-signing.md
+security.notarization,Notarization,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/notarization.md
+security.secure-enclave,Secure Enclave,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/secure-enclave.md
+security.app-permissions,App Permissions,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/app-permissions.md
+security.privacy-indicators,Privacy Indicators,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/privacy-indicators.md
+security.authentication-dialogs,Authentication Dialogs,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/authentication-dialogs.md
+security.system-updates,System Updates,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/system-updates.md
+security.recovery-environment,Recovery Environment,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/recovery-environment.md
+security.signed-system-volume,Signed System Volume,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/signed-system-volume.md
 ecosystem.continuity,Continuity,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/continuity.md
 ecosystem.handoff,Handoff,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/handoff.md
 ecosystem.universal-clipboard,Universal Clipboard,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/universal-clipboard.md

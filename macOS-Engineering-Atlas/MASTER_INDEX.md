@@ -22,6 +22,7 @@
 - [صوت النظام / System sound](17_SOUND_DESIGN/README.md)
 - [العتاد والتكامل / Hardware integration](13_HARDWARE_INTEGRATION/README.md)
 - [منظومة Apple / Apple ecosystem](15_APPLE_ECOSYSTEM/README.md)
+- [الأمان والخصوصية / Security and privacy](14_SECURITY_AND_PRIVACY/README.md)
 - [اختصارات وإيماءات النوافذ / Window shortcuts and gestures (CSV)](09_INPUT_AND_GESTURES/window-shortcuts.csv)
 - [سيناريوهات اختبار النوافذ / Window-management fixtures](25_TEST_SCENARIOS/window-management.md)
 - [طبقة ترجمة Linux / Linux translation layer](19_LINUX_IMPLEMENTATION/README.md)
