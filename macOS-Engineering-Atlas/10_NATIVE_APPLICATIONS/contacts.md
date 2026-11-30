@@ -30,3 +30,14 @@
 Independent Linux design: retain account-scoped card identities and provenance when projecting a linked person; same-account merges require explicit review. Enforce provider write capabilities before propagating edits. Separate ordinary membership edges from dynamic query results, reject cyclic sublist edges, and model Exchange folder restrictions separately. Stage archive replacement with preview, verified backup and explicit confirmation; never conflate account removal with remote deletion. Redact private export fields before serialization. RFC 6350 concerns vCard 4.0; it is not evidence that Apple exports that version. See [fixtures](../25_TEST_SCENARIOS/contacts-l08x.md).
 
 Research 2026-11-30: searched Apple Contacts link merge duplicate cards, account default, smart lists, distribution, archive import and vCard privacy; RFC 6350 UID and REV. Read indexed full sections and settings tables; four direct Apple requests (duplicate import, export, lists and distribution) returned HTTP 429. No claim about export archive format beyond documented import or unsupported vCard versions. RFC direct HTML lines 2393–2403,2450–2462,2748–2752 checked. No independent Apple behavioral source or runtime. Unknown: field-level conflict resolution, linked image propagation details, cross-account partial failures, archive recovery, locale collation, sync races, accessibility and actual provider capability matrix.
+
+## L08y — Printing and directory output (partial)
+
+- `contacts.l08y-address-filter`: Label and envelope output excludes cards without postal addresses.
+- `contacts.l08y-label-layout`: Label layouts include standard sheets and custom dimensions; ordering can use name or postal code.
+- `contacts.l08y-envelope`: Envelope layouts support regional standards, custom sizes, orientation and selection of one address type or all addresses.
+- `contacts.l08y-return`: Return address must be present on the personal contact card.
+- `contacts.l08y-list`: List output allows selection of contact attributes, paper size and orientation; PDF export is also available.
+- `contacts.l08y-directory`: Network directory entries cannot be printed directly; they must first be copied into another account.
+
+Independent Linux proposal: build a print preview from selected fields and explicit address selections; do not silently copy directory records into writable accounts. Validate dimensions and printable area before rendering. Reference geometry and typography remain unmeasured. Research 2026-11-30: indexed macOS 27 Apple guide, query `site:support.apple.com/guide/contacts mac print labels envelopes my card directory contacts maps birthdays`. Regional rolling guide corroborates wording but is not independent. No direct page fetch or runtime claimed. See [fixtures](../25_TEST_SCENARIOS/contacts-l08y.md).
