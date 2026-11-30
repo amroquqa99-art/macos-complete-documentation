@@ -72,3 +72,7 @@ PR14 merged at e0f68630c995501c9e2ca4da2f815828ec9128ff after successful CI 4648
 ## L08h — TextEdit layout and attachments (partial)
 
 PR15 merged at f6fa545b97d0e8e61ec19e4b1ef97faa3a9c2009 after CI 46487054823 succeeded. Added eight sources and thirteen scoped claims; direct Apple requests rate-limited, indexed evidence scoped. Added candidate layout policy tests and unexecuted reference fixtures. No runtime or independent review. CI pending. Next: other native apps, retain TextEdit accessibility, autosave, attachment extraction and table-operation gaps.
+
+## L08i — Notes organization and protection (partial)
+
+PR16 merged at 3361e0e1aca71874f20a429e86a31c54c07b17d3 after CI 46487793833 succeeded. Added nine sources and sixteen scoped claims, proposed reference scenarios and candidate policy tests. Password guide directly read; two direct requests returned 429; indexed evidence and first-party cross-checks scoped. No Mac runtime or independent reviewer. CI pending. Next: Notes editing, attachments, checklists and Quick Note; then other apps. Earlier gaps remain open.
