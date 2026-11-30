@@ -140,3 +140,7 @@ PR31 merged at fc13f2aa706f93da065bd2077770fddc8602d5d6 after CI 46508662522 suc
 ## L08y — Contacts printing (partial)
 
 PR32 merged at 1c49c7ff9cd13f086fbc1095179913d616513f90 after CI 46513204621 succeeded. Added one scoped source and six claims from indexed Apple guide, reference fixtures. No runtime or independent reviewer. Next: My Card, directory lookup, address formats and system integration. CI pending.
+
+## L08z — Contacts system integration (partial)
+
+PR32 merged at 1c49c7ff9cd13f086fbc1095179913d616513f90; PR33 merged at 5c57956be63253e4b9a22deb866cba71f156d43e after successful CI 46513807632. Compared parsed registry before merging PR33: one source and six claims added, zero removed or changed; large textual diff is primarily reformatting. Added eight source records, twelve scoped claims, candidate tests and unexecuted fixtures. Four Apple direct fetches returned 429; indexed evidence scoped; developer Markdown directly inspected. No Mac runtime or independent reviewer. CI pending. Next: Messages native app, retain Contacts Mail/Phone, locale and access-revocation gaps.
