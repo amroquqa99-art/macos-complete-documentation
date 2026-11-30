@@ -10,6 +10,7 @@
 
 - [كل المعرّفات / Full discovery catalog](28_COVERAGE_MATRIX/components.csv)
 - [إدارة النوافذ وSpaces / Window management and Spaces](07_WINDOW_MANAGEMENT/README.md)
+- [سطح المكتب وشريط القوائم / Desktop Shell and menu bar](05_DESKTOP_SHELL/README.md)
 - [اختصارات وإيماءات النوافذ / Window shortcuts and gestures (CSV)](09_INPUT_AND_GESTURES/window-shortcuts.csv)
 - [سيناريوهات اختبار النوافذ / Window-management fixtures](25_TEST_SCENARIOS/window-management.md)
 - [طبقة ترجمة Linux / Linux translation layer](19_LINUX_IMPLEMENTATION/README.md)

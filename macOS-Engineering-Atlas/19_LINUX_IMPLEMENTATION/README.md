@@ -24,3 +24,5 @@
 | `app.system-settings` | `standalone` pane UI, `service` for managed settings / واجهة وخدمات كتابة | Read actual host capabilities and settings authority; writable device and session controls depend on the selected Linux stack. |
 
 ويغطي [مسار النوافذ وSpaces](window-management.md) دورة الحياة والتصغير وFill وZoom والتبليط وFull Screen وSplit View والمساحات وStage Manager. هذه مرشحات `INFERRED`؛ بقية صفوف الفهرس `unassessed` إلى حين بحثها. / The window-management translation covers those features explicitly; unlisted components remain `unassessed`.
+
+[مسار سطح المكتب / Desktop shell translation](desktop-shell.md) يغطي قوائم التطبيقات والإشعارات والتحكم ومداخل الجلسة. / Covers app menus, notifications, controls and session entry points.

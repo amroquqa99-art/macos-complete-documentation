@@ -1,0 +1,7 @@
+# `shell.control-center` — Control Center
+
+**Contract / العقد.** من شريط القوائم، حرّك منزلقًا لتعديل قيمة، واضغط الأيقونة للتبديل حيث ينطبق، أو افتح عنصرًا أو سهمه لخيارات إضافية. `Edit Controls` يضيف العناصر ويزيلها ويرتّبها ويغيّر حجمها عند الدعم؛ يمكن نسخ بعض العناصر إلى شريط القوائم. / Sliders, toggles and drill-down rows are distinct actions. Edit mode changes layout; supported items can have a menu-bar copy.
+
+**State and boundaries / الحالة والحدود.** افصل حالة الخدمة عن ترتيب لوحة التحكم. موضع عرض مؤشر الخصوصية وحقل التطبيقات موثقان؛ الدليل يذكر نقطة مرئية واحدة، ولا يثبت جدول أولوية كامل. / Service state is separate from layout. Apple documents one displayed privacy dot and a possible app-details field, not a complete priority table.
+
+**Evidence and acceptance / الدليل والقبول.** `shell.control-interaction`, `shell.control-privacy`. `SHELL-03`: بدّل عنصرًا منخفض الأثر ثم قارنه بحالته من مدخل آخر، واختبر التخصيص دون افتراض تغيّر حالة الخدمة. / Cross-check one harmless control and validate edit operations independently. Geometry, timing and error-state rendering are unmeasured.

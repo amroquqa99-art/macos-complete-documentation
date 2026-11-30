@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Desktop Shell initial coverage
+
+- 21 سجلًا جديدًا، و17 سيناريو تحقق يدويًا، وخريطة ترجمة Linux مستقلة. / Twenty-one new records, 17 manual fixtures and a separate Linux translation map.
+
 ## Window-management initial coverage
 
 - 12 سجلًا جديدًا تُكمل التغطية الأولية لمداخل قسم النوافذ، وسجل Mission Control، وعشر حالات تحقق وخيارات ترجمة Linux. / Twelve new records bring window management to full initial catalog coverage, plus a Mission Control record, ten fixtures and Linux translation candidates.

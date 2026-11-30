@@ -26,32 +26,32 @@ arch.core-media,Core Media,04_SYSTEM_ARCHITECTURE,discovered,
 arch.driverkit,DriverKit,04_SYSTEM_ARCHITECTURE,discovered,
 arch.mach-o,Mach-O,04_SYSTEM_ARCHITECTURE,discovered,
 arch.dyld,dyld,04_SYSTEM_ARCHITECTURE,discovered,
-shell.desktop,Desktop,05_DESKTOP_SHELL,discovered,
-shell.menu-bar,Menu Bar,05_DESKTOP_SHELL,discovered,
-shell.apple-menu,Apple Menu,05_DESKTOP_SHELL,discovered,
-shell.application-menus,Application Menus,05_DESKTOP_SHELL,discovered,
-shell.menu-extras,Menu Extras,05_DESKTOP_SHELL,discovered,
+shell.desktop,Desktop,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/desktop.md
+shell.menu-bar,Menu Bar,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/menu-bar.md
+shell.apple-menu,Apple Menu,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/apple-menu.md
+shell.application-menus,Application Menus,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/application-menus.md
+shell.menu-extras,Menu Extras,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/menu-extras.md
 shell.dock,Dock,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock.md
-shell.dock-tiles,Dock Tiles,05_DESKTOP_SHELL,discovered,
-shell.dock-badges,Dock Badges,05_DESKTOP_SHELL,discovered,
-shell.control-center,Control Center,05_DESKTOP_SHELL,discovered,
-shell.notification-center,Notification Center,05_DESKTOP_SHELL,discovered,
-shell.widgets,Widgets,05_DESKTOP_SHELL,discovered,
+shell.dock-tiles,Dock Tiles,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock-tiles.md
+shell.dock-badges,Dock Badges,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock-badges.md
+shell.control-center,Control Center,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/control-center.md
+shell.notification-center,Notification Center,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/notification-center.md
+shell.widgets,Widgets,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/widgets.md
 shell.spotlight,Spotlight,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spotlight.md
 shell.mission-control,Mission Control,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/mission-control.md
 shell.spaces,Spaces,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spaces.md
 shell.stage-manager,Stage Manager,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/stage-manager.md
-shell.application-launcher,Application Launcher,05_DESKTOP_SHELL,discovered,
-shell.hot-corners,Hot Corners,05_DESKTOP_SHELL,discovered,
-shell.lock-screen,Lock Screen,05_DESKTOP_SHELL,discovered,
-shell.login-screen,Login Screen,05_DESKTOP_SHELL,discovered,
-shell.screen-saver,Screen Saver,05_DESKTOP_SHELL,discovered,
-shell.wallpaper,Wallpaper,05_DESKTOP_SHELL,discovered,
-shell.dynamic-wallpaper,Dynamic Wallpaper,05_DESKTOP_SHELL,discovered,
-shell.cursor,Cursor,05_DESKTOP_SHELL,discovered,
-shell.desktop-icons,Desktop Icons,05_DESKTOP_SHELL,discovered,
-shell.context-menus,Context Menus,05_DESKTOP_SHELL,discovered,
-shell.system-overlays,System Overlays,05_DESKTOP_SHELL,discovered,
+shell.application-launcher,Application Launcher,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/application-launcher.md
+shell.hot-corners,Hot Corners,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/hot-corners.md
+shell.lock-screen,Lock Screen,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/lock-screen.md
+shell.login-screen,Login Screen,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/login-screen.md
+shell.screen-saver,Screen Saver,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/screen-saver.md
+shell.wallpaper,Wallpaper,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/wallpaper.md
+shell.dynamic-wallpaper,Dynamic Wallpaper,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dynamic-wallpaper.md
+shell.cursor,Cursor,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/cursor.md
+shell.desktop-icons,Desktop Icons,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/desktop-icons.md
+shell.context-menus,Context Menus,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/context-menus.md
+shell.system-overlays,System Overlays,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/system-overlays.md
 visual.color,Color,06_VISUAL_DESIGN_SYSTEM,discovered,
 visual.semantic-colors,Semantic Colors,06_VISUAL_DESIGN_SYSTEM,discovered,
 visual.accent-colors,Accent Colors,06_VISUAL_DESIGN_SYSTEM,discovered,
