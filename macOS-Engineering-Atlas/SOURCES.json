@@ -1042,7 +1042,15 @@
     {"id":"apple-textedit.l08g-recovery","url":"https://support.apple.com/guide/textedit/if-text-formatting-disappears-txted1019/mac","version_scope":"rolling guide","accessed":"2026-11-30"},
     {"id":"apple-textedit.l08g-encoding","url":"https://support.apple.com/en-asia/guide/textedit/txted1028/mac","version_scope":"rolling guide; indexed excerpt","accessed":"2026-11-30"},
     {"id":"apple-textedit.l08g-versions","url":"https://support.apple.com/en-gb/guide/mac-help/mh40710/mac","version_scope":"general macOS guide; indexed excerpt","accessed":"2026-11-30"},
-    {"id":"apple-textedit.l08g-python","url":"https://docs.python.org/3.14/library/codecs.html","version_scope":"Python 3.14 documentation; independent backend only","accessed":"2026-11-30"}
+    {"id":"apple-textedit.l08g-python","url":"https://docs.python.org/3.14/library/codecs.html","version_scope":"Python 3.14 documentation; independent backend only","accessed":"2026-11-30"},
+    {"id":"textedit-source.l08h-ruler","url":"https://support.apple.com/en-ie/guide/textedit/txte313927e3/mac","version_scope":"rolling guide, indexed section","accessed":"2026-11-30"},
+    {"id":"textedit-source.l08h-characters","url":"https://support.apple.com/en-hk/guide/textedit/txtec0fe94d2/1.20/mac/26","version_scope":"macOS 26, indexed full section","accessed":"2026-11-30"},
+    {"id":"textedit-source.l08h-spacing","url":"https://support.apple.com/en-asia/guide/textedit/txte5c41b552/1.20/mac/27","version_scope":"macOS 27, indexed full section","accessed":"2026-11-30"},
+    {"id":"textedit-source.l08h-breaks","url":"https://support.apple.com/en-ie/guide/textedit/txte88fd8bcb/mac","version_scope":"rolling guide, indexed excerpt","accessed":"2026-11-30"},
+    {"id":"textedit-source.l08h-attachments","url":"https://support.apple.com/en-jo/guide/textedit/txte5d6611d0/mac","version_scope":"rolling guide, indexed excerpt","accessed":"2026-11-30"},
+    {"id":"textedit-source.l08h-tables","url":"https://support.apple.com/en-euro/guide/textedit/txte4120841e/1.20/mac/27","version_scope":"macOS 27, indexed excerpt","accessed":"2026-11-30"},
+    {"id":"textedit-source.l08h-fonts","url":"https://support.apple.com/en-lamr/guide/textedit/txte2be20f33/mac","version_scope":"rolling guide, indexed excerpt","accessed":"2026-11-30"},
+    {"id":"textedit-source.l08h-bidi","url":"https://www.unicode.org/reports/tr9/","version_scope":"rolling UAX9, indexed normative excerpt; not Apple implementation","accessed":"2026-11-30"}
   ],
   "claims": [
     {"id": "app.feature.calendar-description", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.stay-organized"], "locator": "Describe a calendar event (H2)", "statement": "A calendar event can be added and edited from a description; changing the description updates the event details."},
@@ -2750,6 +2758,19 @@
     {"id":"textedit.l08g-recover","status":"VERIFIED_OFFICIAL","sources":["apple-textedit.l08g-recovery"],"locator":"If text formatting disappears","statement":"Recovery paths include document-version restoration, undo, or rich-mode conversion followed by manual formatting."},
     {"id":"textedit.l08g-auto-encoding","status":"VERIFIED_OFFICIAL","sources":["apple-textedit.l08g-encoding"],"locator":"If characters aren’t displayed correctly","statement":"The documented default is automatic encoding selection for display; the detection algorithm is not specified."},
     {"id":"textedit.l08g-restore-copy","status":"VERIFIED_OFFICIAL","sources":["apple-textedit.l08g-versions"],"locator":"View and restore past versions of documents","statement":"The general macOS document-version interface offers restoring a separate copy using Option; TextEdit-specific availability needs reference verification."},
-    {"id":"textedit.l08g-strict-codec","status":"SUPPORTED_SECONDARY","sources":["apple-textedit.l08g-python"],"locator":"Error handlers","statement":"Python codecs support strict error handling that raises UnicodeError rather than silently substituting data."}
+    {"id":"textedit.l08g-strict-codec","status":"SUPPORTED_SECONDARY","sources":["apple-textedit.l08g-python"],"locator":"Error handlers","statement":"Python codecs support strict error handling that raises UnicodeError rather than silently substituting data."},
+    {"id":"textedit.l08h-tabs","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-ruler"],"locator":"Set tab stops","statement":"Ruler tab positions support left, center, right and decimal alignment; users can drag to reposition or remove them."},
+    {"id":"textedit.l08h-cell-tabs","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-ruler"],"locator":"Set tab stops, note","statement":"Adding tab stops within table cells is unsupported."},
+    {"id":"textedit.l08h-ruler","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-ruler"],"locator":"Copy the ruler","statement":"Ruler settings can be copied between documents."},
+    {"id":"textedit.l08h-direction","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-characters"],"locator":"Enter characters in other languages","statement":"The Writing Direction command supports mixed RTL and LTR text."},
+    {"id":"textedit.l08h-vertical","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-characters"],"locator":"Enter characters in other languages","statement":"Users can switch between horizontal and vertical layout for applicable languages."},
+    {"id":"textedit.l08h-symbols","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-characters"],"locator":"Add special characters","statement":"The Emoji & Symbols command opens character selection at the insertion point."},
+    {"id":"textedit.l08h-kern","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-spacing"],"locator":"Adjust spacing between characters","statement":"Tightening and loosening can be repeated; default and none are distinct choices."},
+    {"id":"textedit.l08h-line","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-spacing"],"locator":"Set line spacing","statement":"Expanded controls distinguish line height multiple, line height, inter-line and paragraph spacing."},
+    {"id":"textedit.l08h-break","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-breaks"],"locator":"Insert line, paragraph, and page breaks","statement":"Paragraph spacing controls adjust spacing around paragraph breaks."},
+    {"id":"textedit.l08h-attachment","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-attachments"],"locator":"Add photos, movies, and files","statement":"Photos, movies and files can be dragged from Finder into the document."},
+    {"id":"textedit.l08h-tables","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-tables"],"locator":"Add tables and lists","statement":"The table dialog provides row and column counts, alignment and cell color controls."},
+    {"id":"textedit.l08h-fonts","status":"VERIFIED_OFFICIAL","sources":["textedit-source.l08h-fonts"],"locator":"Set typographic options","statement":"Font typography options include ligatures, glyph variants and numeric spacing."},
+    {"id":"textedit.l08h-joiners","status":"SUPPORTED_SECONDARY","sources":["textedit-source.l08h-bidi"],"locator":"X9; Joiners","statement":"Unicode specifies shaping effects of joiners relative to logical neighbors even when display order rearranges them."}
   ]
 }
