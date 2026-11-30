@@ -128,3 +128,7 @@ PR28 merged at a862292490570af0c7065479f88c56e38e630e36 after CI 46504268799 suc
 ## L08v — Photos editing and motion assets (partial)
 
 PR29 merged at 3633e0da3bf7acfe3cad8e1b8cf60d118beebefc after CI 46506972791 succeeded. Added nine sources and fourteen claims, candidate policy tests and unexecuted fixtures. Three direct Apple requests returned 429; indexed guide sections scoped. darktable 5.6 comparison is independent candidate evidence only. No Mac runtime or independent reviewer. Next: Photos search, people, shared library and permissions; retain earlier gaps.
+
+## L08w — Photos shared libraries, albums, search and memories (partial)
+
+PR30 merged at 5dc567cd1f7806a7505b08ab8f6d367889ae83c4 after CI 46507610837 succeeded. Added ten source records (one regional duplicate explicitly identified), eighteen scoped claims, candidate policy tests and unexecuted reference fixtures. Direct Apple support and macOS 27 album guide, independent Ventura review; four direct fetches returned 429. Exactly seven days for forced departure remains unspecified. No Mac runtime or independent reviewer. CI pending. Next: native Contacts and remaining apps; retain Photos rendering, search, accessibility and sync gaps.
