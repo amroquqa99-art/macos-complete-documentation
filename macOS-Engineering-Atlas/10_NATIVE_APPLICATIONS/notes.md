@@ -36,3 +36,28 @@
 Independent Linux design: separate account capability, note identity, physical folder membership, saved query and tag identity. Implement rename and folder conversion transactionally; never conflate a static export with a shared object. Authorize changes at the service boundary, not merely in UI. Password resets must not imply decryption of existing notes; key lifecycle needs a separately reviewed security design. Lock eligibility and deletion policy models are proposals, not Apple algorithms. Never infer exact sync latency, inactivity timeout, conflict behavior or cryptographic details. See [reference fixtures](../25_TEST_SCENARIOS/notes-l08i.md).
 
 Research 2026-11-30: queries site:support.apple.com/guide/notes smart folders tags any all convert, lock password reset attachments, share permissions, delete recover accounts. Read indexed Apple sections/excerpts, direct password guide lines 96–158; direct smart-folder and platform-security guides returned HTTP 429. Cross-checked iCloud web recovery and platform-security scope against Mac guide; all sources Apple, not independent behavioral confirmation. Exact build, sync conflicts, lock timing, security implementation, accessibility and note editor behavior remain open.
+
+## L08j — Editor, Quick Note, search and portability (partial)
+
+- `notes.l08j-list-structure`: Return adds an item, double Return at the final item ends the list, and Shift-Return adds a line within an item.
+- `notes.l08j-list-indent`: Tab and Shift-Tab adjust nesting; Control-Command with vertical arrow keys reorders entries.
+- `notes.l08j-check-all`: Command-click on a checklist entry checks the whole list if any entry is incomplete; otherwise it clears all checks.
+- `notes.l08j-check-sort`: Optional automatic sorting sends completed entries below incomplete ones and reverses their placement when unchecked.
+- `notes.l08j-check-scope`: The guide supports checklists for iCloud and local Mac notes.
+- `notes.l08j-quick-trigger`: Fn or Globe plus Q, a configurable hot corner, and Safari actions are documented entry points.
+- `notes.l08j-quick-resume`: A preference selects reopening the previous quick note versus creating a new one.
+- `notes.l08j-quick-highlight`: Selected Safari text can be linked and highlighted on subsequent visits; deleting its note link removes that highlight.
+- `notes.l08j-search-content`: Search covers note text, attachment names, attached PDFs, handwriting, image content and scan text.
+- `notes.l08j-search-scope`: Search can be limited by account and suggested filters, supports natural-language queries, and includes Recently Deleted.
+- `notes.l08j-search-locked`: Results list only the title of a locked note, even while the locked notes are unlocked; this does not establish the underlying indexing mechanism.
+- `notes.l08j-audio-edit`: Recording supports pauses, resumption, appending at the end, renaming and editing the note during recording.
+- `notes.l08j-transcribe`: Transcription requires M1 or newer and a listed device language; the cited list does not include Arabic. Transcript search and copying are supported.
+- `notes.l08j-audio-export`: A recording can be saved as an attachment, shared or deleted.
+- `notes.l08j-markdown`: The 26 guide supports Markdown export; the import article describes conversion from Markdown to styled text in 26 and later.
+- `notes.l08j-markdown-review`: A Tahoe review corroborates Markdown import/export and distinguishes it from authoring directly in Markdown.
+- `notes.l08j-markdown-beta-assets`: A Tahoe public beta review reports exported image assets accompanying the Markdown note with path references; final-build fidelity is unverified.
+- `notes.l08j-table-column`: Column controls allow adding, removing or moving a column; selection and data retention details unmeasured.
+
+Independent Linux design: separate logical item identity, checklist completion, ordering and nested structure. Keep quick-note session preference independent of stored note identity. A privacy-preserving result renderer must omit locked-note snippets even when unlocked; do not infer how Apple indexes encrypted text. Gate transcript features on actual backend and language capability; never promise Arabic parity based on the cited list. Export Markdown plus assets to a new location, report unsupported constructs and preserve source. Sanitize asset paths; no remote retrieval by default. See [reference fixtures](../25_TEST_SCENARIOS/notes-l08j.md).
+
+Research 2026-11-30: queries site:support.apple.com/guide/notes mac add checklist link to note quick note attachments search export; record audio transcribe; create Quick Note resume; Tahoe Markdown export review Ars Technica MacStories. Read direct list and search guides; indexed full Quick Note and audio guide sections; direct links, tables and versioned export pages returned HTTP 429. Independent published Tahoe review corroborates Markdown support; beta asset observation is scoped separately. Community reports of import failures and lost dates are candidate scenarios only, not established facts. Internal link navigation, nested table behavior, indexing, actual audio latency, asset fidelity and accessibility remain open. No Mac runtime or independent reviewer.
