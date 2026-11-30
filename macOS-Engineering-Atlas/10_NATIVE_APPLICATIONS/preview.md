@@ -10,15 +10,20 @@
 
 ## L08d — PDF editing and disclosure boundaries (partial)
 
-Research evidence (official documentation, not runtime observation; accessed 2026-11-30):
+Research evidence: documented behavior, not runtime observation (2026-11-30).
 
-- [Preview 27 annotation guide](https://support.apple.com/en-gb/guide/preview/prvw11580/11.0/mac/27), Redaction Selection: redaction becomes permanent on closing; linked outline entries survive. The [26 guide](https://support.apple.com/en-gb/guide/preview/prvw11580/11.0/mac/26) documents permanence but does not establish the outline behavior. Absence of that note is not proof of a version change.
-- Same guides, save note: normal save/export preserves editable annotations; print-to-PDF flattens annotations. Flattening is not a confidentiality guarantee.
-- [Crop and rotation guide](https://support.apple.com/en-mt/guide/preview/prvw11567/mac), Crop a PDF: rectangular selection defines visible area; immediate undo and prior-version recovery are documented. Do not equate crop with destruction of underlying content.
-- [Viewing guide](https://support.apple.com/en-mide/guide/preview/prvw11470/mac), View PDFs or images: continuous, single-page and two-page viewing; HDR from macOS 15, with foreground restriction in the documented comparison scenario. Exact build and HDR hardware behavior unmeasured.
+- `preview.l08-redact`: Text redaction can be adjusted during editing and becomes permanent when the document is closed.
+- `preview.l08-outline`: The macOS 27 guide says outline entries linking to redacted text are retained.
+- `preview.l08-annotations`: Ordinary saving and PDF export retain editable annotations; printing to PDF flattens them.
+- `preview.l08-crop`: Crop hides a portion of the PDF using a repositionable rectangular frame.
+- `preview.l08-view`: The view menu supports continuous scrolling, one-page and facing-page modes, thumbnails and an outline when present.
+- `preview.l08-permissions`: Opening password and owner password are distinct settings; selected permissions allow corresponding actions without the owner password. Changes apply on reopening.
+- `preview.l08-sign`: Signature capture supports trackpad, built-in camera and compatible iPhone or iPad.
+- `preview.l08-reader-limits`: Reader implementations need not enforce PDF permission restrictions; these restrictions alone are not a confidentiality guarantee.
+- `preview.l08-force-touch`: Draw is available on Force Touch trackpads; firmer pressure produces a heavier darker line.
 
 Independent Linux design proposal: keep crop, annotation flattening and secure redaction as distinct operations. For secure export, audit page text, outlines, metadata, attachments and incremental history; fail closed if audit is unavailable. This is a proposed safety contract, not a claim about Apple internals.
 
 Reference fixtures (not run): use synthetic documents only. (P1) redact a unique token linked from outline, close and reopen, inspect page extraction and outline separately. (P2) save annotations normally and print to PDF, compare editability. (P3) crop and undo, inspect hidden content separately. (P4) compare foreground/background HDR with a calibrated display. (P5) switch viewing modes and record focus and page retention. Record version, hashes and actual outcomes.
 
-Research query: site:support.apple.com/guide/preview redaction table of contents annotations flatten PDF permissions crop Preview Mac. Reviewed indexed guide sections; no independent source or runtime verification. Remaining: permissions, signatures, accessibility, registry integration and automated tests.
+Research query: site:support.apple.com/guide/preview redaction table of contents annotations flatten PDF permissions crop Preview Mac. Reviewed indexed guide sections; no independent source or runtime verification. Additional queries: Preview password protection, signature capture, qpdf 11.5 encryption restrictions. Direct macOS 27 annotation guide verified; crop and signature direct URLs returned 429, so crop uses the annotation guide and signature uses indexed Apple text. The earlier HDR and crop-recovery claims remain research candidates pending narrower verification. Independent qpdf documentation cross-checks the permission boundary, not Preview behavior. Remaining: HDR, crop recovery, signatures lifecycle, accessibility and runtime capture. See [PDF fixtures](../25_TEST_SCENARIOS/preview-l08.md).
