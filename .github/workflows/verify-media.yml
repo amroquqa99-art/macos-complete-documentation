@@ -1,0 +1,45 @@
+name: Verify Media
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify vendored media and references
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install ImageMagick
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick
+
+      - name: Run media verification
+        run: python3 tools/verify_media.py
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tools -p 'test_*.py' -v
+
+      - name: Run Engineering Atlas contracts
+        run: python3 -m unittest discover -s macOS-Engineering-Atlas/25_TEST_SCENARIOS -v
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Test the Dock demo kernel
+        run: node --test macOS-Engineering-Atlas/25_TEST_SCENARIOS/test_dock_demo.mjs

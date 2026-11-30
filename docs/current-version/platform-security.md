@@ -4,7 +4,7 @@
 
 | الآلية | ما تحميه | حدّ الحماية |
 |---|---|---|
-| Secure Enclave | معالج أمان معزول يدعم إدارة المفاتيح والعمليات المتعلقة بالمصادقة والقياسات الحيوية. | لا يعني وجوده أن كل مفتاح أو كل عملية تشفير تمر به، ولا أن GPU أو Neural Engine جزء منه. [المصدر](https://support.apple.com/guide/security/secure-enclave-sec59b0b31ff/web) |
+| Secure Enclave | معالج أمان معزول يدعم إدارة المفاتيح والعمليات المتعلقة بالمصادقة والقياسات الحيوية. | لا يعني وجوده أن كل مفتاح أو كل عملية تشفير تمر به، ولا أن GPU أو Neural Engine جزء منه. [المصدر](https://support.apple.com/guide/security/the-secure-enclave-sec59b0b31ff/web) |
 | Secure Boot وSSV | تتحقق مراحل الإقلاع من سلامة المكونات والسياسة؛ يتحقق ختم SSV من محتوى وحدة النظام الموقعة. | إعداد سياسة الإقلاع وسلامة بيانات المستخدم موضوعان مستقلان. [المصدر](https://support.apple.com/guide/security/signed-system-volume-security-secd698747c9/web) |
 | Code signing وGatekeeper وNotarization | يثبت توقيع الشفرة الهوية والسلامة ضمن آليات الثقة. تراجع خدمة notarization البرمجيات المرسلة بحثاً عن مشكلات أمنية معروفة؛ يطبق Gatekeeper سياسة فتح البرامج المحمّلة. | نجاح الفحص لا يشهد بخلو التطبيق من الثغرات أو بحسن سلوكه. [المصدر](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution) |
 | SIP | يقيّد تعديل مناطق محمية من النظام وإجراءات محددة حتى عندما تعمل عملية بامتيازات مرتفعة. | ليس تشفيراً ولا بديلاً عن تحديث النظام. [المصدر](https://support.apple.com/en-us/102149) |
@@ -151,12 +151,12 @@ curl -H "Authorization: Bearer $TOKEN" \
 | macOS 27.2.1 Security Content | https://support.apple.com/en-us/149718 |
 | macOS 26.7.3 Security Content | https://support.apple.com/en-us/149719 |
 | macOS 15.8.3 Security Content | https://support.apple.com/en-us/149720 |
-| Rapid Security Responses Overview | https://support.apple.com/en-us/HT213547 |
+| Background Security Improvements | https://support.apple.com/en-us/102657 |
 | Declarative Device Management Reference | https://developer.apple.com/documentation/devicemanagement |
-| CIS Benchmark for macOS 27 (v3.0.0) | https://www.cisecurity.org/benchmark/apple_macos |
+| CIS Apple macOS Benchmarks | https://www.cisecurity.org/benchmark/apple_os |
 | Apple Business Manager User Guide | https://support.apple.com/guide/apple-business-manager/welcome/web |
-| Passkeys on Apple Platforms | https://developer.apple.com/documentation/authenticationservices/public-private_key_authentication |
-| Private Cloud Compute Whitepaper | https://www.apple.com/privacy/docs/Private_Cloud_Compute.pdf |
+| Passkeys on Apple Platforms | https://developer.apple.com/documentation/authenticationservices/public-private-key-authentication |
+| Private Cloud Compute Security Guide | https://security.apple.com/documentation/private-cloud-compute |
 
 ---
 
@@ -167,7 +167,7 @@ curl -H "Authorization: Bearer $TOKEN" \
 - macOS 26.7.3 Security Content: https://support.apple.com/en-us/149719
 - macOS 15.8.3 Security Content: https://support.apple.com/en-us/149720
 - Private Cloud Compute: https://security.apple.com/blog/private-cloud-compute/
-- CIS Benchmark for macOS 27 (v3.0.0): https://www.cisecurity.org/benchmark/apple_macos
+- CIS Apple macOS Benchmarks: https://www.cisecurity.org/benchmark/apple_os
 
 ---
 

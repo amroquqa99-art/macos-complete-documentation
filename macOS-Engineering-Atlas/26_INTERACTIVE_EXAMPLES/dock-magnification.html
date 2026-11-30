@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نموذج تكبير Dock | Dock magnification model</title>
+<style>
+  body { max-width: 44rem; margin: 2rem auto; padding-inline: 1rem; font: 1rem/1.6 system-ui; }
+  input { width: 100%; }
+  output { display: block; font-variant-numeric: tabular-nums; }
+  svg { width: 100%; max-height: 12rem; }
+  circle { fill: #2364aa; }
+</style>
+<main>
+  <h1>نموذج تكبير Dock</h1>
+  <p>مثال مستقل لدالة التكبير؛ الأبعاد والقيم نماذج توضيحية.</p>
+  <p lang="en" dir="ltr">Dock magnification kernel: an independent illustration using demo-only parameter values.</p>
+  <div dir="ltr">
+    <label for="position">موضع المؤشر / Pointer position</label>
+    <input type="range" id="position" min="0" max="6" value="3" step="0.1">
+    <svg viewBox="0 0 350 68" aria-hidden="true">
+      <circle cx="25" cy="34" r="12"/>
+      <circle cx="75" cy="34" r="12"/>
+      <circle cx="125" cy="34" r="12"/>
+      <circle cx="175" cy="34" r="12"/>
+      <circle cx="225" cy="34" r="12"/>
+      <circle cx="275" cy="34" r="12"/>
+      <circle cx="325" cy="34" r="12"/>
+    </svg>
+    <output for="position" id="scales" aria-label="مقاييس الأيقونات / Tile scales"></output>
+  </div>
+  <p><a href="../19_LINUX_IMPLEMENTATION/dock.md">مواصفة النموذج / Model specification</a></p>
+</main>
+<script src="dock-kernel.js"></script>
+<script>
+  const position = document.getElementById("position");
+  const scales = document.getElementById("scales");
+  const tiles = [...document.querySelectorAll("circle")];
+  const demoRadius = 2;
+  const demoGain = 0.6;
+
+  function render() {
+    const factors = tiles.map((tile, center) => {
+      const factor = scaleForTile(center, position.valueAsNumber, demoRadius, demoGain);
+      tile.setAttribute("r", 12 * factor);
+      return factor.toFixed(2);
+    });
+    scales.value = factors.join(" · ");
+  }
+
+  position.addEventListener("input", render);
+  render();
+</script>
+</html>

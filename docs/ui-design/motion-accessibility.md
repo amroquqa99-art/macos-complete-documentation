@@ -41,7 +41,7 @@
 
 ## 8. المراجع
 
-- Apple Support — Accessibility: https://support.apple.com/guide/macos-help/accessibility/
+- Apple Support — Accessibility: https://support.apple.com/guide/mac-help/change-accessibility-settings-mchlp1400/mac
 - Human Interface Guidelines — Motion: https://developer.apple.com/design/human-interface-guidelines/motion/
 
 ---

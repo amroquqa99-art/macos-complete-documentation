@@ -122,22 +122,22 @@ Private Cloud Compute
 
 | الوصف | الصورة |
 |---|---|
-| macOS Tahoe 26 — Image Playground (Apple Intelligence) | ![Image Playground](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Image-Playground-with-ChatGPT-250609_big.jpg.large.jpg) |
-| macOS Tahoe 26 — Live Translation | ![Live Translation](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Live-Translation-250609_big.jpg.large.jpg) |
-| macOS Tahoe 26 — Shortcuts (Natural Language) | ![Shortcuts](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Shortcuts-Notes-250609_big.jpg.large.jpg) |
+| macOS Tahoe 26 — Image Playground (Apple Intelligence) | ![Image Playground](../assets/features/tahoe-image-playground.jpg) |
+| macOS Tahoe 26 — Live Translation | ![Live Translation](../assets/features/tahoe-live-translation.jpg) |
+| macOS Tahoe 26 — Shortcuts (Natural Language) | ![Shortcuts](../assets/features/tahoe-shortcuts.jpg) |
 
 ### 🎬 فيديوهات
 
 | الموضوع | الرابط |
 |---|---|
-| WWDC 2025 — Building App Intents for Apple Intelligence | https://developer.apple.com/videos/play/wwdc2025/705/ |
-| WWDC 2025 — Building Privacy-First AI (Private Cloud Compute) | https://developer.apple.com/videos/play/wwdc2025/701/ |
+| WWDC 2025 — Explore new advances in App Intents | https://developer.apple.com/videos/play/wwdc2025/275/ |
+| WWDC 2026 — Build with the new Apple Foundation Model on Private Cloud Compute | https://developer.apple.com/videos/play/wwdc2026/319/ |
 
 ## 🔗 مراجع
 
 - Apple Intelligence الصفحة الرسمية: https://www.apple.com/apple-intelligence/
 - What's new in macOS 27: https://support.apple.com/guide/mac-help/whats-new-in-macos-27-apd07d671600/mac
-- شروط Apple Intelligence: https://support.apple.com/148587
+- شروط Apple Intelligence: https://support.apple.com/en-us/148587
 - Apple Platform Security Guide: https://support.apple.com/guide/security/welcome/web
 - Private Cloud Compute: https://security.apple.com/blog/private-cloud-compute/
 - WWDC 2025 Session 701 "Building Privacy-First AI"

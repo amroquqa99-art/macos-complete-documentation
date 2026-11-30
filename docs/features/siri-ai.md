@@ -57,16 +57,16 @@
 
 | الوصف | الصورة |
 |---|---|
-| macOS Tahoe 26 — Messages (Write with Siri) | ![Messages](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Messages-250609_big.jpg.large.jpg) |
-| macOS Tahoe 26 — Control Center | ![Control Center](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Control-Center-250609_big.jpg.large.jpg) |
-| macOS Golden Gate — About This Mac | ![About This Mac](https://cdsassets.apple.com/live/7WUAS350/images/macos/golden-gate/macos-27-golden-gate-apple-menu-about-this-mac.png) |
+| macOS Tahoe 26 — Messages (Write with Siri) | ![Messages](../assets/features/tahoe-messages.jpg) |
+| macOS Tahoe 26 — Control Center | ![Control Center](../assets/features/tahoe-control-center.jpg) |
+| macOS Golden Gate — About This Mac | ![About This Mac](../assets/current/about-this-mac.png) |
 
 ### 🎬 فيديوهات
 
 | الموضوع | الرابط |
 |---|---|
 | WWDC 2026 — macOS Golden Gate | https://developer.apple.com/wwdc26/ |
-| WWDC 2025 — Building App Intents for Apple Intelligence | https://developer.apple.com/videos/play/wwdc2025/705/ |
+| WWDC 2025 — Explore new advances in App Intents | https://developer.apple.com/videos/play/wwdc2025/275/ |
 
 ## 🔗 مراجع
 

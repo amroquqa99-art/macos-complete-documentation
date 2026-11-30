@@ -1,0 +1,4 @@
+[
+  {"id": "dock.visibility.reveal-return", "events": ["enable-auto-hide-while-away-and-settle", "reach-configured-edge-and-settle", "leave-interaction-region-and-settle", "disable-auto-hide-and-settle"], "expected": "pinned-visible"},
+  {"id": "dock.visibility.disable-while-revealed", "events": ["enable-auto-hide-while-away-and-settle", "reach-configured-edge-and-settle", "disable-auto-hide-and-settle"], "expected": "pinned-visible"}
+]

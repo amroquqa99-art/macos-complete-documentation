@@ -44,10 +44,21 @@ docs/
 │   ├── compatibility.md
 │   ├── update-channels.md
 │   └── security-updates.md
+├── assets/                         ← كل الصور مخزّنة داخل المستودع
+│   ├── history/                    ← 26 لقطة شاشة تاريخية (System 7.6.1 → macOS 27)
+│   ├── current/                    ← 10 صور رسمية للإصدار الحالي (Apple)
+│   ├── features/                   ← 11 صورة Apple Intelligence و macOS Tahoe 26
+│   ├── videos/                     ← 20 صورة مصغّرة لفيديوهات WWDC
+│   ├── SOURCES.md                  ← جدول المصادر والتحقق (عربي)
+│   └── SOURCES.json                ← النسخة الآلية من نفس البيانات
+├── media/
+│   └── README.md                   ← معرض كل الوسائط في صفحة واحدة
 └── github-publish/
     ├── repo-structure.md
     ├── ci-cd-workflows.md
     └── contribution-guide.md
+
+tools/                              ← أدوات التحقق الآلي وتوليد الوثائق
 ```
 
 ---
@@ -56,7 +67,7 @@ docs/
 
 ```bash
 # استنساخ المستودع (بعد رفعه على GitHub)
-git clone https://github.com/<your-user>/macos-complete-documentation.git
+git clone https://github.com/amroquqa99-art/macos-complete-documentation.git
 cd macos-complete-documentation
 
 # عرض الملفات محلياً
@@ -99,6 +110,41 @@ cd website && npm run start
 | **نشر على GitHub** | `github-publish/repo-structure.md` | هيكل المجلدات، التسمية، README، تراخيص |
 | **CI/CD** | `github-publish/ci-cd-workflows.md` | GitHub Actions لإنشاء Changelog، فحص الروابط، نشر Pages |
 | **دليل المساهمة** | `github-publish/contribution-guide.md` | كيفية إضافة إصدار جديد، تنسيق، مراجعة |
+| **مصادر الوسائط والتحقق** | `assets/SOURCES.md` | جدول عربي: مصدر كل صورة ورخصتها وبصمتها وطريقة التحقق منها |
+| **بيان الوسائط (آلي)** | `assets/SOURCES.json` | نفس البيانات بصيغة قابلة للقراءة آلياً، تقرأها أداة التحقق |
+| **معرض الوسائط** | `media/README.md` | كل الصور والفيديوهات في صفحة واحدة، بمسارات نسبية |
+
+---
+
+## 📸 الوسائط — قاعدة المسارات
+
+**كل صورة داخل التوثيق تُشارَك بمسار نسبي محلي**، لا برابط خارجي:
+
+```
+docs/<القسم>/<الملف>.md   →   ../assets/<القسم>/<الملف>
+```
+
+| القسم | ما يحتويه | العدد |
+|---|---|---|
+| `assets/history/` | لقطات شاشة لكل إصدارات macOS (Wikimedia) | 26 |
+| `assets/current/` | صور Apple الرسمية للإصدار الحالي macOS 27 | 10 |
+| `assets/features/` | صور Apple Intelligence و macOS Tahoe 26 (Newsroom) | 11 |
+| `assets/videos/` | صور مصغّرة لفيديوهات WWDC (Apple Developer) | 20 |
+
+**الروابط الخارجية مسموحة في مكانين فقط:** جدول مصادر الصور (استشهاد)،
+وروابط صفحات فيديوهات WWDC. أما الصور نفسها فداخل المستودع حصراً.
+
+**التحقق الآلي:**
+
+```bash
+python3 tools/verify_media.py    # تطابق البصمات + كل مرجع صورة نسبي ويوجد
+python3 -m unittest discover -s tools -p 'test_*.py' -v
+python3 tools/link_checker.py    # فحص الروابط الخارجية
+```
+
+> كل عنصر موثّق بمصدره ورخصته وطريقة التحقق منه في
+> [`assets/SOURCES.md`](assets/SOURCES.md) — والتوثيق لا يقبل صورة بلا مصدر
+> قابل للتحقق.
 
 ---
 
@@ -127,22 +173,22 @@ cd website && npm run start
 - **اللغة**: العربية (الرئيسية) + المصطلحات التقنية بالإنجليزية
 - **التنسيق**: Markdown (GFM) مع جداول، قوائم، روابط داخلية
 - **المراجع**: روابط رسمية (Apple.com، support.apple.com، developer.apple.com) + مصادر موثوقة (Ars Technica، MacRumors، 9to5Mac، Macworld، The Verge)
-- **الصور/الرسوم**: يُفضل روابط لصور Apple الرسمية أو لقطات شاشة من النسخة التجريبية (مع احترام حقوق النشر)
-- **الترخيص**: MIT License (للنصوص) — الصور تبقى ملكاً لـ Apple
+- **الصور/الرسوم**: تُنزَّل **داخل المستودع** إلى `assets/<القسم>/` وتُسجَّل في `assets/SOURCES.json` (المصدر، SHA-256، وSHA-1 لصور Wikimedia، الأبعاد، الرخصة، طريقة التحقق) — ثم تُشارَك بمسار نسبي فقط
+- **الترخيص**: MIT License (للنصوص) — صور Apple تبقى © Apple Inc.، ولقطات Wikipedia تبقى «استخدام عادل» (Fair use) كما توثّقها ويكيميديا
 
 ---
 
 ## 📄 الترخيص
 
 هذا المشروع مرخص تحت **MIT License** — راجع ملف `LICENSE` للتفاصيل.
-محتوى Apple (أسماء، لقطات شاشة، أيقونات) يظل ملكاً لشركة Apple Inc. ويستخدم هنا لأغراض التوثيق التعليمي فقط.
+محتوى Apple (أسماء، لقطات شاشة، أيقونات) يظل ملكاً لشركة Apple Inc. ويستخدم هنا لأغراض التوثيق التعليمي فقط، ولقطات Wikipedia ملفات «استخدام عادل» (Fair use) كما توثّقها ويكيميديا نفسها. رابط صفحة المصدر لكل صورة في [`assets/SOURCES.md`](assets/SOURCES.md).
 
 ---
 
 ## 🤝 المساهمة
 
 نرحب بالمساهمات! راجع [`github-publish/contribution-guide.md`](github-publish/contribution-guide.md) للبدء.
-لأي استفسار أو اقتراح، افتح [Issue](https://github.com/<your-user>/macos-complete-documentation/issues) أو [Discussion](https://github.com/<your-user>/macos-complete-documentation/discussions).
+لأي استفسار أو اقتراح، افتح [Issue](https://github.com/amroquqa99-art/macos-complete-documentation/issues).
 
 ---
 

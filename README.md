@@ -2,6 +2,13 @@
 
 > **مشروع مفتوح المصدر** يوثق نظام macOS منذ أول إصدار (1984) حتى الإصدار الأحدث (macOS 27.2.1 Golden Gate، نوفمبر 2026)، ليكون مرجعاً شاملاً للمطورين والمصممين — خصوصاً من يريد بناء ثيم أو توزيعة لينكس تحاكي macOS بدقة متناهية (الشكل، السلاسة، التجربة).
 
+> 📸 **كل الصور المعروضة في هذا التوثيق مخزّنة داخل المستودع نفسه** تحت
+> `docs/assets/` — لا صور "مستضافة خارجياً" قد تتعطّل. كل صورة موثّقة بمصدرها
+> ورخصتها وبصمتها الرقمية وطريقة التحقق منها في
+> [`docs/assets/SOURCES.md`](docs/assets/SOURCES.md).
+
+**[macOS Complete Engineering Atlas](macOS-Engineering-Atlas/00_START_HERE.md)** — المواصفات الهندسية ثنائية اللغة، وسجل الأدلة، وفهرس المكونات، وطبقة إعادة التنفيذ على Linux.
+
 ## 🎯 الهدف
 
 | ماذا يقدم هذا التوثيق؟ | لمن؟ |
@@ -38,10 +45,32 @@ docs/
 │   ├── compatibility.md
 │   ├── update-channels.md
 │   └── security-updates.md
+├── assets/                         ← كل الصور مخزّنة داخل المستودع
+│   ├── history/                    ← 26 لقطة شاشة تاريخية (System 7.6.1 → macOS 27)
+│   ├── current/                    ← 10 صور رسمية للإصدار الحالي (Apple)
+│   ├── features/                   ← 11 صورة Apple Intelligence و macOS Tahoe 26
+│   ├── videos/                     ← 20 صورة مصغّرة لفيديوهات WWDC
+│   ├── SOURCES.md                  ← جدول المصادر والتحقق (عربي)
+│   └── SOURCES.json                ← النسخة الآلية من نفس البيانات
+├── media/
+│   └── README.md                   ← معرض كل الوسائط في صفحة واحدة
 └── github-publish/
     ├── repo-structure.md
     ├── ci-cd-workflows.md
     └── contribution-guide.md
+
+tools/                              ← أدوات التحقق الآلي
+├── verify_media.py                 ← يتأكد أن كل صورة موجودة ومطابقة وأن كل مرجع نسبي
+├── link_checker.py                 ← يفحص الروابط الخارجية وروابط التحويل
+├── generate_sources_md.py          ← يولّد SOURCES.md من البيان
+├── generate_media_gallery.py       ← يولّد docs/media/README.md
+├── asset_order.py                  ← الترتيب الزمني للإصدارات
+└── test_*.py                       ← اختبارات وحدة لكل أداة
+
+.github/workflows/verify-media.yml  ← CI يشغّل التحقق في كل push و PR
+CHANGELOG.md                        ← سجل التغييرات
+CONTRIBUTING.md                     ← دليل المساهمة
+LICENSE                             ← رخصة MIT (للنصوص)
 ```
 
 ## 🚀 البدء السريع
@@ -69,7 +98,64 @@ git push -u origin main
 | `docs/features/` | apple-intelligence.md، siri-ai.md، visual-intelligence.md | ميزات Apple Intelligence، Siri AI، Visual Intelligence |
 | `docs/ui-design/` | liquid-glass.md، icons-typography.md، motion-accessibility.md، linux-reference.md | تصميم الواجهة: Liquid Glass، الأيقونات، الخطوط، الحركة، مرجع محاكاة لينكس |
 | `docs/upgrades-maintenance/` | compatibility.md، update-channels.md، security-updates.md | التوافق، قنوات التحديث، الأمان |
+| `docs/assets/` | SOURCES.md، SOURCES.json | مصادر كل صورة ورخصتها وطريقة التحقق منها |
+| `docs/media/` | README.md | معرض الوسائط الكامل (صور + فيديوهات WWDC) |
 | `docs/github-publish/` | repo-structure.md، ci-cd-workflows.md، contribution-guide.md | دليل النشر على GitHub، CI/CD، إرشادات المساهمة |
+| `tools/` | verify_media.py، link_checker.py، generate_sources_md.py، generate_media_gallery.py، asset_order.py | أدوات التحقق الآلي وتوليد الوثائق |
+| `.github/workflows/` | verify-media.yml | خط CI يشغّل التحقق في كل push و PR |
+| — | `CHANGELOG.md`، `CONTRIBUTING.md`، `LICENSE` | سجل التغييرات، دليل المساهمة، الرخصة |
+
+## 📸 الوسائط والتحقق
+
+| المورد | العدد | المصدر | طريقة التحقق |
+|---|---|---|---|
+| لقطات التاريخ | 26 | Wikimedia / Wikipedia | **SHA-1** مطابق لقيمة `imageinfo` API + الأبعاد + caption المقال |
+| صور الإصدار الحالي | 10 | Apple — `apple.com/os/macos/` | HTTP 200 + `image/*` + أبعاد + مسار الأصل في HTML Apple + `alt` الأصلي |
+| صور الميزات | 11 | Apple — Newsroom (Tahoe 26) | HTTP 200 + `image/*` + أبعاد + اسم الملف في HTML المقال |
+| صور مصغّرة لفيديوهات WWDC | 20 | Apple Developer | HTTP 200 + أبعاد + عنوان الجلسة مطابق + المدة من قائمتين مستقلتين |
+
+**جدول التفاصيل الكامل**: [`docs/assets/SOURCES.md`](docs/assets/SOURCES.md) ·
+**معرض الوسائط**: [`docs/media/README.md`](docs/media/README.md)
+
+### كيف تتحقق محلياً؟
+
+```bash
+# 1) تطابق البصمات والأبعاد + سلامة كل مرجع صورة في التوثيق
+python3 tools/verify_media.py
+
+# 2) اختبارات وحدة لكل الأدوات
+python3 -m unittest discover -s tools -p 'test_*.py' -v
+
+# 3) فحص كل الروابط الخارجية (روابط ميتة أو تحويل غير متوقع)
+python3 tools/link_checker.py
+
+# 4) إعادة توليد وثيقة المصادر ومعرض الوسائط بعد أي إضافة
+python3 tools/generate_sources_md.py
+python3 tools/generate_media_gallery.py
+```
+
+> **لماذا لا تُنزَّل الفيديوهات؟** حدّ GitHub المجاني للوسائط 10 ميغابايت
+> للملف، وملفات WWDC الرسمية مقيسة عند 45–235 ميغابايت؛ كما أن GitHub
+> يقتطع وسم `<video>` من Markdown. لذلك نخزّن **الصورة المصغّرة** محلياً
+> ونضع رابط صفحة الجلسة الرسمية بجوارها. التفاصيل في
+> [`docs/media/README.md`](docs/media/README.md).
+
+## 🔄 كيف تُحدَّث التوثيق عند صدور إصدار جديد من macOS؟
+
+1. **أنشئ** `docs/current-version/macos-<NN>-<name>.md`، وانقل الملف السابق
+   إلى `docs/history/versions/`.
+2. **حدّث** `docs/history/macos-version-timeline.md` — أضف الإصدار الجديد
+   وصورته بالترتيب الزمني.
+3. **نزّل** الصور الجديدة إلى `docs/assets/current/` وسجّلها في
+   `docs/assets/parts/<part>.json` (المصدر، SHA-256، الأبعاد، الرخصة،
+   طريقة التحقق) — أو أضف إدخالاً مباشرة في `docs/assets/SOURCES.json`.
+4. **أعد التوليد**: `python3 tools/generate_sources_md.py` و
+   `python3 tools/generate_media_gallery.py`، ثم `python3 tools/merge_manifest.py`
+   أو ادمج الأجزاء يدوياً في `SOURCES.json`.
+5. **حدّث** أرقام البناء و CVEs من Apple Support و Security Guide في
+   `docs/upgrades-maintenance/security-updates.md`، وأرقام البناء في
+   `docs/current-version/system-overview.md`.
+6. **حدّث** `CHANGELOG.md`، ثم شغّل أدوات التحقق الثلاث، ثم افتح PR.
 
 ## 🚀 كيفية نشر التوثيق على GitHub
 
@@ -79,6 +165,7 @@ git push -u origin main
    git init
    git add .
    git commit -m "Initial commit: macOS complete documentation"
+   ```
 3. **أضف رابطًا محليًا**:
    ```bash
    git remote add origin https://github.com/username/macos-complete-documentation.git
@@ -91,7 +178,8 @@ git push -u origin main
 ## 📜 الترخيص
 
 - **النصوص**: مرخصة تحت **MIT License** (ملف `LICENSE`).
-- **المحتوى المرتبط بـ Apple**: يبقى ملكًا لشركة Apple Inc. ويُستخدم هنا لأغراض توثيق تعليمية فقط.
+- **صور Apple**: تبقى © Apple Inc.، وتُستخدم هنا لأغراض توثيقية وتعليمية مع نسبة العمل — رابط صفحة المصدر لكل صورة في [`docs/assets/SOURCES.md`](docs/assets/SOURCES.md).
+- **لقطات Wikipedia**: ملفات «استخدام عادل» (Fair use) كما توثّقها ويكيميديا نفسها — رابط صفحة الملف الأصلي لكل لقطة في [`docs/assets/SOURCES.md`](docs/assets/SOURCES.md).
 
 ## 🤝 المساهمة
 

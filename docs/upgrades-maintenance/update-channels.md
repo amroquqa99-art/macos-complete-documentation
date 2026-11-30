@@ -53,9 +53,9 @@ sw_vers -buildVersion
 
 ## 🔗 مراجع
 
-- Software Update: https://support.apple.com/guide/macos-help/mh35478/mac
+- Software Update: https://support.apple.com/guide/mac-help/keep-your-mac-up-to-date-mchlpx1065/mac
 - Apple Beta Program: https://beta.apple.com
-- Rapid Security Response: https://support.apple.com/en-us/121300
+- Background Security Improvements: https://support.apple.com/en-us/102657
 
 ---
 

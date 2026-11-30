@@ -58,7 +58,7 @@ sw_vers
 ## 🔗 مراجع
 
 - توافق macOS 27: https://support.apple.com/en-us/127257#compatibility
-- ترقية macOS: https://support.apple.com/guide/macos-help/upgrade-macos-mh35478/mac
+- ترقية macOS: https://support.apple.com/en-us/127455
 
 ---
 

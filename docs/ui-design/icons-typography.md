@@ -45,7 +45,7 @@
 ## 5. المراجع
 
 - Human Interface Guidelines — Icons: https://developer.apple.com/design/human-interface-guidelines/icons/
-- SF Pro Display: https://developer.apple.com/fonts/sfpro/
+- SF Pro: https://developer.apple.com/fonts/
 
 ---
 

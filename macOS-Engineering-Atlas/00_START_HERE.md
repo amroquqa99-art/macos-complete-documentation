@@ -1,0 +1,9 @@
+# macOS Complete Engineering Atlas
+
+مرجع هندسي ثنائي اللغة قيد البناء. ابدأ من [الفهرس](MASTER_INDEX.md)، ثم [النظام المرجعي](02_REFERENCE_SYSTEM.md) و[مصفوفة القبول](ACCEPTANCE_MATRIX.md). يفرق الفهرس بين ما اكتُشف وما له مواصفة أولية، وتفصل التقارير بين اختبارات البيانات واختبارات التطابق مع macOS.
+
+A bilingual engineering reference in progress. Start with the [index](MASTER_INDEX.md), [reference system](02_REFERENCE_SYSTEM.md), and [acceptance matrix](ACCEPTANCE_MATRIX.md). The catalog distinguishes discovered components from initial specifications. Reports distinguish data checks from macOS fidelity tests.
+
+```sh
+python3 -B -m unittest discover -s macOS-Engineering-Atlas/25_TEST_SCENARIOS -v
+```

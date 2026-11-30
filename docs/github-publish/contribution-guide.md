@@ -54,8 +54,8 @@ Body:
 
 ## 🔗 مراجع
 
-- دليل المساهمة: https://github.com/<your-user>/macos-complete-documentation/blob/main/CONTRIBUTING.md
-- دفتر العمل: https://github.com/<your-user>/macos-complete-documentation/issues
+- [دليل المساهمة](../../CONTRIBUTING.md)
+- دفتر العمل: https://github.com/amroquqa99-art/macos-complete-documentation/issues
 
 ---
 

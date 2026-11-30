@@ -1,0 +1,16 @@
+# الفهرس الهندسي / Engineering index
+
+| Component / المكوّن | Search terms / مصطلحات البحث | Specification / المواصفة | Translation / إعادة التنفيذ |
+|---|---|---|---|
+| `shell.dock` | auto-hide, magnification, bounce, badgeLabel, NSDockTile, Separate Spaces, تصغير، تكبير، إخفاء | [Dock](05_DESKTOP_SHELL/dock.md) · [Motion](08_MOTION_AND_ANIMATION/dock.md) · [Tokens](23_DESIGN_TOKENS/dock.json) · [States](24_STATE_MACHINES/dock.json) | [Linux Dock](19_LINUX_IMPLEMENTATION/dock.md) |
+| `arch.xnu` | Darwin, Mach, BSD, IOKit, osfmk, libsyscall, نواة | [XNU](04_SYSTEM_ARCHITECTURE/xnu.md) | |
+| `app.finder` | Gallery, Column view, Smart Folder, preview, tags, وسوم | [Finder](10_NATIVE_APPLICATIONS/finder.md) | |
+| `shell.spotlight` | Quick Look, Quick Actions, Command-Space, البحث | [Spotlight](05_DESKTOP_SHELL/spotlight.md) | |
+| `app.system-settings` | panes, Desktop & Dock, preferences, إعدادات | [System Settings](10_NATIVE_APPLICATIONS/system-settings.md) | |
+
+- [كل المعرّفات / Full discovery catalog](28_COVERAGE_MATRIX/components.csv)
+- [طبقة ترجمة Linux / Linux translation layer](19_LINUX_IMPLEMENTATION/README.md)
+- [التاريخ / Historical timeline](../docs/history/macos-version-timeline.md)
+- [الأدلة المرئية المحلية / Vendored visual evidence](21_EVIDENCE_LIBRARY/README.md)
+- [الفجوات المعروفة / Known unknowns](29_KNOWN_UNKNOWNS/README.md)
+- [حالة التنفيذ / Checkpoint](CHECKPOINT.md)

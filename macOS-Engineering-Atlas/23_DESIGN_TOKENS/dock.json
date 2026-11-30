@@ -1,0 +1,21 @@
+{
+  "component": "shell.dock",
+  "reference_build": "26B131",
+  "reference_tokens": [
+    {"id": "dock.tile.side.min", "unit": "pt", "status": "UNKNOWN", "value": null},
+    {"id": "dock.tile.side.max", "unit": "pt", "status": "UNKNOWN", "value": null},
+    {"id": "dock.tile.side.magnified.max", "unit": "pt", "status": "UNKNOWN", "value": null},
+    {"id": "dock.tile.magnification.kernel", "unit": null, "status": "UNKNOWN", "value": null},
+    {"id": "dock.tile.gap", "unit": "pt", "status": "UNKNOWN", "value": null},
+    {"id": "dock.separator.thickness", "unit": "pt", "status": "UNKNOWN", "value": null},
+    {"id": "dock.container.corner-radius", "unit": "pt", "status": "UNKNOWN", "value": null},
+    {"id": "dock.container.backdrop-filter", "unit": null, "status": "UNKNOWN", "value": null},
+    {"id": "dock.reveal.edge-threshold", "unit": "pt", "status": "UNKNOWN", "value": null},
+    {"id": "dock.reveal.delay", "unit": "ms", "status": "UNKNOWN", "value": null},
+    {"id": "dock.reveal.duration", "unit": "ms", "status": "UNKNOWN", "value": null},
+    {"id": "dock.hide.delay", "unit": "ms", "status": "UNKNOWN", "value": null},
+    {"id": "dock.hide.duration", "unit": "ms", "status": "UNKNOWN", "value": null},
+    {"id": "dock.launch.bounce.duration", "unit": "ms", "status": "UNKNOWN", "value": null},
+    {"id": "dock.minimize.easing", "unit": null, "status": "UNKNOWN", "value": null}
+  ]
+}

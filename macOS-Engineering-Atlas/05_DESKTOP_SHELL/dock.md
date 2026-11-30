@@ -1,0 +1,38 @@
+# `shell.dock` — Dock
+
+النطاق | Scope: macOS 27 family documentation; target build `26B131`; no run on that build.
+
+| # | Field | العربية / English |
+|---:|---|---|
+| 1 | ID | `shell.dock` |
+| 2 | Name | Dock؛ الإعدادات في `Desktop & Dock` / Dock; configured in Desktop & Dock. |
+| 3 | Purpose | فتح التطبيقات والوصول إلى العناصر والنوافذ المصغّرة. / Open apps and access items and minimized windows. See `apple.dock.guide`. |
+| 4 | Location | يسار الشاشة أو أسفلها أو يمينها وفق الإعداد. / Left, bottom or right edge, configurable (`dock.geometry-controls`). |
+| 5 | History | لا مقارنة بين الإصدارات في هذا السجل. / Historical comparison pending; historical screenshots cannot establish current geometry. |
+| 6 | Appearance | يمكن إظهار نقطة أسفل أيقونة التطبيق المفتوح؛ الشارة منفصلة عن حالة تشغيله. / A configurable dot marks open apps; a badge is distinct from running state (`dock.presentation`, `dock.public-api`). |
+| 7 | Geometry | الحجم والتكبير قابلان للضبط؛ الحدود والفجوات والهندسة أثناء التحويم `UNKNOWN`. / Size and magnification are adjustable; limits, gaps and hover geometry remain `UNKNOWN` ([tokens](../23_DESIGN_TOKENS/dock.json)). |
+| 8 | Colors and material | لا قيم مثبتة لمعاملات الخلفية أو الانكسار أو اختلافها بالمظهر. / No verified backdrop or refraction coefficients, including appearance variants. |
+| 9 | Layers | يفصل وصف القياس بين الخلفية والحاوية والأيقونة والمؤشر والشارة؛ ترتيب التركيب الداخلي `UNKNOWN`. / Annotate backdrop, container, icon, indicator and badge separately; internal composition order is `UNKNOWN`. |
+| 10 | States | نموذج الرؤية: `pinned-visible`, `auto-hidden`, `auto-visible`. حالة تشغيل التطبيق والنافذة مستقلة في النموذج. / Visibility model is separate from app and window state. |
+| 11 | Triggers | وصول المؤشر للحافة المكوّنة، تغيير الإعداد، فتح تطبيق أو تصغير نافذة. / Configured edge arrival, setting change, app open or window minimize (`dock.visibility`, `dock.presentation`). |
+| 12 | Transitions | جدول [حالات الرؤية](../24_STATE_MACHINES/dock.json) يصف وضع الاستقرار لشاشة واحدة؛ ترتيب الأحداث الوسيطة `UNKNOWN`. / The state table models settled single-display outcomes; intermediate ordering is `UNKNOWN`. |
+| 13 | Input | مؤشر فوق الأيقونة للتكبير عند التفعيل؛ يلزم اختبار منفصل للوحة المفاتيح والسحب وتغيير هدف النقر أثناء التكبير. / Hover magnifies when enabled; keyboard, drag and moving hit-target behavior require separate tests. |
+| 14 | Output | تأثير التصغير وموضعه قابلان للضبط؛ لا تتحول النقطة إلى دليل على وجود نافذة. / Minimize effect and destination are configurable; the running indicator does not count windows (`dock.presentation`). |
+| 15 | Motion | فتح التطبيقات قد يُظهر ارتداداً عند تفعيل الخيار. / Launch bounce is configurable. See the [motion timeline](../08_MOTION_AND_ANIMATION/dock.md) for missing endpoints and timing (`dock.presentation`). |
+| 16 | Sound | الصوت المقترن بكل إجراء `UNKNOWN`. / Event-specific audio is `UNKNOWN`. |
+| 17 | Dependencies | ظروف الاختبار: إعدادات Dock، الشاشة، المساحات، حالة التطبيق والنافذة، وخيارات الوصول. / Test dependencies: Dock settings, display, Spaces, app/window state and accessibility settings. |
+| 18 | Relations | `shell.spaces` يؤثر في توفر Dock على الشاشات؛ `window.minimize` يغيّر الوجهة وفق الإعداد؛ `app.system-settings` يضم عناصر التحكم. / Spaces affects display availability; minimize follows the configured destination; System Settings hosts the controls. |
+| 19 | Public API | `NSDockTile`, `badgeLabel`, `contentView` لتخصيص البلاطات. / AppKit exposes tile customization (`dock.public-api`); this is no API contract for shell reveal or compositor behavior. |
+| 20 | Edge cases | أولوية الحافة عند سحب عنصر أو فتح قائمة، وفقدان الشاشة أثناء إظهار Dock، وFull Screen: `UNKNOWN`. / Edge precedence during drag or menu use, display loss mid-reveal and fullscreen behavior: `UNKNOWN`. |
+| 21 | Preferences | الحجم، التكبير، الموضع، الإخفاء، التصغير، الارتداد، مؤشر التشغيل، والاقتراحات/العناصر الأخيرة. / Size, magnification, position, auto-hide, minimize, bounce, indicator and suggestions/recents. Clean-install values unobserved. |
+| 22 | Accessibility | قارن Reduce Motion وReduce Transparency وVoiceOver منفردة ثم مجتمعة. / Capture each toggle separately, then in combination. Apple documents settings; Dock-specific deltas and VoiceOver traversal remain unverified (`dock.ax-settings`). |
+| 23 | Variants | مع `Displays have separate Spaces` يتاح Dock على كل الشاشات؛ وإلا فهو على الرئيسية. / Separate Spaces makes the Dock available on all displays; otherwise it appears on the main display. This does not establish simultaneous visibility (`dock.display-availability`). |
+| 24 | Implementation | افصل مصدر حالة التطبيق عن العرض، ومزوّد حواف الشاشات عن مخطط الحالات. / Separate app-state ownership, edge delivery and visual rendering; see [Linux translation](../19_LINUX_IMPLEMENTATION/dock.md). |
+| 25 | Algorithms | لا خوارزمية Apple معلومة؛ توجد دالة تكبير مستقلة في طبقة Linux. / Apple's kernel is unknown; a clean-room candidate is in the Linux layer. |
+| 26 | Evidence | [سجل الادعاءات / Claim registry](../SOURCES.json). لا تسجيل زمني من `26B131`؛ [صور المستودع](../../docs/assets/SOURCES.md) لا تمنح قياساً سلوكياً. / No `26B131` time series; vendored visuals do not supply behavioral measurements. |
+| 27 | Verification | [مسارات آلية](../25_TEST_SCENARIOS/dock.json) و[إجراءات قياس](../22_MEASUREMENTS/dock.md). / Executable traces and capture procedure; traces validate consistency of the model only. |
+| 28 | Acceptance | لكل إعداد قابل للرصد، قارِن البداية والنهاية والوجهة في نفس التهيئة، وسجّل زمن الحدث والأثر قبل تحديد سماحية رقمية. / For each observable control, compare endpoints and destination on the same fixture; record input/output timing before setting any numeric tolerance. |
+| 29 | Sources | `apple.dock.settings`, `apple.dock.guide`, `apple.motion.guide`, `apple.display.ax`, `apple.docktile`. |
+| 30 | Confidence | `VERIFIED_OFFICIAL` لخيارات Apple الموثقة؛ `INFERRED` لنموذج الحالات. / Official for documented controls; inferred for the visibility abstraction. |
+| 31 | Unknowns | علاقة موضع المؤشر بأحجام الجيران، عكس الاتجاه، حدود الالتقاط وسلوك RTL. / Neighbor response, reversal, hit thresholds and RTL behavior remain unknown. |
+| 32 | Limitations | لا وصول هنا إلى تشغيل الإصدار أو التقاط الإطارات، ولا ربط للواجهة بشيفرة داخلية. / No runtime capture or attribution to private implementation. |

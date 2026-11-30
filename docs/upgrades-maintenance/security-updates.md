@@ -19,7 +19,7 @@
 
 ## 3. كيفية معرفة CVE
 
-- Apple تنشر CVE على: https://support.apple.com/en-us/HT201222
+- Apple تنشر CVE على: https://support.apple.com/en-us/100100
 - لكل تحديث أمان، Apple تدرج CVE IDs (مثال: CVE-2026-XXXXX).
 
 ## 4. نافذة الدعم الأمني
@@ -44,7 +44,7 @@ sudo defaults write /Library/Preferences/com.apple.SoftwareUpdate ConfigDataInst
 
 ## 🔗 مراجع
 
-- Apple Security Updates: https://support.apple.com/en-us/HT201222
+- Apple Security Updates: https://support.apple.com/en-us/100100
 - macOS 27.2.1 Release Notes: https://support.apple.com/en-us/127257
 
 ---

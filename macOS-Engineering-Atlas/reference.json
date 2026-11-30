@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-11-29",
+  "stable": {"name": "macOS Golden Gate", "version": "27.2.1", "build": "26B131", "channel": "public", "claims": ["release.public", "release.build"]},
+  "beta": {"name": "macOS Golden Gate", "version": "27.3 beta 2", "build": "26C5047e", "channel": "beta", "claims": ["release.beta"]},
+  "compatibility_source": "apple.compatibility",
+  "compatibility_claim": "release.compatibility",
+  "stable_cpu_architectures": ["arm64"],
+  "runtime_observed": false,
+  "clean_install_defaults": {"status": "UNKNOWN", "value": null},
+  "fixture_axes": ["hardware_model", "architecture", "display_count", "display_scale", "refresh_hz", "input_device", "locale", "region", "appearance", "accessibility", "network", "apple_account"],
+  "fixture_values": null
+}

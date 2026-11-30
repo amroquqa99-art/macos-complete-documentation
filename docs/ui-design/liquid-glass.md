@@ -71,9 +71,9 @@ Liquid Glass هي مادة شفافة وزجاجية تُظهر تفاعلها �
 
 | الوصف | الصورة |
 |---|---|
-| macOS Tahoe 26 — Hero (Liquid Glass) | ![Hero](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-hero-250609_big.jpg.large.jpg) |
-| macOS Tahoe 26 — Lock Screen | ![Lock Screen](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Lock-Screen-250609_big.jpg.large.jpg) |
-| macOS Tahoe 26 — Control Center | ![Control Center](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Control-Center-250609_big.jpg.large.jpg) |
+| macOS Tahoe 26 — Hero (Liquid Glass) | ![Hero](../assets/features/tahoe-hero.jpg) |
+| macOS Tahoe 26 — Lock Screen | ![Lock Screen](../assets/features/tahoe-lock-screen.jpg) |
+| macOS Tahoe 26 — Control Center | ![Control Center](../assets/features/tahoe-control-center.jpg) |
 
 ### 🎬 فيديوهات
 
@@ -85,12 +85,12 @@ Liquid Glass هي مادة شفافة وزجاجية تُظهر تفاعلها �
 ## 8. المراجع
 
 - WWDC 2025 — WWDC25 — Liquid Glass: https://developer.apple.com/videos/play/wwdc2025/219/
-- Apple Support — Liquid Glass: https://support.apple.com/guide/macos-help/mh-mac-28f8d8f8c3d3/mac
+- Apple Support — Appearance: https://support.apple.com/guide/mac-help/change-appearance-settings-mchlp1225/mac
 
 ---
 
 ## 9. روابط سريعة
 
-- [Liquid Glass Slider Settings](https://support.apple.com/guide/macos-help/mh-mac-28f8d8f8c3d3/mac)
-- [Accessibility — Reduce Transparency](https://support.apple.com/guide/macos-help/mh-mac-28f8d8f8c3d3/mac)
-- [Human Interface Guidelines — Liquid Glass](https://developer.apple.com/design/human-interface-guidelines/designing/glass/)
+- [Liquid Glass Slider Settings](https://support.apple.com/guide/mac-help/change-appearance-settings-mchlp1225/mac)
+- [Accessibility — Reduce Transparency](https://support.apple.com/guide/mac-help/change-display-settings-for-accessibility-unac089/mac)
+- [Human Interface Guidelines — Liquid Glass](https://developer.apple.com/design/human-interface-guidelines/materials#Liquid-Glass)

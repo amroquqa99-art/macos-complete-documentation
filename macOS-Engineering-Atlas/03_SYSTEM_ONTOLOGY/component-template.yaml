@@ -1,0 +1,33 @@
+# Keep identifiers and evidence labels stable across language variants.
+id: null
+names: { official: null, aliases: [] }
+purpose: { ar: null, en: null }
+location: null
+history: []
+appearance: null
+geometry: []
+materials: []
+layers: []
+states: []
+triggers: []
+transitions: []
+input: []
+output: []
+motion: []
+sound: []
+dependencies: []
+relations: []
+public_apis: []
+edge_cases: []
+preferences: []
+accessibility: []
+variants: []
+implementation_requirements: []
+algorithms: []
+evidence: []
+verification: []
+acceptance: []
+sources: []
+confidence: null
+unknowns: []
+limitations: []

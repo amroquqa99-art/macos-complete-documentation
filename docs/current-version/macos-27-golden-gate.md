@@ -164,20 +164,20 @@ Apple تصدر تحديثات الأمان للإصدار الرئيسي الح�
 
 | الوصف | الصورة |
 |---|---|
-| About This Mac (macOS 27 Golden Gate) | ![About This Mac — macOS 27 Golden Gate](https://cdsassets.apple.com/live/7WUAS350/images/macos/golden-gate/macos-27-golden-gate-apple-menu-about-this-mac.png) |
+| About This Mac (macOS 27 Golden Gate) | ![About This Mac — macOS 27 Golden Gate](../assets/current/about-this-mac.png) |
 
 ### macOS 26 Tahoe — لقطات رسمية (Apple Newsroom)
 
 | الوصف | الصورة |
 |---|---|
-| Hero (macOS Tahoe 26) | ![macOS Tahoe 26 Hero](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-hero-250609_big.jpg.large.jpg) |
-| Lock Screen (Liquid Glass) | ![Lock Screen](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Lock-Screen-250609_big.jpg.large.jpg) |
-| Control Center | ![Control Center](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Control-Center-250609_big.jpg.large.jpg) |
-| Messages | ![Messages](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Messages-250609_big.jpg.large.jpg) |
-| Safari | ![Safari](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Safari-250609_big.jpg.large.jpg) |
-| Image Playground (Apple Intelligence) | ![Image Playground](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Image-Playground-with-ChatGPT-250609_big.jpg.large.jpg) |
-| Live Translation | ![Live Translation](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Live-Translation-250609_big.jpg.large.jpg) |
-| Shortcuts (Natural Language) | ![Shortcuts](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-Apple-Intelligence-Shortcuts-Notes-250609_big.jpg.large.jpg) |
+| Hero (macOS Tahoe 26) | ![macOS Tahoe 26 Hero](../assets/features/tahoe-hero.jpg) |
+| Lock Screen (Liquid Glass) | ![Lock Screen](../assets/features/tahoe-lock-screen.jpg) |
+| Control Center | ![Control Center](../assets/features/tahoe-control-center.jpg) |
+| Messages | ![Messages](../assets/features/tahoe-messages.jpg) |
+| Safari | ![Safari](../assets/features/tahoe-safari.jpg) |
+| Image Playground (Apple Intelligence) | ![Image Playground](../assets/features/tahoe-image-playground.jpg) |
+| Live Translation | ![Live Translation](../assets/features/tahoe-live-translation.jpg) |
+| Shortcuts (Natural Language) | ![Shortcuts](../assets/features/tahoe-shortcuts.jpg) |
 
 ### 🎬 فيديوهات رسمية (WWDC)
 

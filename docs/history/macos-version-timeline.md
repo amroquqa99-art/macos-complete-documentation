@@ -100,49 +100,49 @@
 
 | الإصدار | الصورة |
 |---|---|
-| System 7.6.1 | ![System 7](https://upload.wikimedia.org/wikipedia/en/9/95/Mac_OS_7.6.1_emulated_inside_of_SheepShaver.png) |
-| Mac OS 8.1 | ![Mac OS 8](https://upload.wikimedia.org/wikipedia/en/5/59/Mac_OS_8.1_emulated_inside_of_SheepShaver.png) |
-| Mac OS 9.0.4 | ![Mac OS 9](https://upload.wikimedia.org/wikipedia/en/c/cd/Mac_OS_9.0.4_emulated_inside_of_the_SheepShaver_emulator.png) |
+| System 7.6.1 | ![System 7](../assets/history/system-7-6-1.png) |
+| Mac OS 8.1 | ![Mac OS 8](../assets/history/mac-os-8-1.png) |
+| Mac OS 9.0.4 | ![Mac OS 9](../assets/history/mac-os-9-0-4.png) |
 
 ### عهد Mac OS X / OS X
 
 | الإصدار | الصورة |
 |---|---|
-| Mac OS X 10.0 Cheetah | ![Cheetah](https://upload.wikimedia.org/wikipedia/en/d/d8/MacOSX10-0screenshot.png) |
-| Mac OS X 10.1 Puma | ![Puma](https://upload.wikimedia.org/wikipedia/en/9/92/Mac_OS_X_10.1_Puma_screenshot.png) |
-| Mac OS X 10.2 Jaguar | ![Jaguar](https://upload.wikimedia.org/wikipedia/en/4/4a/Jaguar_on_G4.png) |
-| Mac OS X 10.3 Panther | ![Panther](https://upload.wikimedia.org/wikipedia/en/5/54/AM_MacOSX_Panther.png) |
-| Mac OS X 10.4 Tiger | ![Tiger](https://upload.wikimedia.org/wikipedia/en/f/fe/TigerDesk.png) |
-| Mac OS X 10.5 Leopard | ![Leopard](https://upload.wikimedia.org/wikipedia/en/c/c0/Leopard_Desktop.png) |
-| Mac OS X 10.6 Snow Leopard | ![Snow Leopard](https://upload.wikimedia.org/wikipedia/en/8/82/Snow_Leopard_Desktop.png) |
-| Mac OS X 10.7 Lion | ![Lion](https://upload.wikimedia.org/wikipedia/en/8/80/Mac_OSX_Lion_screen.png) |
-| OS X 10.8 Mountain Lion | ![Mountain Lion](https://upload.wikimedia.org/wikipedia/en/7/70/OS_X_Mountain_Lion_Screenshot.jpg) |
-| OS X 10.9 Mavericks | ![Mavericks](https://upload.wikimedia.org/wikipedia/en/4/44/OS_X_Mavericks_Desktop.png) |
-| OS X 10.10 Yosemite | ![Yosemite](https://upload.wikimedia.org/wikipedia/en/1/17/OS_X_Yosemite_Desktop.png) |
-| OS X 10.11 El Capitan | ![El Capitan](https://upload.wikimedia.org/wikipedia/en/5/50/OS_X_El_Capitan_screenshot.png) |
+| Mac OS X 10.0 Cheetah | ![Cheetah](../assets/history/mac-os-x-10-0-cheetah.png) |
+| Mac OS X 10.1 Puma | ![Puma](../assets/history/mac-os-x-10-1-puma.png) |
+| Mac OS X 10.2 Jaguar | ![Jaguar](../assets/history/mac-os-x-10-2-jaguar.png) |
+| Mac OS X 10.3 Panther | ![Panther](../assets/history/mac-os-x-10-3-panther.png) |
+| Mac OS X 10.4 Tiger | ![Tiger](../assets/history/mac-os-x-10-4-tiger.png) |
+| Mac OS X 10.5 Leopard | ![Leopard](../assets/history/mac-os-x-10-5-leopard.png) |
+| Mac OS X 10.6 Snow Leopard | ![Snow Leopard](../assets/history/mac-os-x-10-6-snow-leopard.png) |
+| Mac OS X 10.7 Lion | ![Lion](../assets/history/mac-os-x-10-7-lion.png) |
+| OS X 10.8 Mountain Lion | ![Mountain Lion](../assets/history/os-x-10-8-mountain-lion.jpg) |
+| OS X 10.9 Mavericks | ![Mavericks](../assets/history/os-x-10-9-mavericks.png) |
+| OS X 10.10 Yosemite | ![Yosemite](../assets/history/os-x-10-10-yosemite.png) |
+| OS X 10.11 El Capitan | ![El Capitan](../assets/history/os-x-10-11-el-capitan.png) |
 
 ### عهد macOS الحديث
 
 | الإصدار | الصورة |
 |---|---|
-| macOS 10.12 Sierra | ![Sierra](https://upload.wikimedia.org/wikipedia/en/a/ad/MacOS_Sierra_Desktop.png) |
-| macOS 10.13 High Sierra | ![High Sierra](https://upload.wikimedia.org/wikipedia/en/9/94/MacOS_High_Sierra_Desktop.png) |
-| macOS 10.14 Mojave (Dark Mode) | ![Mojave](https://upload.wikimedia.org/wikipedia/en/2/28/MacOS_Mojave_screenshot_in_dark_mode.png) |
-| macOS 10.15 Catalina | ![Catalina](https://upload.wikimedia.org/wikipedia/en/4/42/MacOS_Catalina_Desktop.png) |
-| macOS 11 Big Sur | ![Big Sur](https://upload.wikimedia.org/wikipedia/en/6/63/MacOS_Big_Sur_Desktop.png) |
-| macOS 12 Monterey | ![Monterey](https://upload.wikimedia.org/wikipedia/en/9/98/MacOS_Monterey_Desktop.png) |
-| macOS 13 Ventura | ![Ventura](https://upload.wikimedia.org/wikipedia/en/7/70/MacOS_Ventura_Desktop.png) |
-| macOS 14 Sonoma | ![Sonoma](https://upload.wikimedia.org/wikipedia/en/f/f6/MacOS_Sonoma_Desktop.png) |
-| macOS 15 Sequoia | ![Sequoia](https://upload.wikimedia.org/wikipedia/en/7/7b/Screenshot_of_macOS_Sequoia.png) |
-| macOS 26 Tahoe | ![Tahoe](https://upload.wikimedia.org/wikipedia/en/f/fa/MacOS_Tahoe_screenshot.png) |
-| macOS 27 Golden Gate | ![Golden Gate](https://upload.wikimedia.org/wikipedia/en/1/1e/MacOS_Golden_Gate_screenshot.png) |
+| macOS 10.12 Sierra | ![Sierra](../assets/history/macos-10-12-sierra.png) |
+| macOS 10.13 High Sierra | ![High Sierra](../assets/history/macos-10-13-high-sierra.png) |
+| macOS 10.14 Mojave (Dark Mode) | ![Mojave](../assets/history/macos-10-14-mojave.png) |
+| macOS 10.15 Catalina | ![Catalina](../assets/history/macos-10-15-catalina.png) |
+| macOS 11 Big Sur | ![Big Sur](../assets/history/macos-11-big-sur.png) |
+| macOS 12 Monterey | ![Monterey](../assets/history/macos-12-monterey.png) |
+| macOS 13 Ventura | ![Ventura](../assets/history/macos-13-ventura.png) |
+| macOS 14 Sonoma | ![Sonoma](../assets/history/macos-14-sonoma.png) |
+| macOS 15 Sequoia | ![Sequoia](../assets/history/macos-15-sequoia.png) |
+| macOS 26 Tahoe | ![Tahoe](../assets/history/macos-26-tahoe.png) |
+| macOS 27 Golden Gate | ![Golden Gate](../assets/history/macos-27-golden-gate.png) |
 
 ### صور رسمية من Apple
 
 | الوصف | الصورة |
 |---|---|
-| macOS 27 Golden Gate — About This Mac | ![About This Mac](https://cdsassets.apple.com/live/7WUAS350/images/macos/golden-gate/macos-27-golden-gate-apple-menu-about-this-mac.png) |
-| macOS 26 Tahoe — Hero (Liquid Glass) | ![Tahoe Hero](https://www.apple.com/newsroom/images/2025/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/article/Apple-WWDC25-macOS-Tahoe-26-hero-250609_big.jpg.large.jpg) |
+| macOS 27 Golden Gate — About This Mac | ![About This Mac](../assets/current/about-this-mac.png) |
+| macOS 26 Tahoe — Hero (Liquid Glass) | ![Tahoe Hero](../assets/features/tahoe-hero.jpg) |
 
 ### 🎬 فيديوهات رسمية (WWDC)
 

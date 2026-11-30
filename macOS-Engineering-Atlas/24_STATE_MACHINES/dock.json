@@ -1,0 +1,17 @@
+{
+  "id": "dock.visibility.normal",
+  "component": "shell.dock",
+  "scope": "Single display, ordinary desktop, pointer-driven, settled endpoints only",
+  "status": "INFERRED",
+  "claim_basis": ["dock.visibility"],
+  "initial": "pinned-visible",
+  "states": ["pinned-visible", "auto-hidden", "auto-visible"],
+  "transitions": [
+    {"from": "pinned-visible", "event": "enable-auto-hide-while-away-and-settle", "to": "auto-hidden"},
+    {"from": "auto-hidden", "event": "reach-configured-edge-and-settle", "to": "auto-visible"},
+    {"from": "auto-visible", "event": "leave-interaction-region-and-settle", "to": "auto-hidden"},
+    {"from": "auto-hidden", "event": "disable-auto-hide-and-settle", "to": "pinned-visible"},
+    {"from": "auto-visible", "event": "disable-auto-hide-and-settle", "to": "pinned-visible"}
+  ],
+  "out_of_scope": ["startup", "fullscreen", "secondary-display", "drag", "context-menu", "focus", "timing", "interruption"]
+}

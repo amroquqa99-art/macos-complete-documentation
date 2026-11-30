@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {"id": "apple.latest", "url": "https://support.apple.com/en-us/109033", "accessed": "2026-11-29"},
+    {"id": "apple.releases", "url": "https://developer.apple.com/news/releases/", "accessed": "2026-11-29"},
+    {"id": "apple.compatibility", "url": "https://support.apple.com/en-us/127255", "accessed": "2026-11-29"},
+    {"id": "apple.dock.settings", "url": "https://support.apple.com/guide/mac-help/change-desktop-dock-settings-mchlp1119/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
+    {"id": "apple.dock.guide", "url": "https://support.apple.com/guide/mac-help/open-apps-from-the-dock-mh35859/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
+    {"id": "apple.motion.guide", "url": "https://support.apple.com/guide/mac-help/customize-onscreen-motion-mchlc03f57a1/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
+    {"id": "apple.display.ax", "url": "https://support.apple.com/guide/mac-help/change-display-settings-for-accessibility-unac089/mac", "accessed": "2026-11-29"},
+    {"id": "apple.docktile", "url": "https://developer.apple.com/documentation/appkit/nsdocktile", "accessed": "2026-11-29"},
+    {"id": "apple.apps.guide", "url": "https://support.apple.com/guide/mac-help/apps-on-your-mac-mchl110b00b7/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
+    {"id": "apple.finder.guide", "url": "https://support.apple.com/guide/mac-help/organize-your-files-in-the-finder-mchle9f0a1b2/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
+    {"id": "apple.spotlight.guide", "url": "https://support.apple.com/guide/mac-help/find-what-you-need-with-spotlight-mchlp1008/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
+    {"id": "apple.settings.guide", "url": "https://support.apple.com/guide/mac-help/change-system-settings-mh15217/27/mac/27", "accessed": "2026-11-29", "version_scope": "27 family"},
+    {"id": "apple.xnu", "url": "https://github.com/apple-oss-distributions/xnu/tree/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea", "accessed": "2026-11-29", "revision": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea", "shipping_build_mapping": null}
+  ],
+  "claims": [
+    {"id": "release.public", "status": "VERIFIED_OFFICIAL", "sources": ["apple.latest"], "locator": "Which macOS is the latest?", "statement": "The latest version listed for macOS Golden Gate is 27.2.1."},
+    {"id": "release.build", "status": "VERIFIED_OFFICIAL", "sources": ["apple.releases"], "locator": "macOS 27.2.1 (26B131)", "statement": "Apple lists build 26B131 for macOS 27.2.1."},
+    {"id": "release.beta", "status": "VERIFIED_OFFICIAL", "sources": ["apple.releases"], "locator": "macOS 27.3 beta 2 (26C5047e)", "statement": "Apple separately lists build 26C5047e as macOS 27.3 beta 2."},
+    {"id": "release.compatibility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.compatibility"], "locator": "Complete MacBook Pro through Mac Pro model list, published November 5, 2026", "statement": "Golden Gate compatibility lists Apple silicon Mac models only."},
+    {"id": "dock.geometry-controls", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Dock → Size, Magnification, Dock position on screen", "statement": "The Dock exposes size and icon magnification controls and can be positioned on the left, bottom or right."},
+    {"id": "dock.visibility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Dock → Automatically hide and show the Dock", "statement": "Auto-hide hides the unused Dock; moving to its configured screen edge reveals it."},
+    {"id": "dock.presentation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Dock → Minimized windows animation; Minimize windows into application icon; Animate opening applications; Show indicators for open applications; Show suggested and recent apps in Dock", "statement": "Settings control minimize effect and destination, launch bounce, running indicators, and suggested or recent apps."},
+    {"id": "dock.display-availability", "status": "VERIFIED_OFFICIAL", "sources": ["apple.dock.settings"], "locator": "Mission Control → Displays have separate Spaces", "statement": "With separate Spaces the Dock is available on all displays; without it the Dock appears on the main display."},
+    {"id": "dock.ax-settings", "status": "VERIFIED_OFFICIAL", "sources": ["apple.motion.guide", "apple.display.ax"], "locator": "Customize onscreen motion; Display → Reduce transparency", "statement": "Apple documents accessibility settings for reducing onscreen motion and replacing transparency on some backgrounds."},
+    {"id": "dock.public-api", "status": "VERIFIED_OFFICIAL", "sources": ["apple.docktile"], "locator": "NSDockTile → Overview, badgeLabel, contentView", "statement": "AppKit exposes application and window Dock tile customization, including a badge label and custom content."},
+    {"id": "finder.views", "status": "VERIFIED_OFFICIAL", "sources": ["apple.finder.guide"], "locator": "Browse and preview your files", "statement": "Toolbar view buttons switch among Icon, List, Column and Gallery; View > Show Preview shows selected content without opening the file."},
+    {"id": "finder.smart-folders", "status": "VERIFIED_OFFICIAL", "sources": ["apple.finder.guide"], "locator": "Folders, tags, and Smart Folders", "statement": "Smart Folders display matching files without moving them; Finder tags are searchable through Spotlight."},
+    {"id": "spotlight.actions", "status": "VERIFIED_OFFICIAL", "sources": ["apple.spotlight.guide"], "locator": "Opening section; Use Spotlight search results", "statement": "Command-Space opens Spotlight, Return opens a selected result, Space previews supported files, and Tab reveals result-specific Quick Actions."},
+    {"id": "spotlight.variants", "status": "VERIFIED_OFFICIAL", "sources": ["apple.spotlight.guide"], "locator": "Opening section; Tip; Siri AI footnote", "statement": "Spotlight remembers a dragged position; a Dynamic Island gesture is documented for MacBook Pro with PROLED XDR Display. Siri AI has separate beta eligibility."},
+    {"id": "settings.navigation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.settings.guide"], "locator": "Sidebar steps; red badge; Mail or Safari app settings", "statement": "System Settings groups options in sidebar panes, varies by Mac and installed apps, and may show a Dock badge for pending action. App-specific settings are available from the respective app menu where supported."},
+    {"id": "xnu.subsystems", "status": "VERIFIED_OFFICIAL", "sources": ["apple.xnu"], "locator": "README.md → What is XNU?; The XNU Source Tree", "statement": "The published tree describes XNU as a Darwin hybrid kernel combining Mach, FreeBSD components and IOKit; osfmk and bsd identify distinct source areas."}
+  ]
+}

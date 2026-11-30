@@ -72,7 +72,7 @@ done
 
 ## 🔗 مراجع
 
-- Apple Software Update: https://support.apple.com/en-us/HT201222
+- Apple security releases: https://support.apple.com/en-us/100100
 - GitHub Actions Docs: https://docs.github.com/en/actions
 
 ---

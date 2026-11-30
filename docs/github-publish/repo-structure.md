@@ -84,7 +84,7 @@ jobs:
 
 ## 🔗 مراجع
 
-- دليل المساهمات: https://github.com/<your-user>/macos-complete-documentation/blob/main/CONTRIBUTING.md
+- [دليل المساهمات](../../CONTRIBUTING.md)
 
 ---
 
