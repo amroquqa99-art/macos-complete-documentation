@@ -27,6 +27,8 @@
 
 ## أعمال تحتاج بيئة أو أدلة إضافية / Work needing a runtime or additional evidence
 
+- [x] **حزمة التقاط مرجعية / Reference capture kit:** سكربتات قراءة فقط + مخطط تحويل + التقاطات يدوية في [30_REFERENCE_CAPTURE](30_REFERENCE_CAPTURE/README.md). لم تُشغَّل بعد لغياب بيئة macOS. / Read-only scripts, mapping and manual captures; not yet run without a macOS host.
+- [ ] **تشغيل حزمة الالتقاط / Run the capture kit:** على مضيف Apple silicon مسجّل بـ`26B131`؛ ثم تحويل المخرجات إلى سجلات مصنّفة `VERIFIED_EMPIRICAL`. / Run on a 26B131 Apple silicon host and convert outputs to empirical records.
 - [ ] **Mac مرجعي نظيف / Clean reference Mac:** ثبّت جرد `26B131` قبل تغيير الإعدادات، وسجّل التهيئات والفروق بين الأجهزة والشاشات. / Record clean-install defaults and device/display variants. **العائق / Blocker:** لا بيئة macOS مرجعية متاحة في هذه الجلسة.
 - [ ] **التقاط الحركة والقياسات / Capture motion and geometry:** نفّذ [قياس Dock](22_MEASUREMENTS/dock.md) و[حالات النوافذ](25_TEST_SCENARIOS/window-management.md)، مع إطارات معايرة وسجل إدخال وبصمات ملفات. / Run the fixtures with calibrated captures, event logs and digests.
 - [ ] **تحقق من تغطية الوسائط / Reconcile media coverage:** اربط الصور والفيديو المرجعي بكل بناء أو ميزته، سجّل النطاق والترخيص، وعالج إصدارات التاريخ التي لا تتوفر لها صورة مثبتة. الفيديوهات الكاملة مرتبطة خارجيًا حاليًا؛ النسخ المحلية تحتاج مصدرًا وإذن توزيع حيث ينطبق. / Map visual evidence to feature/build scope and close missing historical coverage; full videos remain external.

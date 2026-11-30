@@ -1,5 +1,7 @@
 # حزمة الالتقاط المرجعي / Reference capture kit
 
+**حالة الوثيقة / Document status:** السكربتات **لم تُشغَّل ولم تُصرَّف بعد**؛ لا يوجد سلسلة أدوات macOS في بيئة إعداد التوثيق (`swiftc` غير متاح). صياغة واجهات AppKit وCore Audio مبنية على التوثيق الرسمي، لكن التشغيل والاختبار على `26B131` مؤجَّل حتى تتوفّر بيئة macOS. / The scripts are unrunit and uncompiled; the documentation host has no macOS toolchain. The API usage follows Apple documentation but has not been executed.
+
 **الغرض / Purpose.** تحويل القياسات المعلّقة في [المهام](../TASKS.md) إلى أدلة `VERIFIED_EMPIRICAL` قابلة للفحص: تشغّل هذه السكربتات على جهاز macOS مرجعي، فتُنتج حزمة ملفات موقّعة ببصمات SHA-256، ثم تُحوَّل إلى سجلات أطلس. / Run these scripts on a reference macOS host to turn pending measurements into verifiable evidence.
 
 **قواعد ثابتة / Standing rules:**
