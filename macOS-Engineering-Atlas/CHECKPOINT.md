@@ -156,3 +156,7 @@ PR35 merged at 5c9db6700045e7b23cf7e186a56f3f60feadb862 after CI 46515952522 suc
 ## L08ac — Messages backgrounds, location and project surfaces (partial)
 
 PR36 merged at 486a4ecdb3b6b21fb18612585560a5e479e26402 after CI 46516562793 succeeded. Six new source records, sixteen claims, reuse of prior effects source, candidate tests and unexecuted reference fixtures. Three guides directly inspected; three direct requests returned 429; limited indexed evidence scoped. No Mac runtime or independent reviewer. Next: FaceTime and remaining native apps; retain Messages accessibility, visual timing, service and sync gaps.
+
+## L08ad — FaceTime call admission and sharing (partial)
+
+PR37 merged at b6e0d744c8fa4f375d5ff879858d5976378b7d5d after successful CI 46518487185. Rechecked the sixteen added Messages claims using directly inspected background/effects/collaboration pages and indexed location/search/media/shared-content bodies; no independent behavioral measurements. Added seven FaceTime sources and fifteen scoped claims, candidate tests and unexecuted fixtures. Three direct guides inspected; two direct page requests returned HTTP 429. No Mac runtime. Created a per-component L08/L09 work ledger, not a completion certificate. Next: FaceTime device/audio/video and remaining applications; continue automatically, preserving earlier verification gaps.
