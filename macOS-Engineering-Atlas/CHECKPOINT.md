@@ -116,3 +116,7 @@ PR25 merged at 5a01598f802e24400d01bc5f7b46b2f9dd9e7ca9 after successful CI 4650
 ## L08s — Safari web apps, extensions and tracking prevention (partial)
 
 PR26 merged at 38ec6f97e5a4714f62e33b41604ba3da81d817fe after CI 46502089668 succeeded. Added six sources and fifteen scoped claims, independent policy tests and unexecuted reference fixtures. Five pages directly inspected, one website-settings fetch returned HTTP 429. First-party evidence only; distinguish historical 2020 storage policy from 27 domain blocking. No Mac runtime or independent reviewer. CI pending. Next: Safari Reader, Reading List, website data and remaining native apps; retain earlier gaps.
+
+## L08t — Safari reading, history and portability (partial)
+
+PR27 merged at d1ae7a8b429abf5d6b14658aea452b8b77c07f08 after CI 46502641588 succeeded. Added ten sources and fifteen scoped claims, candidate policy tests and reference fixtures. Indexed evidence; one direct Apple request returned 429. Mozilla Readability security guidance is candidate-backend evidence only. No Mac runtime or independent reviewer. CI pending. Next: remaining native apps, retain Safari bookmark, accessibility, security and visual gaps.
