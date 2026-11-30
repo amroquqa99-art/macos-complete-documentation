@@ -3145,6 +3145,48 @@
       "url": "https://support.apple.com/en-is/guide/messages/ichtdc9ebc32/mac",
       "accessed": "2026-11-30",
       "version_scope": "Rolling guide; indexed snippet; direct HTTP 429"
+    },
+    {
+      "id": "facetime-source.l08ad-start",
+      "url": "https://support.apple.com/en-mz/guide/facetime/fctmb754bbc2/mac",
+      "version_scope": "Rolling Mac guide, inspected lines 74–99",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ad-screen",
+      "url": "https://support.apple.com/en-by/guide/facetime/fctmdcf2007a/36/mac/27",
+      "version_scope": "macOS 27 guide, inspected lines 69–105",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ad-link",
+      "url": "https://support.apple.com/en-by/guide/facetime/fctm2cd42547/36/mac/27",
+      "version_scope": "macOS 27 guide, inspected lines 69–108",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ad-remote",
+      "url": "https://support.apple.com/en-ie/guide/facetime/fctmebd8481a/mac",
+      "version_scope": "Rolling Mac guide, indexed body; direct fetch returned 429",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ad-web",
+      "url": "https://support.apple.com/en-bh/109364",
+      "version_scope": "Indexed support article; browser participation since Monterey",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ad-shareplay",
+      "url": "https://support.apple.com/en-za/guide/facetime/fctm725416ba/36/mac/27",
+      "version_scope": "macOS 27 guide, indexed full text; direct fetch returned 429",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ad-shareplay-settings",
+      "url": "https://support.apple.com/en-lb/guide/facetime/fctm3c692dd8/mac",
+      "version_scope": "Rolling Mac guide, indexed settings table",
+      "accessed": "2026-11-30"
     }
   ],
   "claims": [
@@ -11131,6 +11173,141 @@
       ],
       "locator": "Indexed full text retrieved in this round; Format and animate words",
       "statement": "iMessage text formatting and per-span effects are displayed on macOS 15 and corresponding newer OS versions; older clients show plain text."
+    },
+    {
+      "id": "facetime.l08ad-call",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-start"
+      ],
+      "locator": "Make a FaceTime call, lines 86–88",
+      "statement": "Call initiation accepts contact names, phone numbers or email addresses; the caller selects video or audio."
+    },
+    {
+      "id": "facetime.l08ad-group",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-start"
+      ],
+      "locator": "Add people to a FaceTime call, lines 94–95",
+      "statement": "Group FaceTime supports up to 32 people; the add-participant controls differ for audio and video calls."
+    },
+    {
+      "id": "facetime.l08ad-decline",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-start"
+      ],
+      "locator": "Answer or decline calls, lines 90–92",
+      "statement": "Incoming calls offer answering, declining, replying by message or scheduling a callback reminder."
+    },
+    {
+      "id": "facetime.l08ad-capture",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-screen"
+      ],
+      "locator": "Start sharing a screen or window, lines 74–87",
+      "statement": "Sharing supports a full screen, an individual window or all windows of a selected app; it may start from the window's maximize control."
+    },
+    {
+      "id": "facetime.l08ad-capture-change",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-screen"
+      ],
+      "locator": "Share additional windows / Replace what you're sharing / Stop sharing a window, lines 88–102",
+      "statement": "During sharing, the user can add windows, replace the selected app, or remove individual windows or apps."
+    },
+    {
+      "id": "facetime.l08ad-capture-stop",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-screen"
+      ],
+      "locator": "Stop sharing your screen, lines 103–105",
+      "statement": "Stopping screen sharing or ending the call terminates the screen-sharing session."
+    },
+    {
+      "id": "facetime.l08ad-link-lifecycle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-link"
+      ],
+      "locator": "Create and share / Join / Delete, lines 72–94,104–108",
+      "statement": "Links can be generated for a new or ongoing call; deleting one's own link prevents further joining through it."
+    },
+    {
+      "id": "facetime.l08ad-link-moderation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-link"
+      ],
+      "locator": "Manage callers, lines 95–103",
+      "statement": "The link creator can manage joining; another Apple-device participant gains moderation capability after at least 30 seconds in the call."
+    },
+    {
+      "id": "facetime.l08ad-link-removal",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-link"
+      ],
+      "locator": "Manage callers, line 103",
+      "statement": "A caller who has been in the call for 30 seconds or less may be removed and cannot rejoin that call."
+    },
+    {
+      "id": "facetime.l08ad-remote",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-remote"
+      ],
+      "locator": "Indexed Request remote control / Accept a remote control request",
+      "statement": "Remote control is documented for one-to-one calls between Macs on macOS 14 or later, with screen sharing and a separate user approval."
+    },
+    {
+      "id": "facetime.l08ad-remote-revoke",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-remote"
+      ],
+      "locator": "Indexed denial and restrictions paragraphs",
+      "statement": "The screen owner may deny or stop control; sensitive system operations may be restricted."
+    },
+    {
+      "id": "facetime.l08ad-web",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-web"
+      ],
+      "locator": "Indexed What you need / What you can do",
+      "statement": "Android and Windows participants may join via compatible Chrome or Edge browsers and host admission; web participation does not include screen sharing or SharePlay."
+    },
+    {
+      "id": "facetime.l08ad-playback",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-shareplay"
+      ],
+      "locator": "Indexed Watch video together / Listen to music together",
+      "statement": "SharePlay synchronizes authorized media playback and shared playback controls; media volume adapts to conversation."
+    },
+    {
+      "id": "facetime.l08ad-entitlement",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-shareplay"
+      ],
+      "locator": "Indexed introductory note",
+      "statement": "Each participant needs access to the content; device, region and service availability constrain shared playback. Supported live sports require macOS 15.2 or later."
+    },
+    {
+      "id": "facetime.l08ad-autostart",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ad-shareplay-settings"
+      ],
+      "locator": "Indexed SharePlay settings table",
+      "statement": "SharePlay can be enabled globally and automatic participation configured per compatible app."
     }
   ]
 }
