@@ -164,3 +164,7 @@ PR37 merged at b6e0d744c8fa4f375d5ff879858d5976378b7d5d after successful CI 4651
 ## L08ae — FaceTime device, audio/video and accessibility (partial)
 
 PR38 merged at a919cab36e499bd178262c0437ff0e4694c80989 after CI 46520827303 succeeded; workflow steps Run unit tests and Run Engineering Atlas contracts succeeded. Added eleven source records and eighteen scoped claims from indexed first-party text, one direct support request returned 429. Updated FaceTime ledger entry. Candidate policy tests and unexecuted fixtures; no Mac runtime or independent reviewer. Next: remaining FaceTime gaps and parallel batches for less-developed native apps; continue L08 then L09 without interim user reports. Earlier source audit and empirical gates remain open. D_AI root 00_START_HERE.md fetch returned 404; no D_AI runtime claimed.
+
+## L08af — Calculator, Clock and Weather (partial)
+
+PR39 merged at e334cdf094833fddeb0f14019dcdc547b0fac88f after CI 46521359644 succeeded. Added 17 source records and 25 scoped claims across three utility apps, with candidate fixtures/tests. Indexed guide bodies read via targeted search; no direct fetch or HTTP failure asserted for these sources. Weather overview and stopwatch explicitly scoped to the versions shown by their guides, not proven on 26B131. No reference Mac or independent review. Continued multi-app batching to reduce overhead; refresh ledger and audit sources, then remaining native apps before L09. No stage accepted yet.
