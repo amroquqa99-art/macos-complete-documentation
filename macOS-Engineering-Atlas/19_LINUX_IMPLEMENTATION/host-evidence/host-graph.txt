@@ -1,0 +1,61 @@
+# seat/ACL and graph detail captured 2026-11-30
+--- loginctl seat devices ---
+seat0
+Sessions: *3
+ Devices: n/a
+         ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card0
+         │ [MASTER] drm:card0
+         │ └─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card0/card0-HDMI-A-1
+         │   [MASTER] drm:card0-HDMI-A-1
+         ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/i2c-16/i2c-dev/i2c-16
+         │ i2c-dev:i2c-16 "NVIDIA i2c adapter 1 at 1:00.0"
+         ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/i2c-17/i2c-dev/i2c-17
+         │ i2c-dev:i2c-17 "NVIDIA i2c adapter 5 at 1:00.0"
+         ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1
+         │ sound:card1 "NVidia"
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input18
+         │ │ input:input18 "HDA NVidia HDMI/DP,pcm=3"
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input19
+         │ │ input:input19 "HDA NVidia HDMI/DP,pcm=7"
+         │ ├─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input20
+         │ │ input:input20 "HDA NVidia HDMI/DP,pcm=8"
+         │ └─/sys/devices/pci0000:00/0000:00:01.0/0000:01:00.1/sound/card1/input21
+--- device node perms ---
+crw-rw----. 1 root input  13, 64 Nov 29 23:03 /dev/input/event0
+crw-rw----+ 1 root audio 116, 16 Nov 30 11:32 /dev/snd/controlC0
+crw-rw----+ 1 root audio 116,  7 Nov 30 11:32 /dev/snd/controlC1
+crw-rw----+ 1 root audio 116, 14 Nov 30 11:32 /dev/snd/hwC0D0
+crw-rw----+ 1 root audio 116, 15 Nov 30 11:32 /dev/snd/hwC0D2
+crw-rw----+ 1 root audio 116,  6 Nov 30 11:32 /dev/snd/hwC1D0
+crw-rw----+ 1 root audio 116,  9 Nov 30 11:32 /dev/snd/pcmC0D0c
+crw-rw----+ 1 root audio 116,  8 Nov 30 11:32 /dev/snd/pcmC0D0p
+--- pipewire server info ---
+	id: 0
+	permissions: r-xm-
+	type: PipeWire:Interface:Core/4
+	cookie: 2420144547
+	user-name: "amro"
+	host-name: "Amro"
+	version: "1.6.12"
+	name: "pipewire-0"
+*	properties:
+*		config.name = "pipewire.conf"
+*		application.name = "pipewire"
+*		application.process.binary = "pipewire"
+*		application.language = "en_US.UTF-8"
+*		application.process.id = "3934"
+*		application.process.user = "amro"
+*		application.process.host = "Amro"
+*		link.max-buffers = "16"
+*		core.daemon = "true"
+*		core.name = "pipewire-0"
+*		cpu.max-align = "32"
+--- wireplumber version ---
+wireplumber
+Compiled with libwireplumber 0.5.19
+Linked with libwireplumber 0.5.19
+--- udev rule relevance ---
+E: ID_INPUT=1
+E: ID_INPUT_SWITCH=1
+E: TAGS=:power-switch:
+E: CURRENT_TAGS=:power-switch:

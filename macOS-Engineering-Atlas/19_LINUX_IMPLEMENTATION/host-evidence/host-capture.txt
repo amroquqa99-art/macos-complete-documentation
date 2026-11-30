@@ -1,0 +1,104 @@
+# host summary captured 2026-11-30
+Linux Amro 7.3.6-300.fc45.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Nov 23 18:24:22 UTC 2026 x86_64 GNU/Linux
+NAME="Fedora Linux"
+VERSION="45 (Workstation Edition)"
+RELEASE_TYPE=stable
+ID=fedora
+XDG_SESSION_TYPE=wayland
+WAYLAND_DISPLAY=wayland-0
+--- wpctl ---
+PipeWire 'pipewire-0' [1.6.12, amro@Amro, cookie:2420144547]
+ └─ Clients:
+        33. uresourced                          [1.6.12, amro@Amro, pid:3923]
+        34. WirePlumber                         [1.6.12, amro@Amro, pid:3935]
+        43. WirePlumber [client]                [1.6.12, amro@Amro, pid:3935]
+        63. pipewire                            [1.6.12, amro@Amro, pid:4308]
+        64. GNOME Volume Control Media Keys     [1.6.12, amro@Amro, pid:4130]
+        65. PipeWire ALSA [tycho]               [1.6.12, amro@Amro, pid:4330]
+        73. gnome-shell                         [1.6.12, amro@Amro, pid:3971]
+        76. GNOME Shell Volume Control          [1.6.12, amro@Amro, pid:3971]
+        77. xdg-desktop-portal                  [1.6.12, amro@Amro, pid:4395]
+        78. Mutter                              [1.6.12, amro@Amro, pid:3971]
+        80. Firefox                             [1.6.12, amro@Amro, pid:43673]
+        81. OpenCode                            [1.6.12, amro@Amro, pid:48728]
+        85. wpctl                               [1.6.12, amro@Amro, pid:118050]
+        86. Video Player                        [1.6.12, amro@Amro, pid:61019]
+        91. libcanberra                         [1.6.12, amro@Amro, pid:4136]
+        92. Firefox                             [1.6.12, amro@Amro, pid:43673]
+
+Audio
+ ├─ Devices:
+ │      54. Built-in Audio                      [alsa]
+ │      71. GA106 High Definition Audio Controller [alsa]
+ │
+ ├─ Sinks:
+ │  *   44. Built-in Audio Analog Stereo        [vol: 1.00]
+ │
+ ├─ Sources:
+ │  *   62. Built-in Audio Analog Stereo        [vol: 1.00 MUTED]
+ │
+ ├─ Filters:
+ │
+ └─ Streams:
+        66. PipeWire ALSA [tycho]
+             67. input_FL        < ALC257 Analog:capture_FL	[active]
+             68. input_FR        < ALC257 Analog:capture_FR	[active]
+             69. monitor_FL
+             70. monitor_FR
+        87. Video Player
+             83. output_FR       > ALC257 Analog:playback_FR	[paused]
+             89. output_FL       > ALC257 Analog:playback_FL	[paused]
+        94. Firefox
+             82. output_FR       > ALC257 Analog:playback_FR	[active]
+             97. output_FL       > ALC257 Analog:playback_FL	[active]
+
+Video
+ ├─ Devices:
+ │      45. Integrated Camera                   [v4l2]
+ │      52. Integrated Camera                   [v4l2]
+ │      59. Integrated Camera: Integrated C     [libcamera]
+ │
+ ├─ Sinks:
+ │
+ ├─ Sources:
+ │  *   58. Integrated Camera (V4L2)
+ │
+ ├─ Filters:
+ │
+ └─ Streams:
+
+Settings
+ └─ Default Configured Devices:
+--- libinput list-devices ---
+Failed to open /dev/input/event14 (Permission denied)
+Failed to open /dev/input/event15 (Permission denied)
+Failed to open /dev/input/event16 (Permission denied)
+Failed to open /dev/input/event17 (Permission denied)
+Failed to open /dev/input/event8 (Permission denied)
+Failed to open /dev/input/event3 (Permission denied)
+Failed to open /dev/input/event6 (Permission denied)
+Failed to open /dev/input/event7 (Permission denied)
+Failed to open /dev/input/event4 (Permission denied)
+Failed to open /dev/input/event5 (Permission denied)
+Failed to open /dev/input/event12 (Permission denied)
+Failed to open /dev/input/event0 (Permission denied)
+Failed to open /dev/input/event18 (Permission denied)
+Failed to open /dev/input/event19 (Permission denied)
+Failed to open /dev/input/event20 (Permission denied)
+Failed to open /dev/input/event21 (Permission denied)
+Failed to open /dev/input/event22 (Permission denied)
+Failed to open /dev/input/event23 (Permission denied)
+Failed to open /dev/input/event9 (Permission denied)
+Failed to open /dev/input/event10 (Permission denied)
+Failed to open /dev/input/event11 (Permission denied)
+Failed to open /dev/input/event1 (Permission denied)
+Failed to open /dev/input/event2 (Permission denied)
+Failed to open /dev/input/event13 (Permission denied)
+--- loginctl ---
+SESSION  UID USER SEAT  LEADER CLASS         TTY   IDLE SINCE
+      1 1000 amro -     1259   manager       -     no   -
+      3 1000 amro seat0 3420   user          tty2  no   -
+      9    0 root -     117529 manager-early -     no   -
+    c60    0 root -     117502 user-early    pts/0 no   -
+
+4 sessions listed.
