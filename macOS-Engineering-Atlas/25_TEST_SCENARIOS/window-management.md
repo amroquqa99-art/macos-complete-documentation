@@ -28,3 +28,20 @@
 | `WIN-22` | Trigger Mission Control on the secondary display; compare current-app overview and Show Desktop separately. / اختبر Mission Control على شاشة ثانية ووضع التطبيق وإظهار سطح المكتب. | Under the recorded supported fixture, compare secondary-display inventory and distinguish each mode. / افحص نطاق الشاشة وميّز بين الأوضاع. |
 
 احتفظ بأحداث الإدخال وأوقات الإطارات والحدود ومعرّفات النوافذ ومساحات العمل وأي اختلاف عن الدليل. / Save input events, frame times, geometry, window/space identities and deviations from the guide.
+
+## L06 — Resize policy fixtures
+
+Not run on a reference Mac. Use a disposable AppKit fixture app, not ordinary documents. Log frame and content rectangles in logical points, backing scale, actual event source, delegate proposal and returned size, live flag, start/end timestamps, and build. The numbers below are fixture inputs, not measured macOS defaults.
+
+| ID | Setup and stimulus | Oracle / expected or exploratory result |
+|---|---|---|
+| WIN-L06-01 | Set frame ratio 4:3, resize; set increments (10,20), resize; set ratio again. | Test each policy in isolation and cancellation of the other. Log step origin and rounding as exploratory. |
+| WIN-L06-02 | Compare frame 4:3 vs content 16:9 with titled window, resize interactively. | Check content ratio rather than frame ratio; record chrome difference. |
+| WIN-L06-03 | Set frame increments then content increments with different values. | Check content policy takes priority; record initial and final deltas. |
+| WIN-L06-04 | Compare user drag with programmatic resize deliberately outside the ratio/increment lattice. | Compare ratio/increment enforcement only; do not infer every setter bypasses min/max or callbacks. |
+| WIN-L06-05 | Set min/max; log incoming delegate proposal, then return current size or a different valid size. | Limits are applied before callback; compare accept/decline/override, log subsequent behavior separately. |
+| WIN-L06-06 | Begin and end user resize, including drag without movement. | Capture start/end notification and live flag; callback count and order on cancellation are exploratory. |
+| WIN-L06-07 | Combine content ratio with frame increments and the reverse; repeat with both content attributes. | Exploratory only: no precedence asserted. |
+| WIN-L06-08 | Resize across displays with different backing scales and near adjacent window edge. | Capture logical and physical geometry, target identity, snap threshold and timing; no preset numeric tolerance. |
+
+Evidence: [resize record](../07_WINDOW_MANAGEMENT/resize.md#l06--resize-policy-and-live-transaction--سياسة-التحجيم-ومعاملة-السحب). The independent Python policy tests are not these AppKit experiments.

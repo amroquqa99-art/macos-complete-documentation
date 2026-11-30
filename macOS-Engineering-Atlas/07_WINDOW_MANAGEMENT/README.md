@@ -29,3 +29,5 @@
 - [Multiple displays](multiple-displays.md) · [Restoration](restoration.md) · [Mission Control](../05_DESKTOP_SHELL/mission-control.md)
 
 [سيناريوهات التحقق / Verification fixtures](../25_TEST_SCENARIOS/window-management.md) — أوصاف تشغيل، لم تُنفّذ على macOS. / Procedures, not completed macOS runs.
+
+- [L06 resize policy and live transaction](resize.md#l06--resize-policy-and-live-transaction--سياسة-التحجيم-ومعاملة-السحب)

@@ -28,3 +28,7 @@ L03 merged; its CI run 46411048549 succeeded. Added 22 scoped feature events, 22
 ## L05 — release-specific deltas (partial batch 1)
 
 L04 merged after CI success (run 46411804831). Added 26 scoped events, 10 sources and 26 claims in [L05](20_HISTORICAL_EVOLUTION/feature-lineage-05.md), including point-release gates, deferred/beta capability and regression candidates. No runtime or independent review. Remaining release families and point releases are listed in L05; CI must pass before merging. Continue L05 and subsequent paths without claiming completeness.
+
+## L06 — window resize behavior (partial)
+
+L05 merged after CI success (46413230817). Deepened window.resize with eight public AppKit sources and eight claims, updated derived relations, added an independent policy model, six model/evidence tests and eight unexecuted reference fixtures. Reviewed Apple documentation Markdown; two regional tiling pages were rate-limited and not used. No runtime/independent review; further focus, placement, window switching, accessibility and geometry remain open. Continue L06 and L07 after CI.
