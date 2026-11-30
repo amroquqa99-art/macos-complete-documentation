@@ -31,6 +31,11 @@ app.finder,finder.l08-smart-save,finder
 app.finder,finder.l08-sort-persist,finder
 app.finder,finder.l08-sort-reverse,finder
 app.finder,finder.l08-suggest-names,finder
+app.finder,finder.l08b-alias,finder
+app.finder,finder.l08b-copy,finder
+app.finder,finder.l08b-group,finder
+app.finder,finder.l08b-merge,finder
+app.finder,finder.l08b-new-folder,finder
 app.finder,finder.smart-folders,finder
 app.finder,finder.views,finder
 app.finder,fs.tags,fs
