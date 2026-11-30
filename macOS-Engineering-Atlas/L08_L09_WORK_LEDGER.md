@@ -1,6 +1,6 @@
 # L08/L09 component work ledger — 2026-11-30
 
-Derived from components.csv and relations.csv on the branch based on b6e0d744c8fa4f375d5ff879858d5976378b7d5d, including L08ad additions. Evidence-edge counts are discovery signals only, not coverage percentages. All rows remain open pending claim-by-claim audit, completeness and scoped acceptance. A later run must reconcile new candidates with the catalog and refresh this ledger, rather than declaring completion from counts.
+Derived from components.csv and relations.csv on the branch based on b6e0d744c8fa4f375d5ff879858d5976378b7d5d, including L08ad and L08ae additions. Evidence-edge counts are discovery signals only, not coverage percentages. All rows remain open pending claim-by-claim audit, completeness and scoped acceptance. A later run must reconcile new candidates with the catalog and refresh this ledger, rather than declaring completion from counts.
 
 Acceptance per component: version-scoped source review; behavior, controls, states, error paths, settings, shortcuts, accessibility where applicable; architecture/dependencies and independent Linux translation boundaries; reference fixtures and executed available tests; explicit blockers and unresolved conflicts; review with CI and no fabricated observations. L08 includes native applications; L09 includes architecture, files, services and cross-cutting subsystem dependencies. Overlap with earlier phases does not certify depth. Reference Mac measurement and independent reviewer are currently unavailable; keep these gates open.
 
@@ -63,7 +63,7 @@ Acceptance per component: version-scoped source review; behavior, controls, stat
 | L08 | app.calendar | 43 | evidence present; audit/depth pending | 10_NATIVE_APPLICATIONS/calendar.md |
 | L08 | app.mail | 37 | evidence present; audit/depth pending | 10_NATIVE_APPLICATIONS/mail.md |
 | L08 | app.messages | 50 | evidence present; audit/depth pending | 10_NATIVE_APPLICATIONS/messages.md |
-| L08 | app.facetime | 16 | partial; candidate tests and reference fixtures | 10_NATIVE_APPLICATIONS/facetime.md |
+| L08 | app.facetime | 34 | partial; two scoped research batches, review and capture pending | 10_NATIVE_APPLICATIONS/facetime.md |
 | L08 | app.photos | 50 | evidence present; audit/depth pending | 10_NATIVE_APPLICATIONS/photos.md |
 | L08 | app.music | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/music.md |
 | L08 | app.tv | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/tv.md |
