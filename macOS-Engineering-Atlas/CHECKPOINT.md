@@ -104,3 +104,7 @@ PR21 merged at f1074bd767d9af5107f7a605c0615607fef53283; PR22 merged at ef0e9142
 ## L08p — Mail messages, rules and send/privacy (partial)
 
 PR23 merged at 378973bbe5a95f9f6a917dbedf8338e9c80d9c61 after CI 46494029276 succeeded. Added eight sources, thirteen scoped claims, candidate queue/query policy tests and reference fixtures. Two direct guides inspected, three direct requests returned 429; indexed evidence scoped. RFC 5321 is protocol evidence only. No Mac runtime or independent reviewer. CI pending. Next: Mail attachments, conversation state, follow-up, junk and account migration; retain earlier gaps.
+
+## L08q — Mail attachments, threads and migration (partial)
+
+PR24 merged at 56f8f6c4cd323223105907047aa64733447070db after CI 46500330476 succeeded. Added ten sources, eighteen scoped claims, candidate policy tests and unexecuted fixtures. Indexed Apple guides; one direct request returned 429. RFC 5322 is protocol evidence only. No Mac runtime or independent reviewer. CI pending. Next: Safari native app; retain Mail account/provider migration, accessibility, sync and classifier gaps.
