@@ -1,118 +1,683 @@
 {
   "sources": [
-    {"id": "apple.visual.macos-text-size", "url": "https://developer.apple.com/design/human-interface-guidelines/typography", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.visual.font-metrics", "url": "https://developer.apple.com/library/archive/documentation/TextFonts/Conceptual/CocoaTextArchitecture/FontHandling/FontHandling.html", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.messages-summaries", "url": "https://support.apple.com/guide/mac-help/turn-restrict-access-apple-intelligence-mchlb2e44f94/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.messages-translation", "url": "https://support.apple.com/guide/mac-help/apple-intelligence-communicate-ease-z8k8rlj5ziml/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.shortcuts-customization", "url": "https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.shortcut-conflicts", "url": "https://support.apple.com/guide/mac-help/use-macos-keyboard-shortcuts-mchlp2262/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.tabs-policy", "url": "https://support.apple.com/guide/mac-help/use-tabs-in-windows-mchla4695cce/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.accessibility-reader", "url": "https://support.apple.com/guide/mac-help/listen-to-or-change-how-text-appears-in-apps-mchl799f6fb9/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.safari-navigation", "url": "https://support.apple.com/guide/mac-help/browse-the-web-mchlgtd_web01/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.safari-intelligence", "url": "https://support.apple.com/guide/mac-help/apple-intelligence-stay-organized-dom122pp864g/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.mail-search", "url": "https://support.apple.com/guide/mac-help/whats-new-in-macos-27-apd07d671600/mac", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.app.mail-markup", "url": "https://support.apple.com/guide/mac-help/mark-up-files-mchl1fd88863/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.mail-accounts", "url": "https://support.apple.com/guide/mac-help/add-your-email-and-other-accounts-mh35565/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "chm.history.mac-launch", "url": "https://computerhistory.org/exhibits/hello-the-mac-at-40/", "accessed": "2026-11-30", "version_scope": "1984 Macintosh museum exhibit"},
-    {"id": "community.history.system-disk", "url": "https://www.macintoshrepository.org/34467-macintosh-system-software-1-0-redump-", "accessed": "2026-11-30", "version_scope": "modified community redump of early Macintosh System Software"},
-    {"id": "apple.history.classic-coexistence", "url": "https://www.apple.com/newsroom/2001/05/21Apple-to-Pre-Install-Mac-OS-X-Ahead-of-Schedule/", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "chm.history.next-lineage", "url": "https://computerhistory.org/apple-timeline/", "accessed": "2026-11-30", "version_scope": "1997 acquisition and 2001 release"},
-    {"id": "apple.history.osx-launch", "url": "https://www.apple.com/newsroom/2001/01/09Apples-Mac-OS-X-to-Ship-on-March-24/", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.history.mountain-lion", "url": "https://www.apple.com/newsroom/2012/07/25Mountain-Lion-Available-Today-From-the-Mac-App-Store/", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.history.sierra", "url": "https://www.apple.com/newsroom/2016/09/macos-sierra-now-available-as-a-free-update/", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.history.intel-announcement", "url": "https://www.apple.com/newsroom/2005/06/06Apple-to-Use-Intel-Microprocessors-Beginning-in-2006/", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.history.intel-shipping", "url": "https://www.apple.com/newsroom/2006/01/10Apple-Unveils-New-iMac-with-Intel-Core-Duo-Processor/", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.history.silicon-announcement", "url": "https://www.apple.com/newsroom/2020/06/apple-announces-mac-transition-to-apple-silicon/", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.history.m1", "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.edge.menu-commands", "url": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.edge.cursor-routing", "url": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/EventOverview/TrackingAreaObjects/TrackingAreaObjects.html", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.edge.menu-fit", "url": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/MenuList/Articles/ManagingPopUpItems.html", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.edge.force-quit", "url": "https://support.apple.com/en-us/102586", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.edge.empty-view", "url": "https://developer.apple.com/documentation/swiftui/contentunavailableview", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.edge.path-events", "url": "https://developer.apple.com/documentation/network/nwpathmonitor/start(queue:)", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.edge.account-types", "url": "https://support.apple.com/guide/mac-help/set-up-your-mac-to-be-secure-flvlt003/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.local-authentication", "url": "https://developer.apple.com/documentation/localauthentication", "accessed": "2026-11-30", "version_scope": "public API documentation"},
-    {"id": "apple.security.boot-chain", "url": "https://support.apple.com/guide/security-pdf/boot-process-secac71d5623/web", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.volume-encryption", "url": "https://support.apple.com/guide/security/volume-encryption-with-filevault-sec4c6dc1b6e/web", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.launch-policy", "url": "https://support.apple.com/en-us/102445", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.malware-defense", "url": "https://support.apple.com/guide/security/protecting-against-malware-sec469d47bd8/web", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.system-integrity", "url": "https://support.apple.com/en-us/102149", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.sandbox-entitlements", "url": "https://developer.apple.com/documentation/Xcode/configuring-the-macos-app-sandbox", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.protected-data", "url": "https://support.apple.com/guide/security/controlling-app-access-to-files-secddd1d86a6/web", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.keychain-implementations", "url": "https://developer.apple.com/documentation/technotes/tn3137-on-mac-keychains", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.signing", "url": "https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Introduction/Introduction.html", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.enclave", "url": "https://support.apple.com/guide/security/the-secure-enclave-sec59b0b31ff/web", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.privacy-settings", "url": "https://support.apple.com/guide/mac-help/change-privacy-security-settings-on-mac-mchl211c911f/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.indicator-policy", "url": "https://support.apple.com/guide/mac-help/quickly-change-settings-mchl50f94f8f/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.auth-policy", "url": "https://developer.apple.com/documentation/localauthentication/lapolicy/deviceownerauthentication", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.recovery", "url": "https://support.apple.com/en-us/guide/mac-help/mchl82829c17/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.security.volume-seal", "url": "https://support.apple.com/guide/security/signed-system-volume-security-secd698747c9/web", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.continuity", "url": "https://support.apple.com/en-us/108046", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.handoff", "url": "https://support.apple.com/guide/mac-help/hand-off-tasks-between-devices-mchl732d3c0a/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.airdrop", "url": "https://support.apple.com/guide/mac-help/change-airdrop-continuity-settings-mchl6a407f99/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.universal-control", "url": "https://support.apple.com/en-us/102459", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.mirroring", "url": "https://support.apple.com/en-us/120421", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.camera", "url": "https://support.apple.com/en-us/102332", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.icloud-services", "url": "https://support.apple.com/guide/mac-help/what-is-icloud-mh36832/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.account", "url": "https://support.apple.com/guide/mac-help/create-an-appleaccount-mh35903/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.find-my", "url": "https://support.apple.com/guide/mac-help/change-icloud-settings-on-mac-mh36817/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.ai-eligibility", "url": "https://support.apple.com/en-us/121115", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.writing-tools", "url": "https://support.apple.com/guide/mac-help/writing-tools-write-improve-summarize-mchldcd6c260/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.notification-intelligence", "url": "https://support.apple.com/guide/mac-help/summarize-notifications-reduce-interruptions-mchldf5e4cb6/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.visual-intelligence", "url": "https://support.apple.com/guide/mac-help/siri-ai-mac-screen-iphmk4p88mkuky/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.ecosystem.pcc", "url": "https://support.apple.com/guide/mac-help/apple-intelligence-and-privacy-mchlfc0d4779/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.startup-options", "url": "https://support.apple.com/en-us/102603", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.power-transitions", "url": "https://support.apple.com/guide/mac-help/shut-down-or-restart-your-mac-mchlp2522/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.sleep-policy", "url": "https://support.apple.com/en-ca/guide/mac-help/mchle41a6ccd/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.wake-input", "url": "https://support.apple.com/guide/mac-help/if-your-mac-sleeps-or-wakes-unexpectedly-mchlp2995/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.battery", "url": "https://support.apple.com/guide/mac-help/change-battery-settings-mchlfc3b7879/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.thermal", "url": "https://support.apple.com/en-us/102336", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.fans", "url": "https://support.apple.com/en-us/101576", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.power-modes", "url": "https://support.apple.com/en-us/101613", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.displays", "url": "https://support.apple.com/guide/mac-help/displays-settings-on-mac-mh40768/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.backing-scale", "url": "https://developer.apple.com/documentation/appkit/nsscreen/backingscalefactor", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.safe-area", "url": "https://developer.apple.com/documentation/appkit/nsscreen/safeareainsets", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.night-shift", "url": "https://support.apple.com/guide/mac-help/shift-to-warmer-colors-mchl97bc676d/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.camera", "url": "https://support.apple.com/guide/mac-help/use-the-camera-mchlp2980/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.touch-id", "url": "https://support.apple.com/guide/mac-help/use-touch-id-mchl16fbf90a/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.hw.keyboard-light", "url": "https://support.apple.com/guide/mac-help/turn-your-keyboards-backlighting-on-or-off-mchlp2265/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.sound.settings", "url": "https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.sound.chime", "url": "https://support.apple.com/en-us/102230", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.sound.alert", "url": "https://support.apple.com/guide/mac-help/change-the-alert-sounds-on-mac-mchlp2207/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.sound.notification", "url": "https://support.apple.com/guide/mac-help/notifications-settings-mh40583/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.sound.voiceover", "url": "https://support.apple.com/guide/voiceover/sound-category-cpvouaudio/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.app.keychain-access", "url": "https://support.apple.com/guide/keychain-access/welcome-kychn001/mac", "accessed": "2026-11-30", "version_scope": "Apple user guide"},
-    {"id": "apple.app.wireless-diagnostics", "url": "https://support.apple.com/guide/mac-help/use-wireless-diagnostics-mchlf4de377f/mac", "accessed": "2026-11-30", "version_scope": "Apple user guide"},
-    {"id": "apple.app.feedback-assistant", "url": "https://support.apple.com/guide/feedback-assistant/get-started-fbab81460adb/mac", "accessed": "2026-11-30", "version_scope": "Apple user guide"},
-    {"id": "apple.app.siri", "url": "https://support.apple.com/guide/mac-help/turn-on-and-activate-siri-mchlb66b4ad6/mac", "accessed": "2026-11-30", "version_scope": "Apple user guide"},
-    {"id": "apple.arch.darwin", "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/README.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.appkit-scope", "url": "https://developer.apple.com/documentation/appkit.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.swiftui-scope", "url": "https://developer.apple.com/documentation/swiftui.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.foundation-scope", "url": "https://developer.apple.com/documentation/foundation.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.cf-scope", "url": "https://developer.apple.com/documentation/corefoundation.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.cg-scope", "url": "https://developer.apple.com/documentation/coregraphics.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.ca-scope", "url": "https://developer.apple.com/documentation/quartzcore.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.ci-scope", "url": "https://developer.apple.com/documentation/coreimage.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.metal-scope", "url": "https://developer.apple.com/documentation/metal.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.ct-scope", "url": "https://developer.apple.com/documentation/coretext.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.cmedia-scope", "url": "https://developer.apple.com/documentation/coremedia.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.driverkit-scope", "url": "https://developer.apple.com/documentation/driverkit.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.quartz-scope", "url": "https://developer.apple.com/documentation/quartz.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.workspace", "url": "https://developer.apple.com/documentation/appkit/nsworkspace.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.arch.process-scope", "url": "https://developer.apple.com/documentation/foundation/process.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.service.login-items", "url": "https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.service.update", "url": "https://support.apple.com/guide/mac-help/keep-your-mac-up-to-date-mchlpx1065/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.service.bg-activity", "url": "https://support.apple.com/guide/mac-help/open-items-automatically-when-you-log-in-mh15189/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.service.focus-silence", "url": "https://support.apple.com/guide/mac-help/change-focus-settings-mchlff5da36d/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.service.wifi", "url": "https://support.apple.com/guide/mac-help/wi-fi-settings-on-mac-mh11935/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.service.print", "url": "https://support.apple.com/guide/mac-help/add-and-manage-printers-mh14004/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.service.screen-sharing", "url": "https://support.apple.com/guide/mac-help/share-the-screen-of-another-mac-mh14066/27/mac/27", "accessed": "2026-11-30", "version_scope": "27 family"},
-    {"id": "apple.service.xpc", "url": "https://developer.apple.com/documentation/foundation/nsxpcconnection.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.service.logging", "url": "https://developer.apple.com/documentation/os/logging.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.service.process", "url": "https://developer.apple.com/documentation/foundation/processinfo.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.service.bg-framework", "url": "https://developer.apple.com/documentation/backgroundtasks.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.service.nete", "url": "https://developer.apple.com/documentation/networkextension.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
-    {"id": "apple.service.audio-hardware", "url": "https://developer.apple.com/documentation/coreaudio.md", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {
+      "id": "apple.visual.macos-text-size",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.visual.font-metrics",
+      "url": "https://developer.apple.com/library/archive/documentation/TextFonts/Conceptual/CocoaTextArchitecture/FontHandling/FontHandling.html",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.messages-summaries",
+      "url": "https://support.apple.com/guide/mac-help/turn-restrict-access-apple-intelligence-mchlb2e44f94/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.messages-translation",
+      "url": "https://support.apple.com/guide/mac-help/apple-intelligence-communicate-ease-z8k8rlj5ziml/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.shortcuts-customization",
+      "url": "https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.shortcut-conflicts",
+      "url": "https://support.apple.com/guide/mac-help/use-macos-keyboard-shortcuts-mchlp2262/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.tabs-policy",
+      "url": "https://support.apple.com/guide/mac-help/use-tabs-in-windows-mchla4695cce/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.accessibility-reader",
+      "url": "https://support.apple.com/guide/mac-help/listen-to-or-change-how-text-appears-in-apps-mchl799f6fb9/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.safari-navigation",
+      "url": "https://support.apple.com/guide/mac-help/browse-the-web-mchlgtd_web01/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.safari-intelligence",
+      "url": "https://support.apple.com/guide/mac-help/apple-intelligence-stay-organized-dom122pp864g/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.mail-search",
+      "url": "https://support.apple.com/guide/mac-help/whats-new-in-macos-27-apd07d671600/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.app.mail-markup",
+      "url": "https://support.apple.com/guide/mac-help/mark-up-files-mchl1fd88863/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.mail-accounts",
+      "url": "https://support.apple.com/guide/mac-help/add-your-email-and-other-accounts-mh35565/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "chm.history.mac-launch",
+      "url": "https://computerhistory.org/exhibits/hello-the-mac-at-40/",
+      "accessed": "2026-11-30",
+      "version_scope": "1984 Macintosh museum exhibit"
+    },
+    {
+      "id": "community.history.system-disk",
+      "url": "https://www.macintoshrepository.org/34467-macintosh-system-software-1-0-redump-",
+      "accessed": "2026-11-30",
+      "version_scope": "modified community redump of early Macintosh System Software"
+    },
+    {
+      "id": "apple.history.classic-coexistence",
+      "url": "https://www.apple.com/newsroom/2001/05/21Apple-to-Pre-Install-Mac-OS-X-Ahead-of-Schedule/",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "chm.history.next-lineage",
+      "url": "https://computerhistory.org/apple-timeline/",
+      "accessed": "2026-11-30",
+      "version_scope": "1997 acquisition and 2001 release"
+    },
+    {
+      "id": "apple.history.osx-launch",
+      "url": "https://www.apple.com/newsroom/2001/01/09Apples-Mac-OS-X-to-Ship-on-March-24/",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.history.mountain-lion",
+      "url": "https://www.apple.com/newsroom/2012/07/25Mountain-Lion-Available-Today-From-the-Mac-App-Store/",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.history.sierra",
+      "url": "https://www.apple.com/newsroom/2016/09/macos-sierra-now-available-as-a-free-update/",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.history.intel-announcement",
+      "url": "https://www.apple.com/newsroom/2005/06/06Apple-to-Use-Intel-Microprocessors-Beginning-in-2006/",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.history.intel-shipping",
+      "url": "https://www.apple.com/newsroom/2006/01/10Apple-Unveils-New-iMac-with-Intel-Core-Duo-Processor/",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.history.silicon-announcement",
+      "url": "https://www.apple.com/newsroom/2020/06/apple-announces-mac-transition-to-apple-silicon/",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.history.m1",
+      "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.edge.menu-commands",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.edge.cursor-routing",
+      "url": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/EventOverview/TrackingAreaObjects/TrackingAreaObjects.html",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.edge.menu-fit",
+      "url": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/MenuList/Articles/ManagingPopUpItems.html",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.edge.force-quit",
+      "url": "https://support.apple.com/en-us/102586",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.edge.empty-view",
+      "url": "https://developer.apple.com/documentation/swiftui/contentunavailableview",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.edge.path-events",
+      "url": "https://developer.apple.com/documentation/network/nwpathmonitor/start(queue:)",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.edge.account-types",
+      "url": "https://support.apple.com/guide/mac-help/set-up-your-mac-to-be-secure-flvlt003/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.local-authentication",
+      "url": "https://developer.apple.com/documentation/localauthentication",
+      "accessed": "2026-11-30",
+      "version_scope": "public API documentation"
+    },
+    {
+      "id": "apple.security.boot-chain",
+      "url": "https://support.apple.com/guide/security-pdf/boot-process-secac71d5623/web",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.volume-encryption",
+      "url": "https://support.apple.com/guide/security/volume-encryption-with-filevault-sec4c6dc1b6e/web",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.launch-policy",
+      "url": "https://support.apple.com/en-us/102445",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.malware-defense",
+      "url": "https://support.apple.com/guide/security/protecting-against-malware-sec469d47bd8/web",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.system-integrity",
+      "url": "https://support.apple.com/en-us/102149",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.sandbox-entitlements",
+      "url": "https://developer.apple.com/documentation/Xcode/configuring-the-macos-app-sandbox",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.protected-data",
+      "url": "https://support.apple.com/guide/security/controlling-app-access-to-files-secddd1d86a6/web",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.keychain-implementations",
+      "url": "https://developer.apple.com/documentation/technotes/tn3137-on-mac-keychains",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.signing",
+      "url": "https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Introduction/Introduction.html",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.enclave",
+      "url": "https://support.apple.com/guide/security/the-secure-enclave-sec59b0b31ff/web",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.privacy-settings",
+      "url": "https://support.apple.com/guide/mac-help/change-privacy-security-settings-on-mac-mchl211c911f/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.indicator-policy",
+      "url": "https://support.apple.com/guide/mac-help/quickly-change-settings-mchl50f94f8f/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.auth-policy",
+      "url": "https://developer.apple.com/documentation/localauthentication/lapolicy/deviceownerauthentication",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.recovery",
+      "url": "https://support.apple.com/en-us/guide/mac-help/mchl82829c17/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.security.volume-seal",
+      "url": "https://support.apple.com/guide/security/signed-system-volume-security-secd698747c9/web",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.continuity",
+      "url": "https://support.apple.com/en-us/108046",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.handoff",
+      "url": "https://support.apple.com/guide/mac-help/hand-off-tasks-between-devices-mchl732d3c0a/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.airdrop",
+      "url": "https://support.apple.com/guide/mac-help/change-airdrop-continuity-settings-mchl6a407f99/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.universal-control",
+      "url": "https://support.apple.com/en-us/102459",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.mirroring",
+      "url": "https://support.apple.com/en-us/120421",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.camera",
+      "url": "https://support.apple.com/en-us/102332",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.icloud-services",
+      "url": "https://support.apple.com/guide/mac-help/what-is-icloud-mh36832/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.account",
+      "url": "https://support.apple.com/guide/mac-help/create-an-appleaccount-mh35903/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.find-my",
+      "url": "https://support.apple.com/guide/mac-help/change-icloud-settings-on-mac-mh36817/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.ai-eligibility",
+      "url": "https://support.apple.com/en-us/121115",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.writing-tools",
+      "url": "https://support.apple.com/guide/mac-help/writing-tools-write-improve-summarize-mchldcd6c260/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.notification-intelligence",
+      "url": "https://support.apple.com/guide/mac-help/summarize-notifications-reduce-interruptions-mchldf5e4cb6/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.visual-intelligence",
+      "url": "https://support.apple.com/guide/mac-help/siri-ai-mac-screen-iphmk4p88mkuky/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.ecosystem.pcc",
+      "url": "https://support.apple.com/guide/mac-help/apple-intelligence-and-privacy-mchlfc0d4779/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.startup-options",
+      "url": "https://support.apple.com/en-us/102603",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.power-transitions",
+      "url": "https://support.apple.com/guide/mac-help/shut-down-or-restart-your-mac-mchlp2522/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.sleep-policy",
+      "url": "https://support.apple.com/en-ca/guide/mac-help/mchle41a6ccd/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.wake-input",
+      "url": "https://support.apple.com/guide/mac-help/if-your-mac-sleeps-or-wakes-unexpectedly-mchlp2995/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.battery",
+      "url": "https://support.apple.com/guide/mac-help/change-battery-settings-mchlfc3b7879/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.thermal",
+      "url": "https://support.apple.com/en-us/102336",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.fans",
+      "url": "https://support.apple.com/en-us/101576",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.power-modes",
+      "url": "https://support.apple.com/en-us/101613",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.displays",
+      "url": "https://support.apple.com/guide/mac-help/displays-settings-on-mac-mh40768/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.backing-scale",
+      "url": "https://developer.apple.com/documentation/appkit/nsscreen/backingscalefactor",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.safe-area",
+      "url": "https://developer.apple.com/documentation/appkit/nsscreen/safeareainsets",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.night-shift",
+      "url": "https://support.apple.com/guide/mac-help/shift-to-warmer-colors-mchl97bc676d/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.camera",
+      "url": "https://support.apple.com/guide/mac-help/use-the-camera-mchlp2980/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.touch-id",
+      "url": "https://support.apple.com/guide/mac-help/use-touch-id-mchl16fbf90a/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.hw.keyboard-light",
+      "url": "https://support.apple.com/guide/mac-help/turn-your-keyboards-backlighting-on-or-off-mchlp2265/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.sound.settings",
+      "url": "https://support.apple.com/guide/mac-help/change-sound-settings-on-mac-mchl9777ee30/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.sound.chime",
+      "url": "https://support.apple.com/en-us/102230",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.sound.alert",
+      "url": "https://support.apple.com/guide/mac-help/change-the-alert-sounds-on-mac-mchlp2207/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.sound.notification",
+      "url": "https://support.apple.com/guide/mac-help/notifications-settings-mh40583/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.sound.voiceover",
+      "url": "https://support.apple.com/guide/voiceover/sound-category-cpvouaudio/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.app.keychain-access",
+      "url": "https://support.apple.com/guide/keychain-access/welcome-kychn001/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Apple user guide"
+    },
+    {
+      "id": "apple.app.wireless-diagnostics",
+      "url": "https://support.apple.com/guide/mac-help/use-wireless-diagnostics-mchlf4de377f/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Apple user guide"
+    },
+    {
+      "id": "apple.app.feedback-assistant",
+      "url": "https://support.apple.com/guide/feedback-assistant/get-started-fbab81460adb/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Apple user guide"
+    },
+    {
+      "id": "apple.app.siri",
+      "url": "https://support.apple.com/guide/mac-help/turn-on-and-activate-siri-mchlb66b4ad6/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "Apple user guide"
+    },
+    {
+      "id": "apple.arch.darwin",
+      "url": "https://raw.githubusercontent.com/apple-oss-distributions/xnu/f6217f891ac0bb64f3d375211650a4c1ff8ca1ea/README.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.appkit-scope",
+      "url": "https://developer.apple.com/documentation/appkit.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.swiftui-scope",
+      "url": "https://developer.apple.com/documentation/swiftui.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.foundation-scope",
+      "url": "https://developer.apple.com/documentation/foundation.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.cf-scope",
+      "url": "https://developer.apple.com/documentation/corefoundation.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.cg-scope",
+      "url": "https://developer.apple.com/documentation/coregraphics.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.ca-scope",
+      "url": "https://developer.apple.com/documentation/quartzcore.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.ci-scope",
+      "url": "https://developer.apple.com/documentation/coreimage.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.metal-scope",
+      "url": "https://developer.apple.com/documentation/metal.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.ct-scope",
+      "url": "https://developer.apple.com/documentation/coretext.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.cmedia-scope",
+      "url": "https://developer.apple.com/documentation/coremedia.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.driverkit-scope",
+      "url": "https://developer.apple.com/documentation/driverkit.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.quartz-scope",
+      "url": "https://developer.apple.com/documentation/quartz.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.workspace",
+      "url": "https://developer.apple.com/documentation/appkit/nsworkspace.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.arch.process-scope",
+      "url": "https://developer.apple.com/documentation/foundation/process.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.service.login-items",
+      "url": "https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.service.update",
+      "url": "https://support.apple.com/guide/mac-help/keep-your-mac-up-to-date-mchlpx1065/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.service.bg-activity",
+      "url": "https://support.apple.com/guide/mac-help/open-items-automatically-when-you-log-in-mh15189/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.service.focus-silence",
+      "url": "https://support.apple.com/guide/mac-help/change-focus-settings-mchlff5da36d/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.service.wifi",
+      "url": "https://support.apple.com/guide/mac-help/wi-fi-settings-on-mac-mh11935/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.service.print",
+      "url": "https://support.apple.com/guide/mac-help/add-and-manage-printers-mh14004/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.service.screen-sharing",
+      "url": "https://support.apple.com/guide/mac-help/share-the-screen-of-another-mac-mh14066/27/mac/27",
+      "accessed": "2026-11-30",
+      "version_scope": "27 family"
+    },
+    {
+      "id": "apple.service.xpc",
+      "url": "https://developer.apple.com/documentation/foundation/nsxpcconnection.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.service.logging",
+      "url": "https://developer.apple.com/documentation/os/logging.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.service.process",
+      "url": "https://developer.apple.com/documentation/foundation/processinfo.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.service.bg-framework",
+      "url": "https://developer.apple.com/documentation/backgroundtasks.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.service.nete",
+      "url": "https://developer.apple.com/documentation/networkextension.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
+    {
+      "id": "apple.service.audio-hardware",
+      "url": "https://developer.apple.com/documentation/coreaudio.md",
+      "accessed": "2026-11-30",
+      "version_scope": "public documentation"
+    },
     {
       "id": "apple.fs.trash",
       "url": "https://support.apple.com/guide/mac-help/delete-files-and-folders-on-mac-mchlp1093/27/mac/27",
@@ -942,201 +1507,1821 @@
       "accessed": "2026-11-29",
       "revision": "f6217f891ac0bb64f3d375211650a4c1ff8ca1ea",
       "shipping_build_mapping": null
+    },
+    {
+      "id": "archive.tour1984",
+      "url": "https://guidebookgallery.org/tutorials/mac1984/",
+      "accessed": "2026-11-30",
+      "version_scope": "1984 training disk; early Finder; not retail build"
+    },
+    {
+      "id": "apple.lineage.puma",
+      "url": "https://www.apple.com/newsroom/2001/07/18Apple-Previews-Next-Version-of-Mac-OS-X/",
+      "accessed": "2026-11-30",
+      "version_scope": "10.1 preview, 2001-07-18"
+    },
+    {
+      "id": "ars.lineage.puma",
+      "url": "https://archive.arstechnica.com/reviews/01q4/macosx-10.1/m-macosx-10.1-9.html",
+      "accessed": "2026-11-30",
+      "version_scope": "10.1 contemporary review"
+    },
+    {
+      "id": "apple.lineage.jaguar",
+      "url": "https://www.apple.com/newsroom/2002/07/17Apple-Introduces-Jaguar-the-Next-Major-Release-of-Mac-OS-X/",
+      "accessed": "2026-11-30",
+      "version_scope": "10.2 announcement, 2002-07-17"
+    },
+    {
+      "id": "apple.lineage.panther",
+      "url": "https://www.apple.com/newsroom/2003/10/08Apple-Announces-Mac-OS-X-Panther/",
+      "accessed": "2026-11-30",
+      "version_scope": "10.3 announcement, 2003-10-08"
+    },
+    {
+      "id": "apple.lineage.tiger",
+      "url": "https://www.apple.com/newsroom/2005/04/12Apple-to-Ship-Mac-OS-X-Tiger-on-April-29/",
+      "accessed": "2026-11-30",
+      "version_scope": "10.4 announcement, 2005-04-12"
+    },
+    {
+      "id": "apple.lineage.leopard",
+      "url": "https://www.apple.com/newsroom/2007/10/16Apple-to-Ship-Mac-OS-X-Leopard-on-October-26/",
+      "accessed": "2026-11-30",
+      "version_scope": "10.5 announcement, 2007-10-16"
+    },
+    {
+      "id": "apple.lineage.lion",
+      "url": "https://www.apple.com/newsroom/2011/07/20Mac-OS-X-Lion-Available-Today-From-the-Mac-App-Store/",
+      "accessed": "2026-11-30",
+      "version_scope": "10.7 release, 2011-07-20"
+    },
+    {
+      "id": "apple.lineage.mavericks",
+      "url": "https://www.apple.com/newsroom/2013/10/23OS-X-Mavericks-Available-Today-Free-from-the-Mac-App-Store/",
+      "accessed": "2026-11-30",
+      "version_scope": "10.9 release, 2013-10-22"
+    },
+    {
+      "id": "ars.lineage.catalina",
+      "url": "https://arstechnica.com/gadgets/2019/10/macos-10-15-catalina-the-ars-technica-review/",
+      "accessed": "2026-11-30",
+      "version_scope": "10.15 contemporary review; retrospective claim about 10.10"
+    },
+    {
+      "id": "apple.lineage.ventura",
+      "url": "https://www.apple.com/newsroom/2022/10/macos-ventura-is-now-available/",
+      "accessed": "2026-11-30",
+      "version_scope": "13 release, 2022-10-24"
+    },
+    {
+      "id": "apple.lineage.sequoia",
+      "url": "https://www.apple.com/newsroom/2024/09/macos-sequoia-is-available-today/",
+      "accessed": "2026-11-30",
+      "version_scope": "15 release, 2024-09-16"
+    },
+    {
+      "id": "apple.lineage.tahoe",
+      "url": "https://www.apple.com/newsroom/2025/09/new-versions-of-apples-software-platforms-are-available-today/",
+      "accessed": "2026-11-30",
+      "version_scope": "26 release, 2025-09-15"
+    },
+    {
+      "id": "apple.lineage.dock27",
+      "url": "https://support.apple.com/en-jo/guide/mac-help/mh35859/mac",
+      "accessed": "2026-11-30",
+      "version_scope": "27-family user guide; not build-specific runtime"
     }
   ],
   "claims": [
-    {"id": "visual.macos-text-size", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Platform table", "statement": "Apple's typography guidance lists macOS default text size as 13 pt and minimum as 10 pt."},
-    {"id": "visual.font-variants", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Dynamic font variant table (macOS)", "statement": "Apple lists AppKit dynamic font variants including controlContentFont(ofSize:), labelFont(ofSize:), menuFont(ofSize:), menuBarFont(ofSize:), messageFont(ofSize:), paletteFont(ofSize:), titleBarFont(ofSize:), toolTipsFont(ofSize:), userFont(ofSize:), userFixedPitchFont(ofSize:) and boldSystemFont(ofSize:)."},
-    {"id": "visual.font-metrics", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.font-metrics"], "locator": "Table 6-1 and Table 6-2", "statement": "NSFont exposes metrics and factory methods such as systemFontSize, labelFontSize, smallSystemFontSize and systemFontSizeForControlSize:."},
-    {"id": "visual.variable-fonts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Variable fonts note", "statement": "Apple states the system provides SF and NY in variable font format with dynamic optical sizes that interpolate per point size."},
-    {"id": "visual.dynamic-type-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "macOS section; Supporting Dynamic Type", "statement": "Apple states SF Pro is the macOS system font, NY is available for Mac Catalyst apps, and macOS doesn't support Dynamic Type."},
-    {"id": "visual.sf-symbols-scaling", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Supporting Dynamic Type", "statement": "Apple guidance states SF Symbols scale with Dynamic Type size changes and that meaningful interface icons should grow with text size."},
-    {"id": "app.messages-summaries", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.messages-summaries"], "locator": "Messages summaries", "statement": "Apple Intelligence can summarize unread Messages conversations; Summarize Messages can be turned off in Messages > Settings."},
-    {"id": "app.messages-translation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.messages-translation"], "locator": "Translate across languages", "statement": "Live Translation can automatically translate messages in a Messages conversation; enabling it is a per-conversation choice."},
-    {"id": "app.messages-smart-reply", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.messages-translation"], "locator": "Craft quick responses in Mail and Messages", "statement": "Smart Reply helps compose responses in Mail and Messages; suggested polls can be offered when options are detected."},
-    {"id": "app.notes-audio-summary", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-intelligence"], "locator": "Notes (summaries section)", "statement": "Apple Intelligence can summarize audio recorded in Notes, such as a class lecture or a meeting."},
-    {"id": "app.notes-sync", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.find-my"], "locator": "Notes", "statement": "Turning on \"Sync this Mac\" stores notes in iCloud for access on other signed-in devices."},
-    {"id": "app.writing-tools-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.writing-tools"], "locator": "Proofread, rewrite, summarize, and organize text with Writing Tools", "statement": "Writing Tools refine, rewrite, proofread and summarize selected text and are available in most places you write, including third-party apps and websites."},
-    {"id": "app.writing-tools-tone", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.writing-tools"], "locator": "Step 3", "statement": "Rewrite offers Friendly, Professional or Concise tones; Summarize and Key Points are separate options."},
-    {"id": "app.shortcuts-customization", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.shortcuts-customization"], "locator": "Steps 1–4", "statement": "App shortcuts are created for existing menu titles typed exactly as they appear, and a conflicting shortcut won't work until resolved."},
-    {"id": "app.shortcut-conflicts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.shortcut-conflicts"], "locator": "Note; Customize keyboard shortcuts", "statement": "Shortcut behavior can vary by language and layout; shortcuts may be customized, disabled or restored to defaults."},
-    {"id": "app.tabs-policy", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.tabs-policy"], "locator": "Specify when to open documents in tabs; Merge an app's windows", "statement": "The \"Prefer tabs when opening documents\" policy (Never, Always, In Full Screen) and Option-Command-N open a new window even when set to Always; merging only affects the current window type."},
-    {"id": "app.accessibility-reader", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.accessibility-reader"], "locator": "Set up and use Accessibility Reader", "statement": "Accessibility Reader offers a full-screen reading view with customizable Command-Escape shortcut, autoplay, and optional Apple Intelligence reformatting, summarization and translation."},
-    {"id": "app.safari-navigation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-navigation"], "locator": "Search and navigate", "statement": "Safari's Smart Search field accepts search terms or web addresses and shows suggestions; Apple documents Command-N, Shift-Command-N, back/forward and zoom shortcuts."},
-    {"id": "app.safari-organize", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-navigation"], "locator": "Tabs and bookmarks", "statement": "Tab Groups save named tab collections; pinned tabs stay open, shrink to the site icon and reopen at launch; bookmarks and Reading List live in the sidebar."},
-    {"id": "app.safari-reading", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-navigation"], "locator": "Read and find", "statement": "Safari can find text on a page, present Reader view and show visited history; Apple distinguishes these from tab organization."},
-    {"id": "app.safari-sync", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.find-my"], "locator": "Safari", "statement": "iCloud can store open tabs, Reading List, bookmarks and Tab Groups for Safari across devices signed in to the same Apple Account."},
-    {"id": "app.safari-intelligence", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-intelligence"], "locator": "Customize how you browse in Safari", "statement": "Apple Intelligence on macOS 27 can generate summaries and support custom extensions, tab organization by topic and page-change notifications in Safari."},
-    {"id": "app.mail-search", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.mail-search"], "locator": "Find whatever you are looking for in Mail", "statement": "Apple describes improved search ranking in Mail for macOS 27."},
-    {"id": "app.mail-suggestions", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.mail-search"], "locator": "Get suggestions in Mail", "statement": "Apple describes context-based suggestions that can create a calendar event or a reminder from an email conversation."},
-    {"id": "app.mail-priority", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.safari-intelligence"], "locator": "Prioritize your emails", "statement": "Apple documents Priority Messages for surfacing urgent email in the inbox."},
-    {"id": "app.mail-markup", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.mail-markup"], "locator": "Markup availability", "statement": "Markup is available in Mail among other apps and supports Revert after editing."},
-    {"id": "app.mail-accounts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.mail-accounts"], "locator": "Add a account from an app", "statement": "Accounts can be added from Mail and shared with other apps; iCloud setup also appears in Internet Accounts settings."},
-    {"id": "history.mac-launch", "status": "SUPPORTED_SECONDARY", "sources": ["chm.history.mac-launch"], "locator": "The GUI (section); Original Macintosh (section)", "statement": "The 1984 Macintosh used a graphical interface, icons, and a mouse; the museum catalogs the original Macintosh as 102633564."},
-    {"id": "history.system-disk", "status": "SUPPORTED_SECONDARY", "sources": ["community.history.system-disk"], "locator": "Macintosh System Software 1.0 (REDUMP) — page description and download table (body)", "statement": "A community redump labeled System Software 1.0 identifies its System file as .97 and Finder as 1.0; the submitter reports modifications."},
-    {"id": "history.classic-coexistence", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.classic-coexistence"], "locator": "Apple to Pre-Install Mac OS X Ahead of Schedule (H1); pre-install and default-boot paragraphs (body)", "statement": "In May 2001 Apple announced new factory Macs would include both Mac OS X and Mac OS 9.1 and default to booting 9.1."},
-    {"id": "history.next-lineage", "status": "SUPPORTED_SECONDARY", "sources": ["chm.history.next-lineage"], "locator": "Apple Timeline (H1); 1997 and March 24, 2001 entries (body)", "statement": "The museum dates Apple's NeXT acquisition to 1997 and identifies NeXTSTEP as a basis for Mac OS X 10.0."},
-    {"id": "history.osx-launch", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.osx-launch"], "locator": "Apple’s Mac OS X to Ship on March 24 (H1); Mac OS X features paragraphs (body)", "statement": "Apple announced March 24 availability, Darwin, Quartz, Aqua, Dock, and distinct Classic, Carbon and Cocoa application paths."},
-    {"id": "history.mountain-lion", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.mountain-lion"], "locator": "Mountain Lion Available Today From the Mac App Store (H1); feature paragraphs (body)", "statement": "Apple announced OS X Mountain Lion through the Mac App Store, including Notification Center and system-wide sharing."},
-    {"id": "history.sierra", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.sierra"], "locator": "macOS Sierra now available as a free update (H1); feature paragraphs (body)", "statement": "Apple announced macOS Sierra with Siri for Mac, Universal Clipboard, iCloud Desktop and Documents, and Auto Unlock."},
-    {"id": "history.intel-announcement", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.intel-announcement"], "locator": "Apple to Use Intel Microprocessors Beginning in 2006 (H1); transition and Developer Transition Kit paragraphs (body)", "statement": "Apple announced the transition from PowerPC to Intel in June 2005 and offered developers an Intel-based transition kit."},
-    {"id": "history.intel-shipping", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.intel-shipping"], "locator": "Apple Unveils New iMac with Intel Core Duo Processor (H1); availability paragraphs (body)", "statement": "In January 2006 the Intel iMac shipped with Mac OS X 10.4.4; Apple distinguished Universal apps from PowerPC apps translated by Rosetta."},
-    {"id": "history.silicon-announcement", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.silicon-announcement"], "locator": "Apple announces Mac transition to Apple silicon (H1); macOS Big Sur Enables Transition to Apple Silicon (H2)", "statement": "Apple announced the Intel-to-Apple-silicon transition in June 2020, describing Universal 2 and Rosetta 2."},
-    {"id": "history.m1", "status": "VERIFIED_OFFICIAL", "sources": ["apple.history.m1"], "locator": "Apple unleashes M1 (H1); Start of a Two-Year Transition for the Mac (H2)", "statement": "Apple announced M1 with MacBook Air, 13-inch MacBook Pro and Mac mini; Big Sur supported M1 and Rosetta 2."},
-    {"id": "edge.menu-commands", "status": "VERIFIED_OFFICIAL", "sources": ["apple.edge.menu-commands"], "locator": "Best practices", "statement": "Apple recommends keeping the set of app menu items stable and disabling actions that are unavailable in the current context."},
-    {"id": "edge.cursor-routing", "status": "VERIFIED_OFFICIAL", "sources": ["apple.edge.cursor-routing"], "locator": "Managing Cursor-Update Events", "statement": "AppKit delivers cursor updates for tracking areas and resolves overlapping regions through the responder chain."},
-    {"id": "edge.menu-fit", "status": "VERIFIED_OFFICIAL", "sources": ["apple.edge.menu-fit"], "locator": "Pop-Up Buttons and Pull-Down Lists", "statement": "A pull-down cell tries its preferred edge and can place its menu elsewhere when room is insufficient."},
-    {"id": "edge.force-quit", "status": "VERIFIED_OFFICIAL", "sources": ["apple.edge.force-quit"], "locator": "How to quit an app normally; How to force an app to quit", "statement": "Force Quit targets an application and is distinct from a normal quit, which gives the app a chance to save changes."},
-    {"id": "edge.empty-view", "status": "VERIFIED_OFFICIAL", "sources": ["apple.edge.empty-view"], "locator": "Overview", "statement": "ContentUnavailableView supports explanations and actions for unavailable content, such as empty lists, no search results or network error."},
-    {"id": "edge.path-events", "status": "VERIFIED_OFFICIAL", "sources": ["apple.edge.path-events"], "locator": "Overview", "statement": "NWPathMonitor can deliver path changes on a specified queue."},
-    {"id": "edge.account-types", "status": "VERIFIED_OFFICIAL", "sources": ["apple.edge.account-types"], "locator": "Limit the number of administrative users", "statement": "Administrator and standard user accounts have different privileges to manage users, software and settings."},
-    {"id": "security.biometric-boundary", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.local-authentication"], "locator": "Overview", "statement": "LocalAuthentication provides an authentication outcome without exposing underlying biometric data to the app."},
-    {"id": "security.boot-chain", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.boot-chain"], "locator": "Boot process for a Mac with Apple silicon (H1); Boot ROM, LocalPolicy and signed system volume are body terms (body)", "statement": "On Apple silicon, the boot chain verifies operating system components and startup policy; iBoot verifies the signed system volume root hash."},
-    {"id": "security.volume-encryption", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.volume-encryption"], "locator": "Volume encryption with FileVault in macOS (H1); Internal storage with FileVault turned on and off (H2)", "statement": "On Apple silicon internal storage is encrypted with or without FileVault; enabling FileVault adds user credential protection to the key hierarchy."},
-    {"id": "security.launch-policy", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.launch-policy"], "locator": "Safely open apps on your Mac (H1); Alert that the app will damage your computer or the app is damaged (H3); Open Anyway (body)", "statement": "Gatekeeper checks downloaded software against signature, notarization and launch policy conditions."},
-    {"id": "security.malware-defense", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.malware-defense"], "locator": "Protecting against malware in macOS (H1); Notarization (H2); XProtect (H2)", "statement": "Apple distinguishes pre-distribution checks, known-malware blocking and remediation. XProtect signatures can update independently of macOS upgrades."},
-    {"id": "security.system-integrity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.system-integrity"], "locator": "About System Integrity Protection on your Mac (H1); protected paths list (body)", "statement": "SIP limits even root on protected system resources; designated Apple processes can update protected content."},
-    {"id": "security.sandbox-entitlements", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.sandbox-entitlements"], "locator": "Configuring the macOS App Sandbox (H1); Overview (H2); Important callout (callout, not a heading)", "statement": "App Sandbox is kernel-enforced; entitlements declare app capabilities and do not generally replace explicit permission."},
-    {"id": "security.protected-data", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.protected-data"], "locator": "Controlling app access to files in macOS (H1); consent table rows (body)", "statement": "macOS uses consent and policy for access to protected folders and capabilities; policy varies by resource."},
-    {"id": "security.keychain-implementations", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.keychain-implementations"], "locator": "On Mac keychain APIs and implementations (H1); Implementation differences (H2)", "statement": "macOS has file-based and data protection keychains; the latter is available in a user login context."},
-    {"id": "security.signing", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.signing"], "locator": "About Code Signing (H1); Benefits of Code Signing (H2); Limitations of Code Signing (H2)", "statement": "Signing supports integrity and signer identification; it is not a guarantee of software safety."},
-    {"id": "security.enclave", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.enclave"], "locator": "The Secure Enclave (H1); The Secure Enclave Boot ROM (H2)", "statement": "The Secure Enclave is isolated from the main processor and has its own root of trust."},
-    {"id": "security.privacy-settings", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.privacy-settings"], "locator": "Change Privacy & Security settings on Mac (H1); table rows such as Camera, Microphone and Screen & System Audio Recording (body)", "statement": "Users can manage permissions in distinct categories such as Camera, Microphone and Screen & System Audio Recording."},
-    {"id": "security.indicator-policy", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.indicator-policy"], "locator": "Use Control Center on Mac (H1); Use Control Center — privacy indicator dots paragraph (body)", "statement": "Control Center indicators identify resource use; only one privacy dot is displayed at a time, and Control Center may show app attribution."},
-    {"id": "security.auth-policy", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.auth-policy"], "locator": "deviceOwnerAuthentication (API reference); Discussion (section)", "statement": "On macOS, deviceOwnerAuthentication may use Touch ID, Apple Watch or password; cancellation produces userCancel."},
-    {"id": "security.recovery", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.recovery"], "locator": "Use macOS Recovery on a Mac with Apple silicon (H1); Apps available in macOS Recovery on a Mac with Apple silicon (H2)", "statement": "Apple silicon Recovery is a separate environment with options for storage repair, restore and macOS reinstall; entry can require administrator authentication."},
-    {"id": "security.volume-seal", "status": "VERIFIED_OFFICIAL", "sources": ["apple.security.volume-seal"], "locator": "Signed system volume security (H1); SSV and code signing (H2)", "statement": "SSV checks integrity of system volume code and data; on Apple silicon the bootloader verifies the seal before kernel handoff."},
-    {"id": "ecosystem.continuity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.continuity"], "locator": "Feature-by-feature requirements", "statement": "Continuity is an umbrella for device integrations; each feature has separate device and OS requirements."},
-    {"id": "ecosystem.handoff", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.handoff"], "locator": "Before you begin; hand off a task; troubleshooting", "statement": "Handoff uses nearby eligible devices with the same account and Wi-Fi/Bluetooth enabled; supported apps display a Handoff entry."},
-    {"id": "ecosystem.clipboard", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.continuity"], "locator": "Universal Clipboard", "statement": "Universal Clipboard transfers text and media between eligible devices; whole-file copying between Macs has separate minimum requirements."},
-    {"id": "ecosystem.airdrop", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.airdrop"], "locator": "AirDrop", "statement": "AirDrop provides receive policies for nearby transfers."},
-    {"id": "ecosystem.airplay", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.airdrop"], "locator": "AirPlay Receiver; Allow AirPlay for; Require password", "statement": "A Mac can expose an AirPlay receiver with configured sender scope and optional password."},
-    {"id": "ecosystem.sidecar", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.continuity"], "locator": "Sidecar", "statement": "Sidecar mirrors or extends a Mac desktop to an eligible iPad and can support Apple Pencil input."},
-    {"id": "ecosystem.universal-control", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.universal-control"], "locator": "Introduction; Additional requirements", "statement": "Universal Control shares input with nearby Mac/iPad devices that continue running their own apps; Apple specifies account, connectivity and proximity prerequisites."},
-    {"id": "ecosystem.mirroring", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.mirroring"], "locator": "iPhone Mirroring system requirements", "statement": "Mirroring is a one Mac/one iPhone interaction with a nearby locked iPhone; account, version, radio and regional conditions apply."},
-    {"id": "ecosystem.camera", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.camera"], "locator": "Take a photo; Scan documents; Additional requirements", "statement": "Eligible apps can request a photo or document scan from a nearby device and insert its result."},
-    {"id": "ecosystem.webcam", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.continuity"], "locator": "Continuity Camera: Use iPhone as a webcam for Mac", "statement": "Compatible iPhones can provide Mac webcam input; effects may have additional requirements."},
-    {"id": "ecosystem.hotspot", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.continuity"], "locator": "Instant Hotspot", "statement": "An eligible Apple device can connect without manually entering a hotspot password; the provider needs an activated carrier plan offering Personal Hotspot."},
-    {"id": "ecosystem.icloud-services", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.icloud-services"], "locator": "Introduction and service table", "statement": "iCloud sync and sharing features vary by device, region and enabled services and require internet connectivity."},
-    {"id": "ecosystem.account", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.account"], "locator": "Introduction; Mac sign-in", "statement": "Apple Account provides a sign-in identity for Apple services, distinct from the local session."},
-    {"id": "ecosystem.find-my", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.find-my"], "locator": "Find My Mac", "statement": "Find My Mac requires Location Services as documented and can locate managed devices; remote lock and erase are separate actions."},
-    {"id": "ecosystem.ai-eligibility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.ai-eligibility"], "locator": "Device requirements; System requirements; Feature Usage Limits", "statement": "Apple Intelligence availability varies by hardware, language, region and feature. Some server-backed features have usage limits."},
-    {"id": "ecosystem.writing-tools", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.writing-tools"], "locator": "Proofread, rewrite, summarize; Compose with ChatGPT", "statement": "Writing Tools acts on selected text; ChatGPT composition is a separate integration with availability constraints."},
-    {"id": "ecosystem.notification-intelligence", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.notification-intelligence"], "locator": "Notification summaries; Reduce Interruptions", "statement": "The guide distinguishes summaries from Focus prioritization and preserves explicitly allowed or silenced notifications under the documented policy."},
-    {"id": "ecosystem.visual-intelligence", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.visual-intelligence"], "locator": "Ask questions about screenshots", "statement": "On eligible Macs with Siri AI Beta, a selected window or region can drive screen-context questions, actions and image search."},
-    {"id": "ecosystem.pcc", "status": "VERIFIED_OFFICIAL", "sources": ["apple.ecosystem.pcc"], "locator": "About Private Cloud Compute; Create an Apple Intelligence Report", "statement": "Apple describes PCC as server processing for some eligible requests and exposes an activity report; not every request goes to PCC."},
-    {"id": "hw.startup-options", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.startup-options"], "locator": "On a Mac with Apple silicon", "statement": "Holding power during Apple silicon startup opens Startup Options and exposes startup disks and Recovery."},
-    {"id": "hw.power-transitions", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.power-transitions"], "locator": "Shut down; Restart", "statement": "Apple distinguishes shutdown and restart, the optional reopen setting, and normal shutdown versus forced power-off."},
-    {"id": "hw.sleep-policy", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.sleep-policy"], "locator": "Inactivity; Battery and Energy options", "statement": "Display idle timers can vary by power source; automatic sleep and wake-for-network are conditional settings."},
-    {"id": "hw.wake-input", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.wake-input"], "locator": "Check the network access setting; Check to see if something else is waking your Mac", "statement": "Keyboard and mouse or trackpad clicks can wake Mac; network wake and shared services depend on settings."},
-    {"id": "hw.battery", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.battery"], "locator": "Battery Health and Charging", "statement": "Battery Health reports condition and, where available, capacity; charging settings distinguish charge limit and optimized charging."},
-    {"id": "hw.thermal", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.thermal"], "locator": "Operating temperature and sensors", "statement": "Mac laptops have temperature sensors; equipped models automatically use fans for cooling."},
-    {"id": "hw.fans", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.fans"], "locator": "About fan noise", "statement": "Workload and ambient temperature can influence fan responses on equipped devices."},
-    {"id": "hw.power-modes", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.power-modes"], "locator": "Low Power Mode; High Power Mode; Select a Power Mode", "statement": "Energy modes and their cooling/performance effects differ by supported Mac, and power sources can have separate selections."},
-    {"id": "hw.displays", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.displays"], "locator": "Arrange; Resolution; True Tone; Refresh rate; HDR", "statement": "Displays settings expose resolution, arrangement and model-dependent color/refresh/HDR options."},
-    {"id": "hw.backing-scale", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.backing-scale"], "locator": "Discussion", "statement": "NSScreen.backingScaleFactor represents backing pixels per linear screen unit; Apple generally recommends conversion methods."},
-    {"id": "hw.safe-area", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.safe-area"], "locator": "Discussion", "statement": "Screen safe-area insets can reflect camera housing; system fullscreen handles insets for its own content policy."},
-    {"id": "hw.night-shift", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.night-shift"], "locator": "Custom and Sunset to Sunrise", "statement": "Night Shift shifts colors warmer and supports manual or scheduled use; sunset requires Location Services."},
-    {"id": "hw.camera", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.camera"], "locator": "Introduction; Use video effects", "statement": "A green light next to built-in camera indicates use; effects can require specific Mac, camera or operating system capabilities."},
-    {"id": "hw.touch-id", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.touch-id"], "locator": "Set up; Use Touch ID; If you have problems", "statement": "Touch ID requires supported hardware and configured uses; startup requires password before eligible follow-up use."},
-    {"id": "hw.keyboard-light", "status": "VERIFIED_OFFICIAL", "sources": ["apple.hw.keyboard-light"], "locator": "Manual; low light; inactivity", "statement": "The backlight supports manual adjustment and eligible automatic ambient and inactivity policies."},
-    {"id": "sound.settings", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.settings"], "locator": "Sound Effects; Output and Input options", "statement": "Sound settings separate alert volume, effects and output routing from media volume, device balance and input level."},
-    {"id": "sound.chime", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.chime"], "locator": "macOS Ventura 13 or later", "statement": "The startup sound may play shortly after power-on, with a selectable startup-sound setting on supported releases and hardware."},
-    {"id": "sound.alert", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.alert"], "locator": "Choose an alert; change volume and effects route", "statement": "Selecting an alert previews it. Alert volume is relative to output volume; Shift can temporarily reverse volume feedback on suitable keyboards."},
-    {"id": "sound.notification", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.notification"], "locator": "Application Notifications → Play sound for notification", "statement": "Apps can have per-app notification sound settings where available."},
-    {"id": "sound.voiceover", "status": "VERIFIED_OFFICIAL", "sources": ["apple.sound.voiceover"], "locator": "Mute sound effects; Enable audio ducking; Enable positional audio; Output Device", "statement": "VoiceOver effects, speech, positional cues, output route and other audio ducking can be controlled separately."},
-    {"id": "app.feature.safari", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Safari", "statement": "Browser for web pages."},
-    {"id": "app.feature.preview", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Preview", "statement": "Views and edits PDFs and images."},
-    {"id": "app.feature.notes", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Notes", "statement": "Notes can include media, links and tables."},
-    {"id": "app.feature.reminders", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Reminders", "statement": "Organizes tasks in lists."},
-    {"id": "app.feature.calendar", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Calendar", "statement": "Tracks meetings and events."},
-    {"id": "app.feature.mail", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Mail", "statement": "Manages email in one place."},
-    {"id": "app.feature.messages", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Messages", "statement": "Sends text and audio messages."},
-    {"id": "app.feature.facetime", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → FaceTime", "statement": "Supports video and audio calls."},
-    {"id": "app.feature.photos", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Photos", "statement": "Imports and organizes photos and videos."},
-    {"id": "app.feature.music", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Music", "statement": "Plays a music library and offers discovery."},
-    {"id": "app.feature.tv", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → TV", "statement": "Provides viewing and discovery of shows and films."},
-    {"id": "app.feature.podcasts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Podcasts", "statement": "Discovers and subscribes to audio shows."},
-    {"id": "app.feature.books", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Books", "statement": "Supports books and audiobooks."},
-    {"id": "app.feature.maps", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Maps", "statement": "Displays directions, traffic and transit information."},
-    {"id": "app.feature.contacts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Contacts", "statement": "Manages people and company contact data."},
-    {"id": "app.feature.calculator", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Calculator", "statement": "Offers basic, advanced and programmer calculations."},
-    {"id": "app.feature.clock", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Clock", "statement": "Provides alarms, timers, World Clock and Stopwatch."},
-    {"id": "app.feature.weather", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Weather", "statement": "Shows conditions for local and other places."},
-    {"id": "app.feature.freeform", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Freeform", "statement": "Offers a flexible collaborative canvas."},
-    {"id": "app.feature.journal", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Journal", "statement": "Captures entries for everyday moments and experiences."},
-    {"id": "app.feature.textedit", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → TextEdit", "statement": "Edits plain text, rich text and HTML."},
-    {"id": "app.feature.quicktime-player", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → QuickTime Player", "statement": "Plays audio/video and edits movies."},
-    {"id": "app.feature.voice-memos", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Voice Memos", "statement": "Records, plays and edits audio memos."},
-    {"id": "app.feature.chess", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Chess", "statement": "Plays chess against the Mac or another player."},
-    {"id": "app.feature.dictionary", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Dictionary", "statement": "Looks up terms in dictionaries and other sources."},
-    {"id": "app.feature.photo-booth", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Photo Booth", "statement": "Captures photos and videos."},
-    {"id": "app.feature.stocks", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Stocks", "statement": "Tracks stocks and market information."},
-    {"id": "app.feature.news", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → News", "statement": "Displays curated and personalized news."},
-    {"id": "app.feature.games", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Apple Games", "statement": "Organizes games, discovery and social play."},
-    {"id": "app.feature.find-my", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Find My", "statement": "Shows eligible people, devices and items on a map."},
-    {"id": "app.feature.tips", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Tips", "statement": "Provides guidance about the Mac and included apps."},
-    {"id": "app.feature.home", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Home", "statement": "Controls and automates Apple Home accessories."},
-    {"id": "app.feature.image-playground", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Image Playground", "statement": "Creates images with Apple Intelligence where available."},
-    {"id": "app.feature.terminal", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Terminal", "statement": "Provides command-line access."},
-    {"id": "app.feature.activity-monitor", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Activity Monitor", "statement": "Shows CPU, memory, energy, disk and network activity."},
-    {"id": "app.feature.disk-utility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Disk Utility", "statement": "Manages disks, images and RAID sets."},
-    {"id": "app.feature.console", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Console", "statement": "Displays diagnostic log messages."},
-    {"id": "app.feature.migration-assistant", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Migration Assistant", "statement": "Transfers information from a computer, backup or disk."},
-    {"id": "app.feature.time-machine", "status": "VERIFIED_OFFICIAL", "sources": ["apple.fs.timemachine"], "locator": "Back up your files with Time Machine", "statement": "Backs up files and allows retrieval of prior versions."},
-    {"id": "app.feature.screenshot", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Screenshot", "statement": "Captures screenshots or screen recordings."},
-    {"id": "app.feature.automator", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Automator", "statement": "Automates tasks with workflows."},
-    {"id": "app.feature.shortcuts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Shortcuts", "statement": "Runs or composes automation actions."},
-    {"id": "app.feature.passwords", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Passwords", "statement": "Manages credentials and account information."},
-    {"id": "app.feature.app-store", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → App Store", "statement": "Finds, installs and updates Mac apps."},
-    {"id": "app.feature.font-book", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Font Book", "statement": "Manages and previews fonts."},
-    {"id": "app.feature.keychain-access", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.keychain-access"], "locator": "Keychain Access User Guide", "statement": "Manages keychain items; distinct from the Passwords surface."},
-    {"id": "app.feature.digital-color-meter", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Digital Color Meter", "statement": "Reads a display color at the pointer."},
-    {"id": "app.feature.audio-midi-setup", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Audio MIDI Setup", "statement": "Configures connected audio and MIDI devices."},
-    {"id": "app.feature.image-capture", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Image Capture", "statement": "Transfers images or scans from eligible hardware."},
-    {"id": "app.feature.colorsync-utility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → ColorSync Utility", "statement": "Works with color profiles."},
-    {"id": "app.feature.grapher", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Grapher", "statement": "Plots implicit and explicit equations."},
-    {"id": "app.feature.script-editor", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Script Editor", "statement": "Creates and edits scripts and tools."},
-    {"id": "app.feature.system-information", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → System Information", "statement": "Displays hardware, network and software details."},
-    {"id": "app.feature.wireless-diagnostics", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.wireless-diagnostics"], "locator": "Use Wireless Diagnostics on your Mac", "statement": "Analyzes a Wi-Fi connection for diagnostics."},
-    {"id": "app.feature.screen-sharing", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Screen Sharing", "statement": "Views or controls a remote Mac with authorization."},
-    {"id": "app.feature.bluetooth-file-exchange", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Bluetooth File Exchange", "statement": "Exchanges files between eligible Bluetooth devices."},
-    {"id": "app.feature.voiceover-utility", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → VoiceOver Utility", "statement": "Customizes VoiceOver settings."},
-    {"id": "app.feature.feedback-assistant", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.feedback-assistant"], "locator": "Get started with Feedback Assistant", "statement": "Submits feedback to Apple in supported contexts."},
-    {"id": "app.feature.print-center", "status": "VERIFIED_OFFICIAL", "sources": ["apple.apps.guide"], "locator": "Apps table → Print Center", "statement": "Views and manages print jobs."},
-    {"id": "app.feature.siri", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.siri"], "locator": "Turn on Siri; Activate Siri", "statement": "Assistant for supported requests; Siri AI Beta is a distinct mode."},
-    {"id": "arch.darwin", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.darwin"], "locator": "What is XNU?", "statement": "The published XNU README describes XNU as part of Darwin, combining the Mach kernel with FreeBSD components and IOKit."},
-    {"id": "arch.xnu-osfmk", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.darwin"], "locator": "The XNU Source Tree", "statement": "The source tree lists osfmk for Mach-based subsystems and bsd for BSD subsystem code."},
-    {"id": "arch.libsyscall", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.darwin"], "locator": "The XNU Source Tree", "statement": "The tree lists libsyscall as the syscall library interface for userspace programs."},
-    {"id": "arch.appkit-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.appkit-scope"], "locator": "Summary and Overview", "statement": "AppKit constructs and manages a graphical event-driven interface for macOS apps, including windows, buttons and text fields."},
-    {"id": "arch.swiftui-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.swiftui-scope"], "locator": "Summary and Overview", "statement": "SwiftUI declares app UI and behavior with views, controls, layout and input handlers."},
-    {"id": "arch.foundation-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.foundation-scope"], "locator": "Summary and Overview", "statement": "Foundation provides base data types, collections and OS services for apps and frameworks."},
-    {"id": "arch.cf-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.cf-scope"], "locator": "Summary and Overview", "statement": "Core Foundation provides low-level functions and collection types bridged with Foundation."},
-    {"id": "arch.cg-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.cg-scope"], "locator": "Summary and Overview", "statement": "Core Graphics performs lightweight 2D rendering with path drawing, gradients, images, color management and PDF documents."},
-    {"id": "arch.ca-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.ca-scope"], "locator": "Summary and Overview", "statement": "Core Animation renders, composes and animates visual elements with high frame rates."},
-    {"id": "arch.ci-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.ci-scope"], "locator": "Summary and Overview", "statement": "Core Image provides built-in and custom filters for still and video images."},
-    {"id": "arch.metal-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.metal-scope"], "locator": "Summary and Overview", "statement": "Metal gives apps direct GPU access for rendering and parallel compute."},
-    {"id": "arch.ct-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.ct-scope"], "locator": "Summary and Overview", "statement": "Core Text lays out text, handles fonts and exposes font metrics and glyph data."},
-    {"id": "arch.caudio-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.audio-hardware"], "locator": "Overview and Drivers", "statement": "Core Audio interacts with the device's audio hardware and documents server plug-in driver concepts."},
-    {"id": "arch.cmedia-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.cmedia-scope"], "locator": "Summary and Overview", "statement": "Core Media defines the media pipeline used by AVFoundation and other frameworks."},
-    {"id": "arch.driverkit-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.driverkit-scope"], "locator": "Overview", "statement": "DriverKit defines fundamental behaviors for device drivers running in user space on macOS and iPadOS."},
-    {"id": "arch.quartz-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.quartz-scope"], "locator": "Overview", "statement": "Quartz documents provide image browsing, editing, saving and image filters through frameworks such as PDFKit and ImageKit."},
-    {"id": "arch.workspace", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.workspace"], "locator": "Summary and Overview", "statement": "NSWorkspace launches other apps and performs file-handling services per app."},
-    {"id": "arch.process-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.arch.process-scope"], "locator": "Summary and Overview", "statement": "Foundation's Process runs a subprocess and monitors its execution."},
-    {"id": "arch.xpc-channel", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.xpc"], "locator": "Summary and Overview", "statement": "NSXPCConnection is a bidirectional communication channel between two processes."},
-    {"id": "service.login-items", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.login-items"], "locator": "Login Items settings table", "statement": "Login Items lists apps, documents, folders or connections that open at login and separates app background activity permissions."},
-    {"id": "service.update", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.update"], "locator": "Introduction and steps", "statement": "Apple releases software updates for macOS with improvements and security updates."},
-    {"id": "service.bg-activity", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.bg-activity"], "locator": "Allow apps to run in the background; temporarily suppress", "statement": "Login items can be suppressed by holding Shift at login; background activity is a separate toggle."},
-    {"id": "service.focus-silence", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.focus-silence"], "locator": "Focus settings; Focus details", "statement": "Focus can allow or silence notifications by app and person and can share status; Intelligent Breakthrough & Silencing is an Apple Intelligence-dependent option with stated availability limits."},
-    {"id": "service.wifi", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.wifi"], "locator": "Wi-Fi settings table; Details button settings", "statement": "Wi-Fi settings expose known networks, auto-join, private address choices, TCP/IP and DNS configuration."},
-    {"id": "service.print", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.print"], "locator": "Introduction", "statement": "Printers must be added in Printers & Scanners; Apple mentions AirPrint connectivity for printers."},
-    {"id": "service.screen-sharing", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.screen-sharing"], "locator": "Introduction; Open the Screen Sharing app", "statement": "Screen Sharing views or controls another Mac on the network with the remote Mac's permission setting."},
-    {"id": "service.xpc", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.xpc"], "locator": "Summary and Overview", "statement": "NSXPCConnection is a bidirectional interprocess channel configured per process."},
-    {"id": "service.logging", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.logging"], "locator": "Summary and Overview", "statement": "Unified logging records events for debugging and performance analysis."},
-    {"id": "service.process", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.process"], "locator": "Overview", "statement": "ProcessInfo exposes per-process information such as arguments and environment variables."},
-    {"id": "service.bg-framework", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.bg-framework"], "locator": "Overview", "statement": "Background Tasks framework schedules background processing that may require external power and network conditions."},
-    {"id": "service.nete", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.nete"], "locator": "Overview", "statement": "NetworkExtension lets apps change system Wi-Fi configuration and integrate with other networking subsystems."},
-    {"id": "service.audio-hardware", "status": "VERIFIED_OFFICIAL", "sources": ["apple.service.audio-hardware"], "locator": "Overview; Drivers", "statement": "Core Audio interacts with the device's audio hardware and documents server plug-in driver concepts."},
+    {
+      "id": "visual.macos-text-size",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.macos-text-size"
+      ],
+      "locator": "Platform table",
+      "statement": "Apple's typography guidance lists macOS default text size as 13 pt and minimum as 10 pt."
+    },
+    {
+      "id": "visual.font-variants",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.macos-text-size"
+      ],
+      "locator": "Dynamic font variant table (macOS)",
+      "statement": "Apple lists AppKit dynamic font variants including controlContentFont(ofSize:), labelFont(ofSize:), menuFont(ofSize:), menuBarFont(ofSize:), messageFont(ofSize:), paletteFont(ofSize:), titleBarFont(ofSize:), toolTipsFont(ofSize:), userFont(ofSize:), userFixedPitchFont(ofSize:) and boldSystemFont(ofSize:)."
+    },
+    {
+      "id": "visual.font-metrics",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.font-metrics"
+      ],
+      "locator": "Table 6-1 and Table 6-2",
+      "statement": "NSFont exposes metrics and factory methods such as systemFontSize, labelFontSize, smallSystemFontSize and systemFontSizeForControlSize:."
+    },
+    {
+      "id": "visual.variable-fonts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.macos-text-size"
+      ],
+      "locator": "Variable fonts note",
+      "statement": "Apple states the system provides SF and NY in variable font format with dynamic optical sizes that interpolate per point size."
+    },
+    {
+      "id": "visual.dynamic-type-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.macos-text-size"
+      ],
+      "locator": "macOS section; Supporting Dynamic Type",
+      "statement": "Apple states SF Pro is the macOS system font, NY is available for Mac Catalyst apps, and macOS doesn't support Dynamic Type."
+    },
+    {
+      "id": "visual.sf-symbols-scaling",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.macos-text-size"
+      ],
+      "locator": "Supporting Dynamic Type",
+      "statement": "Apple guidance states SF Symbols scale with Dynamic Type size changes and that meaningful interface icons should grow with text size."
+    },
+    {
+      "id": "app.messages-summaries",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.messages-summaries"
+      ],
+      "locator": "Messages summaries",
+      "statement": "Apple Intelligence can summarize unread Messages conversations; Summarize Messages can be turned off in Messages > Settings."
+    },
+    {
+      "id": "app.messages-translation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.messages-translation"
+      ],
+      "locator": "Translate across languages",
+      "statement": "Live Translation can automatically translate messages in a Messages conversation; enabling it is a per-conversation choice."
+    },
+    {
+      "id": "app.messages-smart-reply",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.messages-translation"
+      ],
+      "locator": "Craft quick responses in Mail and Messages",
+      "statement": "Smart Reply helps compose responses in Mail and Messages; suggested polls can be offered when options are detected."
+    },
+    {
+      "id": "app.notes-audio-summary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.safari-intelligence"
+      ],
+      "locator": "Notes (summaries section)",
+      "statement": "Apple Intelligence can summarize audio recorded in Notes, such as a class lecture or a meeting."
+    },
+    {
+      "id": "app.notes-sync",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.find-my"
+      ],
+      "locator": "Notes",
+      "statement": "Turning on \"Sync this Mac\" stores notes in iCloud for access on other signed-in devices."
+    },
+    {
+      "id": "app.writing-tools-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.writing-tools"
+      ],
+      "locator": "Proofread, rewrite, summarize, and organize text with Writing Tools",
+      "statement": "Writing Tools refine, rewrite, proofread and summarize selected text and are available in most places you write, including third-party apps and websites."
+    },
+    {
+      "id": "app.writing-tools-tone",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.writing-tools"
+      ],
+      "locator": "Step 3",
+      "statement": "Rewrite offers Friendly, Professional or Concise tones; Summarize and Key Points are separate options."
+    },
+    {
+      "id": "app.shortcuts-customization",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.shortcuts-customization"
+      ],
+      "locator": "Steps 1–4",
+      "statement": "App shortcuts are created for existing menu titles typed exactly as they appear, and a conflicting shortcut won't work until resolved."
+    },
+    {
+      "id": "app.shortcut-conflicts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.shortcut-conflicts"
+      ],
+      "locator": "Note; Customize keyboard shortcuts",
+      "statement": "Shortcut behavior can vary by language and layout; shortcuts may be customized, disabled or restored to defaults."
+    },
+    {
+      "id": "app.tabs-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.tabs-policy"
+      ],
+      "locator": "Specify when to open documents in tabs; Merge an app's windows",
+      "statement": "The \"Prefer tabs when opening documents\" policy (Never, Always, In Full Screen) and Option-Command-N open a new window even when set to Always; merging only affects the current window type."
+    },
+    {
+      "id": "app.accessibility-reader",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.accessibility-reader"
+      ],
+      "locator": "Set up and use Accessibility Reader",
+      "statement": "Accessibility Reader offers a full-screen reading view with customizable Command-Escape shortcut, autoplay, and optional Apple Intelligence reformatting, summarization and translation."
+    },
+    {
+      "id": "app.safari-navigation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.safari-navigation"
+      ],
+      "locator": "Search and navigate",
+      "statement": "Safari's Smart Search field accepts search terms or web addresses and shows suggestions; Apple documents Command-N, Shift-Command-N, back/forward and zoom shortcuts."
+    },
+    {
+      "id": "app.safari-organize",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.safari-navigation"
+      ],
+      "locator": "Tabs and bookmarks",
+      "statement": "Tab Groups save named tab collections; pinned tabs stay open, shrink to the site icon and reopen at launch; bookmarks and Reading List live in the sidebar."
+    },
+    {
+      "id": "app.safari-reading",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.safari-navigation"
+      ],
+      "locator": "Read and find",
+      "statement": "Safari can find text on a page, present Reader view and show visited history; Apple distinguishes these from tab organization."
+    },
+    {
+      "id": "app.safari-sync",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.find-my"
+      ],
+      "locator": "Safari",
+      "statement": "iCloud can store open tabs, Reading List, bookmarks and Tab Groups for Safari across devices signed in to the same Apple Account."
+    },
+    {
+      "id": "app.safari-intelligence",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.safari-intelligence"
+      ],
+      "locator": "Customize how you browse in Safari",
+      "statement": "Apple Intelligence on macOS 27 can generate summaries and support custom extensions, tab organization by topic and page-change notifications in Safari."
+    },
+    {
+      "id": "app.mail-search",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.mail-search"
+      ],
+      "locator": "Find whatever you are looking for in Mail",
+      "statement": "Apple describes improved search ranking in Mail for macOS 27."
+    },
+    {
+      "id": "app.mail-suggestions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.mail-search"
+      ],
+      "locator": "Get suggestions in Mail",
+      "statement": "Apple describes context-based suggestions that can create a calendar event or a reminder from an email conversation."
+    },
+    {
+      "id": "app.mail-priority",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.safari-intelligence"
+      ],
+      "locator": "Prioritize your emails",
+      "statement": "Apple documents Priority Messages for surfacing urgent email in the inbox."
+    },
+    {
+      "id": "app.mail-markup",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.mail-markup"
+      ],
+      "locator": "Markup availability",
+      "statement": "Markup is available in Mail among other apps and supports Revert after editing."
+    },
+    {
+      "id": "app.mail-accounts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.mail-accounts"
+      ],
+      "locator": "Add a account from an app",
+      "statement": "Accounts can be added from Mail and shared with other apps; iCloud setup also appears in Internet Accounts settings."
+    },
+    {
+      "id": "history.mac-launch",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "chm.history.mac-launch"
+      ],
+      "locator": "The GUI (section); Original Macintosh (section)",
+      "statement": "The 1984 Macintosh used a graphical interface, icons, and a mouse; the museum catalogs the original Macintosh as 102633564."
+    },
+    {
+      "id": "history.system-disk",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "community.history.system-disk"
+      ],
+      "locator": "Macintosh System Software 1.0 (REDUMP) — page description and download table (body)",
+      "statement": "A community redump labeled System Software 1.0 identifies its System file as .97 and Finder as 1.0; the submitter reports modifications."
+    },
+    {
+      "id": "history.classic-coexistence",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.history.classic-coexistence"
+      ],
+      "locator": "Apple to Pre-Install Mac OS X Ahead of Schedule (H1); pre-install and default-boot paragraphs (body)",
+      "statement": "In May 2001 Apple announced new factory Macs would include both Mac OS X and Mac OS 9.1 and default to booting 9.1."
+    },
+    {
+      "id": "history.next-lineage",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "chm.history.next-lineage"
+      ],
+      "locator": "Apple Timeline (H1); 1997 and March 24, 2001 entries (body)",
+      "statement": "The museum dates Apple's NeXT acquisition to 1997 and identifies NeXTSTEP as a basis for Mac OS X 10.0."
+    },
+    {
+      "id": "history.osx-launch",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.history.osx-launch"
+      ],
+      "locator": "Apple’s Mac OS X to Ship on March 24 (H1); Mac OS X features paragraphs (body)",
+      "statement": "Apple announced March 24 availability, Darwin, Quartz, Aqua, Dock, and distinct Classic, Carbon and Cocoa application paths."
+    },
+    {
+      "id": "history.mountain-lion",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.history.mountain-lion"
+      ],
+      "locator": "Mountain Lion Available Today From the Mac App Store (H1); feature paragraphs (body)",
+      "statement": "Apple announced OS X Mountain Lion through the Mac App Store, including Notification Center and system-wide sharing."
+    },
+    {
+      "id": "history.sierra",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.history.sierra"
+      ],
+      "locator": "macOS Sierra now available as a free update (H1); feature paragraphs (body)",
+      "statement": "Apple announced macOS Sierra with Siri for Mac, Universal Clipboard, iCloud Desktop and Documents, and Auto Unlock."
+    },
+    {
+      "id": "history.intel-announcement",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.history.intel-announcement"
+      ],
+      "locator": "Apple to Use Intel Microprocessors Beginning in 2006 (H1); transition and Developer Transition Kit paragraphs (body)",
+      "statement": "Apple announced the transition from PowerPC to Intel in June 2005 and offered developers an Intel-based transition kit."
+    },
+    {
+      "id": "history.intel-shipping",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.history.intel-shipping"
+      ],
+      "locator": "Apple Unveils New iMac with Intel Core Duo Processor (H1); availability paragraphs (body)",
+      "statement": "In January 2006 the Intel iMac shipped with Mac OS X 10.4.4; Apple distinguished Universal apps from PowerPC apps translated by Rosetta."
+    },
+    {
+      "id": "history.silicon-announcement",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.history.silicon-announcement"
+      ],
+      "locator": "Apple announces Mac transition to Apple silicon (H1); macOS Big Sur Enables Transition to Apple Silicon (H2)",
+      "statement": "Apple announced the Intel-to-Apple-silicon transition in June 2020, describing Universal 2 and Rosetta 2."
+    },
+    {
+      "id": "history.m1",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.history.m1"
+      ],
+      "locator": "Apple unleashes M1 (H1); Start of a Two-Year Transition for the Mac (H2)",
+      "statement": "Apple announced M1 with MacBook Air, 13-inch MacBook Pro and Mac mini; Big Sur supported M1 and Rosetta 2."
+    },
+    {
+      "id": "edge.menu-commands",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.edge.menu-commands"
+      ],
+      "locator": "Best practices",
+      "statement": "Apple recommends keeping the set of app menu items stable and disabling actions that are unavailable in the current context."
+    },
+    {
+      "id": "edge.cursor-routing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.edge.cursor-routing"
+      ],
+      "locator": "Managing Cursor-Update Events",
+      "statement": "AppKit delivers cursor updates for tracking areas and resolves overlapping regions through the responder chain."
+    },
+    {
+      "id": "edge.menu-fit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.edge.menu-fit"
+      ],
+      "locator": "Pop-Up Buttons and Pull-Down Lists",
+      "statement": "A pull-down cell tries its preferred edge and can place its menu elsewhere when room is insufficient."
+    },
+    {
+      "id": "edge.force-quit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.edge.force-quit"
+      ],
+      "locator": "How to quit an app normally; How to force an app to quit",
+      "statement": "Force Quit targets an application and is distinct from a normal quit, which gives the app a chance to save changes."
+    },
+    {
+      "id": "edge.empty-view",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.edge.empty-view"
+      ],
+      "locator": "Overview",
+      "statement": "ContentUnavailableView supports explanations and actions for unavailable content, such as empty lists, no search results or network error."
+    },
+    {
+      "id": "edge.path-events",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.edge.path-events"
+      ],
+      "locator": "Overview",
+      "statement": "NWPathMonitor can deliver path changes on a specified queue."
+    },
+    {
+      "id": "edge.account-types",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.edge.account-types"
+      ],
+      "locator": "Limit the number of administrative users",
+      "statement": "Administrator and standard user accounts have different privileges to manage users, software and settings."
+    },
+    {
+      "id": "security.biometric-boundary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.local-authentication"
+      ],
+      "locator": "Overview",
+      "statement": "LocalAuthentication provides an authentication outcome without exposing underlying biometric data to the app."
+    },
+    {
+      "id": "security.boot-chain",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.boot-chain"
+      ],
+      "locator": "Boot process for a Mac with Apple silicon (H1); Boot ROM, LocalPolicy and signed system volume are body terms (body)",
+      "statement": "On Apple silicon, the boot chain verifies operating system components and startup policy; iBoot verifies the signed system volume root hash."
+    },
+    {
+      "id": "security.volume-encryption",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.volume-encryption"
+      ],
+      "locator": "Volume encryption with FileVault in macOS (H1); Internal storage with FileVault turned on and off (H2)",
+      "statement": "On Apple silicon internal storage is encrypted with or without FileVault; enabling FileVault adds user credential protection to the key hierarchy."
+    },
+    {
+      "id": "security.launch-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.launch-policy"
+      ],
+      "locator": "Safely open apps on your Mac (H1); Alert that the app will damage your computer or the app is damaged (H3); Open Anyway (body)",
+      "statement": "Gatekeeper checks downloaded software against signature, notarization and launch policy conditions."
+    },
+    {
+      "id": "security.malware-defense",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.malware-defense"
+      ],
+      "locator": "Protecting against malware in macOS (H1); Notarization (H2); XProtect (H2)",
+      "statement": "Apple distinguishes pre-distribution checks, known-malware blocking and remediation. XProtect signatures can update independently of macOS upgrades."
+    },
+    {
+      "id": "security.system-integrity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.system-integrity"
+      ],
+      "locator": "About System Integrity Protection on your Mac (H1); protected paths list (body)",
+      "statement": "SIP limits even root on protected system resources; designated Apple processes can update protected content."
+    },
+    {
+      "id": "security.sandbox-entitlements",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.sandbox-entitlements"
+      ],
+      "locator": "Configuring the macOS App Sandbox (H1); Overview (H2); Important callout (callout, not a heading)",
+      "statement": "App Sandbox is kernel-enforced; entitlements declare app capabilities and do not generally replace explicit permission."
+    },
+    {
+      "id": "security.protected-data",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.protected-data"
+      ],
+      "locator": "Controlling app access to files in macOS (H1); consent table rows (body)",
+      "statement": "macOS uses consent and policy for access to protected folders and capabilities; policy varies by resource."
+    },
+    {
+      "id": "security.keychain-implementations",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.keychain-implementations"
+      ],
+      "locator": "On Mac keychain APIs and implementations (H1); Implementation differences (H2)",
+      "statement": "macOS has file-based and data protection keychains; the latter is available in a user login context."
+    },
+    {
+      "id": "security.signing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.signing"
+      ],
+      "locator": "About Code Signing (H1); Benefits of Code Signing (H2); Limitations of Code Signing (H2)",
+      "statement": "Signing supports integrity and signer identification; it is not a guarantee of software safety."
+    },
+    {
+      "id": "security.enclave",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.enclave"
+      ],
+      "locator": "The Secure Enclave (H1); The Secure Enclave Boot ROM (H2)",
+      "statement": "The Secure Enclave is isolated from the main processor and has its own root of trust."
+    },
+    {
+      "id": "security.privacy-settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.privacy-settings"
+      ],
+      "locator": "Change Privacy & Security settings on Mac (H1); table rows such as Camera, Microphone and Screen & System Audio Recording (body)",
+      "statement": "Users can manage permissions in distinct categories such as Camera, Microphone and Screen & System Audio Recording."
+    },
+    {
+      "id": "security.indicator-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.indicator-policy"
+      ],
+      "locator": "Use Control Center on Mac (H1); Use Control Center — privacy indicator dots paragraph (body)",
+      "statement": "Control Center indicators identify resource use; only one privacy dot is displayed at a time, and Control Center may show app attribution."
+    },
+    {
+      "id": "security.auth-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.auth-policy"
+      ],
+      "locator": "deviceOwnerAuthentication (API reference); Discussion (section)",
+      "statement": "On macOS, deviceOwnerAuthentication may use Touch ID, Apple Watch or password; cancellation produces userCancel."
+    },
+    {
+      "id": "security.recovery",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.recovery"
+      ],
+      "locator": "Use macOS Recovery on a Mac with Apple silicon (H1); Apps available in macOS Recovery on a Mac with Apple silicon (H2)",
+      "statement": "Apple silicon Recovery is a separate environment with options for storage repair, restore and macOS reinstall; entry can require administrator authentication."
+    },
+    {
+      "id": "security.volume-seal",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.security.volume-seal"
+      ],
+      "locator": "Signed system volume security (H1); SSV and code signing (H2)",
+      "statement": "SSV checks integrity of system volume code and data; on Apple silicon the bootloader verifies the seal before kernel handoff."
+    },
+    {
+      "id": "ecosystem.continuity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.continuity"
+      ],
+      "locator": "Feature-by-feature requirements",
+      "statement": "Continuity is an umbrella for device integrations; each feature has separate device and OS requirements."
+    },
+    {
+      "id": "ecosystem.handoff",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.handoff"
+      ],
+      "locator": "Before you begin; hand off a task; troubleshooting",
+      "statement": "Handoff uses nearby eligible devices with the same account and Wi-Fi/Bluetooth enabled; supported apps display a Handoff entry."
+    },
+    {
+      "id": "ecosystem.clipboard",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.continuity"
+      ],
+      "locator": "Universal Clipboard",
+      "statement": "Universal Clipboard transfers text and media between eligible devices; whole-file copying between Macs has separate minimum requirements."
+    },
+    {
+      "id": "ecosystem.airdrop",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.airdrop"
+      ],
+      "locator": "AirDrop",
+      "statement": "AirDrop provides receive policies for nearby transfers."
+    },
+    {
+      "id": "ecosystem.airplay",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.airdrop"
+      ],
+      "locator": "AirPlay Receiver; Allow AirPlay for; Require password",
+      "statement": "A Mac can expose an AirPlay receiver with configured sender scope and optional password."
+    },
+    {
+      "id": "ecosystem.sidecar",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.continuity"
+      ],
+      "locator": "Sidecar",
+      "statement": "Sidecar mirrors or extends a Mac desktop to an eligible iPad and can support Apple Pencil input."
+    },
+    {
+      "id": "ecosystem.universal-control",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.universal-control"
+      ],
+      "locator": "Introduction; Additional requirements",
+      "statement": "Universal Control shares input with nearby Mac/iPad devices that continue running their own apps; Apple specifies account, connectivity and proximity prerequisites."
+    },
+    {
+      "id": "ecosystem.mirroring",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.mirroring"
+      ],
+      "locator": "iPhone Mirroring system requirements",
+      "statement": "Mirroring is a one Mac/one iPhone interaction with a nearby locked iPhone; account, version, radio and regional conditions apply."
+    },
+    {
+      "id": "ecosystem.camera",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.camera"
+      ],
+      "locator": "Take a photo; Scan documents; Additional requirements",
+      "statement": "Eligible apps can request a photo or document scan from a nearby device and insert its result."
+    },
+    {
+      "id": "ecosystem.webcam",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.continuity"
+      ],
+      "locator": "Continuity Camera: Use iPhone as a webcam for Mac",
+      "statement": "Compatible iPhones can provide Mac webcam input; effects may have additional requirements."
+    },
+    {
+      "id": "ecosystem.hotspot",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.continuity"
+      ],
+      "locator": "Instant Hotspot",
+      "statement": "An eligible Apple device can connect without manually entering a hotspot password; the provider needs an activated carrier plan offering Personal Hotspot."
+    },
+    {
+      "id": "ecosystem.icloud-services",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.icloud-services"
+      ],
+      "locator": "Introduction and service table",
+      "statement": "iCloud sync and sharing features vary by device, region and enabled services and require internet connectivity."
+    },
+    {
+      "id": "ecosystem.account",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.account"
+      ],
+      "locator": "Introduction; Mac sign-in",
+      "statement": "Apple Account provides a sign-in identity for Apple services, distinct from the local session."
+    },
+    {
+      "id": "ecosystem.find-my",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.find-my"
+      ],
+      "locator": "Find My Mac",
+      "statement": "Find My Mac requires Location Services as documented and can locate managed devices; remote lock and erase are separate actions."
+    },
+    {
+      "id": "ecosystem.ai-eligibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.ai-eligibility"
+      ],
+      "locator": "Device requirements; System requirements; Feature Usage Limits",
+      "statement": "Apple Intelligence availability varies by hardware, language, region and feature. Some server-backed features have usage limits."
+    },
+    {
+      "id": "ecosystem.writing-tools",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.writing-tools"
+      ],
+      "locator": "Proofread, rewrite, summarize; Compose with ChatGPT",
+      "statement": "Writing Tools acts on selected text; ChatGPT composition is a separate integration with availability constraints."
+    },
+    {
+      "id": "ecosystem.notification-intelligence",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.notification-intelligence"
+      ],
+      "locator": "Notification summaries; Reduce Interruptions",
+      "statement": "The guide distinguishes summaries from Focus prioritization and preserves explicitly allowed or silenced notifications under the documented policy."
+    },
+    {
+      "id": "ecosystem.visual-intelligence",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.visual-intelligence"
+      ],
+      "locator": "Ask questions about screenshots",
+      "statement": "On eligible Macs with Siri AI Beta, a selected window or region can drive screen-context questions, actions and image search."
+    },
+    {
+      "id": "ecosystem.pcc",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ecosystem.pcc"
+      ],
+      "locator": "About Private Cloud Compute; Create an Apple Intelligence Report",
+      "statement": "Apple describes PCC as server processing for some eligible requests and exposes an activity report; not every request goes to PCC."
+    },
+    {
+      "id": "hw.startup-options",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.startup-options"
+      ],
+      "locator": "On a Mac with Apple silicon",
+      "statement": "Holding power during Apple silicon startup opens Startup Options and exposes startup disks and Recovery."
+    },
+    {
+      "id": "hw.power-transitions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.power-transitions"
+      ],
+      "locator": "Shut down; Restart",
+      "statement": "Apple distinguishes shutdown and restart, the optional reopen setting, and normal shutdown versus forced power-off."
+    },
+    {
+      "id": "hw.sleep-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.sleep-policy"
+      ],
+      "locator": "Inactivity; Battery and Energy options",
+      "statement": "Display idle timers can vary by power source; automatic sleep and wake-for-network are conditional settings."
+    },
+    {
+      "id": "hw.wake-input",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.wake-input"
+      ],
+      "locator": "Check the network access setting; Check to see if something else is waking your Mac",
+      "statement": "Keyboard and mouse or trackpad clicks can wake Mac; network wake and shared services depend on settings."
+    },
+    {
+      "id": "hw.battery",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.battery"
+      ],
+      "locator": "Battery Health and Charging",
+      "statement": "Battery Health reports condition and, where available, capacity; charging settings distinguish charge limit and optimized charging."
+    },
+    {
+      "id": "hw.thermal",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.thermal"
+      ],
+      "locator": "Operating temperature and sensors",
+      "statement": "Mac laptops have temperature sensors; equipped models automatically use fans for cooling."
+    },
+    {
+      "id": "hw.fans",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.fans"
+      ],
+      "locator": "About fan noise",
+      "statement": "Workload and ambient temperature can influence fan responses on equipped devices."
+    },
+    {
+      "id": "hw.power-modes",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.power-modes"
+      ],
+      "locator": "Low Power Mode; High Power Mode; Select a Power Mode",
+      "statement": "Energy modes and their cooling/performance effects differ by supported Mac, and power sources can have separate selections."
+    },
+    {
+      "id": "hw.displays",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.displays"
+      ],
+      "locator": "Arrange; Resolution; True Tone; Refresh rate; HDR",
+      "statement": "Displays settings expose resolution, arrangement and model-dependent color/refresh/HDR options."
+    },
+    {
+      "id": "hw.backing-scale",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.backing-scale"
+      ],
+      "locator": "Discussion",
+      "statement": "NSScreen.backingScaleFactor represents backing pixels per linear screen unit; Apple generally recommends conversion methods."
+    },
+    {
+      "id": "hw.safe-area",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.safe-area"
+      ],
+      "locator": "Discussion",
+      "statement": "Screen safe-area insets can reflect camera housing; system fullscreen handles insets for its own content policy."
+    },
+    {
+      "id": "hw.night-shift",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.night-shift"
+      ],
+      "locator": "Custom and Sunset to Sunrise",
+      "statement": "Night Shift shifts colors warmer and supports manual or scheduled use; sunset requires Location Services."
+    },
+    {
+      "id": "hw.camera",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.camera"
+      ],
+      "locator": "Introduction; Use video effects",
+      "statement": "A green light next to built-in camera indicates use; effects can require specific Mac, camera or operating system capabilities."
+    },
+    {
+      "id": "hw.touch-id",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.touch-id"
+      ],
+      "locator": "Set up; Use Touch ID; If you have problems",
+      "statement": "Touch ID requires supported hardware and configured uses; startup requires password before eligible follow-up use."
+    },
+    {
+      "id": "hw.keyboard-light",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.hw.keyboard-light"
+      ],
+      "locator": "Manual; low light; inactivity",
+      "statement": "The backlight supports manual adjustment and eligible automatic ambient and inactivity policies."
+    },
+    {
+      "id": "sound.settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.sound.settings"
+      ],
+      "locator": "Sound Effects; Output and Input options",
+      "statement": "Sound settings separate alert volume, effects and output routing from media volume, device balance and input level."
+    },
+    {
+      "id": "sound.chime",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.sound.chime"
+      ],
+      "locator": "macOS Ventura 13 or later",
+      "statement": "The startup sound may play shortly after power-on, with a selectable startup-sound setting on supported releases and hardware."
+    },
+    {
+      "id": "sound.alert",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.sound.alert"
+      ],
+      "locator": "Choose an alert; change volume and effects route",
+      "statement": "Selecting an alert previews it. Alert volume is relative to output volume; Shift can temporarily reverse volume feedback on suitable keyboards."
+    },
+    {
+      "id": "sound.notification",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.sound.notification"
+      ],
+      "locator": "Application Notifications → Play sound for notification",
+      "statement": "Apps can have per-app notification sound settings where available."
+    },
+    {
+      "id": "sound.voiceover",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.sound.voiceover"
+      ],
+      "locator": "Mute sound effects; Enable audio ducking; Enable positional audio; Output Device",
+      "statement": "VoiceOver effects, speech, positional cues, output route and other audio ducking can be controlled separately."
+    },
+    {
+      "id": "app.feature.safari",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Safari",
+      "statement": "Browser for web pages."
+    },
+    {
+      "id": "app.feature.preview",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Preview",
+      "statement": "Views and edits PDFs and images."
+    },
+    {
+      "id": "app.feature.notes",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Notes",
+      "statement": "Notes can include media, links and tables."
+    },
+    {
+      "id": "app.feature.reminders",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Reminders",
+      "statement": "Organizes tasks in lists."
+    },
+    {
+      "id": "app.feature.calendar",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Calendar",
+      "statement": "Tracks meetings and events."
+    },
+    {
+      "id": "app.feature.mail",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Mail",
+      "statement": "Manages email in one place."
+    },
+    {
+      "id": "app.feature.messages",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Messages",
+      "statement": "Sends text and audio messages."
+    },
+    {
+      "id": "app.feature.facetime",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → FaceTime",
+      "statement": "Supports video and audio calls."
+    },
+    {
+      "id": "app.feature.photos",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Photos",
+      "statement": "Imports and organizes photos and videos."
+    },
+    {
+      "id": "app.feature.music",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Music",
+      "statement": "Plays a music library and offers discovery."
+    },
+    {
+      "id": "app.feature.tv",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → TV",
+      "statement": "Provides viewing and discovery of shows and films."
+    },
+    {
+      "id": "app.feature.podcasts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Podcasts",
+      "statement": "Discovers and subscribes to audio shows."
+    },
+    {
+      "id": "app.feature.books",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Books",
+      "statement": "Supports books and audiobooks."
+    },
+    {
+      "id": "app.feature.maps",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Maps",
+      "statement": "Displays directions, traffic and transit information."
+    },
+    {
+      "id": "app.feature.contacts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Contacts",
+      "statement": "Manages people and company contact data."
+    },
+    {
+      "id": "app.feature.calculator",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Calculator",
+      "statement": "Offers basic, advanced and programmer calculations."
+    },
+    {
+      "id": "app.feature.clock",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Clock",
+      "statement": "Provides alarms, timers, World Clock and Stopwatch."
+    },
+    {
+      "id": "app.feature.weather",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Weather",
+      "statement": "Shows conditions for local and other places."
+    },
+    {
+      "id": "app.feature.freeform",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Freeform",
+      "statement": "Offers a flexible collaborative canvas."
+    },
+    {
+      "id": "app.feature.journal",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Journal",
+      "statement": "Captures entries for everyday moments and experiences."
+    },
+    {
+      "id": "app.feature.textedit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → TextEdit",
+      "statement": "Edits plain text, rich text and HTML."
+    },
+    {
+      "id": "app.feature.quicktime-player",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → QuickTime Player",
+      "statement": "Plays audio/video and edits movies."
+    },
+    {
+      "id": "app.feature.voice-memos",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Voice Memos",
+      "statement": "Records, plays and edits audio memos."
+    },
+    {
+      "id": "app.feature.chess",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Chess",
+      "statement": "Plays chess against the Mac or another player."
+    },
+    {
+      "id": "app.feature.dictionary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Dictionary",
+      "statement": "Looks up terms in dictionaries and other sources."
+    },
+    {
+      "id": "app.feature.photo-booth",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Photo Booth",
+      "statement": "Captures photos and videos."
+    },
+    {
+      "id": "app.feature.stocks",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Stocks",
+      "statement": "Tracks stocks and market information."
+    },
+    {
+      "id": "app.feature.news",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → News",
+      "statement": "Displays curated and personalized news."
+    },
+    {
+      "id": "app.feature.games",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Apple Games",
+      "statement": "Organizes games, discovery and social play."
+    },
+    {
+      "id": "app.feature.find-my",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Find My",
+      "statement": "Shows eligible people, devices and items on a map."
+    },
+    {
+      "id": "app.feature.tips",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Tips",
+      "statement": "Provides guidance about the Mac and included apps."
+    },
+    {
+      "id": "app.feature.home",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Home",
+      "statement": "Controls and automates Apple Home accessories."
+    },
+    {
+      "id": "app.feature.image-playground",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Image Playground",
+      "statement": "Creates images with Apple Intelligence where available."
+    },
+    {
+      "id": "app.feature.terminal",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Terminal",
+      "statement": "Provides command-line access."
+    },
+    {
+      "id": "app.feature.activity-monitor",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Activity Monitor",
+      "statement": "Shows CPU, memory, energy, disk and network activity."
+    },
+    {
+      "id": "app.feature.disk-utility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Disk Utility",
+      "statement": "Manages disks, images and RAID sets."
+    },
+    {
+      "id": "app.feature.console",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Console",
+      "statement": "Displays diagnostic log messages."
+    },
+    {
+      "id": "app.feature.migration-assistant",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Migration Assistant",
+      "statement": "Transfers information from a computer, backup or disk."
+    },
+    {
+      "id": "app.feature.time-machine",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.timemachine"
+      ],
+      "locator": "Back up your files with Time Machine",
+      "statement": "Backs up files and allows retrieval of prior versions."
+    },
+    {
+      "id": "app.feature.screenshot",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Screenshot",
+      "statement": "Captures screenshots or screen recordings."
+    },
+    {
+      "id": "app.feature.automator",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Automator",
+      "statement": "Automates tasks with workflows."
+    },
+    {
+      "id": "app.feature.shortcuts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Shortcuts",
+      "statement": "Runs or composes automation actions."
+    },
+    {
+      "id": "app.feature.passwords",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Passwords",
+      "statement": "Manages credentials and account information."
+    },
+    {
+      "id": "app.feature.app-store",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → App Store",
+      "statement": "Finds, installs and updates Mac apps."
+    },
+    {
+      "id": "app.feature.font-book",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Font Book",
+      "statement": "Manages and previews fonts."
+    },
+    {
+      "id": "app.feature.keychain-access",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.keychain-access"
+      ],
+      "locator": "Keychain Access User Guide",
+      "statement": "Manages keychain items; distinct from the Passwords surface."
+    },
+    {
+      "id": "app.feature.digital-color-meter",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Digital Color Meter",
+      "statement": "Reads a display color at the pointer."
+    },
+    {
+      "id": "app.feature.audio-midi-setup",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Audio MIDI Setup",
+      "statement": "Configures connected audio and MIDI devices."
+    },
+    {
+      "id": "app.feature.image-capture",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Image Capture",
+      "statement": "Transfers images or scans from eligible hardware."
+    },
+    {
+      "id": "app.feature.colorsync-utility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → ColorSync Utility",
+      "statement": "Works with color profiles."
+    },
+    {
+      "id": "app.feature.grapher",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Grapher",
+      "statement": "Plots implicit and explicit equations."
+    },
+    {
+      "id": "app.feature.script-editor",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Script Editor",
+      "statement": "Creates and edits scripts and tools."
+    },
+    {
+      "id": "app.feature.system-information",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → System Information",
+      "statement": "Displays hardware, network and software details."
+    },
+    {
+      "id": "app.feature.wireless-diagnostics",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.wireless-diagnostics"
+      ],
+      "locator": "Use Wireless Diagnostics on your Mac",
+      "statement": "Analyzes a Wi-Fi connection for diagnostics."
+    },
+    {
+      "id": "app.feature.screen-sharing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Screen Sharing",
+      "statement": "Views or controls a remote Mac with authorization."
+    },
+    {
+      "id": "app.feature.bluetooth-file-exchange",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Bluetooth File Exchange",
+      "statement": "Exchanges files between eligible Bluetooth devices."
+    },
+    {
+      "id": "app.feature.voiceover-utility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → VoiceOver Utility",
+      "statement": "Customizes VoiceOver settings."
+    },
+    {
+      "id": "app.feature.feedback-assistant",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.feedback-assistant"
+      ],
+      "locator": "Get started with Feedback Assistant",
+      "statement": "Submits feedback to Apple in supported contexts."
+    },
+    {
+      "id": "app.feature.print-center",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.apps.guide"
+      ],
+      "locator": "Apps table → Print Center",
+      "statement": "Views and manages print jobs."
+    },
+    {
+      "id": "app.feature.siri",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.app.siri"
+      ],
+      "locator": "Turn on Siri; Activate Siri",
+      "statement": "Assistant for supported requests; Siri AI Beta is a distinct mode."
+    },
+    {
+      "id": "arch.darwin",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.darwin"
+      ],
+      "locator": "What is XNU?",
+      "statement": "The published XNU README describes XNU as part of Darwin, combining the Mach kernel with FreeBSD components and IOKit."
+    },
+    {
+      "id": "arch.xnu-osfmk",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.darwin"
+      ],
+      "locator": "The XNU Source Tree",
+      "statement": "The source tree lists osfmk for Mach-based subsystems and bsd for BSD subsystem code."
+    },
+    {
+      "id": "arch.libsyscall",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.darwin"
+      ],
+      "locator": "The XNU Source Tree",
+      "statement": "The tree lists libsyscall as the syscall library interface for userspace programs."
+    },
+    {
+      "id": "arch.appkit-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.appkit-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "AppKit constructs and manages a graphical event-driven interface for macOS apps, including windows, buttons and text fields."
+    },
+    {
+      "id": "arch.swiftui-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.swiftui-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "SwiftUI declares app UI and behavior with views, controls, layout and input handlers."
+    },
+    {
+      "id": "arch.foundation-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.foundation-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Foundation provides base data types, collections and OS services for apps and frameworks."
+    },
+    {
+      "id": "arch.cf-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.cf-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Core Foundation provides low-level functions and collection types bridged with Foundation."
+    },
+    {
+      "id": "arch.cg-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.cg-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Core Graphics performs lightweight 2D rendering with path drawing, gradients, images, color management and PDF documents."
+    },
+    {
+      "id": "arch.ca-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.ca-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Core Animation renders, composes and animates visual elements with high frame rates."
+    },
+    {
+      "id": "arch.ci-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.ci-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Core Image provides built-in and custom filters for still and video images."
+    },
+    {
+      "id": "arch.metal-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.metal-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Metal gives apps direct GPU access for rendering and parallel compute."
+    },
+    {
+      "id": "arch.ct-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.ct-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Core Text lays out text, handles fonts and exposes font metrics and glyph data."
+    },
+    {
+      "id": "arch.caudio-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.audio-hardware"
+      ],
+      "locator": "Overview and Drivers",
+      "statement": "Core Audio interacts with the device's audio hardware and documents server plug-in driver concepts."
+    },
+    {
+      "id": "arch.cmedia-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.cmedia-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Core Media defines the media pipeline used by AVFoundation and other frameworks."
+    },
+    {
+      "id": "arch.driverkit-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.driverkit-scope"
+      ],
+      "locator": "Overview",
+      "statement": "DriverKit defines fundamental behaviors for device drivers running in user space on macOS and iPadOS."
+    },
+    {
+      "id": "arch.quartz-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.quartz-scope"
+      ],
+      "locator": "Overview",
+      "statement": "Quartz documents provide image browsing, editing, saving and image filters through frameworks such as PDFKit and ImageKit."
+    },
+    {
+      "id": "arch.workspace",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.workspace"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "NSWorkspace launches other apps and performs file-handling services per app."
+    },
+    {
+      "id": "arch.process-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.arch.process-scope"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Foundation's Process runs a subprocess and monitors its execution."
+    },
+    {
+      "id": "arch.xpc-channel",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.xpc"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "NSXPCConnection is a bidirectional communication channel between two processes."
+    },
+    {
+      "id": "service.login-items",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.login-items"
+      ],
+      "locator": "Login Items settings table",
+      "statement": "Login Items lists apps, documents, folders or connections that open at login and separates app background activity permissions."
+    },
+    {
+      "id": "service.update",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.update"
+      ],
+      "locator": "Introduction and steps",
+      "statement": "Apple releases software updates for macOS with improvements and security updates."
+    },
+    {
+      "id": "service.bg-activity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.bg-activity"
+      ],
+      "locator": "Allow apps to run in the background; temporarily suppress",
+      "statement": "Login items can be suppressed by holding Shift at login; background activity is a separate toggle."
+    },
+    {
+      "id": "service.focus-silence",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.focus-silence"
+      ],
+      "locator": "Focus settings; Focus details",
+      "statement": "Focus can allow or silence notifications by app and person and can share status; Intelligent Breakthrough & Silencing is an Apple Intelligence-dependent option with stated availability limits."
+    },
+    {
+      "id": "service.wifi",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.wifi"
+      ],
+      "locator": "Wi-Fi settings table; Details button settings",
+      "statement": "Wi-Fi settings expose known networks, auto-join, private address choices, TCP/IP and DNS configuration."
+    },
+    {
+      "id": "service.print",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.print"
+      ],
+      "locator": "Introduction",
+      "statement": "Printers must be added in Printers & Scanners; Apple mentions AirPrint connectivity for printers."
+    },
+    {
+      "id": "service.screen-sharing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.screen-sharing"
+      ],
+      "locator": "Introduction; Open the Screen Sharing app",
+      "statement": "Screen Sharing views or controls another Mac on the network with the remote Mac's permission setting."
+    },
+    {
+      "id": "service.xpc",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.xpc"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "NSXPCConnection is a bidirectional interprocess channel configured per process."
+    },
+    {
+      "id": "service.logging",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.logging"
+      ],
+      "locator": "Summary and Overview",
+      "statement": "Unified logging records events for debugging and performance analysis."
+    },
+    {
+      "id": "service.process",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.process"
+      ],
+      "locator": "Overview",
+      "statement": "ProcessInfo exposes per-process information such as arguments and environment variables."
+    },
+    {
+      "id": "service.bg-framework",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.bg-framework"
+      ],
+      "locator": "Overview",
+      "statement": "Background Tasks framework schedules background processing that may require external power and network conditions."
+    },
+    {
+      "id": "service.nete",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.nete"
+      ],
+      "locator": "Overview",
+      "statement": "NetworkExtension lets apps change system Wi-Fi configuration and integrate with other networking subsystems."
+    },
+    {
+      "id": "service.audio-hardware",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.service.audio-hardware"
+      ],
+      "locator": "Overview; Drivers",
+      "statement": "Core Audio interacts with the device's audio hardware and documents server plug-in driver concepts."
+    },
     {
       "id": "fs.trash",
       "status": "VERIFIED_OFFICIAL",
@@ -2422,6 +4607,249 @@
       ],
       "locator": "README.md → What is XNU?; The XNU Source Tree",
       "statement": "The published tree describes XNU as a Darwin hybrid kernel combining Mach, FreeBSD components and IOKit; osfmk and bsd identify distinct source areas."
+    },
+    {
+      "id": "lineage.tour-variant",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "archive.tour1984"
+      ],
+      "locator": "/tutorials/mac1984/",
+      "statement": "The archived 1984 Guided Tour uses an early Finder with differences in accessories, icons, dialogs and behavior."
+    },
+    {
+      "id": "lineage.dock-edge",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.puma"
+      ],
+      "locator": "Apple Previews Next Version of Mac OS X (H1)",
+      "statement": "Apple previewed three Dock edge positions in 10.1."
+    },
+    {
+      "id": "lineage.dock-menu",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.puma"
+      ],
+      "locator": "Apple Previews Next Version of Mac OS X (H1)",
+      "statement": "The 10.1 preview described menus supplied by running apps through their Dock icons."
+    },
+    {
+      "id": "lineage.menu-controls",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.puma"
+      ],
+      "locator": "Apple Previews Next Version of Mac OS X (H1)",
+      "statement": "The 10.1 preview described menu-bar controls for battery, AirPort, display and sound."
+    },
+    {
+      "id": "lineage.docklings",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "ars.lineage.puma"
+      ],
+      "locator": "/reviews/01q4/macosx-10.1/m-macosx-10.1-9.html",
+      "statement": "The contemporary reviewer reported that the 10.1 installer removed Apple's earlier supplied docklings."
+    },
+    {
+      "id": "lineage.spring-return",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.jaguar"
+      ],
+      "locator": "Apple Introduces “Jaguar,” the Next Major Release of Mac OS X (H1)",
+      "statement": "Apple described spring-loaded folders as returning in Jaguar Finder."
+    },
+    {
+      "id": "lineage.finder-favorites",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.panther"
+      ],
+      "locator": "Apple Announces Mac OS X “Panther” (H1)",
+      "statement": "Panther's redesigned Finder consolidated favorite locations, storage and servers into a single access area."
+    },
+    {
+      "id": "lineage.expose",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.panther"
+      ],
+      "locator": "Apple Announces Mac OS X “Panther” (H1)",
+      "statement": "Panther introduced a thumbnail overview for choosing open windows or reaching the desktop."
+    },
+    {
+      "id": "lineage.spotlight",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.tiger"
+      ],
+      "locator": "Apple to Ship Mac OS X “Tiger” on April 29 (H1)",
+      "statement": "Tiger introduced Spotlight search across document content and metadata."
+    },
+    {
+      "id": "lineage.dashboard",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.tiger"
+      ],
+      "locator": "Apple to Ship Mac OS X “Tiger” on April 29 (H1)",
+      "statement": "Tiger introduced Dashboard as an environment for small information widgets."
+    },
+    {
+      "id": "lineage.dock-stacks",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.leopard"
+      ],
+      "locator": "Apple to Ship Mac OS X Leopard on October 26 (H1)",
+      "statement": "Leopard added Dock Stacks, including a Downloads stack and fan-style opening."
+    },
+    {
+      "id": "lineage.quick-look",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.leopard"
+      ],
+      "locator": "Apple to Ship Mac OS X Leopard on October 26 (H1)",
+      "statement": "Leopard introduced Quick Look for previewing supported files without opening their application."
+    },
+    {
+      "id": "lineage.spaces",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.leopard"
+      ],
+      "locator": "Apple to Ship Mac OS X Leopard on October 26 (H1)",
+      "statement": "Leopard introduced Spaces to switch between groups of applications."
+    },
+    {
+      "id": "lineage.time-machine",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.leopard"
+      ],
+      "locator": "Apple to Ship Mac OS X Leopard on October 26 (H1)",
+      "statement": "Leopard introduced automated backup and restoration through Time Machine."
+    },
+    {
+      "id": "lineage.mission-control",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.lion"
+      ],
+      "locator": "Mac OS X Lion Available Today From the Mac App Store (H1)",
+      "statement": "Lion introduced Mission Control as a system-wide overview."
+    },
+    {
+      "id": "lineage.launchpad",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.lion"
+      ],
+      "locator": "Mac OS X Lion Available Today From the Mac App Store (H1)",
+      "statement": "Lion introduced Launchpad as an application browsing and launching surface."
+    },
+    {
+      "id": "lineage.fullscreen",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.lion"
+      ],
+      "locator": "Mac OS X Lion Available Today From the Mac App Store (H1)",
+      "statement": "Lion announced system-wide support for full-screen applications."
+    },
+    {
+      "id": "lineage.resume",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.lion"
+      ],
+      "locator": "Mac OS X Lion Available Today From the Mac App Store (H1)",
+      "statement": "Lion introduced Resume for restoring app state after restart or relaunch."
+    },
+    {
+      "id": "lineage.finder-tabs-tags",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.mavericks"
+      ],
+      "locator": "OS X Mavericks Available Today Free from the Mac App Store (H1)",
+      "statement": "Mavericks introduced Finder Tabs and Tags and improved multi-display support."
+    },
+    {
+      "id": "lineage.dashboard-disabled",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "ars.lineage.catalina"
+      ],
+      "locator": "/gadgets/2019/10/macos-10-15-catalina-the-ars-technica-review/",
+      "statement": "The Catalina review retrospectively reports Dashboard was disabled by default starting in Yosemite."
+    },
+    {
+      "id": "lineage.dashboard-removed",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "ars.lineage.catalina"
+      ],
+      "locator": "/gadgets/2019/10/macos-10-15-catalina-the-ars-technica-review/",
+      "statement": "The Catalina review reports the removal of Dashboard in 10.15."
+    },
+    {
+      "id": "lineage.stage-manager",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.ventura"
+      ],
+      "locator": "macOS Ventura is now available (H1)",
+      "statement": "The Ventura release introduced Stage Manager for focusing on and switching tasks."
+    },
+    {
+      "id": "lineage.tiling",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.sequoia"
+      ],
+      "locator": "Easier Window Tiling (H2)",
+      "statement": "Sequoia introduced edge-drag tiling suggestions, corner and side-by-side layouts and associated shortcuts."
+    },
+    {
+      "id": "lineage.spotlight-actions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.tahoe"
+      ],
+      "locator": "macOS Tahoe Turbocharges Productivity on Mac (H2)",
+      "statement": "Tahoe expanded Spotlight with app and file browsing, actions and quick keys."
+    },
+    {
+      "id": "lineage.dock-current-stack",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.dock27"
+      ],
+      "locator": "Add, remove, or rearrange Dock items (H2)",
+      "statement": "The 27-family guide documents folders as Dock stacks and a default Downloads folder; removal of a Dock alias leaves the underlying item intact."
+    },
+    {
+      "id": "lineage.dock-current-menu",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.dock27"
+      ],
+      "locator": "Take other actions for items in the Dock (H2)",
+      "statement": "The 27-family guide documents contextual Dock actions, including forced quitting of an unresponsive app."
+    },
+    {
+      "id": "lineage.dock-current-resize",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.lineage.dock27"
+      ],
+      "locator": "Customize the Dock (H2)",
+      "statement": "The guide documents resizing by dragging the separator, contextual actions on the separator and keyboard navigation."
     }
   ]
 }

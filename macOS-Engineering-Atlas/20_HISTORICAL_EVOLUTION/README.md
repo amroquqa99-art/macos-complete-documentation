@@ -13,3 +13,7 @@
 - [PowerPC to Intel](powerpc-to-intel.md)
 - [Intel to Apple Silicon](intel-to-apple-silicon.md)
 - [Golden Gate](golden-gate.md)
+
+## Feature-level changes / تغييرات المميزات
+
+- [Batch 01: feature lineage and engineering fixtures](feature-lineage-01.md) · [JSON](feature-lineage-01.json)
