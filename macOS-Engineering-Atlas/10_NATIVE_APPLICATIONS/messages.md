@@ -57,3 +57,26 @@ Research 2026-11-30: queries Apple Mac Messages undo edit limits, schedule fourt
 Independent Linux proposal: treat conversation membership and document authorization as separate capabilities. Require atomic membership-size checks, explicit project-grant review and per-conversation receipt overrides. Represent polls with stable option identities and per-voter sets; enforce the option limit on the service, and preserve an unsupported-client fallback. Separate spam reporting, filtering, sender blocking and notification muting; explicitly disclose any transmitted report data. Do not imply Apple protocol interoperability. See [fixtures](../25_TEST_SCENARIOS/messages-l08ab.md).
 
 Research 2026-11-30: direct group guide inspected lines 78–138; indexed complete sections for receipts, polls, spam and scheduling; scoped excerpts for send/reply, unknown-sender screening, alerts and effects. Three direct fetches returned HTTP 429 (screening, notifications, effects). Schedule source duplicates the prior L08aa URL; not independent evidence. Rechecked previous edit/unsend, scheduling and deletion limits against Apple indexed guides. Sources are first-party, not empirical observations. Unknown: exact group transport gating, role/concurrency rules, poll conflict handling, receipt delivery and sync, block propagation delays, animation timing, accessibility, background/attachment interactions. No Mac runtime or independent reviewer.
+
+## L08ac — Shared presentation, location and project surfaces (partial)
+
+- `messages.l08ac-background-eligibility`: Conversation backgrounds require iMessage and OS 26-family clients or newer; participants can modify the shared selection.
+- `messages.l08ac-background-options`: Dynamic backgrounds offer color, sky, water and aurora variants; a library image or a received image may be selected and styled.
+- `messages.l08ac-background-scope`: Removing a selected background changes it for the conversation, whereas disabling background display is a local preference.
+- `messages.l08ac-background-generation`: Eligible Apple Intelligence configurations support generating or editing a background, with a separate confirmation step and Screen Time restrictions.
+- `messages.l08ac-location-permission`: Location sharing requires signed-in Apple Accounts and Messages location permission.
+- `messages.l08ac-location-mode`: One-time location sending creates a static map; ongoing sharing exposes updated location for a selected period and has a stop control.
+- `messages.l08ac-location-request`: Request Location sends an invitation to the other person rather than granting access automatically.
+- `messages.l08ac-check-in`: Macs running macOS 14 or later can review iPhone Check In details; availability and the disclosed information depend on region and sender choice.
+- `messages.l08ac-collab-eligibility`: Project invitations require compatible iMessage clients and shared-access storage; Mac collaboration features require iCloud. Sharing options precede sending.
+- `messages.l08ac-collab-activity`: Project changes surface as conversation activity updates that link back to the shared content.
+- `messages.l08ac-collab-hide`: Hiding a project removes its Collaboration listing, but the link remains and access privileges are unchanged.
+- `messages.l08ac-collab-membership`: Project participants and conversation participants may differ; access management is available through the owning app.
+- `messages.l08ac-search`: Search supports text, image contents and names; categories and filters can be combined, and selecting a result opens its transcript position.
+- `messages.l08ac-save-media`: The adjacent save control imports received photos, photo stacks or videos into the photo library.
+- `messages.l08ac-shared-pin`: Pinning eligible received content with Shared with You enabled promotes it in that feature, search and conversation information.
+- `messages.l08ac-format-effects`: iMessage text formatting and per-span effects are displayed on macOS 15 and corresponding newer OS versions; older clients show plain text.
+
+Independent Linux proposal: separate shared background state from local display preferences, and require an explicit shared mutation. Model static location snapshots separately from expiring, revocable live grants. A request must not create a grant. Enforce project access at the owning service independently of conversation membership or UI visibility. Keep search results within authorized conversation scope and distinguish explicitly saved media from transcript attachments. Provide plain-text fallbacks and respect reduced-motion preferences; exact Apple animation curves, geometry and accessibility behavior remain unmeasured. See [fixtures](../25_TEST_SCENARIOS/messages-l08ac.md).
+
+Research 2026-11-30: directly read Apple background guide lines 76–160, location guide lines 84–143, collaboration guide lines 68–162. Search full indexed text and media/Shared with You snippets retrieved; direct opens of these three pages returned HTTP 429. Reused the existing L08ab effects source using newly retrieved indexed full text. No independent behavioral review or reference Mac. Unknown: synchronization conflicts, location revocation propagation, Check In detail policy, media fidelity, ranking, motion timings, accessibility and service implementation.
