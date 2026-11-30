@@ -56,3 +56,7 @@ PR10 merged after CI 46460415003 at c03ae20cae5507ee7f427ef6efa0ee78e750b885. L0
 ## L08d — Preview PDF contracts (partial)
 
 PR11 merged at 22984c1e4ba20baf3b2512dac0c783b24105599c after successful CI 46470098894. Added six sources, nine scoped claims, candidate disclosure-policy tests and proposed reference fixtures. Direct annotation guide verified; signature evidence indexed, crop direct page rate-limited. qpdf 11.5 supports the independent permission caveat only. No macOS runtime or independent reviewer. CI must be checked before merging. Next: signature lifecycle, accessibility and page operations, then remaining native apps.
+
+## L08e — Preview pages and signature lifecycle (partial)
+
+PR12 merged at 365ab4253805f28a77661469874447f4651b9a74 after CI 46484219554 succeeded. Added five sources and twelve scoped claims, proposed reference scenarios and candidate page-transaction tests. No runtime or independent reviewer. CI pending. Next: Preview image tools and shortcuts, then other native apps; retain earlier gaps.
