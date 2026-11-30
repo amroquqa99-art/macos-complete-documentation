@@ -33,3 +33,28 @@
 Independent Linux design: model Smart Mailboxes as read-only queries over identities; distinguish category projections from physical moves. Evaluate ordered rules with explicit action permissions and prevent imported rules from automatically executing scripts or sending mail. Implement a durable outgoing queue with cancellable pre-submission state, uncertain submission state (e.g. lost final reply), and accepted state. Never advertise SMTP acceptance as delivery or cancellation after submission as recall. Default to blocking remote content absent explicit consent; Apple-style private prefetch needs independently validated infrastructure and threat model. See [fixtures](../25_TEST_SCENARIOS/mail-l08p.md).
 
 Research 2026-11-30: queries site:support.apple.com/guide/mail send later undo send, rules smart mailboxes, search privacy, RFC 5321 DATA acceptance. Direct smart-mailbox guide lines 91–147 and search lines 69–146 inspected; direct send, Rules (regional copy) and privacy requests returned HTTP 429, indexed excerpts/table used. Protocol indexed text corroborates independent delivery contract only. No reference Mac, independent reviewer, or actual mail transport. Unknown: offline scheduled-send timing, undo race, rules stop behavior, attachments, search indexing, account sync, privacy proxy internals and accessibility.
+
+## L08q — Attachments, threads, follow-up and migration (partial)
+
+- `mail.l08q-preview`: Space or force click previews an attachment; inline images and single-page PDFs can be toggled between icon and inline presentation.
+- `mail.l08q-remove`: Removing attachments preserves a marked message but deletes the attachments on the IMAP server; independently saved files are retained.
+- `mail.l08q-download`: The save directory is configurable and automatic downloading follows account settings.
+- `mail.l08q-drop-account`: Mail Drop requires an Apple Account; iCloud sending may use it automatically, while another provider prompts unless configured otherwise.
+- `mail.l08q-drop-storage`: Cloud-hosted attachments are encrypted, retained up to thirty days, and excluded from ordinary iCloud storage usage.
+- `mail.l08q-drop-limits`: The service supports attachments up to 5 GB, a 1 TB Mail Drop storage limit, and a thirty-day download window.
+- `mail.l08q-conversation`: Conversation grouping is on by default, can be disabled, and supports expanded threads, keyboard traversal and configurable chronological display order.
+- `mail.l08q-archive-scope`: Archiving a conversation affects its messages in the current mailbox, not related messages in other mailboxes.
+- `mail.l08q-follow-up`: Follow-up suggestions resurface sent messages after three days without response; suggestions can be dismissed or disabled.
+- `mail.l08q-vip`: Inbox messages from VIP senders appear in a VIP Smart Mailbox, including messages within conversations.
+- `mail.l08q-junk-server`: Server-side spam filtering may move mail even with local junk filtering disabled.
+- `mail.l08q-junk-order`: An option runs local junk evaluation before user-created rules; resetting removes learned junk criteria.
+- `mail.l08q-junk-exempt`: Exemptions can include Contacts, previous correspondents and messages addressing the user's full name.
+- `mail.l08q-blocked`: Blocked messages can be marked in the inbox rather than automatically removed; a banner links to the blocked settings.
+- `mail.l08q-import`: Mail accepts exported Apple Mail mailboxes or mbox files and places imported messages in a new Import mailbox.
+- `mail.l08q-export`: Exports use mbox packages and create a new name instead of overwriting an existing export.
+- `mail.l08q-eml`: A single raw message can be saved as EML; dragging a conversation to the desktop saves separate EML files.
+- `mail.l08q-thread-headers`: Message-ID identifies messages; In-Reply-To identifies parent messages and References may identify conversation threads.
+
+Independent Linux proposal: separate message storage identity, thread membership and current mailbox selection. Preview untrusted attachments in an isolated renderer; require explicit confirmation and a verified saved copy before destructive server attachment removal. Cloud transfer requires consent and explicit expiry/limit disclosure. Treat follow-up as a local suggestion, not automatic sending; do not infer Apple's thread or spam classifier. Stage mbox import in a separate destination, retain originals and avoid overwriting exports. RFC 5322 is interchange guidance, not evidence of Apple's threading implementation. See [fixtures](../25_TEST_SCENARIOS/mail-l08q.md).
+
+Research 2026-11-30: web searches site:support.apple.com/guide/mail conversation follow up VIP, attachments Mail Drop removal mailbox export, junk blocked settings; Mail Drop limits; RFC 5322 thread headers. Read indexed sections of all cited guides; direct follow-up guide returned HTTP 429. No independent behavioral review; RFC supports protocol identity only. Unknown: actual thread algorithm, follow-up exclusions, spam accuracy, MIME preservation on import, cloud link revocation, server mutation rollback and accessibility. No Mac runtime.
