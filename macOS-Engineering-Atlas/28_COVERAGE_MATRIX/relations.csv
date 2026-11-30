@@ -577,6 +577,14 @@ window.multiple-displays,dock.display-availability,dock
 window.multiple-displays,windows.display-work-area,windows
 window.multiple-displays,windows.split-setup,windows
 window.popovers,windows.popover-anchor,windows
+window.resize,windows.l06-content-increments,windows
+window.resize,windows.l06-content-ratio,windows
+window.resize,windows.l06-delegate,windows
+window.resize,windows.l06-increments,windows
+window.resize,windows.l06-live-end,windows
+window.resize,windows.l06-live-flag,windows
+window.resize,windows.l06-live-start,windows
+window.resize,windows.l06-ratio,windows
 window.resize,windows.resize-constraints,windows
 window.restoration,windows.restore-identity,windows
 window.shadow,windows.shadow-toggle,windows
