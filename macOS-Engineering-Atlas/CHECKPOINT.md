@@ -120,3 +120,7 @@ PR26 merged at 38ec6f97e5a4714f62e33b41604ba3da81d817fe after CI 46502089668 suc
 ## L08t — Safari reading, history and portability (partial)
 
 PR27 merged at d1ae7a8b429abf5d6b14658aea452b8b77c07f08 after CI 46502641588 succeeded. Added ten sources and fifteen scoped claims, candidate policy tests and reference fixtures. Indexed evidence; one direct Apple request returned 429. Mozilla Readability security guidance is candidate-backend evidence only. No Mac runtime or independent reviewer. CI pending. Next: remaining native apps, retain Safari bookmark, accessibility, security and visual gaps.
+
+## L08u — Photos library and asset lifecycle (partial)
+
+PR28 merged at a862292490570af0c7065479f88c56e38e630e36 after CI 46504268799 succeeded. Added nine sources and seventeen scoped claims, independent policy tests and unexecuted reference fixtures. Direct Photos settings read; four other direct opens returned 429; indexed evidence scoped. No Mac runtime or independent reviewer. TASKS.md: 19 checked / 33 total, 14 unchecked; not weighted completion or empirical acceptance. Next: Photos nondestructive editing, Live Photo adjustments, search and shared-library permissions; retain earlier gaps.
