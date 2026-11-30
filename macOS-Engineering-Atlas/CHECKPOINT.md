@@ -92,3 +92,7 @@ PR19 merged at 8cabd58ee60bc5aac21f74e5b6aad21ed41ac0e4 after successful CI 4648
 ## L08m — Calendar time and recurrence (partial)
 
 PR20 merged at e5e9c867645c9b90dfd29d01800f79ae328dc78b after CI 46491470437 succeeded. Added eight sources, fifteen scoped claims, reference fixtures and candidate interchange-policy tests. Three Apple direct opens returned 429; indexed evidence scoped; RFC 5545 inspected directly, separate from Apple behavior. No reference Mac or independent reviewer. CI pending. Next: Calendar sharing, subscriptions, views, alerts and import/export restore; retain earlier gaps.
+
+## L08n — Calendar sharing and restoration (partial)
+
+PR21 merged at f1074bd767d9af5107f7a605c0615607fef53283 after CI 46492043609 succeeded; L01 CI 46406746974 remains successful. Four indexed official sources, twelve claims, reference fixtures and candidate policy tests. No reference Mac or independent review. Next: Calendar alerts and accessibility, then remaining native apps. CI pending.

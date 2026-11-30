@@ -35,3 +35,22 @@
 Independent Linux design: distinguish date-only, floating wall-clock and zoned instant events; changing the display zone must not rewrite stored identity. Index recurrence exceptions by series UID and original occurrence, not modified start. Use exclusive date ranges for iCalendar interchange, a bounded recurrence expansion, and explicit confirmation before destructive operations. Treat invitations as a separate permissioned service operation; never send automatically during parsing/import. RFC semantics are normative for interchange, not verified behavior of Calendar. See [reference fixtures](../25_TEST_SCENARIOS/calendar-l08m.md).
 
 Research 2026-11-30: queries Apple Calendar different time zones floating events, repeating events delete single/future, invite availability, import export archive, RFC 5545 recurrence exceptions and DTEND. Full indexed time-zone guide; limited indexed excerpts for other Apple claims; direct recurrence, invitations and archive requests returned HTTP 429. RFC HTML sections 3.3.10, 3.6.1, 3.8.2.2, 3.8.4.4 directly inspected. No independently measured Calendar behavior. Unknown: recurrence exception serialization, leap dates and DST on Apple, invitation delivery, account capabilities, archive restore/overwrite, accessibility and geometry.
+
+## L08n — Sharing, subscriptions, views and destructive restoration (partial)
+
+- `calendar.l08n-permissions`: Invitees can receive individual read or edit privileges; only the owner can add participants.
+- `calendar.l08n-public`: Public iCloud subscribers cannot modify the calendar.
+- `calendar.l08n-publish`: Local calendars can be published to WebDAV, with optional automatic updates and selection of published information.
+- `calendar.l08n-readonly`: Subscription events are provider-controlled and not editable by subscribers.
+- `calendar.l08n-location`: Subscriptions can be stored locally or synchronized through iCloud.
+- `calendar.l08n-refresh`: Refresh interval and removal of attachments or alerts are configurable; alerts may also be ignored.
+- `calendar.l08n-unsubscribe`: Unsubscribing offers a junk-report option.
+- `calendar.l08n-week`: Week view supports five or seven days; explicit start-of-week setting overrides later regional changes.
+- `calendar.l08n-hours`: Day and Week views support a visible span from six to twenty-four hours.
+- `calendar.l08n-alternate`: Chinese, Hebrew and Islamic lunar dates can accompany Gregorian dates.
+- `calendar.l08n-ics`: ICS import targets a selected calendar, including an existing one, and discards previous custom event colors.
+- `calendar.l08n-restore`: ICBU import replaces current calendar data and removes previous custom calendar colors.
+
+Independent Linux design: enforce read-only subscription capabilities at the mutation boundary, not only in the UI. Keep view preferences separate from event storage. Stage archive restoration, preview destructive scope, require explicit confirmation and a recoverable backup; do not infer Apple's archive internals. See [reference fixtures](../25_TEST_SCENARIOS/calendar-l08n.md).
+
+Research 2026-11-30: indexed Apple guides for sharing, subscription, general settings and import/export; sharing cross-checked against separate subscription guide. No direct page fetch or independent runtime. Unknown: archive format, sync conflicts, notification delivery, geometry, accessibility, provider-specific restore scope and historical introduction dates.
