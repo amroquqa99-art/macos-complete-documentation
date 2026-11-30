@@ -1,0 +1,21 @@
+{
+  "reference_build": "26B131",
+  "reference_observed": false,
+  "documented_api_tokens": [
+    {"id": "text.primary.role", "value": "NSColor.labelColor", "status": "VERIFIED_OFFICIAL", "claim": "visual.semantic-label"},
+    {"id": "control.accent.role", "value": "NSColor.controlAccentColor", "status": "VERIFIED_OFFICIAL", "claim": "visual.accent-api"},
+    {"id": "swiftui.glass.default.variant", "value": "regular", "status": "VERIFIED_OFFICIAL", "claim": "visual.glass-api"},
+    {"id": "swiftui.glass.default.shape", "value": "Capsule", "status": "VERIFIED_OFFICIAL", "claim": "visual.glass-api"},
+    {"id": "sf-symbols.catalog.weight-count", "value": 9, "status": "VERIFIED_OFFICIAL", "claim": "visual.symbol-catalog"},
+    {"id": "sf-symbols.catalog.scale-count", "value": 3, "status": "VERIFIED_OFFICIAL", "claim": "visual.symbol-catalog"}
+  ],
+  "reference_tokens": [
+    {"id": "shell.menu-bar.background.composited-color", "unit": null, "value": null, "status": "UNKNOWN"},
+    {"id": "shell.control-center.surface.corner-radius", "unit": "pt", "value": null, "status": "UNKNOWN"},
+    {"id": "shell.control-center.surface.composited-opacity", "unit": null, "value": null, "status": "UNKNOWN"},
+    {"id": "shell.control-center.surface.blur-response", "unit": null, "value": null, "status": "UNKNOWN"},
+    {"id": "shell.control-center.surface.apparent-displacement", "unit": "px", "value": null, "status": "UNKNOWN"},
+    {"id": "window.normal.shadow.extent", "unit": "px", "value": null, "status": "UNKNOWN"},
+    {"id": "window.key.focus-ring.stroke", "unit": "pt", "value": null, "status": "UNKNOWN"}
+  ]
+}

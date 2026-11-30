@@ -52,39 +52,39 @@ shell.cursor,Cursor,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/cursor.md
 shell.desktop-icons,Desktop Icons,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/desktop-icons.md
 shell.context-menus,Context Menus,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/context-menus.md
 shell.system-overlays,System Overlays,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/system-overlays.md
-visual.color,Color,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.semantic-colors,Semantic Colors,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.accent-colors,Accent Colors,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.opacity,Opacity,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.vibrancy,Vibrancy,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.transparency,Transparency,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.blur,Blur,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.liquid-glass,Liquid Glass,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.reflection,Reflection,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.refraction,Refraction,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.distortion,Distortion,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.gradients,Gradients,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.shadows,Shadows,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.borders,Borders,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.corner-radii,Corner Radii,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.spacing,Spacing,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.padding,Padding,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.alignment,Alignment,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.layout-grid,Layout Grid,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.typography,Typography,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.font-weights,Font Weights,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.line-heights,Line Heights,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.iconography,Iconography,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.sf-symbols,SF Symbols,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.selection-styles,Selection Styles,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.focus-indicator,Focus Indicator,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.light-appearance,Light Appearance,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.dark-appearance,Dark Appearance,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.high-contrast,High Contrast,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.reduced-transparency,Reduced Transparency,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.responsive-layout,Responsive Layout,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.visual-hierarchy,Visual Hierarchy,06_VISUAL_DESIGN_SYSTEM,discovered,
-visual.depth,Depth,06_VISUAL_DESIGN_SYSTEM,discovered,
+visual.color,Color,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/color.md
+visual.semantic-colors,Semantic Colors,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/semantic-colors.md
+visual.accent-colors,Accent Colors,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/accent-colors.md
+visual.opacity,Opacity,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/opacity.md
+visual.vibrancy,Vibrancy,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/vibrancy.md
+visual.transparency,Transparency,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/transparency.md
+visual.blur,Blur,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/blur.md
+visual.liquid-glass,Liquid Glass,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/liquid-glass.md
+visual.reflection,Reflection,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/reflection.md
+visual.refraction,Refraction,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/refraction.md
+visual.distortion,Distortion,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/distortion.md
+visual.gradients,Gradients,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/gradients.md
+visual.shadows,Shadows,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/shadows.md
+visual.borders,Borders,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/borders.md
+visual.corner-radii,Corner Radii,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/corner-radii.md
+visual.spacing,Spacing,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/spacing.md
+visual.padding,Padding,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/padding.md
+visual.alignment,Alignment,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/alignment.md
+visual.layout-grid,Layout Grid,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/layout-grid.md
+visual.typography,Typography,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/typography.md
+visual.font-weights,Font Weights,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/font-weights.md
+visual.line-heights,Line Heights,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/line-heights.md
+visual.iconography,Iconography,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/iconography.md
+visual.sf-symbols,SF Symbols,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/sf-symbols.md
+visual.selection-styles,Selection Styles,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/selection-styles.md
+visual.focus-indicator,Focus Indicator,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/focus-indicator.md
+visual.light-appearance,Light Appearance,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/light-appearance.md
+visual.dark-appearance,Dark Appearance,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/dark-appearance.md
+visual.high-contrast,High Contrast,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/high-contrast.md
+visual.reduced-transparency,Reduced Transparency,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/reduced-transparency.md
+visual.responsive-layout,Responsive Layout,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/responsive-layout.md
+visual.visual-hierarchy,Visual Hierarchy,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/visual-hierarchy.md
+visual.depth,Depth,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/depth.md
 window.lifecycle,Lifecycle,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/lifecycle.md
 window.focus,Focus,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/focus.md
 window.z-order,Z-order,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/z-order.md

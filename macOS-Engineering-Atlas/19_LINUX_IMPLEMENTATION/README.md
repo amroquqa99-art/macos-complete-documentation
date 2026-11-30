@@ -26,3 +26,5 @@
 ويغطي [مسار النوافذ وSpaces](window-management.md) دورة الحياة والتصغير وFill وZoom والتبليط وFull Screen وSplit View والمساحات وStage Manager. هذه مرشحات `INFERRED`؛ بقية صفوف الفهرس `unassessed` إلى حين بحثها. / The window-management translation covers those features explicitly; unlisted components remain `unassessed`.
 
 [مسار سطح المكتب / Desktop shell translation](desktop-shell.md) يغطي قوائم التطبيقات والإشعارات والتحكم ومداخل الجلسة. / Covers app menus, notifications, controls and session entry points.
+
+[النظام البصري / Visual system](visual-system.md) يغطي أدوار اللون والمواد والخطوط وهندسة الواجهة. / Covers color roles, materials, typography and geometry.

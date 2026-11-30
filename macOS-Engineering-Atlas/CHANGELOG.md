@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Visual design initial coverage
+
+- 33 سجلًا جديدًا وبروتوكول معايرة وقيم تصميمية تفصل عقود API عن القياسات المعلّقة. / 33 initial records and a capture protocol, with API tokens kept separate from pending measurements.
+
 ## Desktop Shell initial coverage
 
 - 21 سجلًا جديدًا، و17 سيناريو تحقق يدويًا، وخريطة ترجمة Linux مستقلة. / Twenty-one new records, 17 manual fixtures and a separate Linux translation map.

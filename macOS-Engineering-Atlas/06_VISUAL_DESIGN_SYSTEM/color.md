@@ -1,0 +1,7 @@
+# `visual.color` — Color
+
+**السلوك الموثّق / Documented scope.** اختبر ألوان الواجهة في Light وDark وIncrease Contrast. حافظ على الفرق بين القيم الاسمية للون واللون المركّب فوق خلفية. / Test colors across light, dark and increased-contrast contexts. Distinguish a color definition from composited pixels.
+
+**التحقق على البناء المرجعي / Reference fixture.** قارن زرًا ونصًا فوق خلفيتين؛ لا تستنتج لونًا خامًا من لقطة مركّبة. / Compare a button and a label on two backgrounds without treating rendered pixels as raw values.
+
+**الأدلة / Evidence:** `visual.color-adaptivity`. [سجل المصادر / Claim registry](../SOURCES.json). القياسات على `26B131` معلّقة. / `26B131` measurements are pending.

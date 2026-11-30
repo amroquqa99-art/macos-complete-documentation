@@ -1,0 +1,7 @@
+# `visual.padding` — Padding
+
+**السلوك الموثّق / Documented scope.** ترتيب padding قبل glassEffect يوسّع المنطقة التي يغطيها الزجاج في مثال Apple. إرشادات الفصل حول عناصر التحكم لا تُثبت الحشو الداخلي لمكوّن معين. / Padding before glassEffect is included in the glass region in Apple’s example. Accessibility guidance is not a component’s measured inset.
+
+**التحقق على البناء المرجعي / Reference fixture.** قارن الحدود مع padding داخلي وخارجي تحت نفس الشكل. / Compare internal and external padding against the same shape.
+
+**الأدلة / Evidence:** `visual.glass-api`, `visual.padding-guidance`. [سجل المصادر / Claim registry](../SOURCES.json). القياسات على `26B131` معلّقة. / `26B131` measurements are pending.
