@@ -164,67 +164,67 @@ input.dictation,Dictation,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/
 input.input-sources,Input Sources,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/input-sources.md
 input.accessibility-input,Accessibility Input,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/accessibility-input.md
 app.finder,Finder,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/finder.md
-app.safari,Safari,10_NATIVE_APPLICATIONS,discovered,
-app.preview,Preview,10_NATIVE_APPLICATIONS,discovered,
-app.notes,Notes,10_NATIVE_APPLICATIONS,discovered,
-app.reminders,Reminders,10_NATIVE_APPLICATIONS,discovered,
-app.calendar,Calendar,10_NATIVE_APPLICATIONS,discovered,
-app.mail,Mail,10_NATIVE_APPLICATIONS,discovered,
-app.messages,Messages,10_NATIVE_APPLICATIONS,discovered,
-app.facetime,FaceTime,10_NATIVE_APPLICATIONS,discovered,
-app.photos,Photos,10_NATIVE_APPLICATIONS,discovered,
-app.music,Music,10_NATIVE_APPLICATIONS,discovered,
-app.tv,TV,10_NATIVE_APPLICATIONS,discovered,
-app.podcasts,Podcasts,10_NATIVE_APPLICATIONS,discovered,
-app.books,Books,10_NATIVE_APPLICATIONS,discovered,
-app.maps,Maps,10_NATIVE_APPLICATIONS,discovered,
-app.contacts,Contacts,10_NATIVE_APPLICATIONS,discovered,
-app.calculator,Calculator,10_NATIVE_APPLICATIONS,discovered,
-app.clock,Clock,10_NATIVE_APPLICATIONS,discovered,
-app.weather,Weather,10_NATIVE_APPLICATIONS,discovered,
-app.freeform,Freeform,10_NATIVE_APPLICATIONS,discovered,
-app.journal,Journal,10_NATIVE_APPLICATIONS,discovered,
-app.terminal,Terminal,10_NATIVE_APPLICATIONS,discovered,
-app.activity-monitor,Activity Monitor,10_NATIVE_APPLICATIONS,discovered,
-app.disk-utility,Disk Utility,10_NATIVE_APPLICATIONS,discovered,
-app.console,Console,10_NATIVE_APPLICATIONS,discovered,
-app.migration-assistant,Migration Assistant,10_NATIVE_APPLICATIONS,discovered,
-app.time-machine,Time Machine,10_NATIVE_APPLICATIONS,discovered,
-app.screenshot,Screenshot,10_NATIVE_APPLICATIONS,discovered,
-app.quicktime-player,QuickTime Player,10_NATIVE_APPLICATIONS,discovered,
-app.textedit,TextEdit,10_NATIVE_APPLICATIONS,discovered,
-app.automator,Automator,10_NATIVE_APPLICATIONS,discovered,
-app.shortcuts,Shortcuts,10_NATIVE_APPLICATIONS,discovered,
-app.voice-memos,Voice Memos,10_NATIVE_APPLICATIONS,discovered,
-app.passwords,Passwords,10_NATIVE_APPLICATIONS,discovered,
-app.app-store,App Store,10_NATIVE_APPLICATIONS,discovered,
+app.safari,Safari,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/safari.md
+app.preview,Preview,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/preview.md
+app.notes,Notes,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/notes.md
+app.reminders,Reminders,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/reminders.md
+app.calendar,Calendar,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/calendar.md
+app.mail,Mail,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/mail.md
+app.messages,Messages,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/messages.md
+app.facetime,FaceTime,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/facetime.md
+app.photos,Photos,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/photos.md
+app.music,Music,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/music.md
+app.tv,TV,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/tv.md
+app.podcasts,Podcasts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/podcasts.md
+app.books,Books,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/books.md
+app.maps,Maps,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/maps.md
+app.contacts,Contacts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/contacts.md
+app.calculator,Calculator,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/calculator.md
+app.clock,Clock,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/clock.md
+app.weather,Weather,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/weather.md
+app.freeform,Freeform,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/freeform.md
+app.journal,Journal,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/journal.md
+app.terminal,Terminal,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/terminal.md
+app.activity-monitor,Activity Monitor,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/activity-monitor.md
+app.disk-utility,Disk Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/disk-utility.md
+app.console,Console,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/console.md
+app.migration-assistant,Migration Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/migration-assistant.md
+app.time-machine,Time Machine,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/time-machine.md
+app.screenshot,Screenshot,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/screenshot.md
+app.quicktime-player,QuickTime Player,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/quicktime-player.md
+app.textedit,TextEdit,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/textedit.md
+app.automator,Automator,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/automator.md
+app.shortcuts,Shortcuts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/shortcuts.md
+app.voice-memos,Voice Memos,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/voice-memos.md
+app.passwords,Passwords,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/passwords.md
+app.app-store,App Store,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/app-store.md
 app.system-settings,System Settings,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/system-settings.md
-app.font-book,Font Book,10_NATIVE_APPLICATIONS,discovered,
-app.keychain-access,Keychain Access,10_NATIVE_APPLICATIONS,discovered,
-app.digital-color-meter,Digital Color Meter,10_NATIVE_APPLICATIONS,discovered,
-app.audio-midi-setup,Audio MIDI Setup,10_NATIVE_APPLICATIONS,discovered,
-app.chess,Chess,10_NATIVE_APPLICATIONS,discovered,
-app.dictionary,Dictionary,10_NATIVE_APPLICATIONS,discovered,
-app.home,Home,10_NATIVE_APPLICATIONS,discovered,
-app.image-capture,Image Capture,10_NATIVE_APPLICATIONS,discovered,
-app.photo-booth,Photo Booth,10_NATIVE_APPLICATIONS,discovered,
-app.stocks,Stocks,10_NATIVE_APPLICATIONS,discovered,
-app.news,News,10_NATIVE_APPLICATIONS,discovered,
-app.games,Games,10_NATIVE_APPLICATIONS,discovered,
-app.find-my,Find My,10_NATIVE_APPLICATIONS,discovered,
-app.tips,Tips,10_NATIVE_APPLICATIONS,discovered,
-app.siri,Siri,10_NATIVE_APPLICATIONS,discovered,
-app.image-playground,Image Playground,10_NATIVE_APPLICATIONS,discovered,
-app.colorsync-utility,ColorSync Utility,10_NATIVE_APPLICATIONS,discovered,
-app.grapher,Grapher,10_NATIVE_APPLICATIONS,discovered,
-app.script-editor,Script Editor,10_NATIVE_APPLICATIONS,discovered,
-app.system-information,System Information,10_NATIVE_APPLICATIONS,discovered,
-app.wireless-diagnostics,Wireless Diagnostics,10_NATIVE_APPLICATIONS,discovered,
-app.screen-sharing,Screen Sharing,10_NATIVE_APPLICATIONS,discovered,
-app.bluetooth-file-exchange,Bluetooth File Exchange,10_NATIVE_APPLICATIONS,discovered,
-app.voiceover-utility,VoiceOver Utility,10_NATIVE_APPLICATIONS,discovered,
-app.feedback-assistant,Feedback Assistant,10_NATIVE_APPLICATIONS,discovered,
-app.print-center,Print Center,10_NATIVE_APPLICATIONS,discovered,
+app.font-book,Font Book,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/font-book.md
+app.keychain-access,Keychain Access,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/keychain-access.md
+app.digital-color-meter,Digital Color Meter,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/digital-color-meter.md
+app.audio-midi-setup,Audio MIDI Setup,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/audio-midi-setup.md
+app.chess,Chess,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/chess.md
+app.dictionary,Dictionary,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/dictionary.md
+app.home,Home,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/home.md
+app.image-capture,Image Capture,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/image-capture.md
+app.photo-booth,Photo Booth,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/photo-booth.md
+app.stocks,Stocks,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/stocks.md
+app.news,News,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/news.md
+app.games,Games,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/games.md
+app.find-my,Find My,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/find-my.md
+app.tips,Tips,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/tips.md
+app.siri,Siri,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/siri.md
+app.image-playground,Image Playground,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/image-playground.md
+app.colorsync-utility,ColorSync Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/colorsync-utility.md
+app.grapher,Grapher,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/grapher.md
+app.script-editor,Script Editor,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/script-editor.md
+app.system-information,System Information,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/system-information.md
+app.wireless-diagnostics,Wireless Diagnostics,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/wireless-diagnostics.md
+app.screen-sharing,Screen Sharing,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/screen-sharing.md
+app.bluetooth-file-exchange,Bluetooth File Exchange,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/bluetooth-file-exchange.md
+app.voiceover-utility,VoiceOver Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/voiceover-utility.md
+app.feedback-assistant,Feedback Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/feedback-assistant.md
+app.print-center,Print Center,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/print-center.md
 fs.apfs,APFS,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/apfs.md
 fs.hierarchy,Hierarchy,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/hierarchy.md
 fs.permissions,Permissions,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/permissions.md

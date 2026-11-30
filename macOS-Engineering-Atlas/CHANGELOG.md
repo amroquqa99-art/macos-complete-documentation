@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Native apps initial coverage
+
+- 60 سجلًا جديدًا مع اختبارات قبول مخطط لها، وجرد مرشّح يميّز التطبيقات الموثّقة من التوفر الفعلي على البناء المرجعي. / 60 initial records, planned fixtures and clean-install reconciliation notes.
+
 ## Input and accessibility initial coverage
 
 - 22 سجلًا للإدخال و15 للإتاحة والتوطين، ومصفوفة اختصارات وترجمة لنطاق Linux. / 22 input and 15 accessibility/localization records, a shortcut matrix and Linux mappings.
