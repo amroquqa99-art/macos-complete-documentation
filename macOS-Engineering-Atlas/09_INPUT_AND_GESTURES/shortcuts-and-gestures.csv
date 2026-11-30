@@ -1,0 +1,17 @@
+action,input,scope,claim
+Open Spotlight,Command-Space,Default documented shortcut; check reassignment,spotlight.actions
+Select last input source,Control-Space,Multiple configured input sources,input.input-source-switch
+Select next input source,Control-Option-Space,Multiple configured input sources,input.input-source-switch
+Open Notification Center,Two-finger swipe left from right edge,Supported trackpad,shell.notification-actions
+Toggle Mission Control,Control-Up Arrow,Check shortcut customization,shell.mission-control-entry-scope
+Switch Spaces,Three- or four-finger horizontal swipe,Trackpad and configured gesture,windows.spaces-routing
+Switch Spaces,Two-finger horizontal swipe,Compatible Magic Mouse,windows.spaces-routing
+Toggle VoiceOver,Command-F5,Check function-key behavior and configured command,ax.voiceover-navigation
+Toggle zoom,Option-Command-8,Keyboard zoom shortcuts enabled,ax.zoom-options
+Move to next interface element,Tab,Full Keyboard Access enabled,ax.keyboard-access
+Move to previous interface element,Shift-Tab,Full Keyboard Access enabled,ax.keyboard-access
+Select focused item,Space,Full Keyboard Access enabled,ax.keyboard-access
+Open Dock,Fn-A,Full Keyboard Access enabled,ax.keyboard-access
+Open Control Center,Fn-C,Full Keyboard Access enabled,ax.keyboard-access
+Open Notification Center,Fn-N,Full Keyboard Access enabled,ax.keyboard-access
+Show panel or toggle sole configured feature,Option-Command-F5,Accessibility Shortcuts feature selection,shell.overlay-shortcut-branch

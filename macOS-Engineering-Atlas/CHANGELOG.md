@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Input and accessibility initial coverage
+
+- 22 سجلًا للإدخال و15 للإتاحة والتوطين، ومصفوفة اختصارات وترجمة لنطاق Linux. / 22 input and 15 accessibility/localization records, a shortcut matrix and Linux mappings.
+
 ## Motion initial coverage
 
 - 31 سجلًا أوليًا يفصل عقود المدخلات من التوقيت غير المقاس؛ أُضيف بروتوكول للإطارات والإلغاء وترجمة Linux. / 31 initial motion records, a frame and cancellation protocol, and a Linux translation.

@@ -141,28 +141,28 @@ motion.idle,Idle,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/idle.
 motion.interruption,Interruption,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/interruption.md
 motion.gesture-driven-animation,Gesture Driven Animation,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/gesture-driven-animation.md
 motion.reduced-motion,Reduced Motion,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/reduced-motion.md
-input.keyboard,Keyboard,09_INPUT_AND_GESTURES,discovered,
-input.mouse,Mouse,09_INPUT_AND_GESTURES,discovered,
-input.trackpad,Trackpad,09_INPUT_AND_GESTURES,discovered,
-input.multi-touch,Multi-touch,09_INPUT_AND_GESTURES,discovered,
-input.force-touch,Force Touch,09_INPUT_AND_GESTURES,discovered,
-input.haptic-feedback,Haptic Feedback,09_INPUT_AND_GESTURES,discovered,
-input.pointer-acceleration,Pointer Acceleration,09_INPUT_AND_GESTURES,discovered,
-input.scroll-direction,Scroll Direction,09_INPUT_AND_GESTURES,discovered,
-input.momentum-scrolling,Momentum Scrolling,09_INPUT_AND_GESTURES,discovered,
-input.gesture-thresholds,Gesture Thresholds,09_INPUT_AND_GESTURES,discovered,
-input.keyboard-shortcuts,Keyboard Shortcuts,09_INPUT_AND_GESTURES,discovered,
-input.modifier-keys,Modifier Keys,09_INPUT_AND_GESTURES,discovered,
-input.drag-and-drop,Drag and Drop,09_INPUT_AND_GESTURES,discovered,
-input.text-selection,Text Selection,09_INPUT_AND_GESTURES,discovered,
-input.clipboard,Clipboard,09_INPUT_AND_GESTURES,discovered,
-input.double-click,Double Click,09_INPUT_AND_GESTURES,discovered,
-input.long-press,Long Press,09_INPUT_AND_GESTURES,discovered,
-input.secondary-click,Secondary Click,09_INPUT_AND_GESTURES,discovered,
-input.voice-control,Voice Control,09_INPUT_AND_GESTURES,discovered,
-input.dictation,Dictation,09_INPUT_AND_GESTURES,discovered,
-input.input-sources,Input Sources,09_INPUT_AND_GESTURES,discovered,
-input.accessibility-input,Accessibility Input,09_INPUT_AND_GESTURES,discovered,
+input.keyboard,Keyboard,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/keyboard.md
+input.mouse,Mouse,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/mouse.md
+input.trackpad,Trackpad,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/trackpad.md
+input.multi-touch,Multi-touch,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/multi-touch.md
+input.force-touch,Force Touch,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/force-touch.md
+input.haptic-feedback,Haptic Feedback,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/haptic-feedback.md
+input.pointer-acceleration,Pointer Acceleration,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/pointer-acceleration.md
+input.scroll-direction,Scroll Direction,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/scroll-direction.md
+input.momentum-scrolling,Momentum Scrolling,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/momentum-scrolling.md
+input.gesture-thresholds,Gesture Thresholds,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/gesture-thresholds.md
+input.keyboard-shortcuts,Keyboard Shortcuts,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/keyboard-shortcuts.md
+input.modifier-keys,Modifier Keys,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/modifier-keys.md
+input.drag-and-drop,Drag and Drop,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/drag-and-drop.md
+input.text-selection,Text Selection,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/text-selection.md
+input.clipboard,Clipboard,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/clipboard.md
+input.double-click,Double Click,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/double-click.md
+input.long-press,Long Press,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/long-press.md
+input.secondary-click,Secondary Click,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/secondary-click.md
+input.voice-control,Voice Control,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/voice-control.md
+input.dictation,Dictation,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/dictation.md
+input.input-sources,Input Sources,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/input-sources.md
+input.accessibility-input,Accessibility Input,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/accessibility-input.md
 app.finder,Finder,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/finder.md
 app.safari,Safari,10_NATIVE_APPLICATIONS,discovered,
 app.preview,Preview,10_NATIVE_APPLICATIONS,discovered,
@@ -328,21 +328,21 @@ ecosystem.writing-tools,Writing Tools,15_APPLE_ECOSYSTEM,discovered,
 ecosystem.notification-intelligence,Notification Intelligence,15_APPLE_ECOSYSTEM,discovered,
 ecosystem.visual-intelligence,Visual Intelligence,15_APPLE_ECOSYSTEM,discovered,
 ecosystem.private-cloud-compute,Private Cloud Compute,15_APPLE_ECOSYSTEM,discovered,
-ax.voiceover,VoiceOver,16_ACCESSIBILITY,discovered,
-ax.voice-control,Voice Control,16_ACCESSIBILITY,discovered,
-ax.zoom,Zoom,16_ACCESSIBILITY,discovered,
-ax.switch-control,Switch Control,16_ACCESSIBILITY,discovered,
-ax.full-keyboard-access,Full Keyboard Access,16_ACCESSIBILITY,discovered,
-ax.reduced-motion,Reduced Motion,16_ACCESSIBILITY,discovered,
-ax.increased-contrast,Increased Contrast,16_ACCESSIBILITY,discovered,
-ax.reduced-transparency,Reduced Transparency,16_ACCESSIBILITY,discovered,
-ax.color-filters,Color Filters,16_ACCESSIBILITY,discovered,
-ax.live-captions,Live Captions,16_ACCESSIBILITY,discovered,
-ax.rtl-layout,RTL Layout,16_ACCESSIBILITY,discovered,
-ax.arabic-support,Arabic Support,16_ACCESSIBILITY,discovered,
-ax.internationalization,Internationalization,16_ACCESSIBILITY,discovered,
-ax.language-switching,Language Switching,16_ACCESSIBILITY,discovered,
-ax.regional-formatting,Regional Formatting,16_ACCESSIBILITY,discovered,
+ax.voiceover,VoiceOver,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/voiceover.md
+ax.voice-control,Voice Control,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/voice-control.md
+ax.zoom,Zoom,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/zoom.md
+ax.switch-control,Switch Control,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/switch-control.md
+ax.full-keyboard-access,Full Keyboard Access,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/full-keyboard-access.md
+ax.reduced-motion,Reduced Motion,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/reduced-motion.md
+ax.increased-contrast,Increased Contrast,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/increased-contrast.md
+ax.reduced-transparency,Reduced Transparency,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/reduced-transparency.md
+ax.color-filters,Color Filters,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/color-filters.md
+ax.live-captions,Live Captions,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/live-captions.md
+ax.rtl-layout,RTL Layout,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/rtl-layout.md
+ax.arabic-support,Arabic Support,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/arabic-support.md
+ax.internationalization,Internationalization,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/internationalization.md
+ax.language-switching,Language Switching,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/language-switching.md
+ax.regional-formatting,Regional Formatting,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/regional-formatting.md
 sound.startup-chime,Startup Chime,17_SOUND_DESIGN,discovered,
 sound.alert-sounds,Alert Sounds,17_SOUND_DESIGN,discovered,
 sound.volume-feedback,Volume Feedback,17_SOUND_DESIGN,discovered,

@@ -13,6 +13,8 @@
 - [سطح المكتب وشريط القوائم / Desktop Shell and menu bar](05_DESKTOP_SHELL/README.md)
 - [النظام البصري والقيم التصميمية / Visual design and tokens](06_VISUAL_DESIGN_SYSTEM/README.md)
 - [الحركة والتفاعلات الدقيقة / Motion and microinteractions](08_MOTION_AND_ANIMATION/README.md)
+- [الإدخال والإيماءات / Input and gestures](09_INPUT_AND_GESTURES/README.md)
+- [الإتاحة والتوطين / Accessibility and localization](16_ACCESSIBILITY/README.md)
 - [اختصارات وإيماءات النوافذ / Window shortcuts and gestures (CSV)](09_INPUT_AND_GESTURES/window-shortcuts.csv)
 - [سيناريوهات اختبار النوافذ / Window-management fixtures](25_TEST_SCENARIOS/window-management.md)
 - [طبقة ترجمة Linux / Linux translation layer](19_LINUX_IMPLEMENTATION/README.md)
