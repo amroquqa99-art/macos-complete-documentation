@@ -17,3 +17,4 @@
 - [الأدلة المرئية المحلية / Vendored visual evidence](21_EVIDENCE_LIBRARY/README.md)
 - [الفجوات المعروفة / Known unknowns](29_KNOWN_UNKNOWNS/README.md)
 - [حالة التنفيذ / Checkpoint](CHECKPOINT.md)
+- [المهام المتبقية / Remaining tasks](TASKS.md)

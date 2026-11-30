@@ -1,0 +1,13 @@
+# `window.sheets` — Document-modal sheets
+
+| Fields | العربية / English |
+|---|---|
+| 1–5: identity, purpose, location, history | Sheet من AppKit مرتبطة بالنافذة المستقبِلة. التاريخ مؤجل. / Document-modal dialog attached to the receiving window. |
+| 6–9: visuals | Sheet لا تعرض عنوان النافذة وفق عقد `beginSheet`، مهما كان `title` أو `titleVisibility` أو `styleMask`. هندسة الارتباط غير مقاسة. / The sheet window has no displayed title under this API; attachment geometry is unmeasured. |
+| 10–14: states and I/O | `beginSheet` مع عدم وجود Sheet معروضة يعرضها ويجعلها key؛ وإلا يضعها في الانتظار ويعيد التحكم فورًا. معظم أحداث النافذة المالكة تُمنع ما دامت ظاهرة. / Present and make key, or queue behind the presented sheet; most events targeted at the owner are suppressed. |
+| 15–16: motion and sound | الانتقال والصوت وReduce Motion غير مقاسة. / Motion, sound and Reduce Motion deltas unmeasured. |
+| 17–19: dependencies and APIs | `window.modal-windows`, `window.focus`, `NSWindow.beginSheet`, `NSApplication.ModalResponse`; لا يدخل مسار العرض وضع run loop خاصًا. / No special run-loop mode is entered for this operation. |
+| 20–23: edge cases and accessibility | اختبر إغلاق النافذة المالكة بانتظار Sheet، وضياع الشاشة، والتنقل وعودة التركيز مع VoiceOver. النتائج غير مرصودة. / Owner close, display loss, traversal and focus restoration require fixtures. |
+| 24–25: implementation | اعزل حالة الانتظار لكل نافذة مالكة. اربط نتيجة الإغلاق بالطلب الصحيح لا بآخر Sheet أُنشئت. / Scope pending requests to their owner and correlate modal responses. |
+| 26–29: evidence and acceptance | `windows.sheet-queue`. افتح S1 ثم اطلب S2 لنفس المالك؛ افحص ترتيب العرض وهوية الاستجابة، وافحص أن النافذة B ليست هي مستقبِل الحجب المذكور في العقد. / Check presentation order and response correlation; observe another window separately. |
+| 30–32: status and limits | موثّق في API؛ لا تعميم على كل حوارات SwiftUI أو كل مسارات الأحداث. / API-scoped; do not generalize to all dialogs or event types. |

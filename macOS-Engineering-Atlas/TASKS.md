@@ -1,0 +1,24 @@
+# المهام المتبقية / Remaining tasks
+
+هذه قائمة عمل للأطلس. «سجل أولي» يعني أن للمكوّن صفحة ومصادر أو فجوات محددة؛ لا يعني أنه اجتاز القياس أو مراجعة القبول. العدد المرجعي يأتي من [فهرس المكوّنات](28_COVERAGE_MATRIX/components.csv). / This is the Atlas work list. An initial record is not equivalent to empirical verification or acceptance. The catalog is the source of record for counts.
+
+## التوثيق والمواصفات / Documentation and specifications
+
+- [ ] **إدارة النوافذ / Window management:** تبقّى 12 سجلًا بلا مواصفة أولية، منها stacking، الحالات النشطة، عناصر العنوان، السحب والتحجيم، التبويبات، الشاشات المتعددة والاستعادة. افصل علاقة الأب والطفل عن مستوى النافذة، واربط كل انتقال بحدث ونتيجة قابلة للتحقق. / Specify the 12 remaining records; keep parent relationships, stacking levels and restore behavior independently testable.
+- [ ] **سطح المكتب / Desktop shell:** تبقّى 22 سجلًا. وثّق Mission Control وشريط القوائم وControl Center والإشعارات والودجات وشاشات الدخول والقفل وسلوك الحواف. / Specify the 22 remaining records, including shell controls, overlays, login and lock surfaces.
+- [ ] **النظام البصري والحركة / Visual system and motion:** صنّف الألوان والمواد والهندسة والطباعة وLiquid Glass، ثم افصل الحالات التفاعلية عن مسارات الحركة والإلغاء والنسخ منخفضة الحركة. اربط Design Tokens بمصادر أو عينات معايرة. / Specify materials, geometry and motion; tie tokens to sources or calibrated evidence.
+- [ ] **الإدخال وإمكانية الوصول / Input and accessibility:** وسّع جدول الاختصارات والإيماءات حسب العتاد والسياق، وغطِّ العربية وRTL وVoiceOver وFull Keyboard Access. / Expand fixture-aware shortcuts and gestures; verify Arabic/RTL, VoiceOver and keyboard traversal.
+- [ ] **التطبيقات / Native apps:** تبقّى 60 سجلًا بلا مواصفة أولية. طابق قائمة التثبيت النظيف، ثم وسّع السجلات الحالية لـ Finder وSystem Settings وSpotlight لتشمل الشاشات والمسارات الافتراضية والأخطاء. / Specify the 60 remaining records and deepen those already started; reconcile against the clean-install inventory.
+- [ ] **المعمارية والملفات والخدمات / Architecture, files and services:** وثّق حدود Darwin وXNU وأطر الواجهة ومسار الإدخال، وAPFS وSpotlight Indexing والنسخ الاحتياطي وخدمات المستخدم. اربط تفاصيل الشيفرة بإصدار منشور قبل نسبتها للبناء المشحون. / Trace documented subsystem boundaries and version-scope any code claims.
+- [ ] **العتاد والأمان والصوت والمنظومة / Hardware, security, sound and ecosystem:** وثّق الاعتماد على الجهاز والمنطقة واللغة والحساب، وحالات الرفض والانقطاع والاسترداد وبدائل Linux المشروعة. / Cover feature constraints, denial, disconnect, recovery and independent Linux equivalents.
+- [ ] **التاريخ والحالات الطرفية / History and edge cases:** حوّل التسلسل الزمني إلى فروق هندسية على مستوى المكوّنات، وثّق التعارضات، ووسّع حالات انقطاع الشاشة والأخطاء والنوافذ غير المستجيبة. / Turn the timeline into component-level deltas; document conflicts and failure paths.
+
+## أعمال تحتاج بيئة أو أدلة إضافية / Work needing a runtime or additional evidence
+
+- [ ] **Mac مرجعي نظيف / Clean reference Mac:** ثبّت جرد `26B131` قبل تغيير الإعدادات، وسجّل التهيئات والفروق بين الأجهزة والشاشات. / Record clean-install defaults and device/display variants. **العائق / Blocker:** لا بيئة macOS مرجعية متاحة في هذه الجلسة.
+- [ ] **التقاط الحركة والقياسات / Capture motion and geometry:** نفّذ [قياس Dock](22_MEASUREMENTS/dock.md) و[حالات النوافذ](25_TEST_SCENARIOS/window-management.md)، مع إطارات معايرة وسجل إدخال وبصمات ملفات. / Run the fixtures with calibrated captures, event logs and digests.
+- [ ] **تحقق من تغطية الوسائط / Reconcile media coverage:** اربط الصور والفيديو المرجعي بكل بناء أو ميزته، سجّل النطاق والترخيص، وعالج إصدارات التاريخ التي لا تتوفر لها صورة مثبتة. الفيديوهات الكاملة مرتبطة خارجيًا حاليًا؛ النسخ المحلية تحتاج مصدرًا وإذن توزيع حيث ينطبق. / Map visual evidence to feature/build scope and close missing historical coverage; full videos remain external.
+- [ ] **تنفيذ Linux والتحقق / Linux implementation and comparison:** صنّف بقية القدرات حسب المضيف، ثم اختبر نماذج على إصدارات GNOME/KDE/Wayland محددة. حدّث تقارير التطابق بعد المقارنة الفعلية. / Map remaining capabilities, run host-specific prototypes and report comparative results.
+- [ ] **مراجعة مستقلة / Independent review:** أكمل مراجعة الأدلة وقابلية التنفيذ واكتشاف التفاصيل الناقصة، وسجّل التصحيحات وإعادة التحقق. اختبار Nemotron متعدد الوسائط ما زال معلقًا. / Complete independent evidence, gap and implementation-readiness review; the requested multimodal model has not been run.
+
+انظر أيضًا [مصفوفة القبول](ACCEPTANCE_MATRIX.md) و[الفجوات المحددة](29_KNOWN_UNKNOWNS/README.md). / See also the acceptance matrix and specific known unknowns.

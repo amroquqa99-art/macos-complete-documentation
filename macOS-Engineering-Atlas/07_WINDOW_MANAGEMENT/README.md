@@ -14,3 +14,9 @@
 | Desktop organization / تنظيم سطح المكتب | العضوية والتبديل في Spaces تختلف عن تجميع النوافذ في Stage Manager. / Space membership and switching differ from Stage Manager grouping. | [Spaces](../05_DESKTOP_SHELL/spaces.md) · [Stage Manager](../05_DESKTOP_SHELL/stage-manager.md) |
 
 لا يُستدل من تغيير مساحة عرض النافذة على إنهاء التطبيق أو إنشاء نافذة جديدة. / A change in window placement alone does not establish termination or creation of a window.
+
+## التركيز والنوافذ التابعة / Focus and related surfaces
+
+- [Focus](focus.md) و[Z-order](z-order.md): تقديم إطار داخل مستوى لا يغيّر نافذة `key` أو `main`. / Raising a frame within its level does not itself change key or main window.
+- [Sheet](sheets.md) و[App-modal window](modal-windows.md): الحجب الموثق في `beginSheet` يستهدف النافذة المالكة؛ `runModal` يبدأ حلقة متزامنة للتطبيق. / A sheet targets its owner; `runModal` starts a synchronous app-modal loop.
+- [Popover](popovers.md) و[Floating panel](floating-panels.md): ارتباط بعنصر وسياسة إغلاق، أو نافذة معاونة ذات سياسة تركيز. / An anchored surface with dismissal behavior, or an auxiliary window with its own key policy.

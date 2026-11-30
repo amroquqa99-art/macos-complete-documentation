@@ -86,8 +86,8 @@ visual.responsive-layout,Responsive Layout,06_VISUAL_DESIGN_SYSTEM,discovered,
 visual.visual-hierarchy,Visual Hierarchy,06_VISUAL_DESIGN_SYSTEM,discovered,
 visual.depth,Depth,06_VISUAL_DESIGN_SYSTEM,discovered,
 window.lifecycle,Lifecycle,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/lifecycle.md
-window.focus,Focus,07_WINDOW_MANAGEMENT,discovered,
-window.z-order,Z-order,07_WINDOW_MANAGEMENT,discovered,
+window.focus,Focus,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/focus.md
+window.z-order,Z-order,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/z-order.md
 window.stacking,Stacking,07_WINDOW_MANAGEMENT,discovered,
 window.active-and-inactive-windows,Active and Inactive Windows,07_WINDOW_MANAGEMENT,discovered,
 window.traffic-lights,Traffic Lights,07_WINDOW_MANAGEMENT,discovered,
@@ -103,10 +103,10 @@ window.full-screen,Full Screen,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEME
 window.split-view,Split View,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/split-view.md
 window.tiling,Tiling,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/tiling.md
 window.tabs,Tabs,07_WINDOW_MANAGEMENT,discovered,
-window.sheets,Sheets,07_WINDOW_MANAGEMENT,discovered,
-window.modal-windows,Modal Windows,07_WINDOW_MANAGEMENT,discovered,
-window.popovers,Popovers,07_WINDOW_MANAGEMENT,discovered,
-window.floating-panels,Floating Panels,07_WINDOW_MANAGEMENT,discovered,
+window.sheets,Sheets,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/sheets.md
+window.modal-windows,Modal Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/modal-windows.md
+window.popovers,Popovers,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/popovers.md
+window.floating-panels,Floating Panels,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/floating-panels.md
 window.utility-windows,Utility Windows,07_WINDOW_MANAGEMENT,discovered,
 window.multiple-displays,Multiple Displays,07_WINDOW_MANAGEMENT,discovered,
 window.restoration,Restoration,07_WINDOW_MANAGEMENT,discovered,
