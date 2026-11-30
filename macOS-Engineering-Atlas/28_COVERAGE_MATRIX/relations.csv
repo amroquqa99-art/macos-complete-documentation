@@ -70,6 +70,12 @@ app.contacts,contacts.l08x-smart,contacts
 app.contacts,contacts.l08x-unlink,contacts
 app.contacts,contacts.l08x-vcard-format,contacts
 app.contacts,contacts.l08x-vcard-privacy,contacts
+app.contacts,contacts.l08y-address-filter,contacts
+app.contacts,contacts.l08y-directory,contacts
+app.contacts,contacts.l08y-envelope,contacts
+app.contacts,contacts.l08y-label-layout,contacts
+app.contacts,contacts.l08y-list,contacts
+app.contacts,contacts.l08y-return,contacts
 app.dictionary,app.feature.dictionary,app
 app.digital-color-meter,app.feature.digital-color-meter,app
 app.disk-utility,app.feature.disk-utility,app
