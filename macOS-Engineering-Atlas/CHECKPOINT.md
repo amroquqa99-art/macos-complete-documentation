@@ -68,3 +68,7 @@ PR13 already merged at 578392a377946013829e0c4f8bda6415d6c68423; CI 46484956467 
 ## L08g — TextEdit formats and encoding (partial)
 
 PR14 merged at e0f68630c995501c9e2ca4da2f815828ec9128ff after successful CI 46486516304. Added eight scoped sources, fifteen claims, independent format/codec policy tests and unexecuted reference fixtures. Three Apple direct fetches returned 429; limited indexed excerpts explicitly scoped. No reference runtime, independent reviewer or full Linux editor. CI pending. Next: TextEdit typography, tables, attachments, RTL, accessibility and autosave conflicts, then other apps. Earlier gaps remain open.
+
+## L08h — TextEdit layout and attachments (partial)
+
+PR15 merged at f6fa545b97d0e8e61ec19e4b1ef97faa3a9c2009 after CI 46487054823 succeeded. Added eight sources and thirteen scoped claims; direct Apple requests rate-limited, indexed evidence scoped. Added candidate layout policy tests and unexecuted reference fixtures. No runtime or independent review. CI pending. Next: other native apps, retain TextEdit accessibility, autosave, attachment extraction and table-operation gaps.
