@@ -148,3 +148,7 @@ PR32 merged at 1c49c7ff9cd13f086fbc1095179913d616513f90; PR33 merged at 5c57956b
 ## L08aa — Messages lifecycle and transport (partial)
 
 PR34 merged at 25710e566e745e1ab408470b11ecba44fc9dcd79 after CI 46515303029 succeeded. Added six source records and fourteen scoped claims; two direct Apple guides read, three direct fetches returned 429, indexed excerpts scoped; independent Ventura review corroborates historical edit/unsend. Candidate policy tests and unexecuted fixtures. No Mac runtime or independent reviewer. CI pending. Next: Messages groups, reactions, attachments, screening, read receipts and notification controls; retain earlier gaps.
+
+## L08ab — Messages groups and interactions (partial)
+
+PR35 merged at 5c9db6700045e7b23cf7e186a56f3f60feadb862 after CI 46515952522 succeeded. Added nine source records (one repeated URL from L08aa), sixteen scoped claims, candidate tests and unexecuted fixtures. Group guide direct read; three other direct fetches returned 429; indexed evidence scoped. No Mac runtime or independent reviewer. CI pending. Next: Messages backgrounds, attachment gallery, location sharing, collaboration, accessibility, then remaining native apps. Preserve earlier gaps.
