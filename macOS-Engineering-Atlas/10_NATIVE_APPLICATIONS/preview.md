@@ -46,3 +46,24 @@ Research query: site:support.apple.com/guide/preview redaction table of contents
 Independent design: identify pages independently of visible page number. Make insertion/deletion/reorder atomic in the model and preserve originals by explicit duplicate/export. Reconcile outlines, form fields, tags and page labels separately before export; do not treat qpdf page selection as full fidelity. A stored signature is a sensitive reusable asset, not a certificate-backed digital signature; use explicit consent and keep synchronized deletion separate from already embedded document appearances, whose behavior remains unmeasured. See [reference fixtures](../25_TEST_SCENARIOS/preview-l08e.md).
 
 Research 2026-11-30: queries Apple Preview add delete move pages, combine PDFs, delete signature, crop undo; qpdf page selection limitations. Read full indexed page guide, opened combine (27), forms and crop guides and qpdf 11.8 limitations. Regional copies are not independent; qpdf is evidence only for implementation constraints. No reference runtime. Image editing, HDR, keyboard focus and actual sync/rollback remain open.
+
+## L08f — Image editing and export (partial)
+
+- `preview.l08f-scale`: Proportional scaling maintains aspect ratio, including when fitting inside a specified size; percentage input is available.
+- `preview.l08f-resample`: Disabling resampling allows changing physical dimensions without discarding image detail; enabling it permits reducing resolution with an estimated output size.
+- `preview.l08f-batch`: Images selected together in one sidebar can be resized, rotated or flipped as a group.
+- `preview.l08f-rotate`: The rotation toolbar action turns left by default; Option changes it to right. Separate horizontal and vertical flip commands exist.
+- `preview.l08f-formats`: The normal export list includes HEIC, JPEG, JPEG 2000, OpenEXR, PDF, PNG and TIFF; holding Option reveals additional formats.
+- `preview.l08f-options`: JPEG and JPEG 2000 expose quality controls; PDF offers Quartz filtering and password protection. Multiple selected images can be converted together.
+- `preview.l08f-remove-bg`: When background removal requires PNG conversion, the dialog permits conversion or cancellation followed by duplicating the original; undo is available.
+- `preview.l08f-lasso`: Smart Lasso allows tracing an object's boundary and copying the resulting selection.
+- `preview.l08f-profile`: Assign Profile and Soft Proof with Profile are separate commands: one applies a profile, the other previews another device's appearance.
+- `preview.l08f-levels`: Exposure, contrast, saturation and tint are adjustable; automatic levels and resetting all adjustments are available.
+- `preview.l08f-description`: Image descriptions are editable and can be spoken by VoiceOver using its image-description command.
+- `preview.l08f-keys`: Option-Command-0 and Option-Command-9 select actual size and fit for all images; Shift-Command-K removes a background; shortcuts can vary with input layout.
+- `preview.l08f-window-bg`: The background preference affects visible space around documents and behind transparent image areas.
+- `preview.l08f-icc-backend`: Pillow exposes ICC conversion with explicit source and destination profiles and rendering intent; unsupported profile/mode combinations can fail.
+
+Independent Linux design: keep pixel dimensions separate from physical print size and density. Use rational geometry for proportional fit; pixel rounding is a candidate policy, not a measured Apple rule. Distinguish assigning ICC metadata, converting pixels and soft proofing; retain embedded profiles unless explicitly changed. Warn before exporting transparency to a backend without alpha support; do not silently overwrite source or flatten transparent pixels. Probe encoder availability and report unsupported formats. Pillow ImageCms is a candidate for ICC conversion, not evidence of ColorSync parity. See [image fixtures](../25_TEST_SCENARIOS/preview-l08f.md).
+
+Research 2026-11-30: indexed Apple sections for resize, export (26), background removal, profiles (27), markup, keyboard shortcuts and background setting; indexed Pillow 13.0.0 ImageCms reference and ImageMagick ICC discussion cross-check assignment versus conversion conceptually, not Preview behavior. Exact interpolation, metadata retention, HDR, encoding quality mapping, segmentation model and batch failure semantics remain unmeasured. Next: native app expansion (TextEdit), retain Preview runtime gaps.
