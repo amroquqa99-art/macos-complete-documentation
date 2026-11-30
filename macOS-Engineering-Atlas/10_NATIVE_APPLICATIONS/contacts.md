@@ -41,3 +41,22 @@ Research 2026-11-30: searched Apple Contacts link merge duplicate cards, account
 - `contacts.l08y-directory`: Network directory entries cannot be printed directly; they must first be copied into another account.
 
 Independent Linux proposal: build a print preview from selected fields and explicit address selections; do not silently copy directory records into writable accounts. Validate dimensions and printable area before rendering. Reference geometry and typography remain unmeasured. Research 2026-11-30: indexed macOS 27 Apple guide, query `site:support.apple.com/guide/contacts mac print labels envelopes my card directory contacts maps birthdays`. Regional rolling guide corroborates wording but is not independent. No direct page fetch or runtime claimed. See [fixtures](../25_TEST_SCENARIOS/contacts-l08y.md).
+
+## L08z — Personal identity, directory lookup and system projections (partial)
+
+- `contacts.l08z-name-order`: Display name order and alphabetic sort key are separately configurable; name order also changes the contact-card template.
+- `contacts.l08z-short-name`: Short names affect apps such as Mail; nickname preference and suggestions from other apps are configurable.
+- `contacts.l08z-directory-query`: Network directory entries appear on search, require a server connection, and Exchange limits results to 100 contacts.
+- `contacts.l08z-directory-copy`: A directory entry can be dragged to a non-directory list; direct printing from directory is unavailable.
+- `contacts.l08z-mycard`: Setup creates a personal card; the selected My Card is designated across devices using the same Apple Account and iCloud Contacts.
+- `contacts.l08z-relationship`: The Related Name field on My Card identifies relationships for Siri.
+- `contacts.l08z-address-format`: Individual address labels allow a region-specific display format; General settings supply the default format.
+- `contacts.l08z-lunar-birthday`: Contact birthdays may be expressed in Chinese, Hebrew or Islamic lunar calendars.
+- `contacts.l08z-birthday-projection`: Calendar derives birthdays from Contacts, updates them automatically, and does not support editing them directly; Google accounts may expose a separate birthday calendar.
+- `contacts.l08z-privacy`: Privacy & Security > Contacts provides per-app access switches.
+- `contacts.l08z-api-keys`: The public unifiedContacts method, available from macOS 10.11, takes a contact predicate and an explicit list of properties to fetch.
+- `contacts.l08z-api-identity`: Unification may return identifiers different from those supplied in the predicate; compound predicates are unsupported by this API.
+
+Independent Linux proposal: store name display order independently of sort order and preserve structured address fields when selecting a region-specific presentation. Directory queries must distinguish offline from empty results and require explicit confirmation to copy into a writable account. Project birthdays as read-only events with stable source identity and explicit calendar-system metadata; do not approximate lunar conversion with Gregorian arithmetic. Enforce app-scoped read permissions, request minimal fields and invalidate cached results on revocation. A unified view identifier must not be assumed identical to its component card identifiers. The public Contacts API does not establish Apple's private storage schema. See [fixtures](../25_TEST_SCENARIOS/contacts-l08z.md).
+
+Research 2026-11-30: indexed Apple guides for Mac general settings, network directory, My Card, address formats, birthdays, Calendar and privacy. Direct My Card (IS and AE), birthdays and email-list guide requests returned HTTP 429; no email-list behavior inferred from title alone. Apple Developer unifiedContacts Markdown read directly, lines 2–8 and 25–50. Sources are first-party, not independent observations. Unknown: exact offline caching, sorting/collation, lunar leap month handling, birthday refresh timing, My Card conflict policy, real permission revocation, Mail/Phone actions and accessibility. No reference Mac or independent reviewer.
