@@ -1,7 +1,15 @@
 # `visual.typography` — Typography
 
-**السلوك الموثّق / Documented scope.** SF Pro خط النظام؛ AppKit يوفر بدائل دلالية للقوائم والعنوان والنص، ويجب التحقق من fallback للنص العربي المختلط. / SF Pro is the system font; AppKit exposes role-specific variants. Verify script fallback separately.
+| # | Field | العربية / English |
+|---|---|---|
+| 1–5 | identity, purpose, location, history | خط النظام في macOS هو SF Pro؛ New York متاح لتطبيقات Mac Catalyst. يغطي هذا السجل أحجام النص وأدواره على macOS. / SF Pro is the macOS system font; this record covers macOS text sizes and roles. |
+| 6–9 | appearance, geometry, materials, layers | توصي Apple بحجم نص افتراضي 13pt وأدنى 10pt على macOS. الخطوط النظامية تُقدَّم بصيvariable font مع أحجام بصرية ديناميكية تُقارِب بين الأنماط حسب حجم النقطة. / Apple's macOS guidance: 13 pt default, 10 pt minimum; system fonts are variable with dynamic optical sizes. |
+| 10–14 | states, triggers, transitions, inputs, outputs | لا يعتمد macOS على Dynamic Type؛ لذلك لا يُقاس «تكبير النص» على أنه فئة حجم نظام. اختيار الحجم يبقى إعدادًا لكل عرض أو أداة. / macOS doesn't support Dynamic Type, so text-size classes are not a system size axis. |
+| 15–16 | motion, sound | لا حركة ولا صوتًا منسوبًا إلى الطباعة في المصادر المستشهدة. / No animation or sound is attributed in the cited sources. |
+| 17–19 | dependencies, relations, public APIs | أدوار الخط الديناميكية في AppKit: `controlContentFont(ofSize:)` و`labelFont(ofSize:)` و`menuFont(ofSize:)` و`menuBarFont(ofSize:)` و`messageFont(ofSize:)` و`paletteFont(ofSize:)` و`titleBarFont(ofSize:)` و`toolTipsFont(ofSize:)` و`userFont(ofSize:)` و`userFixedPitchFont(ofSize:)` و`systemFont(ofSize:)` و`boldSystemFont(ofSize:)`. / AppKit exposes the dynamic variants listed above. |
+| 20–23 | edge cases, preferences, accessibility, variants | مقاييس `NSFont` المتاحة (`systemFontSize`، `labelFontSize`، `smallSystemFontSize`، `systemFontSizeForControlSize:`) آليات استعلام للقيم، لا كلمات لون أو رموزًا ثابتة. النص العربي المختلط يحتاج فحص fallback على البناء. / Metric factories query values; mixed-script fallback requires measurement. |
+| 24–25 | implementation requirements, algorithms | إن أُعيد التنفيذ: لا تُثبّت مقاسًا صريحًا لدور نظام؛ استدعِ مصنع الدور واترك الحجم للنظام. / Call role factories instead of hard-coding sizes. |
+| 26–29 | evidence, verification, acceptance, sources | على `26B131` في تطبيق اختباري: اطبع `NSFont.systemFontSize` و`labelFontSize` و`smallSystemFontSize` وقيم `systemFontSizeForControlSize:` لثلاثة أحجام تحكّم، وسجّل مقاس النقطة الناتج لكل دور. تحقق من fallback مقطع عربي/لاتيني. / Print role factory outputs in a test app and record the resolved point sizes per role. |
+| 30–32 | confidence, unknowns, limitations | `VERIFIED_OFFICIAL` لأحجام Apple الموصى بها وأسماء واجهات الأدوار. قيم التشغيل الفعلية على `26B131` غير مقيسة. / Recommended sizes and role APIs are sourced; runtime values are unmeasured. |
 
-**التحقق على البناء المرجعي / Reference fixture.** قارن مقاييس القائمة والعنوان والنص المختلط، وسجّل اسم الخط الفعلي لكل مقطع حيث يتاح. / Compare role metrics and resolved fonts for mixed-script text.
-
-**الأدلة / Evidence:** `visual.macos-fonts`. [سجل المصادر / Claim registry](../SOURCES.json). القياسات على `26B131` معلّقة. / `26B131` measurements are pending.
+**الأدلة / Evidence:** `visual.macos-fonts`, `visual.macos-text-size`, `visual.font-variants`, `visual.font-metrics`, `visual.variable-fonts`, `visual.dynamic-type-scope`. [سجل الأدلة / Registry](../SOURCES.json).

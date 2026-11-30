@@ -1,5 +1,7 @@
 {
   "sources": [
+    {"id": "apple.visual.macos-text-size", "url": "https://developer.apple.com/design/human-interface-guidelines/typography", "accessed": "2026-11-30", "version_scope": "public documentation"},
+    {"id": "apple.visual.font-metrics", "url": "https://developer.apple.com/library/archive/documentation/TextFonts/Conceptual/CocoaTextArchitecture/FontHandling/FontHandling.html", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.app.messages-summaries", "url": "https://support.apple.com/guide/mac-help/turn-restrict-access-apple-intelligence-mchlb2e44f94/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.app.messages-translation", "url": "https://support.apple.com/guide/mac-help/apple-intelligence-communicate-ease-z8k8rlj5ziml/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
     {"id": "apple.app.shortcuts-customization", "url": "https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac", "accessed": "2026-11-30", "version_scope": "public documentation"},
@@ -943,6 +945,12 @@
     }
   ],
   "claims": [
+    {"id": "visual.macos-text-size", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Platform table", "statement": "Apple's typography guidance lists macOS default text size as 13 pt and minimum as 10 pt."},
+    {"id": "visual.font-variants", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Dynamic font variant table (macOS)", "statement": "Apple lists AppKit dynamic font variants including controlContentFont(ofSize:), labelFont(ofSize:), menuFont(ofSize:), menuBarFont(ofSize:), messageFont(ofSize:), paletteFont(ofSize:), titleBarFont(ofSize:), toolTipsFont(ofSize:), userFont(ofSize:), userFixedPitchFont(ofSize:) and boldSystemFont(ofSize:)."},
+    {"id": "visual.font-metrics", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.font-metrics"], "locator": "Table 6-1 and Table 6-2", "statement": "NSFont exposes metrics and factory methods such as systemFontSize, labelFontSize, smallSystemFontSize and systemFontSizeForControlSize:."},
+    {"id": "visual.variable-fonts", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Variable fonts note", "statement": "Apple states the system provides SF and NY in variable font format with dynamic optical sizes that interpolate per point size."},
+    {"id": "visual.dynamic-type-scope", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "macOS section; Supporting Dynamic Type", "statement": "Apple states SF Pro is the macOS system font, NY is available for Mac Catalyst apps, and macOS doesn't support Dynamic Type."},
+    {"id": "visual.sf-symbols-scaling", "status": "VERIFIED_OFFICIAL", "sources": ["apple.visual.macos-text-size"], "locator": "Supporting Dynamic Type", "statement": "Apple guidance states SF Symbols scale with Dynamic Type size changes and that meaningful interface icons should grow with text size."},
     {"id": "app.messages-summaries", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.messages-summaries"], "locator": "Messages summaries", "statement": "Apple Intelligence can summarize unread Messages conversations; Summarize Messages can be turned off in Messages > Settings."},
     {"id": "app.messages-translation", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.messages-translation"], "locator": "Translate across languages", "statement": "Live Translation can automatically translate messages in a Messages conversation; enabling it is a per-conversation choice."},
     {"id": "app.messages-smart-reply", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.messages-translation"], "locator": "Craft quick responses in Mail and Messages", "statement": "Smart Reply helps compose responses in Mail and Messages; suggested polls can be offered when options are detected."},

@@ -4,4 +4,4 @@
 
 **التحقق على البناء المرجعي / Reference fixture.** سجّل baseline-to-baseline لنص عربي/إنجليزي ومقارنة API؛ اذكر الخط والمقياس. / Record baseline intervals and API output for mixed-script text with font and scale metadata.
 
-**الأدلة / Evidence:** `visual.line-height-api`. [سجل المصادر / Claim registry](../SOURCES.json). القياسات على `26B131` معلّقة. / `26B131` measurements are pending.
+**الأدلة / Evidence:** `visual.line-height-api`, `visual.font-metrics`. [سجل المصادر / Claim registry](../SOURCES.json). القياسات على `26B131` معلّقة. / `26B131` measurements are pending.
