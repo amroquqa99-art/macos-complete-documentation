@@ -3187,6 +3187,72 @@
       "url": "https://support.apple.com/en-lb/guide/facetime/fctm3c692dd8/mac",
       "version_scope": "Rolling Mac guide, indexed settings table",
       "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-audio",
+      "url": "https://support.apple.com/guide/facetime/change-audio-options-fctme7c07113/mac",
+      "version_scope": "Rolling Mac guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-handoff",
+      "url": "https://support.apple.com/en-mide/guide/facetime/fctmc88feb83/mac",
+      "version_scope": "Rolling Mac guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-video",
+      "url": "https://support.apple.com/en-euro/guide/facetime/fctm7d415422/mac",
+      "version_scope": "Rolling Mac guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-live-photo",
+      "url": "https://support.apple.com/en-ge/guide/facetime/fctm0ce5cbbe/mac",
+      "version_scope": "Rolling Mac guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-devices",
+      "url": "https://support.apple.com/en-ph/guide/facetime/fctm26739220/mac",
+      "version_scope": "Rolling Mac guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-filter",
+      "url": "https://support.apple.com/guide/facetime/filter-calls-fctmf84e7bc9/mac",
+      "version_scope": "Rolling Mac guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-relay",
+      "url": "https://support.apple.com/en-ng/guide/facetime/fctm264ce831/mac",
+      "version_scope": "Rolling Mac guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-requirements",
+      "url": "https://support.apple.com/en-mk/guide/facetime/fctm35515/mac",
+      "version_scope": "Rolling Mac guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-captions",
+      "url": "https://support.apple.com/en-eg/guide/mac-help/mchla0b36db8/mac",
+      "version_scope": "Rolling Mac accessibility settings guide, indexed table",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-caption-engine",
+      "url": "https://support.apple.com/en-ng/guide/mac-help/mchldd11f4fd/mac",
+      "version_scope": "Rolling Mac accessibility guide, indexed full body",
+      "accessed": "2026-11-30"
+    },
+    {
+      "id": "facetime-source.l08ae-video-requirements",
+      "url": "https://support.apple.com/en-ie/105117",
+      "version_scope": "Indexed support article excerpt, hardware and OS requirements; direct fetch returned HTTP 429",
+      "accessed": "2026-11-30"
     }
   ],
   "claims": [
@@ -11308,6 +11374,168 @@
       ],
       "locator": "Indexed SharePlay settings table",
       "statement": "SharePlay can be enabled globally and automatic participation configured per compatible app."
+    },
+    {
+      "id": "facetime.l08ae-audio-routing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-audio"
+      ],
+      "locator": "Mute or change the volume",
+      "statement": "Microphone mute suppresses outgoing audio without muting incoming audio; microphone input and playback volume use separate system controls."
+    },
+    {
+      "id": "facetime.l08ae-mic-modes",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-audio"
+      ],
+      "locator": "Filter out background sounds; Include sounds around you",
+      "statement": "Voice Isolation and Wide Spectrum are documented for Mac models from 2018 onward, with distinct background-sound filtering goals."
+    },
+    {
+      "id": "facetime.l08ae-spatial",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-audio"
+      ],
+      "locator": "Opening paragraph",
+      "statement": "FaceTime describes spatial audio on Apple silicon Macs."
+    },
+    {
+      "id": "facetime.l08ae-handoff",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-handoff"
+      ],
+      "locator": "Opening note; During a FaceTime call",
+      "statement": "FaceTime Handoff requires setup and macOS 13 / iOS 16 / iPadOS 16 or newer; switching to another device uses explicit switch controls."
+    },
+    {
+      "id": "facetime.l08ae-effects",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-video"
+      ],
+      "locator": "Opening note; During a video call",
+      "statement": "Video effects include framing, background blur, lighting, reactions, virtual backgrounds, desk view and presenter overlay; availability varies with camera, Mac and OS."
+    },
+    {
+      "id": "facetime.l08ae-edge-light",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-video"
+      ],
+      "locator": "Illuminate your face in low-light conditions",
+      "statement": "Edge Light requires Apple silicon and macOS 26.2 or later."
+    },
+    {
+      "id": "facetime.l08ae-overlay",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-video-requirements"
+      ],
+      "locator": "Background replacement",
+      "statement": "Virtual backgrounds are disabled while large Presenter Overlay is active."
+    },
+    {
+      "id": "facetime.l08ae-photo-consent",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-live-photo"
+      ],
+      "locator": "Set up FaceTime for Live Photos; Note",
+      "statement": "Enabling FaceTime Live Photos permits others to capture a Live Photo of the user; the setting is unavailable during a call, and both participants must enable it."
+    },
+    {
+      "id": "facetime.l08ae-photo-save",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-live-photo"
+      ],
+      "locator": "Take a Live Photo",
+      "statement": "The Photos app must have been opened at least once; group capture targets a participant tile; both people receive a capture notification."
+    },
+    {
+      "id": "facetime.l08ae-camera-selection",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-devices"
+      ],
+      "locator": "Choose Automatic Camera Selection",
+      "statement": "Automatic camera selection considers connected cameras, recent use and prior app preferences; manual device selection is available."
+    },
+    {
+      "id": "facetime.l08ae-audio-devices",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-devices"
+      ],
+      "locator": "Choose a specific microphone or audio output device",
+      "statement": "Audio devices can be chosen explicitly or via the system setting; when no devices are listed, built-in hardware is used."
+    },
+    {
+      "id": "facetime.l08ae-filter",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-filter"
+      ],
+      "locator": "Call Filtering",
+      "statement": "Unknown caller silencing routes calls to voicemail; unknown-number filtering can target all or only international numbers."
+    },
+    {
+      "id": "facetime.l08ae-spam",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-filter"
+      ],
+      "locator": "FaceTime Spam",
+      "statement": "Suspected spam calls are silenced, listed separately and hidden from the Lock Screen."
+    },
+    {
+      "id": "facetime.l08ae-relay",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-relay"
+      ],
+      "locator": "Set up your iPhone; Set up your Mac",
+      "statement": "Calls from iPhone has a Mac toggle; carrier-supported Wi-Fi Calling upgrade may allow calls when the iPhone is powered off or on a different network."
+    },
+    {
+      "id": "facetime.l08ae-rtt",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-requirements"
+      ],
+      "locator": "What you need to make and receive phone calls",
+      "statement": "RTT calling requires Wi-Fi Calling and carrier/regional support, and may fall back to TTY depending on network conditions."
+    },
+    {
+      "id": "facetime.l08ae-web-requirements",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-requirements"
+      ],
+      "locator": "What you need to join a call with a FaceTime link",
+      "statement": "Android and Windows browser joining requires WebRTC support, internet and microphone; video calls additionally need a camera and H.264 encoding support."
+    },
+    {
+      "id": "facetime.l08ae-captions-settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-captions"
+      ],
+      "locator": "Settings table and note",
+      "statement": "Live Captions requires Apple silicon and supported languages/regions; a setting can scope captioning to FaceTime and appearance is configurable."
+    },
+    {
+      "id": "facetime.l08ae-caption-processing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "facetime-source.l08ae-caption-engine"
+      ],
+      "locator": "Opening paragraph; Turn Live Captions on or off",
+      "statement": "Live Captions audio processing is on-device; first activation downloads language data and requires internet."
     }
   ]
 }
