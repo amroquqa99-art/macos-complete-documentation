@@ -37,3 +37,23 @@
 Independent Linux design: separate date-only values from zoned timestamps, recurring occurrence identity from notification delivery, and physical task ownership from saved list predicates. Model a task hierarchy with explicit cascade transactions and preview destructive conversion to a smart list. Never grant notification delivery or location access without explicit permission. Only allow completion of the active occurrence; the actual Apple recurrence-generation algorithm, DST and missed occurrence policies remain unknown. See [reference fixtures](../25_TEST_SCENARIOS/reminders-l08k.md).
 
 Research 2026-11-30: queries site:support.apple.com/guide/reminders dates locations repeat urgent, smart lists tags subtasks, shared assignment; site:support.apple.com/guide/calendar scheduled reminders; macOS Sequoia Calendar reminders Ars Technica review. Direct dates and smart-list guides read, indexed subtasks/assignment and versioned 26 details used; Calendar direct returned 429, rolling and 27 indexed sections agree. Apple 2024 announcement and independent September 2024 review corroborate historical integration. No reference runtime. Unknown: exact build, permission-denial UX, DST, offline recurrence, notification delivery race, task cascade rollback, grocery classification, templates, and accessibility.
+
+## L08l — List views, grocery categories and template privacy (partial)
+
+- `reminders.l08l-columns`: Section names label columns; unsectioned tasks appear in Others. Standard smart lists and list groups do not support column view.
+- `reminders.l08l-section-create`: A section can be created from the toolbar or populated from selected tasks.
+- `reminders.l08l-section-order`: Section ordering is editable, including Today smart-list sections.
+- `reminders.l08l-section-delete`: Deleting a section also deletes its contained reminders, after confirmation.
+- `reminders.l08l-grocery-language`: The 27 guide documents multilingual grocery categorization on eligible Apple Intelligence devices, subject to language and regional limits.
+- `reminders.l08l-grocery-placement`: Entering within a category selects it; entering at the bottom of the list requests categorization. Manual movement includes uncategorized placement and unused category suggestions.
+- `reminders.l08l-family`: Family organizer can initiate the shared grocery list in Family settings; invitees must accept before viewing or editing.
+- `reminders.l08l-template-snapshot`: Completed items are optional. Shared or smart list templates become ordinary snapshots, and grocery templates become standard lists.
+- `reminders.l08l-template-link`: A shared template is downloadable by anyone with its transferable link; date/time, tags and locations can be excluded; images are not included.
+- `reminders.l08l-template-revoke`: Stopping sharing disables new downloads but does not revoke already downloaded copies.
+- `reminders.l08l-grocery-reset`: Reset clears categorization learned through manual item moves.
+- `reminders.l08l-keyboard`: The 27 guide lists shortcuts for task completion (Shift-Command-C), new section (Option-Command-N), and sidebar toggle (Option-Command-S); mappings depend on layout.
+- `reminders.l08l-weekend`: The documented weekend shortcut chooses the following weekend when invoked on the day preceding the current weekend.
+
+Independent Linux proposal: distinguish the task store from its list/column projection, and category suggestions from explicit user overrides. Require a confirmed atomic cascade for section deletion; preserve unrelated tasks. Treat published template links as bearer-accessible snapshots, exclude private fields by default, and distinguish revocation of the download endpoint from revocation of copies. Do not claim Apple internal access tokens or classifier algorithms. See [reference fixtures](../25_TEST_SCENARIOS/reminders-l08l.md).
+
+Research 2026-11-30: queries site:support.apple.com/guide/reminders grocery lists sections columns templates notifications keyboard shortcuts; template completed share; reset grocery categories; keyboard shortcuts. Direct grocery guide lines 73–148 (27), sections lines 62–121 (26); indexed complete template and shortcut sections and column guide; settings excerpt. Five direct opens returned 429 (template, grocery categories, notifications, shortcuts, organize). Notification-specific behavior deferred rather than inferred. No independent source or runtime measurement. Unknown: actual UI focus, classification performance, notification timing, undo, snapshot fidelity, and cross-device races.

@@ -84,3 +84,7 @@ PR17 merged at ca5a14a883797560fc2c57b7e6aa4de295cc6b43 after CI 46488216056 suc
 ## L08k — Reminders scheduling and hierarchy (partial)
 
 Stacked on PR18 head 8beafe6f966c5ba757a7241d7fdd526cfa309a2c while its CI 46489260660 was still running; do not merge this batch until parent merges and this PR is retargeted to main and CI rechecked. Added nine sources and seventeen scoped claims, candidate policy tests and unexecuted reference fixtures. Direct date and smart-list guides plus indexed sections; direct Calendar guide returned 429. Independent Sequoia review corroborates Calendar integration. No runtime or independent reviewer. Next: Reminders templates, grocery lists, notifications and accessibility; preserve gaps.
+
+## L08l — Reminders list views and template privacy (partial)
+
+PR19 merged at 8cabd58ee60bc5aac21f74e5b6aad21ed41ac0e4 after successful CI 46489735730. Added six sources, thirteen scoped claims, candidate view/snapshot tests and proposed reference fixtures. Two Apple direct guides read and five other direct opens returned 429; indexed evidence scoped. No Mac runtime or independent reviewer. CI pending. Next: Calendar native-app behavior; retain Reminders notification, accessibility, classifier and recovery gaps.
