@@ -1,0 +1,9 @@
+action,input,scope,claim
+Minimize window,Command-M,Window supports minimize,windows.commands
+Close window,Command-W,Focused app window,windows.commands
+Quit app,Command-Q,Active app,windows.commands
+Fill window,Fn-Control-F,Supported window and system key mapping,windows.fill-work-area
+Move between Spaces,Control-Left or Control-Right,Existing adjacent desktop Space,windows.spaces-routing
+Move between Spaces,Three- or four-finger horizontal swipe,Compatible trackpad and gesture configuration,windows.spaces-routing
+Move between Spaces,Two-finger horizontal swipe,Compatible Magic Mouse and gesture configuration,windows.spaces-routing
+Preview desktop tile,Option held while dragging,Option-assisted tiling enabled,windows.tile-entry

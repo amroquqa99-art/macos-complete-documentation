@@ -9,6 +9,9 @@
 | `app.system-settings` | panes, Desktop & Dock, preferences, إعدادات | [System Settings](10_NATIVE_APPLICATIONS/system-settings.md) | |
 
 - [كل المعرّفات / Full discovery catalog](28_COVERAGE_MATRIX/components.csv)
+- [إدارة النوافذ وSpaces / Window management and Spaces](07_WINDOW_MANAGEMENT/README.md)
+- [اختصارات وإيماءات النوافذ / Window shortcuts and gestures (CSV)](09_INPUT_AND_GESTURES/window-shortcuts.csv)
+- [سيناريوهات اختبار النوافذ / Window-management fixtures](25_TEST_SCENARIOS/window-management.md)
 - [طبقة ترجمة Linux / Linux translation layer](19_LINUX_IMPLEMENTATION/README.md)
 - [التاريخ / Historical timeline](../docs/history/macos-version-timeline.md)
 - [الأدلة المرئية المحلية / Vendored visual evidence](21_EVIDENCE_LIBRARY/README.md)

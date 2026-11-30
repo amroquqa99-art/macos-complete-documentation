@@ -39,8 +39,8 @@ shell.notification-center,Notification Center,05_DESKTOP_SHELL,discovered,
 shell.widgets,Widgets,05_DESKTOP_SHELL,discovered,
 shell.spotlight,Spotlight,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spotlight.md
 shell.mission-control,Mission Control,05_DESKTOP_SHELL,discovered,
-shell.spaces,Spaces,05_DESKTOP_SHELL,discovered,
-shell.stage-manager,Stage Manager,05_DESKTOP_SHELL,discovered,
+shell.spaces,Spaces,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spaces.md
+shell.stage-manager,Stage Manager,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/stage-manager.md
 shell.application-launcher,Application Launcher,05_DESKTOP_SHELL,discovered,
 shell.hot-corners,Hot Corners,05_DESKTOP_SHELL,discovered,
 shell.lock-screen,Lock Screen,05_DESKTOP_SHELL,discovered,
@@ -85,7 +85,7 @@ visual.reduced-transparency,Reduced Transparency,06_VISUAL_DESIGN_SYSTEM,discove
 visual.responsive-layout,Responsive Layout,06_VISUAL_DESIGN_SYSTEM,discovered,
 visual.visual-hierarchy,Visual Hierarchy,06_VISUAL_DESIGN_SYSTEM,discovered,
 visual.depth,Depth,06_VISUAL_DESIGN_SYSTEM,discovered,
-window.lifecycle,Lifecycle,07_WINDOW_MANAGEMENT,discovered,
+window.lifecycle,Lifecycle,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/lifecycle.md
 window.focus,Focus,07_WINDOW_MANAGEMENT,discovered,
 window.z-order,Z-order,07_WINDOW_MANAGEMENT,discovered,
 window.stacking,Stacking,07_WINDOW_MANAGEMENT,discovered,
@@ -96,12 +96,12 @@ window.toolbar,Toolbar,07_WINDOW_MANAGEMENT,discovered,
 window.shadow,Shadow,07_WINDOW_MANAGEMENT,discovered,
 window.resize,Resize,07_WINDOW_MANAGEMENT,discovered,
 window.drag,Drag,07_WINDOW_MANAGEMENT,discovered,
-window.minimize,Minimize,07_WINDOW_MANAGEMENT,discovered,
-window.fill,Fill,07_WINDOW_MANAGEMENT,discovered,
-window.zoom,Zoom,07_WINDOW_MANAGEMENT,discovered,
-window.full-screen,Full Screen,07_WINDOW_MANAGEMENT,discovered,
-window.split-view,Split View,07_WINDOW_MANAGEMENT,discovered,
-window.tiling,Tiling,07_WINDOW_MANAGEMENT,discovered,
+window.minimize,Minimize,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/minimize.md
+window.fill,Fill,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/fill.md
+window.zoom,Zoom,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/zoom.md
+window.full-screen,Full Screen,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/full-screen.md
+window.split-view,Split View,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/split-view.md
+window.tiling,Tiling,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/tiling.md
 window.tabs,Tabs,07_WINDOW_MANAGEMENT,discovered,
 window.sheets,Sheets,07_WINDOW_MANAGEMENT,discovered,
 window.modal-windows,Modal Windows,07_WINDOW_MANAGEMENT,discovered,
@@ -352,7 +352,7 @@ sound.device-audio-routing,Device Audio Routing,17_SOUND_DESIGN,discovered,
 sound.accessibility-audio,Accessibility Audio,17_SOUND_DESIGN,discovered,
 edge.no-windows,No Windows,18_EDGE_CASES,discovered,
 edge.active-application-menu,Active Application Menu,18_EDGE_CASES,discovered,
-edge.close-vs-quit,Close vs Quit,18_EDGE_CASES,discovered,
+edge.close-vs-quit,Close vs Quit,18_EDGE_CASES,specified,18_EDGE_CASES/close-vs-quit.md
 edge.contextual-cursor,Contextual Cursor,18_EDGE_CASES,discovered,
 edge.unresponsive-window,Unresponsive Window,18_EDGE_CASES,discovered,
 edge.menu-at-screen-edge,Menu at Screen Edge,18_EDGE_CASES,discovered,

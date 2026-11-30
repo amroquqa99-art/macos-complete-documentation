@@ -64,3 +64,27 @@ class AtlasContracts(unittest.TestCase):
                 self.assertLessEqual(set(claim["sources"]), ids)
                 self.assertIn(claim["status"], {"VERIFIED_OFFICIAL", "VERIFIED_SOURCE_CODE"})
                 self.assertTrue(claim["locator"])
+
+    def test_split_view_detach_leaves_other_window_full_screen(self):
+        path = ROOT / "24_STATE_MACHINES/split-view.json"
+        self.assertTrue(path.is_file(), "Split View outcome model is missing")
+        model = json.loads(path.read_text(encoding="utf-8"))
+        self.assertTrue(model["states"])
+        self.assertEqual(model["status"], "INFERRED")
+        claims = json.loads((ROOT / "SOURCES.json").read_text(encoding="utf-8"))["claims"]
+        claim_ids = {claim["id"] for claim in claims}
+        transitions = {}
+        for row in model["transitions"]:
+            key = row["from"], row["event"]
+            self.assertNotIn(key, transitions)
+            self.assertIn(row["from"], model["states"])
+            self.assertIn(row["to"], model["states"])
+            self.assertIn(row["claim"], claim_ids)
+            transitions[key] = row["to"]
+        for moved, remaining in (("a", "b"), ("b", "a")):
+            with self.subTest(moved=moved):
+                state = transitions["pair-in-split-space", f"move-{moved}-to-desktop"]
+                self.assertEqual(
+                    model["states"][state],
+                    {moved: "desktop", remaining: "full-screen-own-space"},
+                )

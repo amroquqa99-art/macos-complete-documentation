@@ -1,0 +1,16 @@
+# إدارة النوافذ / Window management
+
+افصل حالة التطبيق عن حالة النافذة، وعن موضعها الهندسي وعضويتها في Space. انطلاقًا من دليل macOS 27، يوضح هذا الفهرس الفروق التي تغيّر بنية التنفيذ. / Track app lifetime, window lifetime, geometry and Space membership separately. These distinctions matter when implementing a desktop shell.
+
+| Action / الإجراء | Changes / ما يتغيّر | Reference / المرجع |
+|---|---|---|
+| Minimize / تصغير | تبقى النافذة موجودة وتُمثّل في Dock وفق الإعداد. / Window remains and is represented in the Dock according to settings. | [Minimize](minimize.md) |
+| Close or Quit / إغلاق أو إنهاء | الإغلاق يُطلب للنافذة؛ الإنهاء يُطلب للتطبيق وقد يحدث أيضًا وفق سياسة آخر نافذة. / Close addresses a window; Quit addresses the app, which may also terminate under its last-window policy. | [Lifecycle](lifecycle.md) · [Close vs Quit](../18_EDGE_CASES/close-vs-quit.md) |
+| Fill / ملء | توسيع الإطار في مساحة سطح المكتب. / Expand in the desktop work area. | [Fill](fill.md) |
+| Zoom / ضبط إلى الحجم القياسي | التبديل بين إطار قياسي وإطار المستخدم في AppKit. / Switch between AppKit standard and user frames. | [Zoom](zoom.md) |
+| Desktop Tiling / تبليط سطح المكتب | ترتيب إطار أو أكثر في سطح المكتب. / Arrange one or more frames on the desktop. | [Tiling](tiling.md) |
+| Full Screen / ملء الشاشة | نافذة مدعومة في Space بملء الشاشة. / Supported window in a full-screen Space. | [Full Screen](full-screen.md) |
+| Split View / العرض المنقسم | نافذتان مدعومتان في Space مشتركة مستقلة. / Two supported windows in a shared dedicated Space. | [Split View](split-view.md) |
+| Desktop organization / تنظيم سطح المكتب | العضوية والتبديل في Spaces تختلف عن تجميع النوافذ في Stage Manager. / Space membership and switching differ from Stage Manager grouping. | [Spaces](../05_DESKTOP_SHELL/spaces.md) · [Stage Manager](../05_DESKTOP_SHELL/stage-manager.md) |
+
+لا يُستدل من تغيير مساحة عرض النافذة على إنهاء التطبيق أو إنشاء نافذة جديدة. / A change in window placement alone does not establish termination or creation of a window.

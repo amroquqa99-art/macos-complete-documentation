@@ -1,0 +1,17 @@
+{
+  "id": "split-view.detach",
+  "component": "window.split-view",
+  "status": "INFERRED",
+  "scope": "Settled placements after explicitly moving one of two already paired supported windows to the desktop.",
+  "initial": "pair-in-split-space",
+  "states": {
+    "pair-in-split-space": {"a": "shared-split-space", "b": "shared-split-space"},
+    "a-desktop": {"a": "desktop", "b": "full-screen-own-space"},
+    "b-desktop": {"a": "full-screen-own-space", "b": "desktop"}
+  },
+  "transitions": [
+    {"from": "pair-in-split-space", "event": "move-a-to-desktop", "to": "a-desktop", "claim": "windows.split-detach"},
+    {"from": "pair-in-split-space", "event": "move-b-to-desktop", "to": "b-desktop", "claim": "windows.split-detach"}
+  ],
+  "out_of_scope": ["initial pairing", "replacement", "closing", "focus", "space identity", "animation", "display disconnect"]
+}
