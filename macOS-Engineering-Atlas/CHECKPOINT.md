@@ -112,3 +112,7 @@ PR24 merged at 56f8f6c4cd323223105907047aa64733447070db after CI 46500330476 suc
 ## L08r — Safari profiles and private sessions (partial)
 
 PR25 merged at 5a01598f802e24400d01bc5f7b46b2f9dd9e7ca9 after successful CI 46500759408. Added nine sources and seventeen scoped claims, independent session-policy tests and unexecuted reference fixtures. Five direct Apple fetches returned 429; indexed excerpts scoped; WebKitGTK migration guide directly read. No Mac runtime or independent reviewer. CI pending. Next: Safari extensions, web apps, website permissions and tracking protection; retain previous gaps.
+
+## L08s — Safari web apps, extensions and tracking prevention (partial)
+
+PR26 merged at 38ec6f97e5a4714f62e33b41604ba3da81d817fe after CI 46502089668 succeeded. Added six sources and fifteen scoped claims, independent policy tests and unexecuted reference fixtures. Five pages directly inspected, one website-settings fetch returned HTTP 429. First-party evidence only; distinguish historical 2020 storage policy from 27 domain blocking. No Mac runtime or independent reviewer. CI pending. Next: Safari Reader, Reading List, website data and remaining native apps; retain earlier gaps.
