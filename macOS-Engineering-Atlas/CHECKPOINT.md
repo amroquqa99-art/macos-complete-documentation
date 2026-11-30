@@ -24,3 +24,7 @@ L02 merged into main at `aaa4f108233e03a4bd7e738534003bf2a4d654df`. Added 20 sco
 ## L04 — Less-visible behaviors and legacy features (partial)
 
 L03 merged; its CI run 46411048549 succeeded. Added 22 scoped feature events, 22 claims and 3 new sources in [L04](20_HISTORICAL_EVOLUTION/feature-lineage-04.md), with explicit preconditions and unexecuted fixtures. Five candidate pages returned HTTP 429 and were not used for new verified claims. No runtime measurement or independent review. Continue L05 and the L04 research queue after confirming CI.
+
+## L05 — release-specific deltas (partial batch 1)
+
+L04 merged after CI success (run 46411804831). Added 26 scoped events, 10 sources and 26 claims in [L05](20_HISTORICAL_EVOLUTION/feature-lineage-05.md), including point-release gates, deferred/beta capability and regression candidates. No runtime or independent review. Remaining release families and point releases are listed in L05; CI must pass before merging. Continue L05 and subsequent paths without claiming completeness.

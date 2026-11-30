@@ -23,3 +23,5 @@
 - [Batch 03: NeXTSTEP to Aqua](feature-lineage-03.md) · [JSON](feature-lineage-03.json)
 
 - [Batch 04: Less-visible behavior and legacy features](feature-lineage-04.md) · [JSON](feature-lineage-04.json)
+
+- [Batch 05: Release-specific engineering deltas](feature-lineage-05.md) · [JSON](feature-lineage-05.json)
