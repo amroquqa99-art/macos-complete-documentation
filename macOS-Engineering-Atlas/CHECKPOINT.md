@@ -76,3 +76,7 @@ PR15 merged at f6fa545b97d0e8e61ec19e4b1ef97faa3a9c2009 after CI 46487054823 suc
 ## L08i — Notes organization and protection (partial)
 
 PR16 merged at 3361e0e1aca71874f20a429e86a31c54c07b17d3 after CI 46487793833 succeeded. Added nine sources and sixteen scoped claims, proposed reference scenarios and candidate policy tests. Password guide directly read; two direct requests returned 429; indexed evidence and first-party cross-checks scoped. No Mac runtime or independent reviewer. CI pending. Next: Notes editing, attachments, checklists and Quick Note; then other apps. Earlier gaps remain open.
+
+## L08j — Notes editor and portability (partial)
+
+PR17 merged at ca5a14a883797560fc2c57b7e6aa4de295cc6b43 after CI 46488216056 succeeded. Added ten sources and eighteen claims, candidate checklist/privacy tests and unexecuted fixtures. Direct lists/search plus indexed Quick Note/audio; three direct opens rate-limited. Independent Tahoe review cross-checks Markdown, beta asset observation remains scoped. No runtime or independent reviewer. CI pending. Next: other native apps (Reminders), retain Notes internal links, accessibility, attachment fidelity, math and sync gaps.
