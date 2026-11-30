@@ -144,3 +144,7 @@ PR32 merged at 1c49c7ff9cd13f086fbc1095179913d616513f90 after CI 46513204621 suc
 ## L08z — Contacts system integration (partial)
 
 PR32 merged at 1c49c7ff9cd13f086fbc1095179913d616513f90; PR33 merged at 5c57956be63253e4b9a22deb866cba71f156d43e after successful CI 46513807632. Compared parsed registry before merging PR33: one source and six claims added, zero removed or changed; large textual diff is primarily reformatting. Added eight source records, twelve scoped claims, candidate tests and unexecuted fixtures. Four Apple direct fetches returned 429; indexed evidence scoped; developer Markdown directly inspected. No Mac runtime or independent reviewer. CI pending. Next: Messages native app, retain Contacts Mail/Phone, locale and access-revocation gaps.
+
+## L08aa — Messages lifecycle and transport (partial)
+
+PR34 merged at 25710e566e745e1ab408470b11ecba44fc9dcd79 after CI 46515303029 succeeded. Added six source records and fourteen scoped claims; two direct Apple guides read, three direct fetches returned 429, indexed excerpts scoped; independent Ventura review corroborates historical edit/unsend. Candidate policy tests and unexecuted fixtures. No Mac runtime or independent reviewer. CI pending. Next: Messages groups, reactions, attachments, screening, read receipts and notification controls; retain earlier gaps.
