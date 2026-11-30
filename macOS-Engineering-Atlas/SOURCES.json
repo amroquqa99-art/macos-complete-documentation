@@ -1021,7 +1021,12 @@
     {"id":"apple.preview.l08-view","url":"https://support.apple.com/en-mide/guide/preview/prvw11470/mac","version_scope":"rolling guide","accessed":"2026-11-30"},
     {"id":"apple.preview.l08-permissions","url":"https://support.apple.com/guide/preview/password-protect-a-pdf-prvw587dd90f/mac","version_scope":"rolling guide","accessed":"2026-11-30"},
     {"id":"apple.preview.l08-sign","url":"https://support.apple.com/en-ie/guide/preview/prvw35725/mac","version_scope":"rolling guide; indexed text","accessed":"2026-11-30"},
-    {"id":"qpdf.preview.l08-permissions","url":"https://qpdf.readthedocs.io/en/11.5/cli.html","version_scope":"qpdf 11.5; not macOS evidence","accessed":"2026-11-30"}
+    {"id":"qpdf.preview.l08-permissions","url":"https://qpdf.readthedocs.io/en/11.5/cli.html","version_scope":"qpdf 11.5; not macOS evidence","accessed":"2026-11-30"},
+    {"id":"apple.preview.l08e-pages","url":"https://support.apple.com/en-jo/guide/preview/prvw11793/mac","version_scope":"rolling guide; exact build unverified","accessed":"2026-11-30"},
+    {"id":"apple.preview.l08e-combine","url":"https://support.apple.com/en-tm/guide/preview/prvw43696/11.0/mac/27","version_scope":"macOS 27 guide","accessed":"2026-11-30"},
+    {"id":"apple.preview.l08e-forms","url":"https://support.apple.com/en-euro/guide/preview/prvw35725/mac","version_scope":"rolling guide","accessed":"2026-11-30"},
+    {"id":"apple.preview.l08e-crop","url":"https://support.apple.com/en-ge/guide/preview/prvw11567/mac","version_scope":"rolling guide","accessed":"2026-11-30"},
+    {"id":"qpdf.preview.l08e-pages","url":"https://qpdf.readthedocs.io/en/11.8/cli.html","version_scope":"qpdf 11.8; Linux candidate only","accessed":"2026-11-30"}
   ],
   "claims": [
     {"id": "app.feature.calendar-description", "status": "VERIFIED_OFFICIAL", "sources": ["apple.app.stay-organized"], "locator": "Describe a calendar event (H2)", "statement": "A calendar event can be added and edited from a description; changing the description updates the event details."},
@@ -2688,6 +2693,18 @@
     {"id":"preview.l08-permissions","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-permissions"],"locator":"Set a password for opening, printing, or changing a PDF","statement":"Opening password and owner password are distinct settings; selected permissions allow corresponding actions without the owner password. Changes apply on reopening."},
     {"id":"preview.l08-sign","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-sign"],"locator":"Create and use signatures","statement":"Signature capture supports trackpad, built-in camera and compatible iPhone or iPad."},
     {"id":"preview.l08-reader-limits","status":"SUPPORTED_SECONDARY","sources":["qpdf.preview.l08-permissions"],"locator":"Encryption options","statement":"Reader implementations need not enforce PDF permission restrictions; these restrictions alone are not a confidentiality guarantee."},
-    {"id":"preview.l08-force-touch","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-annotate27"],"locator":"Draw","statement":"Draw is available on Force Touch trackpads; firmer pressure produces a heavier darker line."}
+    {"id":"preview.l08-force-touch","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08-annotate27"],"locator":"Draw","statement":"Draw is available on Force Touch trackpads; firmer pressure produces a heavier darker line."},
+    {"id":"preview.l08e-insert","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-pages"],"locator":"Add a page to a PDF","statement":"Insertion of blank or imported pages follows the selected page."},
+    {"id":"preview.l08e-delete","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-pages"],"locator":"Delete a page from a PDF","statement":"Removing selected pages also removes their annotations."},
+    {"id":"preview.l08e-extract","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-pages"],"locator":"Move a page from one PDF to another","statement":"Dragging page thumbnails between documents transfers pages; dragging to the desktop can create a separate PDF."},
+    {"id":"preview.l08e-combine","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-combine"],"locator":"Combine PDFs","statement":"Nonadjacent thumbnails can be selected with Command; pages can be inserted between existing pages."},
+    {"id":"preview.l08e-autosave","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-combine"],"locator":"Warning before combining","statement":"Edits are autosaved; duplicate source documents first when originals must remain intact."},
+    {"id":"preview.l08e-form","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-forms"],"locator":"Fill out a PDF form","statement":"If direct field entry is unavailable, a text box can be added instead."},
+    {"id":"preview.l08e-autofill","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-forms"],"locator":"Insert contact information in PDF forms","statement":"Supported PDFs offer contact-based AutoFill with a choice of another contact."},
+    {"id":"preview.l08e-sign-access","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-forms"],"locator":"Create and use signatures","statement":"A signature can have a user-defined description announced by VoiceOver in the selection list."},
+    {"id":"preview.l08e-sign-delete","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-forms"],"locator":"Delete a saved signature","statement":"Deleting a stored signature removes it from local Markup apps and other Macs using iCloud Drive."},
+    {"id":"preview.l08e-crop-undo","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-crop"],"locator":"Crop a PDF","statement":"Immediate undo and recovery using an earlier saved version are documented."},
+    {"id":"preview.l08e-rotate","status":"VERIFIED_OFFICIAL","sources":["apple.preview.l08e-crop"],"locator":"Rotate a PDF","statement":"Rotation can apply to selected pages; Option switches the toolbar direction to right."},
+    {"id":"preview.l08e-qpdf-limit","status":"SUPPORTED_SECONDARY","sources":["qpdf.preview.l08e-pages"],"locator":"Page Selection > Limitations","statement":"qpdf 11.8 has incomplete page-related document-level handling; outlines, forms and tags are copied from the primary input."}
   ]
 }
