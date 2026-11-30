@@ -1,0 +1,249 @@
+{
+  "batch": "L04",
+  "as_of": "2026-11-30",
+  "runtime_verified": false,
+  "events": [
+    {
+      "id": "L04-001",
+      "component": "shell.dock",
+      "feature": "dock-magnification-override",
+      "scope": "current-guide",
+      "kind": "modifier-variant",
+      "claim": "discovery.l04-01",
+      "precondition": "Dock magnification enabled or disabled; pointer entering Dock",
+      "fixture": "Run both initial settings; record icon sizes before, during and after releasing modifiers. No threshold assumed.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-002",
+      "component": "shell.dock",
+      "feature": "dock-add-finder-item",
+      "scope": "current-guide",
+      "kind": "less-visible",
+      "claim": "discovery.l04-02",
+      "precondition": "Finder item selected",
+      "fixture": "Use a disposable file; check reference appears and original survives reference removal.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-003",
+      "component": "window.minimize",
+      "feature": "minimize-all-app-windows",
+      "scope": "current-guide",
+      "kind": "modifier-variant",
+      "claim": "discovery.l04-03",
+      "precondition": "Two windows in front app; another app visible",
+      "fixture": "Compare Command+M and modified chord; check other app remains unchanged.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-004",
+      "component": "window.lifecycle",
+      "feature": "close-all-app-windows",
+      "scope": "current-guide",
+      "kind": "modifier-variant",
+      "claim": "discovery.l04-04",
+      "precondition": "Two saved documents and one window of another app",
+      "fixture": "Distinguish window close from app quit; retest with unsaved document only in disposable fixture.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-005",
+      "component": "window.focus",
+      "feature": "hide-other-apps",
+      "scope": "current-guide",
+      "kind": "modifier-variant",
+      "claim": "discovery.l04-05",
+      "precondition": "Two apps with visible windows",
+      "fixture": "Compare ordinary hide and modified chord; record focus and restoration separately.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-006",
+      "component": "app.finder",
+      "feature": "new-folder-with-selection",
+      "scope": "current-guide",
+      "kind": "less-visible",
+      "claim": "discovery.l04-06",
+      "precondition": "Multiple selected files",
+      "fixture": "Use temporary directory; verify identity, parent location and conflict handling.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-007",
+      "component": "app.finder",
+      "feature": "single-tab-toolbar-toggle",
+      "scope": "current-guide",
+      "kind": "context-dependent",
+      "claim": "discovery.l04-07",
+      "precondition": "Finder with one tab",
+      "fixture": "Repeat with two tabs; the multiple-tab outcome is unknown from this claim.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-008",
+      "component": "app.finder",
+      "feature": "path-bar-toggle",
+      "scope": "current-guide",
+      "kind": "less-visible",
+      "claim": "discovery.l04-08",
+      "precondition": "Finder window",
+      "fixture": "Observe both states and whether preference persists across new windows; persistence unknown.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-009",
+      "component": "fs.move",
+      "feature": "clipboard-move",
+      "scope": "current-guide",
+      "kind": "modifier-variant",
+      "claim": "discovery.l04-09",
+      "precondition": "Copied temporary files; writable destination",
+      "fixture": "Compare normal paste versus move, source deletion only after successful transfer, collisions and cancellation.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-010",
+      "component": "fs.quick-look",
+      "feature": "quick-look-slideshow",
+      "scope": "current-guide",
+      "kind": "modifier-variant",
+      "claim": "discovery.l04-10",
+      "precondition": "Multiple supported files selected",
+      "fixture": "Compare preview modes; inspect ordering, mixed file types, keyboard navigation and escape.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-011",
+      "component": "app.finder",
+      "feature": "open-parent-new-window",
+      "scope": "current-guide",
+      "kind": "modifier-variant",
+      "claim": "discovery.l04-11",
+      "precondition": "Nested directory open",
+      "fixture": "Compare Command+Up; verify original window and location remain.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-012",
+      "component": "input.keyboard-shortcuts",
+      "feature": "focus-toolbar",
+      "scope": "current-guide",
+      "kind": "accessibility",
+      "claim": "discovery.l04-12",
+      "precondition": "Relevant shortcut enabled; toolbar present",
+      "fixture": "Record focus chain, keyboard traversal and fallback when toolbar absent.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-013",
+      "component": "input.keyboard-shortcuts",
+      "feature": "focus-drawer",
+      "scope": "current-guide",
+      "kind": "legacy-name",
+      "claim": "discovery.l04-13",
+      "precondition": "App with compatible drawer, if available",
+      "fixture": "Do not assume any current app exposes a drawer; identify one before runtime test.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-014",
+      "component": "input.modifier-keys",
+      "feature": "fine-brightness",
+      "scope": "current-guide",
+      "kind": "modifier-variant",
+      "claim": "discovery.l04-14",
+      "precondition": "Supported brightness keys and display",
+      "fixture": "Measure step sizes only on identified hardware; compare with ordinary brightness steps.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-015",
+      "component": "shell.application-launcher",
+      "feature": "launchpad-replacement",
+      "scope": "26 review",
+      "kind": "reported-replacement",
+      "claim": "discovery.l04-15",
+      "precondition": "Tahoe reviewer environment",
+      "fixture": "Compare launch surfaces, ordering, grid/list and user-defined arrangement; do not infer 27 behavior.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-016",
+      "component": "shell.application-launcher",
+      "feature": "iphone-app-filter",
+      "scope": "26 review",
+      "kind": "reported-variant",
+      "claim": "discovery.l04-16",
+      "precondition": "iPhone Mirroring configured",
+      "fixture": "Compare local/phone app filters with and without pairing; current availability unknown.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-017",
+      "component": "shell.spotlight",
+      "feature": "quick-key-collision",
+      "scope": "26 review",
+      "kind": "reported-edge-case",
+      "claim": "discovery.l04-17",
+      "precondition": "Two harmless actions assigned the same Quick Key",
+      "fixture": "Check disambiguation; no action should execute before selection in proposed Linux implementation.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-018",
+      "component": "input.clipboard",
+      "feature": "clipboard-history-opt-in",
+      "scope": "26 review",
+      "kind": "reported-default",
+      "claim": "discovery.l04-18",
+      "precondition": "Tahoe clean-state fixture not available",
+      "fixture": "Use synthetic clipboard content and verify opt-in, expiry and disabling; 27 defaults unknown.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-019",
+      "component": "arch.process-lifecycle",
+      "feature": "legacy-app-launch-rejection",
+      "scope": "10.15 review",
+      "kind": "reported-removal",
+      "claim": "discovery.l04-19",
+      "precondition": "Upgrade with harmless legacy app",
+      "fixture": "Compare executable compatibility separately from file existence; verify error presentation.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-020",
+      "component": "arch.process-lifecycle",
+      "feature": "legacy-app-icon",
+      "scope": "10.15 review",
+      "kind": "reported-visual-state",
+      "claim": "discovery.l04-20",
+      "precondition": "Retained 32-bit application in Catalina",
+      "fixture": "Compare launchability indicator and selection behavior; do not assume current icon geometry.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-021",
+      "component": "app.finder",
+      "feature": "device-sync-migration",
+      "scope": "10.15 or later guide",
+      "kind": "replacement",
+      "claim": "discovery.l04-21",
+      "precondition": "Compatible connected device",
+      "fixture": "Compare device sidebar selection and content category controls; no private protocol compatibility claim.",
+      "runtime_status": "NOT_RUN"
+    },
+    {
+      "id": "L04-022",
+      "component": "app.finder",
+      "feature": "device-sync-wifi",
+      "scope": "10.15 or later guide",
+      "kind": "less-visible",
+      "claim": "discovery.l04-22",
+      "precondition": "Authorized device and same network",
+      "fixture": "Use test device; check discovery, disconnect, reconnect and explicit synchronization without personal data.",
+      "runtime_status": "NOT_RUN"
+    }
+  ]
+}

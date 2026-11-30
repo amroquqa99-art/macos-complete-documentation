@@ -20,3 +20,7 @@
 ## L03 — NeXTSTEP to Aqua (partial)
 
 L02 merged into main at `aaa4f108233e03a4bd7e738534003bf2a4d654df`. Added 20 scoped events, eight sources and 20 claims in [L03](20_HISTORICAL_EVOLUTION/feature-lineage-03.md), with comparison/contrast semantics and fixture proposals. No runtime or independent review. CI must be confirmed; continue L04 and the listed transition research gaps.
+
+## L04 — Less-visible behaviors and legacy features (partial)
+
+L03 merged; its CI run 46411048549 succeeded. Added 22 scoped feature events, 22 claims and 3 new sources in [L04](20_HISTORICAL_EVOLUTION/feature-lineage-04.md), with explicit preconditions and unexecuted fixtures. Five candidate pages returned HTTP 429 and were not used for new verified claims. No runtime measurement or independent review. Continue L05 and the L04 research queue after confirming CI.
