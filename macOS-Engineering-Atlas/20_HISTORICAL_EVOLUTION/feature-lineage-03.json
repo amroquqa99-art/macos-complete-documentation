@@ -1,0 +1,227 @@
+{
+  "batch": "L03",
+  "as_of": "2026-11-30",
+  "runtime_verified": false,
+  "events": [
+    {
+      "id": "L03-001",
+      "release": "NeXTSTEP 3.0",
+      "evidence_kind": "guide",
+      "component": "shell.dock",
+      "feature": "inactive-indicator",
+      "claim": "transition.event-01",
+      "current_claim": "dock.presentation",
+      "current_relation": "related-or-contrast",
+      "fixture": "Compare stopped/running indicators separately; do not reuse legacy polarity."
+    },
+    {
+      "id": "L03-002",
+      "release": "NeXTSTEP 3.0",
+      "evidence_kind": "guide",
+      "component": "shell.dock",
+      "feature": "freestanding-app-icon",
+      "claim": "transition.event-02",
+      "current_claim": "dock.presentation",
+      "current_relation": "related-or-contrast",
+      "fixture": "Launch an unpinned application and distinguish temporary presence from pinning."
+    },
+    {
+      "id": "L03-003",
+      "release": "NeXTSTEP 3.0",
+      "evidence_kind": "guide",
+      "component": "app.finder",
+      "feature": "file-viewer-shelf",
+      "claim": "transition.event-03",
+      "current_claim": "finder.views",
+      "current_relation": "related-or-contrast",
+      "fixture": "Test reference removal without deleting the target; modern equivalence is unproven."
+    },
+    {
+      "id": "L03-004",
+      "release": "NeXTSTEP 3.0",
+      "evidence_kind": "guide",
+      "component": "app.finder",
+      "feature": "file-viewer-modes",
+      "claim": "transition.event-04",
+      "current_claim": "finder.views",
+      "current_relation": "related-or-contrast",
+      "fixture": "Compare selection and navigation across view modes; names do not establish equivalence."
+    },
+    {
+      "id": "L03-005",
+      "release": "NeXTSTEP 3.0",
+      "evidence_kind": "guide",
+      "component": "shell.application-menus",
+      "feature": "tear-off-menus",
+      "claim": "transition.event-05",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Capture detach, activation, relaunch and placement in a licensed historical environment."
+    },
+    {
+      "id": "L03-006",
+      "release": "NeXTSTEP 3.0",
+      "evidence_kind": "guide",
+      "component": "window.minimize",
+      "feature": "miniwindow-restore",
+      "claim": "transition.event-06",
+      "current_claim": "dock.presentation",
+      "current_relation": "related-or-contrast",
+      "fixture": "Separate minimize, restore and window identity; compare destinations and restoration."
+    },
+    {
+      "id": "L03-007",
+      "release": "NeXTSTEP 3.0",
+      "evidence_kind": "guide",
+      "component": "window.focus",
+      "feature": "main-vs-key-window",
+      "claim": "transition.event-07",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Record key window, document target and active app during a print dialog."
+    },
+    {
+      "id": "L03-008",
+      "release": "NeXTSTEP 3.0",
+      "evidence_kind": "guide",
+      "component": "fs.packages",
+      "feature": "app-wrapper",
+      "claim": "transition.event-08",
+      "current_claim": "fs.bundle",
+      "current_relation": "related-or-contrast",
+      "fixture": "Compare package presentation with directory semantics and intentional inspection."
+    },
+    {
+      "id": "L03-009",
+      "release": "OpenStep 1994",
+      "evidence_kind": "specification",
+      "component": "arch.appkit",
+      "feature": "openstep-api",
+      "claim": "transition.event-09",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Identify public interface concepts; do not redistribute the specification or assume a license."
+    },
+    {
+      "id": "L03-010",
+      "release": "Rhapsody DR1 1997",
+      "evidence_kind": "announcement",
+      "component": "history.nextstep",
+      "feature": "blue-box-compatibility",
+      "claim": "transition.event-10",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Keep host OS, guest environment and legacy app identities separate."
+    },
+    {
+      "id": "L03-011",
+      "release": "Rhapsody DR1 1997",
+      "evidence_kind": "announcement",
+      "component": "window.full-screen",
+      "feature": "blue-box-fullscreen-switch",
+      "claim": "transition.event-11",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Capture focus and switching; no inference about modern full-screen Spaces."
+    },
+    {
+      "id": "L03-012",
+      "release": "WWDC 1998",
+      "evidence_kind": "reported-plan",
+      "component": "history.mac-os-x",
+      "feature": "carbon-migration",
+      "claim": "transition.event-12",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Distinguish source compatibility from binary compatibility and guest execution."
+    },
+    {
+      "id": "L03-013",
+      "release": "WWDC 1998",
+      "evidence_kind": "reported-plan",
+      "component": "arch.quartz",
+      "feature": "display-postscript-transition",
+      "claim": "transition.event-13",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Compare documented rendering primitives and actual output per version; no internal algorithm claim."
+    },
+    {
+      "id": "L03-014",
+      "release": "Rhapsody DR2 1998",
+      "evidence_kind": "reported-experience",
+      "component": "arch.process-lifecycle",
+      "feature": "unix-and-mac-concurrency",
+      "claim": "transition.event-14",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Test independent workload progress while interacting with a guest application; do not infer scheduler metrics."
+    },
+    {
+      "id": "L03-015",
+      "release": "Mac OS X Server 1.0 1999",
+      "evidence_kind": "retrospective",
+      "component": "history.mac-os-x",
+      "feature": "server-platinum",
+      "claim": "transition.event-15",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Capture server build separately from Aqua desktop releases; verify against a primary source."
+    },
+    {
+      "id": "L03-016",
+      "release": "Mac OS X preview 2000-01",
+      "evidence_kind": "announcement",
+      "component": "visual.liquid-glass",
+      "feature": "aqua-translucency",
+      "claim": "transition.event-16",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Historical appearance is a comparison target, not evidence of Liquid Glass materials."
+    },
+    {
+      "id": "L03-017",
+      "release": "Mac OS X preview 2000-01",
+      "evidence_kind": "announcement",
+      "component": "arch.quartz",
+      "feature": "quartz-pdf-rendering",
+      "claim": "transition.event-17",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Build independent rendering fixtures for text, clipping, alpha and compositing; no exact parameters."
+    },
+    {
+      "id": "L03-018",
+      "release": "Mac OS X preview 2000-01",
+      "evidence_kind": "announcement",
+      "component": "shell.dock",
+      "feature": "aqua-dock-object-types",
+      "claim": "transition.event-18",
+      "current_claim": "dock.presentation",
+      "current_relation": "related-or-contrast",
+      "fixture": "Distinguish object type from running process and window state; verify supported current item types."
+    },
+    {
+      "id": "L03-019",
+      "release": "Mac OS X Public Beta 2000-09",
+      "evidence_kind": "release",
+      "component": "history.mac-os-x",
+      "feature": "public-beta-locale-hardware",
+      "claim": "transition.event-19",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Record locale, hardware and beta identity before comparing a historical capture."
+    },
+    {
+      "id": "L03-020",
+      "release": "Mac OS X Public Beta 2000-09",
+      "evidence_kind": "release",
+      "component": "arch.process-lifecycle",
+      "feature": "protected-multitasking-beta",
+      "claim": "transition.event-20",
+      "current_claim": null,
+      "current_relation": "unknown",
+      "fixture": "Test process isolation and concurrency separately from GUI smoothness; no performance claim."
+    }
+  ]
+}

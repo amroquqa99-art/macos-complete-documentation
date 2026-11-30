@@ -16,3 +16,7 @@
 ## L02 — classic Macintosh archaeology (partial)
 
 24 scoped events, 10 sources, 27 claims. See [L02](20_HISTORICAL_EVOLUTION/feature-lineage-02.md) for evidence restrictions and remaining tasks. No runtime measurement. L01 merged after CI success. L02 CI and independent review pending; continue missing classical releases and L03 without claiming era completeness.
+
+## L03 — NeXTSTEP to Aqua (partial)
+
+L02 merged into main at `aaa4f108233e03a4bd7e738534003bf2a4d654df`. Added 20 scoped events, eight sources and 20 claims in [L03](20_HISTORICAL_EVOLUTION/feature-lineage-03.md), with comparison/contrast semantics and fixture proposals. No runtime or independent review. CI must be confirmed; continue L04 and the listed transition research gaps.
