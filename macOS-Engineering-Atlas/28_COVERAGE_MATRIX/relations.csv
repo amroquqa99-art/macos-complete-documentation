@@ -37,6 +37,9 @@ app.migration-assistant,app.feature.migration-assistant,app
 app.music,app.feature.music,app
 app.news,app.feature.news,app
 app.notes,app.feature.notes,app
+app.notes,app.notes-audio-summary,app
+app.notes,app.notes-sync,app
+app.notes,app.writing-tools-scope,app
 app.passwords,app.feature.passwords,app
 app.photo-booth,app.feature.photo-booth,app
 app.photos,app.feature.photos,app

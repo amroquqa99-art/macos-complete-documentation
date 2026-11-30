@@ -1,5 +1,10 @@
 # سجل التغييرات / Changelog
 
+## App record depth batch
+
+- نُقلت سجلات Safari وMail وMessages وNotes وCalendar وReminders إلى قالب المكوّن الكامل مع مطالبات جديدة موثّقة. أُعيد تسجيل ثلاث مطالبات Messages فُقدت أثرها من `SOURCES.json` بسبب `git checkout` مسرّب؛ الحزمة الآن 250 مصدرًا و326 مطالبة و569 حافة. / Six app records moved to the full component template; three Messages claims were restored after a stray checkout removed them from the registry.
+
+
 ## Review corrections
 
 - فُصل الاستنتاج عن السلوك الموثّق في أربعة سجلات أمان، وعُدّلت فهارس 26 مطالبة إلى عناوين أو نص متحقق منه، وأُضيفت خطوات استعادة لثلاث عشرة حالة رصد، وبوابة أهلية لخمسة سجلات عتاد. / Split inference from documented behavior in four security records, corrected 26 locators to verifiable heading text, added restore steps to 13 fixtures and an eligibility gate to five hardware records.
