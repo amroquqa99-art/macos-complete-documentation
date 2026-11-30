@@ -108,3 +108,7 @@ PR23 merged at 378973bbe5a95f9f6a917dbedf8338e9c80d9c61 after CI 46494029276 suc
 ## L08q — Mail attachments, threads and migration (partial)
 
 PR24 merged at 56f8f6c4cd323223105907047aa64733447070db after CI 46500330476 succeeded. Added ten sources, eighteen scoped claims, candidate policy tests and unexecuted fixtures. Indexed Apple guides; one direct request returned 429. RFC 5322 is protocol evidence only. No Mac runtime or independent reviewer. CI pending. Next: Safari native app; retain Mail account/provider migration, accessibility, sync and classifier gaps.
+
+## L08r — Safari profiles and private sessions (partial)
+
+PR25 merged at 5a01598f802e24400d01bc5f7b46b2f9dd9e7ca9 after successful CI 46500759408. Added nine sources and seventeen scoped claims, independent session-policy tests and unexecuted reference fixtures. Five direct Apple fetches returned 429; indexed excerpts scoped; WebKitGTK migration guide directly read. No Mac runtime or independent reviewer. CI pending. Next: Safari extensions, web apps, website permissions and tracking protection; retain previous gaps.
