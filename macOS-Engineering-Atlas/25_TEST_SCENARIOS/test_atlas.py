@@ -1,5 +1,6 @@
 import csv
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -7,6 +8,32 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class AtlasContracts(unittest.TestCase):
+    def test_derived_relations_match_record_evidence(self):
+        claims = json.loads((ROOT / "SOURCES.json").read_text())
+        known_claims = {claim["id"] for claim in claims["claims"]}
+        with (ROOT / "28_COVERAGE_MATRIX/components.csv").open() as stream:
+            rows = list(csv.DictReader(stream))
+        derived = []
+        for row in rows:
+            if not row["record"]:
+                continue
+            text = (ROOT / row["record"]).read_text(encoding="utf-8")
+            # Accept both record shapes: the short form with an evidence section
+            # and the 32-field table whose evidence row carries the claim IDs.
+            cited = set(re.findall(r"`([a-z][\w-]*\.[\w.-]+)`", text))
+            refs = cited & known_claims
+            self.assertTrue(
+                refs,
+                (row["record"], "no registered evidence claim cited"),
+            )
+            for ref in sorted(refs):
+                derived.append([row["id"], ref, ref.split(".", 1)[0]])
+        with (ROOT / "28_COVERAGE_MATRIX/relations.csv").open() as stream:
+            stored = list(csv.reader(stream))
+        self.assertEqual(stored[0], ["source_component", "target_claim", "target_family"])
+        self.assertEqual(stored[1:], sorted(derived, key=lambda e: (e[0], e[1])))
+        self.assertEqual(len({tuple(r) for r in stored[1:]}), len(stored) - 1)
+
     def test_baseline_is_stable_and_beta_is_separate(self):
         data = json.loads((ROOT / "reference.json").read_text())
         self.assertEqual(data["stable"]["build"], "26B131")

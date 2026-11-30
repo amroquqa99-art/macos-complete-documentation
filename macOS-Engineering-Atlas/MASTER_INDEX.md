@@ -9,6 +9,7 @@
 | `app.system-settings` | panes, Desktop & Dock, preferences, إعدادات | [System Settings](10_NATIVE_APPLICATIONS/system-settings.md) | |
 
 - [كل المعرّفات / Full discovery catalog](28_COVERAGE_MATRIX/components.csv)
+- [سجل التغطية والعلاقات / Coverage and evidence relations](28_COVERAGE_MATRIX/README.md)
 - [إدارة النوافذ وSpaces / Window management and Spaces](07_WINDOW_MANAGEMENT/README.md)
 - [سطح المكتب وشريط القوائم / Desktop Shell and menu bar](05_DESKTOP_SHELL/README.md)
 - [النظام البصري والقيم التصميمية / Visual design and tokens](06_VISUAL_DESIGN_SYSTEM/README.md)

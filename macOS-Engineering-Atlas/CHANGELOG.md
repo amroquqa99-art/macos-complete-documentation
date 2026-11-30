@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Evidence relation graph
+
+- أُضيف سجل `relations.csv` يشتق 559 حافة بين المكوّنات ومطالبات الأدلة من نص السجلات، مع عقد اختباري يعيد الاشتقاق ويفحص الاتساق. / Added a derived relations file (559 edges) plus a contract test that re-derives it from the records and enforces consistency.
+
 ## Display transition specification
 
 - وُسّع سجل فصل الشاشة وفق قالب المكوّن، وفُصلت معالجة تغيير الطوبولوجيا في جلسة قائمة عن استعادة موضع النافذة بعد إعادة إطلاق التطبيق. أضيف مسار مقارنة لـ Wayland. / Expanded the display-disconnect record, separated live topology changes from relaunch restoration, and added a Wayland comparison path.
