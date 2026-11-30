@@ -1,5 +1,9 @@
 # سجل التغييرات / Changelog
 
+## Executable fixture set for new sections
+
+- أُضيفت ملفات سيناريوهات للعتاد (28) والصوت (7) والأمان والخصوصية (17) والمنظومة (19) والحالات الطرفية (16)، مشتقة من الرصد المرجعي في كل سجل ومرتبطة به. / Added fixture sets derived from each record's reference observation and linked back to it.
+
 ## Evidence relation graph
 
 - أُضيف سجل `relations.csv` يشتق 559 حافة بين المكوّنات ومطالبات الأدلة من نص السجلات، مع عقد اختباري يعيد الاشتقاق ويفحص الاتساق. / Added a derived relations file (559 edges) plus a contract test that re-derives it from the records and enforces consistency.

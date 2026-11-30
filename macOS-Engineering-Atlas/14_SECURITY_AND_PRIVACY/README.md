@@ -21,3 +21,5 @@
 - [Signed System Volume](signed-system-volume.md)
 
 [مسار ترجمة الأمان والخصوصية / Security and privacy إلى Linux / Linux translation](../19_LINUX_IMPLEMENTATION/security-and-privacy.md)
+
+[سيناريوهات الأمان والخصوصية / Security and privacy fixtures](../25_TEST_SCENARIOS/security-privacy.md)

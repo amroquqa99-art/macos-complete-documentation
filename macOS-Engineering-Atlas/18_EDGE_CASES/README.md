@@ -22,3 +22,5 @@
 - [Screen Size and Accessibility](screen-size-and-accessibility.md)
 
 [المسارات المتقاطعة / Cross-section paths](../19_LINUX_IMPLEMENTATION/window-management.md)
+
+[الحالات الطرفية القابلة للتنفيذ / Executable edge-case fixtures](../25_TEST_SCENARIOS/edge-cases.md)

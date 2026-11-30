@@ -11,3 +11,5 @@
 - [Notifications](notifications.md)
 - [Device Audio Routing](device-audio-routing.md)
 - [Accessibility Audio](accessibility-audio.md)
+
+[سيناريوهات الصوت / Sound fixtures](../25_TEST_SCENARIOS/sound.md)

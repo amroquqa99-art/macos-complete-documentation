@@ -32,3 +32,5 @@
 - [Device Disconnection](device-disconnection.md)
 
 [مسار ترجمة العتاد / Hardware إلى Linux / Linux translation](../19_LINUX_IMPLEMENTATION/hardware.md)
+
+[سيناريوهات العتاد / Hardware fixtures](../25_TEST_SCENARIOS/hardware.md)

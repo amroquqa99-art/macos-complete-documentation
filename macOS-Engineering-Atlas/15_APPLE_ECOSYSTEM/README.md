@@ -23,3 +23,5 @@
 - [Notification Intelligence](notification-intelligence.md)
 - [Visual Intelligence](visual-intelligence.md)
 - [Private Cloud Compute](private-cloud-compute.md)
+
+[سيناريوهات المنظومة / Ecosystem fixtures](../25_TEST_SCENARIOS/ecosystem.md)
