@@ -31,3 +31,15 @@ Use synthetic inputs, isolated settings and mock weather feeds. Record OS/app bu
 | AF25 | All | Navigate controls with keyboard and VoiceOver | Capture focus, labels and announcements |
 
 Candidate policy tests below exercise independent model state only. They do not verify Apple's runtime, weather provider, alarms, notification delivery or calculator implementation.
+
+## Follow-up source audit — 2026-12-01
+
+- Reopened RPN guide at https://support.apple.com/en-mide/guide/calculator/calcc4fc3386/mac, lines 35–57: basic/scientific modes, Enter replacing Equals, exchange, roll, drop directly supported; page lists Tahoe 26 and Sequoia 15, not a build capture.
+- Indexed explicit macOS 26 mode guide https://support.apple.com/en-mt/guide/calculator/calc22d50970/12.0/mac/26 supports Math Notes opening Notes; original 27 scope stays recorded. Regional copies not independent.
+- Indexed stopwatch guide https://support.apple.com/guide/clock-mac/use-a-stopwatch-apdwf3f9543b/mac includes the full steps and supports lap recording, face choice, timing during sleep, resume after Stop; this is not an alarm-wake claim.
+- Indexed explicit macOS 27 timer guide supports Stop Playing and concurrent timers; do not generalize media-stop support to reference 26B131 without version-specific evidence.
+- Direct scientific, programmer, conversion and history guide requests returned HTTP 429; prior indexed source status is not an independently repeated full-text review. Keep semantic review open for these claims.
+- Weather menu priority supported by indexed Apple guide https://support.apple.com/en-lamr/guide/weather-mac/apdwb2768d6e/mac; not a guarantee of refresh behavior.
+- CI 46607538239 for c6f8a9a825d801ae4fe3007c4ad0487a3545db83 was reported successful in the preceding inspection; any new head requires a fresh CI check. Candidate timer validation and repeated-state tests are not runtime measurements.
+
+Next: finish remaining source checks; no merge authorization from this note alone. L08ag is staged separately in PR #41 to avoid overlapping shared registry changes.
