@@ -74,4 +74,4 @@ Candidate Linux contract: Keep pinned shortcut, open windows, foreground process
 
 - `g27-22.handoff-entry-points`: When a supported activity is available nearby, the Handoff affordance appears at the Dock's right end (or bottom when Dock is vertical); Command-Tab can switch to the app carrying the activity. On iPhone it appears in the App Switcher; on iPad at the Dock's right end.
 
-[Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+[Full feature matrix, image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
