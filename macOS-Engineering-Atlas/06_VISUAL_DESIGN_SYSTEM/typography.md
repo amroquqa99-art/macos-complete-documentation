@@ -22,3 +22,11 @@
 Independent Linux candidate: Map roles to measured metrics rather than copying names. Inter and Noto Sans Arabic are candidate licensed substitutes, not identical to SF. Separate text-size preference from display scale; macOS HIG does not identify Dynamic Type as a Mac system feature.
 
 [Typography and display handoff](../G27_07_TYPOGRAPHY_DISPLAY.md). No reference-build measurements.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.typography`: Apple HIG gives macOS 13 pt default and 10 pt minimum text sizes, plus built-in text-style point sizes, line heights and emphasized weights. These are design references, not measurements of every stock app.
+- `g27-18.catalog-index`: The external catalog is useful for discovering Apple HIG component, foundation, pattern and technology names, but each entry must be verified against current Apple primary sources.
+- `g27-18.catalog-license`: The catalog README badges claim MIT code and CC BY 4.0 docs, while LICENSE names ORA 2.3 and NOTICE names ORA 1.0. Do not ingest, train on, mirror or reuse the repository until its maintainer resolves the conflicting terms.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
