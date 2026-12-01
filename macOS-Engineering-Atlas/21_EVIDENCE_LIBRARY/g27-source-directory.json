@@ -437,6 +437,141 @@
       "notes": "M5 Air physical display/battery; not all Macs.",
       "accessed": "2026-12-01",
       "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "hig-materials",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+      "access": "INDEXED",
+      "notes": "HIG, clear material on bright content: suggested dark dimming layer 35%; not a universal glass alpha. Search excerpt independently corroborated 2026-12-01; direct JS page unavailable.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "appkit-wwdc26",
+      "type": "official",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/289/",
+      "access": "DIRECT_TEXT",
+      "notes": "Transcript independently read; timestamps 1:27–16:59; SDK/platform guidance, not runtime measurement.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "hig-rtl",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/right-to-left",
+      "access": "INDEXED",
+      "notes": "Logical layout mirroring; do not mirror artwork indiscriminately. Indexed current HIG.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "ax-display",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/unac089/27/mac/27",
+      "access": "INDEXED",
+      "notes": "27 accessibility display settings; source cited in Deep Research report.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "ax-motion",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlc03f57a1/27/mac/27",
+      "access": "INDEXED",
+      "notes": "27 motion accessibility; source cited in Deep Research report.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "bidi-text",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh21243/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Bidirectional input on Mac; source cited in Deep Research report.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "display-workflow",
+      "type": "official",
+      "url": "https://support.apple.com/guide/mac-help/set-display-a-specific-workflow-mac-mhlp275mr4b19/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Color accuracy, fixed refresh and professional modes; source cited in Deep Research report.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "m6-pro-spec",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/148300",
+      "access": "INDEXED",
+      "notes": "14-inch M6 model-specific specs, not OS performance; source cited in Deep Research report.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "m6-pro-nbc",
+      "type": "benchmark",
+      "url": "https://www.notebookcheck.net/Apple-MacBook-Pro-14-M6-Review-No-OLED-but-the-best-single-core-performance.1458776.0.html",
+      "access": "INDEXED",
+      "notes": "November 26 2026 review; device and test condition specific; source cited in Deep Research report.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "macstories-sidebar",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/3/",
+      "access": "INDEXED",
+      "notes": "Deep Research report read page; current retry cache miss. Editorial release-era.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "macstories-voice",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/8/",
+      "access": "INDEXED",
+      "notes": "Deep Research report read page; current retry cache miss. Editorial release-era.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "macstories-apps",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/11/",
+      "access": "INDEXED",
+      "notes": "Deep Research report read page; current retry cache miss. Editorial release-era.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "siri-press",
+      "type": "official",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+      "access": "INDEXED",
+      "notes": "Marketing illustration; not calibrated capture.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "security-releases",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/100100",
+      "access": "INDEXED",
+      "notes": "Release baseline independent cross-check.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "rtl-constraints",
+      "type": "official",
+      "url": "https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/WorkingwithConstraintsinInterfaceBuidler.html",
+      "access": "INDEXED",
+      "notes": "Historical framework guidance, physical direction controls stay fixed; not proof of 27 behavior.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
     }
   ]
 }
