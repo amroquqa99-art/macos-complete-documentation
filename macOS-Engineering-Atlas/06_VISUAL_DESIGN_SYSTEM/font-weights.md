@@ -13,3 +13,9 @@
 Independent Linux candidate: Map semantic emphasis per role, use actual font axis capability, never assume equal numeric weights imply equal visual density.
 
 [Typography and display handoff](../G27_07_TYPOGRAPHY_DISPLAY.md). No reference-build measurements.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.typography`: Apple HIG gives macOS 13 pt default and 10 pt minimum text sizes, plus built-in text-style point sizes, line heights and emphasized weights. These are design references, not measurements of every stock app.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
