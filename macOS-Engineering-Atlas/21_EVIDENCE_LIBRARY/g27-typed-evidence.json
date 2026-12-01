@@ -4,8 +4,8 @@
   "classification_note": "Provisional, nonexclusive evidence requirements assigned by family plus explicit overrides; requires record-by-record review. NOT_PRIMARY_EVIDENCE is not an assertion that visual material cannot exist.",
   "stats": {
     "component_count": 390,
-    "claims": 45,
-    "components_with_new_claims": 75,
+    "claims": 60,
+    "components_with_new_claims": 103,
     "required_evidence_counts": {
       "visual": 260,
       "behavior": 321,
@@ -14,7 +14,14 @@
     },
     "visual_required_missing": 144,
     "visual_not_primary": 130,
-    "accepted": 0
+    "accepted": 0,
+    "visual_evidence_status_counts": {
+      "MISSING": 270,
+      "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED": 37,
+      "UNVERIFIED_GALLERY_ROUTE_ONLY": 77,
+      "OFFICIAL_UI_KIT_PREVIEW_ONLY": 4,
+      "EXTRACTED_ICON_PREVIEW_LINK_ONLY": 2
+    }
   },
   "claims": [
     {
@@ -686,6 +693,270 @@
       "value": null,
       "reference_measurement": null,
       "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-18.apple-kit",
+      "source_id": "g27-18.apple-resources",
+      "locator": "macOS 27 design kit",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "visual.color",
+        "visual.dark-appearance",
+        "visual.responsive-layout",
+        "visual.iconography",
+        "visual.selection-styles",
+        "window.toolbar",
+        "shell.menu-bar"
+      ],
+      "statement": "Apple publishes macOS 27 UI Kits for Figma and Sketch. The June 23 announcement specifies Liquid Glass updates, expanded component and state support, naming aligned with code, improved resizing, and macOS Dark Mode.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.materials",
+      "source_id": "g27-18.apple-materials",
+      "locator": "Materials and NSVisualEffectView",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "visual.liquid-glass",
+        "visual.transparency",
+        "visual.blur",
+        "visual.vibrancy",
+        "visual.depth",
+        "window.toolbar",
+        "shell.menu-bar"
+      ],
+      "statement": "Apple separates Liquid Glass as a functional controls/navigation layer from standard content-layer materials. Regular and clear variants serve different backdrops; AppKit material and blending mode are context- and settings-dependent.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.color",
+      "source_id": "g27-18.apple-color",
+      "locator": "Semantic system colors",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "visual.color",
+        "visual.semantic-colors",
+        "visual.accent-colors",
+        "visual.light-appearance",
+        "visual.dark-appearance",
+        "visual.high-contrast"
+      ],
+      "statement": "Apple advises using semantic dynamic colors rather than hard-coded sampled values; colors adapt to appearance, contrast and environmental context, and can vary across releases and color profiles.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.layout",
+      "source_id": "g27-18.apple-layout",
+      "locator": "Layout and macOS window composition",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "visual.visual-hierarchy",
+        "visual.spacing",
+        "visual.padding",
+        "visual.alignment",
+        "visual.layout-grid",
+        "visual.responsive-layout",
+        "app.finder",
+        "window.multiple-displays",
+        "shell.menu-bar"
+      ],
+      "statement": "Apple HIG emphasizes hierarchy, alignment, grouping, progressive disclosure and adaptive resizing. macOS guidance warns against placing critical controls at the bottom edge where windows may be moved offscreen.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.typography",
+      "source_id": "g27-18.apple-typography",
+      "locator": "macOS typography reference",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "visual.typography",
+        "visual.font-weights",
+        "visual.line-heights"
+      ],
+      "statement": "Apple HIG gives macOS 13 pt default and 10 pt minimum text sizes, plus built-in text-style point sizes, line heights and emphasized weights. These are design references, not measurements of every stock app.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.motion",
+      "source_id": "g27-18.apple-motion",
+      "locator": "Motion and input-dependent feedback",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "motion.pointer-enter",
+        "motion.pressed-state",
+        "motion.button-feedback",
+        "motion.dock-magnification",
+        "motion.window-opening",
+        "motion.window-closing",
+        "motion.reduced-motion",
+        "motion.gesture-driven-animation",
+        "motion.interruption",
+        "motion.cursor-change",
+        "motion.menu-expansion"
+      ],
+      "statement": "Apple says Liquid Glass motion can respond more strongly to direct touch than to trackpad input; motion should be purposeful, brief, optional and cancelable, and respect reduced-motion preferences.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.backing-scale",
+      "source_id": "g27-18.appkit-window",
+      "locator": "Points and backing pixels",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "hw.display-scaling",
+        "hw.retina-rendering",
+        "window.multiple-displays",
+        "visual.layout-grid",
+        "visual.spacing"
+      ],
+      "statement": "AppKit exposes conversion between window points and backing pixels. backingScaleFactor is 2.0 for high-resolution scaled modes and 1.0 otherwise, but is not physical pixel density and should not drive layout calculations.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.catalog-index",
+      "source_id": "g27-18.design-catalog-readme",
+      "locator": "Third-party Apple design-system index",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "visual.layout-grid",
+        "visual.liquid-glass",
+        "visual.typography",
+        "visual.sf-symbols",
+        "visual.iconography"
+      ],
+      "statement": "The external catalog is useful for discovering Apple HIG component, foundation, pattern and technology names, but each entry must be verified against current Apple primary sources.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.catalog-license",
+      "source_id": "g27-18.design-catalog-license",
+      "locator": "Third-party catalog license discrepancy",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "visual.typography",
+        "visual.sf-symbols",
+        "visual.iconography"
+      ],
+      "statement": "The catalog README badges claim MIT code and CC BY 4.0 docs, while LICENSE names ORA 2.3 and NOTICE names ORA 1.0. Do not ingest, train on, mirror or reuse the repository until its maintainer resolves the conflicting terms.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.icon-extraction",
+      "source_id": "g27-18.icons-readme",
+      "locator": "Extracted macOS 27 app icon reference",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "visual.iconography",
+        "app.app-store",
+        "app.maps",
+        "app.siri"
+      ],
+      "statement": "A third-party repository reports 49 extracted .icon packages and three preview PNGs. It warns reconstructed packages may differ from original Icon Composer source; use as a link-only visual lead, not an exact source asset.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.capture-automation",
+      "source_id": "g27-18.pyguitest-readme",
+      "locator": "Cross-platform GUI automation candidate",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "input.keyboard",
+        "input.mouse",
+        "input.trackpad",
+        "window.title-bar",
+        "window.toolbar",
+        "shell.menu-bar",
+        "app.finder"
+      ],
+      "statement": "pyguitest is a beta desktop automation library with screenshot, accessibility, input and window providers across GNOME/KDE/Hyprland and macOS. Its validation describes one Mac 26 machine; it does not establish macOS 27 behavior.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.naturo-limit",
+      "source_id": "g27-18.naturo-readme",
+      "locator": "Naturo platform suitability",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "input.keyboard",
+        "input.mouse",
+        "window.title-bar"
+      ],
+      "statement": "Naturo currently documents Windows 10/11 as its supported primary platform; macOS is coming soon and Linux is a placeholder. Do not select it for this atlas's current native desktop capture workflow.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.web-scanner-limit",
+      "source_id": "g27-18.visual-regression-scanner-readme",
+      "locator": "Website visual regression tooling boundary",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "visual.visual-hierarchy",
+        "window.title-bar",
+        "app.finder"
+      ],
+      "statement": "Visual Regression Scanner captures Playwright-rendered web pages from sitemaps and performs pixel diffs; it is not a native macOS or GNOME desktop screenshot harness.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.editorial-comparisons",
+      "source_id": "g27-18.ars-review",
+      "locator": "Editorial macOS 27 visual comparisons",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "visual.liquid-glass",
+        "visual.corner-radii",
+        "visual.shadows",
+        "window.title-bar",
+        "window.traffic-lights",
+        "window.toolbar",
+        "app.finder",
+        "app.photos",
+        "shell.dock"
+      ],
+      "statement": "Independent reviews provide useful qualitative evidence for Liquid Glass, window corners, title bars, sidebars, toolbars and icons. Their compressed/composite images have unknown calibration and exact point-build capture conditions.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
+    },
+    {
+      "id": "g27-18.sf-symbols-version",
+      "source_id": "g27-18.apple-design-news",
+      "locator": "SF Symbols version-label discrepancy",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "visual.sf-symbols",
+        "visual.iconography"
+      ],
+      "statement": "Apple's What's New page lists SF Symbols 8 beta (June 8, 2026), while the current Design Resources page labels its download SF Symbols 27. Preserve both labels and verify the downloaded app/package metadata before assigning a single version.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-18; no native reference measurement"
     }
   ],
   "components": [
@@ -702,7 +973,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.xnu",
@@ -717,7 +990,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.mach",
@@ -732,7 +1007,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.bsd",
@@ -747,7 +1024,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.i-o-kit",
@@ -762,7 +1041,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.process-lifecycle",
@@ -777,7 +1058,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.virtual-memory",
@@ -792,7 +1075,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.cpu-scheduling",
@@ -807,7 +1092,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.gpu-scheduling",
@@ -822,7 +1109,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.ipc",
@@ -837,7 +1126,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.xpc",
@@ -852,7 +1143,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.appkit",
@@ -869,7 +1162,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.swiftui",
@@ -884,7 +1179,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.foundation",
@@ -899,7 +1196,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.core-foundation",
@@ -914,7 +1213,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.core-graphics",
@@ -929,7 +1230,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.core-animation",
@@ -944,7 +1247,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.core-image",
@@ -959,7 +1264,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.metal",
@@ -974,7 +1281,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.windowserver",
@@ -989,7 +1298,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.quartz",
@@ -1004,7 +1315,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.core-text",
@@ -1019,7 +1332,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.core-audio",
@@ -1034,7 +1349,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.core-media",
@@ -1049,7 +1366,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.driverkit",
@@ -1064,7 +1383,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.mach-o",
@@ -1079,7 +1400,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "arch.dyld",
@@ -1097,7 +1420,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "shell.desktop",
@@ -1114,7 +1439,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.menu-bar",
@@ -1124,7 +1451,11 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.status-focus"
+        "g27-14.status-focus",
+        "g27-18.apple-kit",
+        "g27-18.materials",
+        "g27-18.layout",
+        "g27-18.capture-automation"
       ],
       "visual_ids": [
         "menus",
@@ -1134,7 +1465,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "shell.apple-menu",
@@ -1151,7 +1484,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.application-menus",
@@ -1172,7 +1507,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "shell.menu-extras",
@@ -1191,7 +1528,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.dock",
@@ -1200,7 +1539,9 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.editorial-comparisons"
+      ],
       "visual_ids": [
         "dock-background",
         "gallery-134"
@@ -1209,7 +1550,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "shell.dock-tiles",
@@ -1226,7 +1569,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "shell.dock-badges",
@@ -1241,7 +1586,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "shell.control-center",
@@ -1261,7 +1608,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.notification-center",
@@ -1279,7 +1628,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.widgets",
@@ -1296,7 +1647,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.spotlight",
@@ -1317,7 +1670,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "shell.mission-control",
@@ -1334,7 +1689,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.spaces",
@@ -1349,7 +1706,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "shell.stage-manager",
@@ -1366,7 +1725,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.application-launcher",
@@ -1386,7 +1747,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.hot-corners",
@@ -1401,7 +1764,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "shell.lock-screen",
@@ -1418,7 +1783,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.login-screen",
@@ -1436,7 +1803,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.screen-saver",
@@ -1451,7 +1820,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "shell.wallpaper",
@@ -1468,7 +1839,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.dynamic-wallpaper",
@@ -1483,7 +1856,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "shell.cursor",
@@ -1500,7 +1875,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "shell.desktop-icons",
@@ -1517,7 +1894,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "shell.context-menus",
@@ -1535,7 +1914,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "shell.system-overlays",
@@ -1554,7 +1935,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.color",
@@ -1562,13 +1945,20 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.apple-kit",
+        "g27-18.color"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "apple-macos27-ui-kit-preview"
+      ],
+      "visual_evidence_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY"
     },
     {
       "component_id": "visual.semantic-colors",
@@ -1576,13 +1966,17 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.color"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.accent-colors",
@@ -1590,7 +1984,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.color"
+      ],
       "visual_ids": [
         "gallery-105",
         "gallery-106",
@@ -1617,7 +2013,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "visual.opacity",
@@ -1635,7 +2033,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.vibrancy",
@@ -1644,14 +2044,17 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.clear-dimming"
+        "g27-14.clear-dimming",
+        "g27-18.materials"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.transparency",
@@ -1660,7 +2063,8 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.clear-dimming"
+        "g27-14.clear-dimming",
+        "g27-18.materials"
       ],
       "visual_ids": [
         "glass"
@@ -1669,7 +2073,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.blur",
@@ -1677,7 +2083,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.materials"
+      ],
       "visual_ids": [
         "glass"
       ],
@@ -1685,7 +2093,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.liquid-glass",
@@ -1696,7 +2106,10 @@
       "claim_ids": [
         "g27-14.clear-dimming",
         "g27-14.sidebar",
-        "g27-14.glass-press"
+        "g27-14.glass-press",
+        "g27-18.materials",
+        "g27-18.catalog-index",
+        "g27-18.editorial-comparisons"
       ],
       "visual_ids": [
         "glass",
@@ -1706,7 +2119,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.reflection",
@@ -1720,7 +2135,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.refraction",
@@ -1734,7 +2151,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.distortion",
@@ -1748,7 +2167,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.gradients",
@@ -1762,7 +2183,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.shadows",
@@ -1770,13 +2193,17 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.editorial-comparisons"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.borders",
@@ -1790,7 +2217,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.corner-radii",
@@ -1799,7 +2228,8 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.concentric"
+        "g27-14.concentric",
+        "g27-18.editorial-comparisons"
       ],
       "visual_ids": [
         "finder-windows"
@@ -1808,7 +2238,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.spacing",
@@ -1817,14 +2249,20 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.concentric"
+        "g27-14.concentric",
+        "g27-18.layout",
+        "g27-18.backing-scale"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "apple-macos27-ui-kit-preview"
+      ],
+      "visual_evidence_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY"
     },
     {
       "component_id": "visual.padding",
@@ -1833,14 +2271,17 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.concentric"
+        "g27-14.concentric",
+        "g27-18.layout"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.alignment",
@@ -1850,14 +2291,17 @@
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
         "g27-14.rtl-logical",
-        "g27-14.rtl-physical"
+        "g27-14.rtl-physical",
+        "g27-18.layout"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.layout-grid",
@@ -1865,13 +2309,21 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.layout",
+        "g27-18.backing-scale",
+        "g27-18.catalog-index"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "apple-macos27-ui-kit-preview"
+      ],
+      "visual_evidence_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY"
     },
     {
       "component_id": "visual.typography",
@@ -1879,13 +2331,21 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.typography",
+        "g27-18.catalog-index",
+        "g27-18.catalog-license"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "apple-macos27-ui-kit-preview"
+      ],
+      "visual_evidence_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY"
     },
     {
       "component_id": "visual.font-weights",
@@ -1894,14 +2354,17 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.sidebar"
+        "g27-14.sidebar",
+        "g27-18.typography"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.line-heights",
@@ -1909,13 +2372,17 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.typography"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.iconography",
@@ -1924,7 +2391,12 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.rtl-logical"
+        "g27-14.rtl-logical",
+        "g27-18.apple-kit",
+        "g27-18.catalog-index",
+        "g27-18.catalog-license",
+        "g27-18.icon-extraction",
+        "g27-18.sf-symbols-version"
       ],
       "visual_ids": [
         "menus",
@@ -1940,7 +2412,14 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "apple-macos27-ui-kit-preview",
+        "macos27-icon-appstore-preview",
+        "macos27-icon-maps-preview",
+        "macos27-icon-siri-preview"
+      ],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.sf-symbols",
@@ -1948,13 +2427,19 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.catalog-index",
+        "g27-18.catalog-license",
+        "g27-18.sf-symbols-version"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.selection-styles",
@@ -1965,7 +2450,8 @@
       "claim_ids": [
         "g27-14.sidebar",
         "g27-17.menu-state",
-        "g27-17.outline"
+        "g27-17.outline",
+        "g27-18.apple-kit"
       ],
       "visual_ids": [
         "spotlight-results",
@@ -1975,7 +2461,11 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "apple-macos27-ui-kit-preview"
+      ],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.focus-indicator",
@@ -1989,7 +2479,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.light-appearance",
@@ -1997,7 +2489,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.color"
+      ],
       "visual_ids": [
         "gallery-133"
       ],
@@ -2005,7 +2499,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "visual.dark-appearance",
@@ -2013,7 +2509,10 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.apple-kit",
+        "g27-18.color"
+      ],
       "visual_ids": [
         "appearance"
       ],
@@ -2021,7 +2520,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.high-contrast",
@@ -2030,14 +2531,17 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.ax-display"
+        "g27-14.ax-display",
+        "g27-18.color"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.reduced-transparency",
@@ -2053,7 +2557,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.responsive-layout",
@@ -2061,13 +2567,18 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.apple-kit",
+        "g27-18.layout"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "visual.visual-hierarchy",
@@ -2075,7 +2586,10 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.layout",
+        "g27-18.web-scanner-limit"
+      ],
       "visual_ids": [
         "photos-toolbar"
       ],
@@ -2083,7 +2597,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "visual.depth",
@@ -2091,7 +2607,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.materials"
+      ],
       "visual_ids": [
         "photos-windows",
         "finder-sidebar-27"
@@ -2100,7 +2618,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "window.lifecycle",
@@ -2118,7 +2638,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.focus",
@@ -2138,7 +2660,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "window.z-order",
@@ -2153,7 +2677,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.stacking",
@@ -2168,7 +2694,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.active-and-inactive-windows",
@@ -2183,7 +2711,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.traffic-lights",
@@ -2192,7 +2722,9 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.editorial-comparisons"
+      ],
       "visual_ids": [
         "photos-toolbar"
       ],
@@ -2200,7 +2732,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "window.title-bar",
@@ -2210,7 +2744,11 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.scroll-edge"
+        "g27-14.scroll-edge",
+        "g27-18.capture-automation",
+        "g27-18.naturo-limit",
+        "g27-18.web-scanner-limit",
+        "g27-18.editorial-comparisons"
       ],
       "visual_ids": [
         "finder-windows"
@@ -2219,7 +2757,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "window.toolbar",
@@ -2231,7 +2771,11 @@
       "claim_ids": [
         "g27-14.sidebar",
         "g27-14.scroll-edge",
-        "g27-17.disclosure"
+        "g27-17.disclosure",
+        "g27-18.apple-kit",
+        "g27-18.materials",
+        "g27-18.capture-automation",
+        "g27-18.editorial-comparisons"
       ],
       "visual_ids": [
         "glass",
@@ -2244,7 +2788,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "window.shadow",
@@ -2259,7 +2805,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.resize",
@@ -2274,7 +2822,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.drag",
@@ -2289,7 +2839,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.minimize",
@@ -2306,7 +2858,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.fill",
@@ -2321,7 +2875,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.zoom",
@@ -2336,7 +2892,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.full-screen",
@@ -2353,7 +2911,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.split-view",
@@ -2368,7 +2928,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.tiling",
@@ -2385,7 +2947,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "window.tabs",
@@ -2400,7 +2964,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.sheets",
@@ -2419,7 +2985,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.modal-windows",
@@ -2438,7 +3006,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "window.popovers",
@@ -2455,7 +3025,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.floating-panels",
@@ -2470,7 +3042,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.utility-windows",
@@ -2485,7 +3059,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "window.multiple-displays",
@@ -2494,7 +3070,10 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.layout",
+        "g27-18.backing-scale"
+      ],
       "visual_ids": [
         "displays"
       ],
@@ -2502,7 +3081,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "window.restoration",
@@ -2519,7 +3100,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.hover",
@@ -2539,7 +3122,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.pointer-enter",
@@ -2551,14 +3136,17 @@
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
         "g27-14.hit-test",
-        "g27-17.tracking"
+        "g27-17.tracking",
+        "g27-18.motion"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.pointer-leave",
@@ -2574,7 +3162,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.pressed-state",
@@ -2586,14 +3176,17 @@
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
         "g27-14.glass-press",
-        "g27-17.release"
+        "g27-17.release",
+        "g27-18.motion"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.button-feedback",
@@ -2606,14 +3199,17 @@
       "claim_ids": [
         "g27-14.glass-press",
         "g27-17.release",
-        "g27-17.continuous"
+        "g27-17.continuous",
+        "g27-18.motion"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.focus-change",
@@ -2629,7 +3225,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.dock-magnification",
@@ -2639,13 +3237,17 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.motion"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.app-launch-bounce",
@@ -2661,7 +3263,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.minimize",
@@ -2677,7 +3281,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.window-opening",
@@ -2687,13 +3293,17 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.motion"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.window-closing",
@@ -2703,13 +3313,17 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.motion"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.genie-effect",
@@ -2725,7 +3339,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.scale-effect",
@@ -2741,7 +3357,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.full-screen",
@@ -2757,7 +3375,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.space-switching",
@@ -2773,7 +3393,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.mission-control",
@@ -2789,7 +3411,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.menu-expansion",
@@ -2799,13 +3423,17 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.motion"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.notification-appearance",
@@ -2821,7 +3449,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.widget-transition",
@@ -2837,7 +3467,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.scroll-physics",
@@ -2855,7 +3487,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.elastic-overscroll",
@@ -2871,7 +3505,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.drag-and-drop",
@@ -2887,7 +3523,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.selection",
@@ -2903,7 +3541,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.loading",
@@ -2919,7 +3559,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.progress",
@@ -2937,7 +3579,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.cursor-change",
@@ -2948,14 +3592,17 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-17.tracking"
+        "g27-17.tracking",
+        "g27-18.motion"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.wallpaper-transition",
@@ -2971,7 +3618,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.idle",
@@ -2987,7 +3636,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.interruption",
@@ -2997,13 +3648,17 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.motion"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.gesture-driven-animation",
@@ -3014,14 +3669,17 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.ax-motion"
+        "g27-14.ax-motion",
+        "g27-18.motion"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "motion.reduced-motion",
@@ -3032,14 +3690,17 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.ax-motion"
+        "g27-14.ax-motion",
+        "g27-18.motion"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.keyboard",
@@ -3053,7 +3714,9 @@
         "g27-14.tab-loop",
         "g27-14.rtl-physical",
         "g27-17.text-input",
-        "g27-17.key-routing"
+        "g27-17.key-routing",
+        "g27-18.capture-automation",
+        "g27-18.naturo-limit"
       ],
       "visual_ids": [
         "gallery-152"
@@ -3062,7 +3725,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "input.mouse",
@@ -3073,7 +3738,9 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.hit-test"
+        "g27-14.hit-test",
+        "g27-18.capture-automation",
+        "g27-18.naturo-limit"
       ],
       "visual_ids": [
         "gallery-153"
@@ -3082,7 +3749,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "input.trackpad",
@@ -3092,7 +3761,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.capture-automation"
+      ],
       "visual_ids": [
         "gallery-154"
       ],
@@ -3100,7 +3771,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "input.multi-touch",
@@ -3115,7 +3788,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.force-touch",
@@ -3130,7 +3805,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.haptic-feedback",
@@ -3145,7 +3822,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.pointer-acceleration",
@@ -3160,7 +3839,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.scroll-direction",
@@ -3175,7 +3856,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.momentum-scrolling",
@@ -3190,7 +3873,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.gesture-thresholds",
@@ -3205,7 +3890,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.keyboard-shortcuts",
@@ -3220,7 +3907,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.modifier-keys",
@@ -3235,7 +3924,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.drag-and-drop",
@@ -3250,7 +3941,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.text-selection",
@@ -3269,7 +3962,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.clipboard",
@@ -3284,7 +3979,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.double-click",
@@ -3299,7 +3996,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.long-press",
@@ -3314,7 +4013,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.secondary-click",
@@ -3329,7 +4030,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.voice-control",
@@ -3344,7 +4047,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.dictation",
@@ -3362,7 +4067,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "input.input-sources",
@@ -3379,7 +4086,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "input.accessibility-input",
@@ -3394,7 +4103,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.finder",
@@ -3406,7 +4117,11 @@
       "claim_ids": [
         "g27-14.sidebar",
         "g27-17.save-panel",
-        "g27-17.outline"
+        "g27-17.outline",
+        "g27-18.layout",
+        "g27-18.capture-automation",
+        "g27-18.web-scanner-limit",
+        "g27-18.editorial-comparisons"
       ],
       "visual_ids": [
         "finder-windows",
@@ -3424,7 +4139,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "app.safari",
@@ -3447,7 +4164,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.preview",
@@ -3466,7 +4185,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "app.notes",
@@ -3483,7 +4204,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.reminders",
@@ -3500,7 +4223,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.calendar",
@@ -3518,7 +4243,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.mail",
@@ -3537,7 +4264,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.messages",
@@ -3554,7 +4283,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.facetime",
@@ -3571,7 +4302,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.photos",
@@ -3580,7 +4313,9 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.editorial-comparisons"
+      ],
       "visual_ids": [
         "photos-toolbar",
         "photos-windows",
@@ -3590,7 +4325,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "app.music",
@@ -3608,7 +4345,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.tv",
@@ -3626,7 +4365,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.podcasts",
@@ -3644,7 +4385,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.books",
@@ -3661,7 +4404,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.maps",
@@ -3670,7 +4415,9 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.icon-extraction"
+      ],
       "visual_ids": [
         "gallery-069"
       ],
@@ -3678,7 +4425,11 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "macos27-icon-maps-preview"
+      ],
+      "visual_evidence_status": "EXTRACTED_ICON_PREVIEW_LINK_ONLY"
     },
     {
       "component_id": "app.contacts",
@@ -3695,7 +4446,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.calculator",
@@ -3712,7 +4465,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.clock",
@@ -3729,7 +4484,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.weather",
@@ -3746,7 +4503,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.freeform",
@@ -3761,7 +4520,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.journal",
@@ -3776,7 +4537,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.terminal",
@@ -3791,7 +4554,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.activity-monitor",
@@ -3808,7 +4573,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.disk-utility",
@@ -3825,7 +4592,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.console",
@@ -3842,7 +4611,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.migration-assistant",
@@ -3857,7 +4628,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.time-machine",
@@ -3874,7 +4647,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.screenshot",
@@ -3889,7 +4664,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.quicktime-player",
@@ -3906,7 +4683,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.textedit",
@@ -3924,7 +4703,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.automator",
@@ -3941,7 +4722,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.shortcuts",
@@ -3958,7 +4741,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.voice-memos",
@@ -3975,7 +4760,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.passwords",
@@ -3992,7 +4779,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.app-store",
@@ -4001,7 +4790,9 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.icon-extraction"
+      ],
       "visual_ids": [
         "gallery-049"
       ],
@@ -4009,7 +4800,11 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "macos27-icon-appstore-preview"
+      ],
+      "visual_evidence_status": "EXTRACTED_ICON_PREVIEW_LINK_ONLY"
     },
     {
       "component_id": "app.system-settings",
@@ -4040,7 +4835,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "app.font-book",
@@ -4057,7 +4854,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.keychain-access",
@@ -4072,7 +4871,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.digital-color-meter",
@@ -4087,7 +4888,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.audio-midi-setup",
@@ -4102,7 +4905,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.chess",
@@ -4119,7 +4924,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.dictionary",
@@ -4136,7 +4943,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.home",
@@ -4151,7 +4960,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.image-capture",
@@ -4166,7 +4977,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.photo-booth",
@@ -4183,7 +4996,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.stocks",
@@ -4200,7 +5015,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.news",
@@ -4217,7 +5034,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.games",
@@ -4232,7 +5051,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.find-my",
@@ -4249,7 +5070,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.tips",
@@ -4266,7 +5089,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.siri",
@@ -4275,7 +5100,9 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.icon-extraction"
+      ],
       "visual_ids": [
         "ask-siri",
         "gallery-034",
@@ -4286,7 +5113,11 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [
+        "macos27-icon-siri-preview"
+      ],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "app.image-playground",
@@ -4301,7 +5132,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.colorsync-utility",
@@ -4316,7 +5149,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.grapher",
@@ -4331,7 +5166,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.script-editor",
@@ -4348,7 +5185,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.system-information",
@@ -4365,7 +5204,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.wireless-diagnostics",
@@ -4380,7 +5221,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.screen-sharing",
@@ -4395,7 +5238,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.bluetooth-file-exchange",
@@ -4410,7 +5255,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.voiceover-utility",
@@ -4425,7 +5272,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.feedback-assistant",
@@ -4440,7 +5289,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.print-center",
@@ -4455,7 +5306,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.apfs",
@@ -4470,7 +5323,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.hierarchy",
@@ -4488,7 +5343,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "fs.permissions",
@@ -4503,7 +5360,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.metadata",
@@ -4521,7 +5380,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "fs.extended-attributes",
@@ -4536,7 +5397,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.tags",
@@ -4552,7 +5415,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.finder-search",
@@ -4570,7 +5435,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "fs.spotlight-indexing",
@@ -4588,7 +5455,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "fs.quick-look",
@@ -4606,7 +5475,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "fs.file-previews",
@@ -4624,7 +5495,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "fs.file-associations",
@@ -4639,7 +5512,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.trash",
@@ -4657,7 +5532,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "fs.aliases",
@@ -4672,7 +5549,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.symbolic-links",
@@ -4687,7 +5566,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.copy",
@@ -4705,7 +5586,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "fs.move",
@@ -4720,7 +5603,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.conflicts",
@@ -4738,7 +5623,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "fs.packages",
@@ -4753,7 +5640,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.bundles",
@@ -4768,7 +5657,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.dmg",
@@ -4783,7 +5674,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.pkg",
@@ -4798,7 +5691,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.snapshots",
@@ -4813,7 +5708,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.backup",
@@ -4828,7 +5725,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.recovery",
@@ -4843,7 +5742,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.external-storage",
@@ -4858,7 +5759,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "fs.icloud-drive",
@@ -4873,7 +5776,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.launchd",
@@ -4889,7 +5794,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.daemons",
@@ -4905,7 +5812,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.agents",
@@ -4921,7 +5830,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.launch-services",
@@ -4937,7 +5848,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.user-notifications",
@@ -4953,7 +5866,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.background-tasks",
@@ -4972,7 +5887,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "service.login-items",
@@ -4988,7 +5905,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.printing",
@@ -5008,7 +5927,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "service.screen-sharing",
@@ -5024,7 +5945,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.software-update",
@@ -5040,7 +5963,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.network-configuration",
@@ -5056,7 +5981,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.time-synchronization",
@@ -5072,7 +5999,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "service.power-management",
@@ -5090,7 +6019,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.boot",
@@ -5106,7 +6037,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.sleep",
@@ -5121,7 +6054,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.wake",
@@ -5136,7 +6071,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.shutdown",
@@ -5151,7 +6088,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.restart",
@@ -5166,7 +6105,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.battery-management",
@@ -5186,7 +6127,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "hw.thermal-management",
@@ -5201,7 +6144,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.fan-behavior",
@@ -5216,7 +6161,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.power-modes",
@@ -5231,7 +6178,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.display-scaling",
@@ -5241,7 +6190,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-18.backing-scale"
+      ],
       "visual_ids": [
         "displays"
       ],
@@ -5249,7 +6200,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "hw.retina-rendering",
@@ -5260,14 +6213,17 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.m6-display"
+        "g27-14.m6-display",
+        "g27-18.backing-scale"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.hdr",
@@ -5286,7 +6242,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.true-tone",
@@ -5304,7 +6262,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.night-shift",
@@ -5322,7 +6282,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.adaptive-refresh-rate",
@@ -5343,7 +6305,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "hw.external-displays",
@@ -5364,7 +6328,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "hw.bluetooth",
@@ -5382,7 +6348,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "hw.wi-fi",
@@ -5401,7 +6369,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "hw.audio-devices",
@@ -5416,7 +6386,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.microphone",
@@ -5431,7 +6403,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.camera",
@@ -5446,7 +6420,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.touch-id",
@@ -5464,7 +6440,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "hw.notch-aware-layout",
@@ -5480,7 +6458,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.keyboard-backlight",
@@ -5496,7 +6476,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.charging",
@@ -5511,7 +6493,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.lid",
@@ -5526,7 +6510,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.device-connection",
@@ -5541,7 +6527,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "hw.device-disconnection",
@@ -5559,7 +6547,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "security.secure-boot",
@@ -5575,7 +6565,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.filevault",
@@ -5592,7 +6584,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.gatekeeper",
@@ -5609,7 +6603,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.xprotect",
@@ -5625,7 +6621,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.sip",
@@ -5641,7 +6639,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.app-sandbox",
@@ -5657,7 +6657,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.tcc",
@@ -5673,7 +6675,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.keychain",
@@ -5689,7 +6693,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.code-signing",
@@ -5705,7 +6711,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.notarization",
@@ -5721,7 +6729,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.secure-enclave",
@@ -5737,7 +6747,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.app-permissions",
@@ -5757,7 +6769,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "security.privacy-indicators",
@@ -5774,7 +6788,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.authentication-dialogs",
@@ -5791,7 +6807,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.system-updates",
@@ -5808,7 +6826,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.recovery-environment",
@@ -5825,7 +6845,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "security.signed-system-volume",
@@ -5841,7 +6863,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.continuity",
@@ -5856,7 +6880,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.handoff",
@@ -5871,7 +6897,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.universal-clipboard",
@@ -5886,7 +6914,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.airdrop",
@@ -5902,7 +6932,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.airplay",
@@ -5917,7 +6949,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.sidecar",
@@ -5933,7 +6967,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.universal-control",
@@ -5948,7 +6984,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.iphone-mirroring",
@@ -5967,7 +7005,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "ecosystem.continuity-camera",
@@ -5982,7 +7022,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.instant-hotspot",
@@ -5997,7 +7039,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.icloud",
@@ -6015,7 +7059,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "ecosystem.apple-account",
@@ -6033,7 +7079,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "ecosystem.find-my",
@@ -6048,7 +7096,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.siri",
@@ -6067,7 +7117,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "ecosystem.apple-intelligence",
@@ -6083,7 +7135,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.writing-tools",
@@ -6101,7 +7155,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "ecosystem.notification-intelligence",
@@ -6116,7 +7172,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ecosystem.visual-intelligence",
@@ -6134,7 +7192,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "ecosystem.private-cloud-compute",
@@ -6149,7 +7209,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.voiceover",
@@ -6164,7 +7226,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.voice-control",
@@ -6179,7 +7243,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.zoom",
@@ -6194,7 +7260,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.switch-control",
@@ -6209,7 +7277,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.full-keyboard-access",
@@ -6229,7 +7299,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "ax.reduced-motion",
@@ -6246,7 +7318,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.increased-contrast",
@@ -6263,7 +7337,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.reduced-transparency",
@@ -6280,7 +7356,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.color-filters",
@@ -6297,7 +7375,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.live-captions",
@@ -6312,7 +7392,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.rtl-layout",
@@ -6332,7 +7414,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.arabic-support",
@@ -6350,7 +7434,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.internationalization",
@@ -6367,7 +7453,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.language-switching",
@@ -6382,7 +7470,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "ax.regional-formatting",
@@ -6397,7 +7487,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "sound.startup-chime",
@@ -6412,7 +7504,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "sound.alert-sounds",
@@ -6430,7 +7524,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "sound.volume-feedback",
@@ -6445,7 +7541,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "sound.trash-sound",
@@ -6460,7 +7558,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "sound.notifications",
@@ -6475,7 +7575,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "sound.device-audio-routing",
@@ -6490,7 +7592,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "sound.accessibility-audio",
@@ -6505,7 +7609,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "OPEN",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.no-windows",
@@ -6519,7 +7625,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.active-application-menu",
@@ -6534,7 +7642,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.close-vs-quit",
@@ -6553,7 +7663,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
       "component_id": "edge.contextual-cursor",
@@ -6567,7 +7679,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.unresponsive-window",
@@ -6584,7 +7698,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "edge.menu-at-screen-edge",
@@ -6599,7 +7715,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.restore-window-position",
@@ -6615,7 +7733,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.backdrop-appearance",
@@ -6630,7 +7750,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.display-disconnect",
@@ -6644,7 +7766,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.gesture-conflict",
@@ -6658,7 +7782,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.concurrent-animations",
@@ -6672,7 +7798,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.invalid-drop",
@@ -6686,7 +7814,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.error-recovery",
@@ -6700,7 +7830,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.empty-state",
@@ -6715,7 +7847,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.weak-connectivity",
@@ -6729,7 +7863,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.low-battery",
@@ -6743,7 +7879,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.user-privileges",
@@ -6757,7 +7895,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "edge.screen-size-and-accessibility",
@@ -6772,7 +7912,9 @@
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.system-1-0",
@@ -6786,7 +7928,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.classic-mac-os",
@@ -6800,7 +7944,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.nextstep",
@@ -6814,7 +7960,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.mac-os-x",
@@ -6828,7 +7976,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.os-x",
@@ -6842,7 +7992,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.macos",
@@ -6856,7 +8008,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.powerpc-to-intel",
@@ -6870,7 +8024,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.intel-to-apple-silicon",
@@ -6884,7 +8040,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "history.golden-gate",
@@ -6898,7 +8056,9 @@
       "architecture_requirement": "OPEN",
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.stickies",
@@ -6918,7 +8078,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "CURRENT_GUIDE_LISTED"
+      "availability": "CURRENT_GUIDE_LISTED",
+      "reference_assets": [],
+      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
       "component_id": "app.magnifier",
@@ -6936,7 +8098,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "CURRENT_GUIDE_LISTED"
+      "availability": "CURRENT_GUIDE_LISTED",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.directory-utility",
@@ -6955,7 +8119,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "CURRENT_GUIDE_LISTED"
+      "availability": "CURRENT_GUIDE_LISTED",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.dvd-player",
@@ -6973,7 +8139,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "CURRENT_GUIDE_LISTED"
+      "availability": "CURRENT_GUIDE_LISTED",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.phone",
@@ -6992,7 +8160,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "CURRENT_GUIDE_LISTED"
+      "availability": "CURRENT_GUIDE_LISTED",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.imovie",
@@ -7010,7 +8180,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "OPTIONAL_APP"
+      "availability": "OPTIONAL_APP",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.garageband",
@@ -7028,7 +8200,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "OPTIONAL_APP"
+      "availability": "OPTIONAL_APP",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.pages",
@@ -7046,7 +8220,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "OPTIONAL_APP"
+      "availability": "OPTIONAL_APP",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.numbers",
@@ -7064,7 +8240,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "OPTIONAL_APP"
+      "availability": "OPTIONAL_APP",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.keynote",
@@ -7082,7 +8260,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "OPTIONAL_APP"
+      "availability": "OPTIONAL_APP",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.airport-utility",
@@ -7101,7 +8281,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "LEGACY_UPGRADE_RETAINED"
+      "availability": "LEGACY_UPGRADE_RETAINED",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     },
     {
       "component_id": "app.boot-camp-assistant",
@@ -7120,7 +8302,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "availability": "LEGACY_INTEL_ONLY"
+      "availability": "LEGACY_INTEL_ONLY",
+      "reference_assets": [],
+      "visual_evidence_status": "MISSING"
     }
   ]
 }

@@ -3,17 +3,18 @@
 Reference: 27.2.1 (26B131), 2026-11-09; verified 2026-12-01. Apple lists 27.3 beta 2 (26C5047e), Nov 16, separately. This is a research index, NOT full coverage or acceptance. Read the existing [experience plan](../G27_EXPERIENCE_PLAN.md).
 
 ## AI retrieval contract
-Join the exact component ID in [component evidence routes](g27-component-evidence.json) to the specification, [source directory](g27-source-directory.json) and [visual links](g27-visual-links.json). Route = discovery lead, not proof. Open the precise source before asserting a feature; resolve versions, hardware, region, account and accessibility. DIRECT_IMAGE_INSPECTED means an editorial image was opened and visually inspected; GALLERY_LABEL_ONLY means the publisher lists a named screenshot, not that we retrieved the binary. No captures are calibrated to 26B131. Do not infer motion, pixel dimensions, alpha or timing from compressed images. No third-party images or fonts redistributed. No digests invented. Record image provenance and license before retaining copies.
+Join the exact component ID in [component evidence routes](g27-component-evidence.json) to the specification, [source directory](g27-source-directory.json) and [visual links](g27-visual-links.json). Route = discovery lead, not proof. Open the precise source before asserting a feature; resolve versions, hardware, region, account and accessibility. DIRECT_IMAGE_INSPECTED means an editorial image was opened and visually inspected; GALLERY_LABEL_ONLY is only a selector, not a media file. The 156 legacy selectors now have route_verification=UNVERIFIED because the current parent archive index lists macOS 26 as newest and the macOS 27 route could not be verified. No captures are calibrated to 26B131. Do not infer motion, pixel dimensions, alpha or timing from compressed images. No third-party images or fonts redistributed. No digests invented. Record image provenance and license before retaining copies.
 
 | Metric | Count |
 |---|---:|
-| sources | 48 |
-| direct_images | 13 |
-| gallery_selectors | 155 |
-| components | 378 |
+| source routes | 124 |
+| direct_images | 15 |
+| gallery_selectors | 156 |
+| components | 390 |
 | component_direct | 37 |
-| component_gallery | 78 |
-| component_missing | 263 |
+| component_gallery (unverified only) | 77 |
+| component_missing | 270 |
+| component_reference_only | 6 |\n| verified_gallery_images | 0 |\n| new reference image links | 4 |
 
 ## Source directory
 - [release](https://developer.apple.com/news/releases/) — official; DIRECT_TEXT. Stable and beta build separation; 27.2.1 26B131 Nov 9; 27.3 beta 2 Nov 16.
@@ -30,7 +31,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 - [compat](https://support.apple.com/en-us/127255) — official; INDEXED. Apple silicon compatibility; model-specific features differ.
 - [security](https://support.apple.com/en-by/149718) — official; INDEXED. 27.2.1 security fixes.
 - [enterprise](https://support.apple.com/en-us/148830) — official; INDEXED. 27 managed-device variants.
-- [gallery](https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/) — independent-gallery; DIRECT_TEXT. Named screenshot gallery; direct media URLs not exposed by parser; point build unknown.
+- [gallery](https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/) — independent-gallery; UNVERIFIED_ROUTE. Target route not verified; current [parent index](https://512pixels.net/projects/aqua-screenshot-library/) lists macOS 26 Tahoe as newest; 156 selectors are not images.
 - [gallery-compare](https://512pixels.net/projects/aqua-screenshot-library/compare/) — independent-gallery; DIRECT_TEXT. Historical visual comparison.
 - [macstories](https://www.macstories.net/stories/macos-27-the-macstories-review/) — independent-review; DIRECT_TEXT. 15-page review TOC; selected pages 2, 10, 13 inspected.
 - [macstories-design](https://www.macstories.net/stories/macos-27-the-macstories-review/2/) — independent-review; DIRECT_TEXT. Menu icon restraint, toolbar and transparency.
@@ -85,3 +86,13 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 
 ## Remaining gaps
 Every row remains OPEN for measured acceptance. For each component, record state, layout, geometry, type, material, input, motion, persistence, service/security boundary, accessibility, RTL, display scale and error paths. Nonvisual internals need trace/API evidence, not screenshots. Capture 26B131 native frames with hardware, color space, scale, timing, uncertainty, hash and license. Use explicit nulls for unknowns. Investigate all app manuals, remaining review chapters, individual screenshots, and compare the stable release with Fedora using matched scenarios; do not replace reference data with simulation. No independent reviewer or host measurement here.
+
+## G27-18 source and asset additions
+
+- [Apple macOS 27 UI Kit announcement](https://developer.apple.com/news/?id=e2lxw9l1) — official; expanded component/state coverage, code-aligned naming, resizing and macOS Dark Mode. [Figma](https://www.figma.com/community/file/1651309434229735362/macos-27) · [Sketch](https://www.sketch.com/s/57153a31-3379-4737-8ac6-dbfd6525f052) · [official thumbnail PNG](https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-macOS27_2x.png).
+- [Apple Materials HIG](https://developer.apple.com/design/human-interface-guidelines/materials) · [Color](https://developer.apple.com/design/human-interface-guidelines/color) · [Layout](https://developer.apple.com/design/human-interface-guidelines/layout) · [Typography](https://developer.apple.com/design/human-interface-guidelines/typography) · [Motion](https://developer.apple.com/design/human-interface-guidelines/motion).
+- [AppKit NSVisualEffectView](https://developer.apple.com/documentation/appkit/nsvisualeffectview) · [NSWindow](https://developer.apple.com/documentation/appkit/nswindow) · [backingScaleFactor](https://developer.apple.com/documentation/appkit/nswindow/backingscalefactor).
+- [Third-party Apple Design System catalog](https://github.com/mjmirza/apple-design-system) — discovery only; conflicting README badge, LICENSE and NOTICE terms; do not run its scripts or ingest as licensed data until resolved.
+- [Extracted macOS 27 icons](https://github.com/ljmng7/macOS27-system-icons/tree/main/Application%20Icons) — 49 reconstructed packages; three linked previews; no exact build or redistribution rights.
+- [pyguitest](https://github.com/ctrondlp/pyguitest) — beta cross-platform test-harness candidate; its documented Mac validation is one Mac 26 machine. [Naturo](https://github.com/AcePeak/naturo) is Windows-first; [Visual Regression Scanner](https://github.com/michaelblaess/visual-regression-scanner) is web/Playwright-only.
+- [Full G27-18 audit, all 19 image links and measurement contract](../G27_18_VISUAL_MEASUREMENT.md).

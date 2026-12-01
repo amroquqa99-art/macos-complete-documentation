@@ -54,3 +54,4 @@
 - [G27-16 scoped native application inventory](G27_16_NATIVE_INVENTORY.md) · [Machine-readable register](21_EVIDENCE_LIBRARY/g27-native-inventory.json)
 
 - [G27-17 control microstates](G27_17_CONTROL_MICROSTATES.md) · [Machine-readable fixture register](23_DESIGN_TOKENS/g27-control-microstates.json)
+- [G27-18 visual measurement and image source audit](G27_18_VISUAL_MEASUREMENT.md) · [Visual reference registry](23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol (45 fixtures)](23_DESIGN_TOKENS/g27-18-measurement-protocol.json)

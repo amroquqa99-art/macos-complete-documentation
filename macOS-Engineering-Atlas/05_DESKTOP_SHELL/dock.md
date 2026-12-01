@@ -46,3 +46,9 @@
 Candidate Linux contract: Keep pinned shortcut, open windows, foreground process, background work, notification-once and badge as orthogonal states. Never infer background work from PID existence alone. Stop requires confirmed service identity and authorization; no arbitrary process killing. Reordering must preserve launch identity.
 
 [Cross-component fixtures and handoff](../G27_02_SHELL_CONTRACTS.md). Reference geometry and timing remain unmeasured.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.editorial-comparisons`: Independent reviews provide useful qualitative evidence for Liquid Glass, window corners, title bars, sidebars, toolbars and icons. Their compressed/composite images have unknown calibration and exact point-build capture conditions.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.

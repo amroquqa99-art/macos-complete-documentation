@@ -1,7 +1,7 @@
-# حالة التنفيذ / Checkpoint — 2026-11-30
+# حالة التنفيذ / Checkpoint — 2026-12-01
 
-- ثُبّت بناء Golden Gate وفُصل الـ beta، وفُهرست 378 وحدة مرشحة في 16 نطاقاً. / Baseline and beta recorded separately; 378 candidate components cataloged across 16 sections.
-- 378 من 378 مدخلًا مفهرسًا لها سجل أولي، بعد إضافة تسعة سجلات تاريخية. هذا عدّ للسجلات الأولية؛ اكتمال المواصفات والقياس يتبع مصفوفة القبول. / All 378 catalogued entries have an initial record after nine historical additions. Specification depth and measurements are tracked separately in the acceptance matrix.
+- ثُبّت بناء Golden Gate وفُصل الـ beta، وفُهرست 378 وحدة مرشحة في 16 نطاقاً. / Baseline and beta recorded separately; 390 candidate components cataloged across 16 sections.
+- 390 من 390 مدخلًا مفهرسًا لها سجل أولي، بعد إضافة تسعة سجلات تاريخية. هذا عدّ للسجلات الأولية؛ اكتمال المواصفات والقياس يتبع مصفوفة القبول. / All 390 catalogued entries have an initial record after nine historical additions. Specification depth and measurements are tracked separately in the acceptance matrix.
 - لا تتوفر جلسة macOS لرصد `26B131`. / This environment cannot capture `26B131`.
 - نموذج `nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b` ظهر في فهرس المزوّد. لم يظهر مسار `delegate_task` في الجلسة، فلم يُشغّل النموذج ولم تُختبر قدراته. أسفرت محاولات التوكيل السابقة عن HTTP 429؛ لم تُنجز مراجعة مستقلة ولا عمل D_AI منفّذ. / The model was listed, but no delegation route was exposed and no capability run occurred. Earlier delegate attempts were rate-limited; no independent or D_AI review was completed.
 - جميع المداخل الـ378 لها سجل أولي، وكل سجل يربط حقل الأدلة بسجل SOURCES.json؛ جرى فرض ذلك آليًا. / All catalogued entries have an initial record, each tied to the evidence registry by contract.
@@ -248,3 +248,7 @@ PR #59 merged at a81c44a1ca1250958f46b7a793361a8a53a879bd after Verify Media 467
 ## G27-17 — Control microstates (partial)
 
 PR #60 merged at 13515df756841f047e32db72b2dff6b535cf6246 after Verify Media 46751484409 success. 14 new scoped claims and sources, 24 relations, 16 component records, 38 proposed fixtures for 16 existing controls, six synthetic tests. Registry 712 sources / 1171 claims / 1325 relations; federated source directory 89. Apple indexed API/HIG excerpts checked; not direct native observation. No new image binary, host tests, independent review or D_AI runtime. CI pending.
+
+## G27-18 — Visual reference audit and measurement protocol (partial)
+
+[Visual measurement and source audit](G27_18_VISUAL_MEASUREMENT.md). 35 new source records, 15 claims and 84 evidence relations; 52 component records extended. Global registries: 747 sources / 1186 claims / 1409 relations; federated source directory 124. 15 direct editorial images retained as link-only; 4 new reference image links (one official Apple UI Kit preview and three extracted icon preview paths). **156 legacy 512 Pixels selectors marked UNVERIFIED_ROUTE; verified media from that route remains zero** because the current parent index lists macOS 26 as newest and the macOS 27 target route could not be verified. 45 visual measurement fixtures proposed; 0 reference captures, 0 target captures, 0 accepted. Apple HIG typography values and AppKit coordinate conversion added as design references, not measurements of every stock app. External catalog license mismatch documented; no third-party scripts run. No native Mac, host changes, independent reviewer or D_AI runtime. CI pending.

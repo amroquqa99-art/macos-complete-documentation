@@ -29,3 +29,11 @@ Keep content and functional navigation separate, preserve independent input targ
 Independent implementation boundary: Do not reduce glass to one opacity/blur CSS rule. Candidate pipeline: bounded backdrop sample → diffusion → tint → edge/specular treatment → legible foreground; preserve focus and hit targets separately. Earlier appearance guidance about icon-specific settings is not a universal custom-view API contract. Measure each actual surface and preference combination before assigning values.
 
 [Experience work plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.materials`: Apple separates Liquid Glass as a functional controls/navigation layer from standard content-layer materials. Regular and clear variants serve different backdrops; AppKit material and blending mode are context- and settings-dependent.
+- `g27-18.catalog-index`: The external catalog is useful for discovering Apple HIG component, foundation, pattern and technology names, but each entry must be verified against current Apple primary sources.
+- `g27-18.editorial-comparisons`: Independent reviews provide useful qualitative evidence for Liquid Glass, window corners, title bars, sidebars, toolbars and icons. Their compressed/composite images have unknown calibration and exact point-build capture conditions.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.

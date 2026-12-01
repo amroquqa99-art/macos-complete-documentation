@@ -4267,6 +4267,216 @@
       "url": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators?changes=_6",
       "accessed": "2026-12-01",
       "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-18.apple-resources",
+      "url": "https://developer.apple.com/design/resources/",
+      "accessed": "2026-12-01",
+      "version_scope": "current page 2026-12-01; design kit version 27; not point-build capture"
+    },
+    {
+      "id": "g27-18.apple-design-news",
+      "url": "https://developer.apple.com/design/whats-new/",
+      "accessed": "2026-12-01",
+      "version_scope": "current page 2026-12-01; version naming cross-check required"
+    },
+    {
+      "id": "g27-18.apple-kit-announcement",
+      "url": "https://developer.apple.com/news/?id=e2lxw9l1",
+      "accessed": "2026-12-01",
+      "version_scope": "official announcement; not native runtime"
+    },
+    {
+      "id": "g27-18.apple-materials",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling HIG; not exact 26B131 capture"
+    },
+    {
+      "id": "g27-18.apple-color",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling HIG; values are not fixed screenshot samples"
+    },
+    {
+      "id": "g27-18.apple-layout",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout.md",
+      "accessed": "2026-12-01",
+      "version_scope": "HIG markdown retrieved 2026-12-01; cross-platform with macOS section"
+    },
+    {
+      "id": "g27-18.apple-typography",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography.md",
+      "accessed": "2026-12-01",
+      "version_scope": "HIG markdown retrieved 2026-12-01; design recommendations, not measured app output"
+    },
+    {
+      "id": "g27-18.apple-motion",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/motion.md",
+      "accessed": "2026-12-01",
+      "version_scope": "HIG markdown retrieved 2026-12-01; not a timing table for 26B131"
+    },
+    {
+      "id": "g27-18.apple-macos",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-macos/",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling HIG; updated October 28, 2026"
+    },
+    {
+      "id": "g27-18.appkit-visual-effect",
+      "url": "https://developer.apple.com/documentation/appkit/nsvisualeffectview",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling API documentation; not measured 26B131"
+    },
+    {
+      "id": "g27-18.appkit-window",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling API documentation; not measured 26B131"
+    },
+    {
+      "id": "g27-18.appkit-scale",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/backingscalefactor",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling API documentation; point/pixel conversion reference"
+    },
+    {
+      "id": "g27-18.apple-kit-preview",
+      "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-macOS27_2x.png",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 design-kit preview; not calibrated"
+    },
+    {
+      "id": "g27-18.apple-kit-figma",
+      "url": "https://www.figma.com/community/file/1651309434229735362/macos-27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 UI Kit; link verified from Apple's resource page"
+    },
+    {
+      "id": "g27-18.apple-kit-sketch",
+      "url": "https://www.sketch.com/s/57153a31-3379-4737-8ac6-dbfd6525f052",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 UI Kit; link verified from Apple's resource page"
+    },
+    {
+      "id": "g27-18.design-catalog-readme",
+      "url": "https://github.com/mjmirza/apple-design-system/blob/main/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; third-party catalog"
+    },
+    {
+      "id": "g27-18.design-catalog-license",
+      "url": "https://github.com/mjmirza/apple-design-system/blob/main/LICENSE",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; licensing discrepancy; do not assume reuse rights"
+    },
+    {
+      "id": "g27-18.design-catalog-notice",
+      "url": "https://github.com/mjmirza/apple-design-system/blob/main/NOTICE",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; licensing discrepancy"
+    },
+    {
+      "id": "g27-18.design-catalog-credits",
+      "url": "https://github.com/mjmirza/apple-design-system/blob/main/CREDITS.md",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; third-party explanation, not legal advice"
+    },
+    {
+      "id": "g27-18.gallery-index",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/",
+      "accessed": "2026-12-01",
+      "version_scope": "direct page opened 2026-12-01"
+    },
+    {
+      "id": "g27-18.gallery-compare",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/compare/",
+      "accessed": "2026-12-01",
+      "version_scope": "direct page opened 2026-12-01; not 27 point-build source"
+    },
+    {
+      "id": "g27-18.gallery-27-route",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "accessed": "2026-12-01",
+      "version_scope": "cache miss on direct route; target page and binaries unverified"
+    },
+    {
+      "id": "g27-18.icons-readme",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; exact point build not specified"
+    },
+    {
+      "id": "g27-18.icons-folder",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/tree/main/Application%20Icons",
+      "accessed": "2026-12-01",
+      "version_scope": "directory listing opened; use link-only"
+    },
+    {
+      "id": "g27-18.icon-extractor",
+      "url": "https://github.com/Clayton630/Mac-Icon-Extracor/blob/main/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; macOS-only extraction utility"
+    },
+    {
+      "id": "g27-18.icon-appstore-preview",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/App%20Store.png",
+      "accessed": "2026-12-01",
+      "version_scope": "extracted preview; exact build unknown"
+    },
+    {
+      "id": "g27-18.icon-maps-preview",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/Maps.png",
+      "accessed": "2026-12-01",
+      "version_scope": "extracted preview; exact build unknown"
+    },
+    {
+      "id": "g27-18.icon-siri-preview",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/Siri.png",
+      "accessed": "2026-12-01",
+      "version_scope": "extracted preview; exact build unknown"
+    },
+    {
+      "id": "g27-18.pyguitest-readme",
+      "url": "https://github.com/ctrondlp/pyguitest/blob/main/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; GPL-2.0-or-later; not executed"
+    },
+    {
+      "id": "g27-18.pyguitest-validation",
+      "url": "https://github.com/ctrondlp/pyguitest/blob/main/docs/validation.md",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; test-harness candidate only"
+    },
+    {
+      "id": "g27-18.naturo-readme",
+      "url": "https://github.com/AcePeak/naturo/blob/main/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; MIT; no install"
+    },
+    {
+      "id": "g27-18.visual-regression-scanner-readme",
+      "url": "https://github.com/michaelblaess/visual-regression-scanner/blob/main/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "read 2026-12-01; Apache-2.0; methodology reference only"
+    },
+    {
+      "id": "g27-18.ars-review",
+      "url": "https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/",
+      "accessed": "2026-12-01",
+      "version_scope": "indexed review; exact point build and capture conditions not established"
+    },
+    {
+      "id": "g27-18.sixcolors-review",
+      "url": "https://sixcolors.com/post/2026/09/macos-27-golden-gate-review-bridging-the-tahoe-gap/",
+      "accessed": "2026-12-01",
+      "version_scope": "indexed review; exact point build not established"
+    },
+    {
+      "id": "g27-18.macstories-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/",
+      "accessed": "2026-12-01",
+      "version_scope": "indexed review; exact point build not established"
     }
   ],
   "claims": [
@@ -14848,6 +15058,154 @@
       ],
       "locator": "Progress and activity indicators",
       "statement": "Design guidance distinguishes spinners and progress bars and cautions against distracting shape changes."
+    },
+    {
+      "id": "g27-18.apple-kit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-18.apple-resources",
+        "g27-18.apple-design-news",
+        "g27-18.apple-kit-announcement"
+      ],
+      "locator": "macOS 27 design kit",
+      "statement": "Apple publishes macOS 27 UI Kits for Figma and Sketch. The June 23 announcement specifies Liquid Glass updates, expanded component and state support, naming aligned with code, improved resizing, and macOS Dark Mode."
+    },
+    {
+      "id": "g27-18.materials",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-18.apple-materials",
+        "g27-18.appkit-visual-effect"
+      ],
+      "locator": "Materials and NSVisualEffectView",
+      "statement": "Apple separates Liquid Glass as a functional controls/navigation layer from standard content-layer materials. Regular and clear variants serve different backdrops; AppKit material and blending mode are context- and settings-dependent."
+    },
+    {
+      "id": "g27-18.color",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-18.apple-color"
+      ],
+      "locator": "Semantic system colors",
+      "statement": "Apple advises using semantic dynamic colors rather than hard-coded sampled values; colors adapt to appearance, contrast and environmental context, and can vary across releases and color profiles."
+    },
+    {
+      "id": "g27-18.layout",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-18.apple-layout",
+        "g27-18.apple-macos"
+      ],
+      "locator": "Layout and macOS window composition",
+      "statement": "Apple HIG emphasizes hierarchy, alignment, grouping, progressive disclosure and adaptive resizing. macOS guidance warns against placing critical controls at the bottom edge where windows may be moved offscreen."
+    },
+    {
+      "id": "g27-18.typography",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-18.apple-typography"
+      ],
+      "locator": "macOS typography reference",
+      "statement": "Apple HIG gives macOS 13 pt default and 10 pt minimum text sizes, plus built-in text-style point sizes, line heights and emphasized weights. These are design references, not measurements of every stock app."
+    },
+    {
+      "id": "g27-18.motion",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-18.apple-motion"
+      ],
+      "locator": "Motion and input-dependent feedback",
+      "statement": "Apple says Liquid Glass motion can respond more strongly to direct touch than to trackpad input; motion should be purposeful, brief, optional and cancelable, and respect reduced-motion preferences."
+    },
+    {
+      "id": "g27-18.backing-scale",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-18.appkit-window",
+        "g27-18.appkit-scale"
+      ],
+      "locator": "Points and backing pixels",
+      "statement": "AppKit exposes conversion between window points and backing pixels. backingScaleFactor is 2.0 for high-resolution scaled modes and 1.0 otherwise, but is not physical pixel density and should not drive layout calculations."
+    },
+    {
+      "id": "g27-18.catalog-index",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-18.design-catalog-readme"
+      ],
+      "locator": "Third-party Apple design-system index",
+      "statement": "The external catalog is useful for discovering Apple HIG component, foundation, pattern and technology names, but each entry must be verified against current Apple primary sources."
+    },
+    {
+      "id": "g27-18.catalog-license",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-18.design-catalog-license",
+        "g27-18.design-catalog-notice",
+        "g27-18.design-catalog-credits"
+      ],
+      "locator": "Third-party catalog license discrepancy",
+      "statement": "The catalog README badges claim MIT code and CC BY 4.0 docs, while LICENSE names ORA 2.3 and NOTICE names ORA 1.0. Do not ingest, train on, mirror or reuse the repository until its maintainer resolves the conflicting terms."
+    },
+    {
+      "id": "g27-18.icon-extraction",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-18.icons-readme",
+        "g27-18.icons-folder",
+        "g27-18.icon-extractor"
+      ],
+      "locator": "Extracted macOS 27 app icon reference",
+      "statement": "A third-party repository reports 49 extracted .icon packages and three preview PNGs. It warns reconstructed packages may differ from original Icon Composer source; use as a link-only visual lead, not an exact source asset."
+    },
+    {
+      "id": "g27-18.capture-automation",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-18.pyguitest-readme",
+        "g27-18.pyguitest-validation"
+      ],
+      "locator": "Cross-platform GUI automation candidate",
+      "statement": "pyguitest is a beta desktop automation library with screenshot, accessibility, input and window providers across GNOME/KDE/Hyprland and macOS. Its validation describes one Mac 26 machine; it does not establish macOS 27 behavior."
+    },
+    {
+      "id": "g27-18.naturo-limit",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-18.naturo-readme"
+      ],
+      "locator": "Naturo platform suitability",
+      "statement": "Naturo currently documents Windows 10/11 as its supported primary platform; macOS is coming soon and Linux is a placeholder. Do not select it for this atlas's current native desktop capture workflow."
+    },
+    {
+      "id": "g27-18.web-scanner-limit",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-18.visual-regression-scanner-readme"
+      ],
+      "locator": "Website visual regression tooling boundary",
+      "statement": "Visual Regression Scanner captures Playwright-rendered web pages from sitemaps and performs pixel diffs; it is not a native macOS or GNOME desktop screenshot harness."
+    },
+    {
+      "id": "g27-18.editorial-comparisons",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-18.ars-review",
+        "g27-18.sixcolors-review",
+        "g27-18.macstories-review"
+      ],
+      "locator": "Editorial macOS 27 visual comparisons",
+      "statement": "Independent reviews provide useful qualitative evidence for Liquid Glass, window corners, title bars, sidebars, toolbars and icons. Their compressed/composite images have unknown calibration and exact point-build capture conditions."
+    },
+    {
+      "id": "g27-18.sf-symbols-version",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-18.apple-design-news",
+        "g27-18.apple-resources"
+      ],
+      "locator": "SF Symbols version-label discrepancy",
+      "statement": "Apple's What's New page lists SF Symbols 8 beta (June 8, 2026), while the current Design Resources page labels its download SF Symbols 27. Preserve both labels and verify the downloaded app/package metadata before assigning a single version."
     }
   ]
 }

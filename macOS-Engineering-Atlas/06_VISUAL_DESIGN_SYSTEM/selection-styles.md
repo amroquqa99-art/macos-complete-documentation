@@ -12,3 +12,9 @@
 - `g27-17.outline`: Outline views expose expansion state and may notify selection changes during mouse tracking. Independent Linux candidate: Keep stable item IDs, expansion, focus and selection distinct; cancel stale selection after removal.
 
 [Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.apple-kit`: Apple publishes macOS 27 UI Kits for Figma and Sketch. The June 23 announcement specifies Liquid Glass updates, expanded component and state support, naming aligned with code, improved resizing, and macOS Dark Mode.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.

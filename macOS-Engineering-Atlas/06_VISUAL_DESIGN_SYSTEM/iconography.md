@@ -22,3 +22,13 @@ Independent implementation boundary: Use original or appropriately licensed laye
 Independent Linux candidate: Keep app identity, layered source, mask, badge and render variant independent. Use original artwork and permitted assets; compare 26/27 previews separately from stock capture.
 
 [Typography and display handoff](../G27_07_TYPOGRAPHY_DISPLAY.md). No reference-build measurements.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.apple-kit`: Apple publishes macOS 27 UI Kits for Figma and Sketch. The June 23 announcement specifies Liquid Glass updates, expanded component and state support, naming aligned with code, improved resizing, and macOS Dark Mode.
+- `g27-18.catalog-index`: The external catalog is useful for discovering Apple HIG component, foundation, pattern and technology names, but each entry must be verified against current Apple primary sources.
+- `g27-18.catalog-license`: The catalog README badges claim MIT code and CC BY 4.0 docs, while LICENSE names ORA 2.3 and NOTICE names ORA 1.0. Do not ingest, train on, mirror or reuse the repository until its maintainer resolves the conflicting terms.
+- `g27-18.icon-extraction`: A third-party repository reports 49 extracted .icon packages and three preview PNGs. It warns reconstructed packages may differ from original Icon Composer source; use as a link-only visual lead, not an exact source asset.
+- `g27-18.sf-symbols-version`: Apple's What's New page lists SF Symbols 8 beta (June 8, 2026), while the current Design Resources page labels its download SF Symbols 27. Preserve both labels and verify the downloaded app/package metadata before assigning a single version.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.

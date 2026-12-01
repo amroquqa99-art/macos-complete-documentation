@@ -23,7 +23,7 @@ class SourceFederation(unittest.TestCase):
         ids=[r["id"] for r in self.sources]
         self.assertEqual(len(ids),len(set(ids)))
         self.assertTrue(all(urlsplit(r["url"]).scheme=="https" for r in self.sources))
-        self.assertTrue(all(r["access"] in {"DIRECT_TEXT","INDEXED","INDEXED_429"} for r in self.sources))
+        self.assertTrue(all(r["access"] in {"DIRECT_TEXT","INDEXED","INDEXED_429","UNVERIFIED_ROUTE","LINK_ONLY","DIRECT_IMAGE_INSPECTED","GITHUB_BLOB_PATH_VERIFIED"} for r in self.sources))
 
     def test_visual_metadata(self):
         ids=[r["id"] for r in self.visuals]
@@ -59,10 +59,12 @@ class SourceFederation(unittest.TestCase):
             self.assertEqual(row["reference_build_capture"],"MISSING")
             self.assertEqual(row["behavior_measurement"],"OPEN")
             self.assertEqual(row["implementation_acceptance"],"OPEN")
+            expected_audit="DIRECT_EDITORIAL_IMAGE_UNCALIBRATED" if any(v["access"]=="DIRECT_IMAGE_INSPECTED" for v in expected) else "OFFICIAL_UI_KIT_PREVIEW_ONLY" if "apple-macos27-ui-kit-preview" in row["reference_assets"] else "EXTRACTED_ICON_PREVIEW_LINK_ONLY" if row["reference_assets"] else "UNVERIFIED_GALLERY_ROUTE_ONLY" if any(v["source_id"]=="gallery" for v in expected) else "MISSING"
+            self.assertEqual(row["visual_audit_status"],expected_audit)
 
     def test_recount(self):
         rows=self.mapping["components"]
-        actual=dict(sources=len(self.sources),direct_images=sum(v["access"]=="DIRECT_IMAGE_INSPECTED" for v in self.visuals),gallery_selectors=sum(v["access"]=="GALLERY_LABEL_ONLY" for v in self.visuals),components=len(rows),component_direct=sum(r["visual_status"]=="DIRECT_EDITORIAL_IMAGE" for r in rows),component_gallery=sum(r["visual_status"]=="GALLERY_SELECTOR_ONLY" for r in rows),component_missing=sum(r["visual_status"]=="NO_COMPONENT_IMAGE_YET" for r in rows))
+        actual=dict(sources=len(self.sources),direct_images=sum(v["access"]=="DIRECT_IMAGE_INSPECTED" for v in self.visuals),gallery_selectors=sum(v["access"]=="GALLERY_LABEL_ONLY" for v in self.visuals),components=len(rows),component_direct=sum(r["visual_audit_status"]=="DIRECT_EDITORIAL_IMAGE_UNCALIBRATED" for r in rows),component_gallery=sum(r["visual_audit_status"]=="UNVERIFIED_GALLERY_ROUTE_ONLY" for r in rows),component_missing=sum(r["visual_audit_status"]=="MISSING" for r in rows),gallery_selectors_verified=sum(v.get("route_verification")=="VERIFIED" for v in self.visuals if v["source_id"]=="gallery"),gallery_selectors_unverified=sum(v.get("route_verification")=="UNVERIFIED" for v in self.visuals if v["source_id"]=="gallery"),component_gallery_verified=0,component_gallery_unverified=sum(r["visual_audit_status"]=="UNVERIFIED_GALLERY_ROUTE_ONLY" for r in rows),new_reference_assets=4,component_reference_only=sum(r["visual_audit_status"] in {"OFFICIAL_UI_KIT_PREVIEW_ONLY","EXTRACTED_ICON_PREVIEW_LINK_ONLY"} for r in rows))
         self.assertEqual(self.mapping["stats"],actual)
 
 if __name__=="__main__":

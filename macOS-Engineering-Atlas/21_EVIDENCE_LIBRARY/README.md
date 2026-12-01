@@ -23,3 +23,7 @@ The digest establishes byte identity against the manifest. Source placement supp
 ## G27-16 native inventory
 
 [Scoped native app inventory](g27-native-inventory.json) and [inventory reconciliation](../G27_16_NATIVE_INVENTORY.md). Current totals are computed from the catalog and graph, not earlier checkpoint snapshots. Stickies gallery label linked, no resolved image binary.
+
+## G27-18 visual source audit
+
+[Visual source audit and exact image links](../G27_18_VISUAL_MEASUREMENT.md) · [reference asset registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). The old 156 gallery selectors now carry `route_verification=UNVERIFIED`; they are not images. Current parent archive index shows macOS 26 as newest. Use the typed graph's `visual_evidence_status` as the current override; the older `visual_requirement` field is provisional.

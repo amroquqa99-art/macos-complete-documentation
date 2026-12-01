@@ -12,3 +12,10 @@
 | Verification | `WIN-20`: قارن وضع الامتداد قبل الفصل وبعده، مع تسجيل `frame` و`visibleFrame` لكل شاشة. / Compare extended topology and window bounds before and after output removal. |
 
 **Evidence / الدليل:** `windows.display-work-area`, `dock.display-availability`, `windows.split-setup`. Relocation and animation are unmeasured / إعادة الموضع والحركة غير مقاستين.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.layout`: Apple HIG emphasizes hierarchy, alignment, grouping, progressive disclosure and adaptive resizing. macOS guidance warns against placing critical controls at the bottom edge where windows may be moved offscreen.
+- `g27-18.backing-scale`: AppKit exposes conversion between window points and backing pixels. backingScaleFactor is 2.0 for high-resolution scaled modes and 1.0 otherwise, but is not physical pixel density and should not drive layout calculations.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
