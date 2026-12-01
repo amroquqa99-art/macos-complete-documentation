@@ -7,7 +7,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 
 | Metric | Count |
 |---|---:|
-| source routes | 204 |
+| source routes | 207 |
 | direct_images | 15 |
 | gallery_selectors | 156 |
 | components | 390 |
@@ -18,9 +18,9 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 | verified_gallery_images | 0 |
 | G27-18 reference image links | 4 |
 | G27-22 reference image links | 10 |
-| global source records | 827 |
-| global claims | 1262 |
-| evidence relations | 1677 |
+| global source records | 830 |
+| global claims | 1288 |
+| evidence relations | 1733 |
 
 ## Source directory
 - [release](https://developer.apple.com/news/releases/) — official; DIRECT_TEXT. Stable and beta build separation; 27.2.1 26B131 Nov 9; 27.3 beta 2 Nov 16.
