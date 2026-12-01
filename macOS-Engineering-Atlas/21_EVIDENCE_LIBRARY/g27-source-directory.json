@@ -1841,6 +1841,33 @@
       "notes": "Release-era screenshot reference for the resizable iPhone Mirroring window; not a calibrated capture.",
       "accessed": "2026-12-01",
       "scope": "macOS 27 release-era forum image reference; exact point build unknown."
+    },
+    {
+      "id": "g27-22.developer-iphone-mirroring-tn3210",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/technotes/tn3210-optimizing-your-app-for-iphone-mirroring",
+      "access": "INDEXED",
+      "notes": "TN3210 indirect input, custom sheets/popovers, games, companion biometrics and drag/drop for iPhone Mirroring.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Developer TN3210; macOS 27/iOS 27 app-compatibility guidance"
+    },
+    {
+      "id": "g27-22.developer-ios27-release-notes",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes",
+      "access": "INDEXED",
+      "notes": "Release notes list resolved iPhone Mirroring resize and restart regressions; keep them as historical QA leads.",
+      "accessed": "2026-12-01",
+      "scope": "iOS/iPadOS 27 release notes; release-specific resolved iPhone Mirroring resize regressions"
+    },
+    {
+      "id": "g27-22.developer-wwdc26-uikit-adaptivity",
+      "type": "official",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/278/",
+      "access": "INDEXED",
+      "notes": "WWDC26 app-adaptivity guidance for resizable iPhone Mirroring windows and iOS 27 scene behavior.",
+      "accessed": "2026-12-01",
+      "scope": "WWDC26 UIKit app-adaptivity session; iPhone Mirroring resizable environment"
     }
   ]
 }
