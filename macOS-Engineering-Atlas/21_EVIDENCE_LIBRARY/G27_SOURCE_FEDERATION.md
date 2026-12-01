@@ -13,7 +13,8 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 | components | 390 |
 | component_direct | 37 |
 | component_gallery (unverified only) | 77 |
-| component_missing | 270 |\n| verified_gallery_images | 0 |\n| new reference image links | 4 |
+| component_missing | 270 |
+| component_reference_only | 6 |\n| verified_gallery_images | 0 |\n| new reference image links | 4 |
 
 ## Source directory
 - [release](https://developer.apple.com/news/releases/) — official; DIRECT_TEXT. Stable and beta build separation; 27.2.1 26B131 Nov 9; 27.3 beta 2 Nov 16.
