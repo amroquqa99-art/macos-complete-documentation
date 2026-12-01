@@ -3685,6 +3685,48 @@
       "url": "https://wayland.freedesktop.org/libinput/doc/latest/api/group__event__gesture.html",
       "version_scope": "indexed API excerpt; Linux candidate only",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-04-source.borders",
+      "url": "https://developer.apple.com/documentation/swiftui/environmentvalues/accessibilityshowborders?changes=_7%2C_7",
+      "version_scope": "macOS 27+ SwiftUI setting; indexed official excerpt; direct cache miss",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-04-source.horizontal",
+      "url": "https://developer.apple.com/documentation/appkit/nsscrollview/horizontalscrollelasticity?language=objc",
+      "version_scope": "rolling AppKit API, indexed official excerpt; direct page JS-only",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-04-source.gtk-scroll",
+      "url": "https://docs.gtk.org/gtk4/class.EventControllerScroll.html",
+      "version_scope": "GTK 4.23.3 documentation, directly read; candidate API, installed version unknown",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-04-source.gtk-kinetic",
+      "url": "https://docs.gtk.org/gtk4/method.ScrolledWindow.set_kinetic_scrolling.html",
+      "version_scope": "GTK 4.23.3 documentation, directly read; candidate API",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-04-source.gtk-blur",
+      "url": "https://docs.gtk.org/gtk4/method.Snapshot.push_blur.html",
+      "version_scope": "GTK 4.23.2 documentation, directly read; candidate app-local API",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-04-source.qt-shader",
+      "url": "https://doc.qt.io/qt-6/qml-qtquick-shadereffect.html",
+      "version_scope": "Qt 6.11.1 documentation, directly read; candidate API",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-04-source.fedora",
+      "url": "https://packages.fedoraproject.org/pkgs/gnome-shell/gnome-shell/fedora-45-updates.html",
+      "version_scope": "official package index dated current search; indexed, not host inventory",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -13132,6 +13174,60 @@
       ],
       "locator": "151–167",
       "statement": "Partial multitouch devices and software button regions can limit gesture recognition. This is a Linux capability constraint, not Mac behavior."
+    },
+    {
+      "id": "g27-04.show-borders",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-04-source.borders"
+      ],
+      "locator": "Discussion, indexed",
+      "statement": "macOS 27 provides a dedicated Show Borders preference; custom SwiftUI controls can read the corresponding environment value."
+    },
+    {
+      "id": "g27-04.horizontal-auto",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-04-source.horizontal"
+      ],
+      "locator": "Discussion, indexed",
+      "statement": "AppKit automatic horizontal elasticity permits out-of-bounds scrolling when document width exceeds view width, or the vertical scroller is hidden and horizontal scroller visible. API semantics are not measured scroll physics."
+    },
+    {
+      "id": "g27-04.gtk-scroll-events",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-04-source.gtk-scroll"
+      ],
+      "locator": "Lines 40–49, 69–73",
+      "statement": "GTK distinguishes discrete and continuous scroll events and can emit end-of-scroll velocity with the kinetic flag; scroll units must be checked."
+    },
+    {
+      "id": "g27-04.gtk-touchscreen",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-04-source.gtk-kinetic"
+      ],
+      "locator": "Lines 31–35",
+      "statement": "The documented ScrolledWindow kinetic-scrolling property applies to touchscreen devices. This does not establish equivalence of trackpad trajectories."
+    },
+    {
+      "id": "g27-04.gtk-snapshot",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-04-source.gtk-blur"
+      ],
+      "locator": "Lines 31–44",
+      "statement": "GTK snapshot blur operates on image content recorded until pop; this API alone does not establish cross-window backdrop access."
+    },
+    {
+      "id": "g27-04.qt-shader-fallback",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-04-source.qt-shader"
+      ],
+      "locator": "Lines 33–43",
+      "statement": "Qt Quick ShaderEffect supports custom vertex and fragment shaders but may be unavailable on software rendering backends."
     }
   ]
 }

@@ -893,6 +893,7 @@ motion.cursor-change,motion.tracking,motion
 motion.cursor-change,shell.cursor-appearance,shell
 motion.dock-magnification,dock.geometry-controls,dock
 motion.drag-and-drop,motion.drag-destination,motion
+motion.elastic-overscroll,g27-04.horizontal-auto,g27-04
 motion.elastic-overscroll,motion.scroll-elasticity,motion
 motion.focus-change,visual.focus-ring-api,visual
 motion.focus-change,windows.focus-separation,windows
@@ -927,6 +928,8 @@ motion.reduced-motion,motion.l07-reduce,motion
 motion.reduced-motion,motion.reduced,motion
 motion.scale-effect,dock.presentation,dock
 motion.scale-effect,motion.dock-effect-names,motion
+motion.scroll-physics,g27-04.gtk-scroll-events,g27-04
+motion.scroll-physics,g27-04.gtk-touchscreen,g27-04
 motion.scroll-physics,motion.gesture-phase,motion
 motion.scroll-physics,motion.scroll-momentum,motion
 motion.selection,motion.table-selection,motion
@@ -1065,8 +1068,11 @@ sound.volume-feedback,sound.alert,sound
 sound.volume-feedback,sound.settings,sound
 visual.accent-colors,visual.accent-api,visual
 visual.alignment,visual.layout-adaptivity,visual
+visual.blur,g27-04.gtk-snapshot,g27-04
+visual.blur,g27-04.qt-shader-fallback,g27-04
 visual.blur,visual.l07b-backdrop-domain,visual
 visual.blur,visual.material-usage,visual
+visual.borders,g27-04.show-borders,g27-04
 visual.borders,visual.display-settings,visual
 visual.color,visual.color-adaptivity,visual
 visual.corner-radii,g27.concentric,g27

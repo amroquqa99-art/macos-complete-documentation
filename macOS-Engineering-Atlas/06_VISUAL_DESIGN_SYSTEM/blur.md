@@ -9,3 +9,12 @@
 ## L07b — Backdrop sampling ownership
 
 `visual.l07b-backdrop-domain` distinguishes AppKit's standard-material within-window and behind-window modes. The former samples content inside the same window; the latter depends on desktop or other-window content. Do not assume SwiftUI glass uses identical internal rendering. Test both domains with distinct synthetic patterns, then capture toolbars and popovers separately.
+
+## G27-04 — Rendering and motion contracts (partial)
+
+- `g27-04.gtk-snapshot`: GTK snapshot blur operates on image content recorded until pop; this API alone does not establish cross-window backdrop access.
+- `g27-04.qt-shader-fallback`: Qt Quick ShaderEffect supports custom vertex and fragment shaders but may be unavailable on software rendering backends.
+
+Independent candidate: Only sample authorized scene content; ordinary apps use their own texture domain. Probe compositor support separately and fall back to opaque semantic material if shader fails. Do not infer Apple's kernel.
+
+[Calibration and rendering handoff](../G27_04_VISUAL_MOTION_RENDERING_CONTRACTS.md). Reference measurements remain UNKNOWN.
