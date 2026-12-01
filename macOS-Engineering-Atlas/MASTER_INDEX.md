@@ -51,3 +51,4 @@
 - [G27-14 typed evidence and interaction contracts](G27_14_TYPED_EVIDENCE_AND_INTERACTION.md) · [Machine-readable typed graph](21_EVIDENCE_LIBRARY/g27-typed-evidence.json)
 
 - [G27-15 Native app state contracts and gallery resolver](G27_15_NATIVE_APP_STATES_AND_GALLERY.md)
+- [G27-16 scoped native application inventory](G27_16_NATIVE_INVENTORY.md) · [Machine-readable register](21_EVIDENCE_LIBRARY/g27-native-inventory.json)
