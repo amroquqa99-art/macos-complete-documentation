@@ -36,3 +36,9 @@ Independent Linux candidate: Map roles to measured metrics rather than copying n
 - `g27-19.sidebar-sizing-behavior`: macOS sidebars have small, medium and large sizes affecting row height, text and glyph size; users can change sidebar icon size in General settings. Sidebars may collapse as windows shrink; do not place critical actions at the bottom.
 
 [Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
+
+## G27-21 — Dock, system overlays and Spotlight
+
+- `g27-21.siri-ai-language-matrix`: Apple Intelligence lists 15 supported languages; Siri AI beta starts with English, French, Japanese, Korean, Portuguese and Spanish. Arabic is absent from both published lists; keep Arabic UI localization separate from Siri AI capability.
+
+[System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
