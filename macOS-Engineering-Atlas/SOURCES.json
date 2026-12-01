@@ -3643,6 +3643,48 @@
       "url": "https://gjs.guide/extensions/review-guidelines/review-guidelines.html",
       "version_scope": "direct guide lines 89–95, 213–305, 364–373, 432–441; Linux implementation guidance only",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-03-source.notifications",
+      "url": "https://support.apple.com/en-ca/guide/mac-help/mh40609/27/mac/27",
+      "version_scope": "27 family; direct lines 269–288",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-03-source.grouping",
+      "url": "https://support.apple.com/en-ca/guide/mac-help/-mh40583/mac",
+      "version_scope": "rolling guide; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-03-source.spaces",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mh14112/27/mac/27",
+      "version_scope": "27 family; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-03-source.stage",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl534ba392/27/mac/27",
+      "version_scope": "27 family; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-03-source.intro",
+      "url": "https://support.apple.com/en-gb/guide/mac-studio/apd7ae4404d0/2026/mac/27",
+      "version_scope": "27 family; indexed excerpt",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-03-source.libinput",
+      "url": "https://wayland.freedesktop.org/libinput/doc/latest/gestures.html",
+      "version_scope": "libinput 1.32.0 at inspection; directly read lines 22–45, 97–143, 151–167; Linux candidate only",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-03-source.libinput-api",
+      "url": "https://wayland.freedesktop.org/libinput/doc/latest/api/group__event__gesture.html",
+      "version_scope": "indexed API excerpt; Linux candidate only",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -12954,6 +12996,142 @@
       ],
       "locator": "Lines 219–223",
       "statement": "The September review reports fewer automatic menu glyphs than Tahoe, with explicitly added third-party glyphs potentially retained."
+    },
+    {
+      "id": "g27-03.banner",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.notifications"
+      ],
+      "locator": "269",
+      "statement": "Notifications can be temporary or remain visible until dismissed."
+    },
+    {
+      "id": "g27-03.stack-actions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.notifications"
+      ],
+      "locator": "271–282",
+      "statement": "Grouped notifications support expanding, collapsing, individual clearing and whole-stack clearing. Available actions and detail disclosure depend on the notification."
+    },
+    {
+      "id": "g27-03.mute",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.notifications"
+      ],
+      "locator": "277–288",
+      "statement": "Muted notifications suppress arrival presentation and sound; initial authorization for time-sensitive or critical notifications during Focus is separate from ordinary delivery."
+    },
+    {
+      "id": "g27-03.group-order",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.grouping"
+      ],
+      "locator": "By Application",
+      "statement": "Grouping by application or website orders groups by their newest notification, according to the rolling settings guide."
+    },
+    {
+      "id": "g27-03.edge-entry",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.widgets"
+      ],
+      "locator": "269–275; directly inspected",
+      "statement": "Date/time or a two-finger leftward edge gesture opens Notification Center; clicking the desktop dismisses it. Desktop widget editing is available through the wallpaper context menu."
+    },
+    {
+      "id": "g27-03.desktop-reveal",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.shell.widgets"
+      ],
+      "locator": "271–272; directly inspected",
+      "statement": "Wallpaper click can expose obscured desktop widgets; a setting restricts the reveal behavior to Stage Manager."
+    },
+    {
+      "id": "g27-03.app-routing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.spaces"
+      ],
+      "locator": "Assign apps to spaces",
+      "statement": "App assignment and automatic switching to a space containing app windows are separately configurable."
+    },
+    {
+      "id": "g27-03.availability",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.stage"
+      ],
+      "locator": "Indexed setup section",
+      "statement": "Separate Spaces is the documented prerequisite to check when Stage Manager cannot be enabled."
+    },
+    {
+      "id": "g27-03.recent-strip",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.stage",
+        "g27-03-source.intro"
+      ],
+      "locator": "Indexed customization section",
+      "statement": "Disabling recent-app visibility hides the left-side list; pointer entry can expose the hidden strip."
+    },
+    {
+      "id": "g27-03.overview-entry",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.intro"
+      ],
+      "locator": "See all open windows",
+      "statement": "Mission Control can be invoked by its key, Control-Up or a three-finger upward trackpad gesture in the introductory guide; configurable device variants remain relevant."
+    },
+    {
+      "id": "g27-03.space-swipe",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-03-source.intro"
+      ],
+      "locator": "Create separate desktop spaces",
+      "statement": "The introductory guide describes horizontal four-finger trackpad swipes for desktop switching."
+    },
+    {
+      "id": "g27-03.linux-deltas",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-03-source.libinput"
+      ],
+      "locator": "22–30",
+      "statement": "libinput exposes relative swipe movement and absolute pinch scale; direction/action interpretation belongs to the consumer."
+    },
+    {
+      "id": "g27-03.linux-cancel",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-03-source.libinput-api"
+      ],
+      "locator": "Gesture event API indexed excerpt",
+      "statement": "Changing finger count can cancel the previous gesture and start a new one; consumers must handle distinct lifetimes."
+    },
+    {
+      "id": "g27-03.linux-hold",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-03-source.libinput"
+      ],
+      "locator": "97–143",
+      "statement": "Hold events are not reliable substitutes for tap-to-click; cancellation does not imply fingers have been lifted."
+    },
+    {
+      "id": "g27-03.linux-hardware",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-03-source.libinput"
+      ],
+      "locator": "151–167",
+      "statement": "Partial multitouch devices and software button regions can limit gesture recognition. This is a Linux capability constraint, not Mac behavior."
     }
   ]
 }
