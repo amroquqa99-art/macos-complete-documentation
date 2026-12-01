@@ -37,6 +37,12 @@ class Timer:
     started_at: int
     paused_remaining: int | None = None
 
+    def __post_init__(self):
+        if type(self.duration) is not int or self.duration <= 0:
+            raise ValueError("positive integer duration required")
+        if self.paused_remaining is not None and not 0 <= self.paused_remaining <= self.duration:
+            raise ValueError("invalid paused remainder")
+
     def remaining(self, elapsed):
         if elapsed < self.started_at:
             raise ValueError("nonmonotonic test clock")
@@ -45,10 +51,14 @@ class Timer:
         return max(0, self.duration - (elapsed - self.started_at))
 
     def pause(self, elapsed):
-        return replace(self, paused_remaining=self.remaining(elapsed))
+        remaining = self.remaining(elapsed)
+        if remaining == 0 or self.paused_remaining is not None:
+            return self
+        return replace(self, paused_remaining=remaining)
 
     def resume(self, elapsed):
-        if self.paused_remaining is None:
+        self.remaining(elapsed)
+        if self.paused_remaining is None or self.paused_remaining == 0:
             return self
         return Timer(self.paused_remaining, elapsed)
 
@@ -95,6 +105,21 @@ class UtilityPolicy(unittest.TestCase):
         self.assertEqual(b.remaining(140), 80)
         self.assertEqual(paused.resume(140).remaining(150), 40)
         self.assertEqual(b.remaining(240), 0)
+
+    def test_timer_invalid_duration(self):
+        for duration in (0, -1, True, 1.5):
+            with self.assertRaises(ValueError):
+                Timer(duration, 100)
+
+    def test_timer_repeated_transitions(self):
+        timer = Timer(60, 100)
+        paused = timer.pause(110)
+        self.assertEqual(paused.pause(120), paused)
+        self.assertEqual(paused.resume(130).resume(140).remaining(150), 30)
+        self.assertEqual(timer.pause(160), timer)
+        self.assertEqual(timer.resume(170).remaining(170), 0)
+        with self.assertRaises(ValueError):
+            paused.resume(99)
 
     def test_menu_order_and_permission(self):
         self.assertEqual(weather_menu_location(("a", "b")), "a")
