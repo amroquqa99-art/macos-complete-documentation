@@ -88,3 +88,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-14 — Typed evidence and Deep Research integration
 
 [Interaction contracts and evidence types](G27_14_TYPED_EVIDENCE_AND_INTERACTION.md). G27-13 merged after passing Verify Media. 63 sources, 15 direct editorial links, 155 gallery selectors, 19 scoped claims linked to 57 components, 378 provisionally classified rows; 133 visual-required rows lack a visual link, 130 do not have visual as primary evidence. All gates OPEN. Priority: direct gallery media resolution, detailed per-record review and native capture.
+
+## G27-15 — Native app states and gallery extraction
+
+[State contracts and resolver](G27_15_NATIVE_APP_STATES_AND_GALLERY.md). Supplemental state evidence; no image promotion or runtime acceptance. Stickies confirmed discovery candidate awaiting canonical catalog migration.
