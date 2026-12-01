@@ -17,3 +17,9 @@
 - `g27-19.window-titlebar-api`: AppKit exposes standard close/minimize/zoom/full-screen buttons, title visibility, titlebar accessories and window frame coordinates. The frame includes the titlebar; standardWindowButton may return nil for unsupported button types.
 
 [Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
+
+## G27-20 — Menu bar, app menus and status extras
+
+- `g27-20.fullscreen-presentation`: NSApplication.PresentationOptions are app presentation controls for full-screen/kiosk contexts, not a general user Dock setting. hideDock/autoHideDock and hideMenuBar/autoHideMenuBar are mutually exclusive; hideMenuBar requires hideDock, and autoHideMenuBar requires hideDock or autoHideDock.
+
+[Menu bar and menu contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) · [Full behavior map](../G27_20_MENU_BAR_MENUS.md). Exact geometry and menu tracking timings remain unmeasured.

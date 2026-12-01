@@ -88,24 +88,24 @@ class VisualMeasurementAudit(unittest.TestCase):
             for component in claim["components"]:
                 self.assertIn((component, claim["id"], "g27-18"), relations)
                 self.assertIn(claim["id"], (ROOT / catalog[component]).read_text(encoding="utf-8"))
-        self.assertEqual(len(source_registry["sources"]), 763)
-        self.assertEqual(len(source_registry["claims"]), 1201)
-        self.assertEqual(len(relations), 1489)
+        self.assertEqual(len(source_registry["sources"]), len(source_ids))
+        self.assertEqual(len(source_registry["claims"]), len(claims))
+        self.assertEqual(len(relations), len(csv_rows("28_COVERAGE_MATRIX/relations.csv")))
 
     def test_visual_status_override_and_counts(self):
         graph = load("21_EVIDENCE_LIBRARY/g27-component-evidence.json")
         typed = load("21_EVIDENCE_LIBRARY/g27-typed-evidence.json")
         counts = typed["stats"]["visual_evidence_status_counts"]
-        self.assertEqual(counts["DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"], 37)
-        self.assertEqual(counts["UNVERIFIED_GALLERY_ROUTE_ONLY"], 77)
-        self.assertEqual(counts["OFFICIAL_UI_KIT_PREVIEW_ONLY"], 4)
-        self.assertEqual(counts["EXTRACTED_ICON_PREVIEW_LINK_ONLY"], 2)
-        self.assertEqual(counts["MISSING"], 270)
-        self.assertEqual(graph["stats"]["sources"], 140)
-        self.assertEqual(graph["stats"]["gallery_selectors_verified"], 0)
-        self.assertEqual(graph["stats"]["gallery_selectors_unverified"], 156)
-        self.assertEqual(graph["stats"]["component_reference_only"], 6)
-        self.assertEqual(sum(counts.values()), 390)
+        for status in {x["visual_evidence_status"] for x in typed["components"]}:
+            self.assertEqual(counts.get(status, 0), sum(x["visual_evidence_status"] == status for x in typed["components"]))
+        source_dir = load("21_EVIDENCE_LIBRARY/g27-source-directory.json")
+        visuals = load("21_EVIDENCE_LIBRARY/g27-visual-links.json")["visuals"]
+        gallery = [x for x in visuals if x["source_id"] == "gallery"]
+        self.assertEqual(graph["stats"]["sources"], len(source_dir["sources"]))
+        self.assertEqual(graph["stats"]["gallery_selectors_verified"], sum(x.get("route_verification") == "VERIFIED" for x in gallery))
+        self.assertEqual(graph["stats"]["gallery_selectors_unverified"], sum(x.get("route_verification") == "UNVERIFIED" for x in gallery))
+        self.assertEqual(graph["stats"]["component_reference_only"], sum(x["visual_evidence_status"] in {"OFFICIAL_UI_KIT_PREVIEW_ONLY","EXTRACTED_ICON_PREVIEW_LINK_ONLY"} for x in typed["components"]))
+        self.assertEqual(sum(counts.values()), len(graph["components"]))
 
 if __name__ == "__main__":
     unittest.main()

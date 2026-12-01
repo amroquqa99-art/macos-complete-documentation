@@ -17,3 +17,9 @@
 - `g27-19.rtl-titlebar`: AppKit titlebar direction includes standard window buttons and title; it generally follows the primary system language and can be RTL even when the app lacks RTL localization. Arabic capture fixtures must test actual button/title placement.
 
 [Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
+
+## G27-20 — Menu bar, app menus and status extras
+
+- `g27-20.rtl-key-equivalents`: NSMenuItem supports automatic key-equivalent localization and mirroring when interface direction changes. Test Arabic keyboard layouts and logical shortcut meaning instead of mirroring glyphs blindly.
+
+[Menu bar and menu contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) · [Full behavior map](../G27_20_MENU_BAR_MENUS.md). Exact geometry and menu tracking timings remain unmeasured.

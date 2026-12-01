@@ -17,3 +17,12 @@
 Independent Linux candidate: Stable semantic action IDs, context, layout and effective binding. Shell routes app switching separately from cycling windows in an app. Portal activation requires actual granted binding, valid session, and optional native activation token; no timestamp comparison across unrelated clocks. GTK global means root-widget scope, not shell-global.
 
 [Keyboard and accessibility handoff](../G27_10_KEYBOARD_ACCESSIBILITY.md). Reference-build measurements and actual host integration remain open.
+
+## G27-20 — Menu bar, app menus and status extras
+
+- `g27-20.file-view-window-menus`: File manages documents and Close; View customizes window appearance; Window navigates/manages windows. Provide a Window menu even for a single-window app and include Minimize and Zoom for Full Keyboard Access.
+- `g27-20.menu-command-visibility`: Keep the same menu-item set visible; disable unavailable actions instead of hiding them. Preserve standard keyboard equivalents and expose app commands in the menu bar even when also available elsewhere.
+- `g27-20.rtl-key-equivalents`: NSMenuItem supports automatic key-equivalent localization and mirroring when interface direction changes. Test Arabic keyboard layouts and logical shortcut meaning instead of mirroring glyphs blindly.
+- `g27-20.dynamic-menu-alternates`: Modifier-key alternates are hidden by default and are best used for advanced shortcuts in menu-bar menus. They must never be the only way to perform an action; one modifier is preferred.
+
+[Menu bar and menu contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) · [Full behavior map](../G27_20_MENU_BAR_MENUS.md). Exact geometry and menu tracking timings remain unmeasured.

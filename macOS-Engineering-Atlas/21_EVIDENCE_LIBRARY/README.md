@@ -31,3 +31,7 @@ The digest establishes byte identity against the manifest. Source placement supp
 ## G27-19 window chrome
 
 [Window chrome and Liquid Glass specification](../G27_19_WINDOW_GLASS_CHROME.md) · [machine-readable contract](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json). Fifteen official claims link 28 component records. Forty-four fixtures remain unexecuted. No pixel dimensions or timing values are inferred from API semantics.
+
+## G27-20 menu bar
+
+[Menu bar and app menu behavior](../G27_20_MENU_BAR_MENUS.md) · [machine-readable contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json). Includes 13 official claims, 15 component cross-references and 44 proposed fixtures. Menu icon visibility default is automatic, not assumed hidden.

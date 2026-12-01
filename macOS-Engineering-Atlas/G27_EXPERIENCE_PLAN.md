@@ -108,3 +108,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-19 — Window chrome and Liquid Glass integration
 
 [G27-19 detailed specification](G27_19_WINDOW_GLASS_CHROME.md) · [API contracts and 44 fixtures](23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json). Adds 16 official Apple sources, 15 claims, 28 component cross-references and 44 unexecuted fixtures. Source directory 140; global registry 763 sources / 1201 claims / 1489 relations. Covers macOS 27's consistent tighter window radius (numeric value unknown), edge-to-edge refracting sidebars, accent tint, Show Borders, toolbar scroll-edge behavior, five toolbar styles, system overflow, item groups, split-view separator precedence and RTL titlebar direction. All empirical dimensions and state observations remain OPEN.
+
+## G27-20 — Menu bar and app menus
+
+[Menu bar and menus specification](G27_20_MENU_BAR_MENUS.md) · [machine-readable contract and 44 fixtures](23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json). Added 15 official sources, 13 claims, 37 relations and 15 component record references. Current global registry: 778 sources / 1214 claims / 1526 relations; source federation 155 routes. Menu item image visibility defaults to automatic and depends on system configuration; no blanket hidden-icons assumption. Covers menu ordering, app/File/Edit/Format/View/Window/Help semantics, menu lifecycle, status item overflow, MenuBarExtra styles, RTL shortcuts and full-screen presentation. All 44 fixtures remain OPEN and unexecuted.
