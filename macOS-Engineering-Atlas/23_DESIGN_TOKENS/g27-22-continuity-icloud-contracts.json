@@ -538,6 +538,80 @@
       "release_scope": "Apple Continuity marketing image; release/build not declared; AirPlay screen-sharing concept reference only",
       "calibrated": false,
       "sha256": null
+    },
+    {
+      "id": "universal-clipboard-transfer-ventura",
+      "source_id": "g27-22.support-universal-clipboard-overview",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/macos/ventura/macos-ventura-macbook-air-m2-ios-16-iphone-14-pro-universal-control-copy-paste.png",
+      "components": [
+        "ecosystem.universal-clipboard"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "macOS Ventura 13 / iOS 16; cross-device clipboard illustration, not a 27.2.1 capture",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "universal-control-hero-ventura",
+      "source_id": "g27-22.support-universal-control-overview",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/macos/ventura/macos-ventura-ios-16-macbook-pro-16in-ipad-pro-11-in-universal-control-hero.png",
+      "components": [
+        "ecosystem.universal-control"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "macOS Ventura 13 / iPadOS 16; legacy topology illustration, not a 27.2.1 capture",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "universal-control-pointer-push-ventura",
+      "source_id": "g27-22.support-universal-control-overview",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/macos/ventura/macos-ventura-ios-16-macbook-pro-16in-ipad-pro-11-in-universal-control-mouse-push-through.jpg",
+      "components": [
+        "ecosystem.universal-control"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "macOS Ventura 13 / iPadOS 16; pointer push-through illustration, not a 27.2.1 capture",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "sidecar-window-move-sequoia",
+      "source_id": "g27-22.support-sidecar-mac",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/macos/sequoia/macos-sequoia-macbook-air-13in-full-screen-menu-move-to-ipad.png",
+      "components": [
+        "ecosystem.sidecar",
+        "window.title-bar"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "macOS Sequoia 15; Move to iPad window menu, legacy UI reference only",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "iphone-notifications-tahoe26",
+      "source_id": "g27-22.support-iphone-notifications-live-activities",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/macos/tahoe/macos-tahoe-26-iphone-mirroring-notifications-health-fitness.png",
+      "components": [
+        "ecosystem.iphone-mirroring"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_IMAGE_LINK_ONLY",
+      "release_scope": "macOS Tahoe 26 support illustration; exact binary retrieval was cache-missed; not a 27.2.1 capture",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "iphone-live-activity-menu-tahoe26",
+      "source_id": "g27-22.support-iphone-notifications-live-activities",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/macos/tahoe/macos-tahoe-26-iphone-%20mirroring-live-activity-from-iphone.png",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "shell.menu-bar"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_IMAGE_LINK_ONLY",
+      "release_scope": "macOS Tahoe 26 support illustration; exact binary retrieval was cache-missed; not a 27.2.1 capture",
+      "calibrated": false,
+      "sha256": null
     }
   ],
   "fixtures": [
@@ -1572,7 +1646,7 @@
     "sources_added": 26,
     "claims_added": 51,
     "fixtures": 84,
-    "visual_references": 10,
+    "visual_references": 16,
     "reference_capture_executed": 0,
     "target_capture_executed": 0,
     "accepted": 0
