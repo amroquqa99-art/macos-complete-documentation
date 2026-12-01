@@ -68,3 +68,10 @@ Candidate Linux contract: Keep pinned shortcut, open windows, foreground process
 - `g27-21.system-ui-integration-boundary`: Public APIs customize app integrations (Dock tile/menu, Control widgets, notification content/actions, Spotlight indexing), not the complete system Dock/Control Center/Notification Center/Spotlight UI. Exact shell geometry requires native reference captures.
 
 [System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
+## G27-22 — Continuity, cross-device behavior and iCloud
+
+**حدود الإصدار / Version boundary:** macOS 27.2.1 (26B131) unless a minimum OS or inherited 26.2+ behavior is explicitly stated. These are documented contracts, not native captures.
+
+- `g27-22.handoff-entry-points`: When a supported activity is available nearby, the Handoff affordance appears at the Dock's right end (or bottom when Dock is vertical); Command-Tab can switch to the app carrying the activity. On iPhone it appears in the App Switcher; on iPad at the Dock's right end.
+
+[Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
