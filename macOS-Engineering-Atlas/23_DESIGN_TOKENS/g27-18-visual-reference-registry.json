@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "release": "macOS 27.2.1",
+    "build": "26B131",
+    "status": "inherited from atlas; not reverified in this batch"
+  },
+  "assets": [
+    {
+      "id": "menus",
+      "source_id": "macstories-design",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/download-1789223230153-5996c7aeb0.png",
+      "components": [
+        "shell.application-menus",
+        "visual.iconography",
+        "shell.menu-bar",
+        "app.preview"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Tahoe vs 27 Preview File menu; compare separators, disabled items, glyph density and selection. Composite, scale unknown.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "glass",
+      "source_id": "macstories-design",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/liquid-glass-slider-comparison-1789219103054-3a50da3f6a.png",
+      "components": [
+        "visual.liquid-glass",
+        "visual.opacity",
+        "visual.transparency",
+        "visual.blur",
+        "window.toolbar",
+        "app.system-settings"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Three transparency slider positions; rendered preview, not calibrated alpha.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "photos-toolbar",
+      "source_id": "macstories-design",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/photos-toolbar-tahoe-golden-gate-1789224483885-d740064450.png",
+      "components": [
+        "app.photos",
+        "window.toolbar",
+        "visual.visual-hierarchy",
+        "window.traffic-lights"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Stacked Photos comparison; different content, structural only.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "finder-windows",
+      "source_id": "sixcolors",
+      "url": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/09/two-windows-gg-tahoe-6c.jpg?quality=90&ssl=1&w=1380",
+      "components": [
+        "app.finder",
+        "window.toolbar",
+        "window.title-bar",
+        "visual.corner-radii",
+        "visual.iconography"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Finder window comparison; compressed crop.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "photos-windows",
+      "source_id": "sixcolors",
+      "url": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/09/photos-compare-tahoe-gg-6c.jpg?quality=90&ssl=1&w=1380",
+      "components": [
+        "app.photos",
+        "window.toolbar",
+        "visual.depth"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Photos 26/27 toolbar and sidebar comparison; compressed crop.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "ask-siri",
+      "source_id": "macrumors",
+      "url": "https://images.macrumors.com/t/P_erTa0tR8ku-_oeZMFBlSdH8E0%3D/400x0/article-new/2026/09/ask-siri-or-search.jpg?lossy=",
+      "components": [
+        "shell.spotlight",
+        "app.siri",
+        "ecosystem.siri"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Search or Ask; 400px derivative; eligibility separate.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "appearance",
+      "source_id": "macrumors",
+      "url": "https://images.macrumors.com/t/pAlhrUChLSidaD15haI6QV_YAAc%3D/400x0/article-new/2026/09/liquid-glass-slider.jpg?lossy=",
+      "components": [
+        "app.system-settings",
+        "visual.dark-appearance",
+        "visual.liquid-glass"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Dark Appearance; annotated derivative.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "visual-intelligence",
+      "source_id": "macrumors",
+      "url": "https://images.macrumors.com/t/550VYcnNAEUviazU2rP_qljTs9k%3D/400x0/article-new/2026/09/visual-intelligence-macos.jpg?lossy=",
+      "components": [
+        "ecosystem.visual-intelligence",
+        "shell.system-overlays"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Screen selection and contextual actions; derivative.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "displays",
+      "source_id": "macstories-other",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-72307-pm2x-1789255418656-aba6d25239.png",
+      "components": [
+        "hw.external-displays",
+        "hw.display-scaling",
+        "hw.adaptive-refresh-rate",
+        "window.multiple-displays",
+        "app.system-settings"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Two displays, scale previews, color profile, 120 Hz, rotation, TV, Night Shift.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "dock-background",
+      "source_id": "macstories-other",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/untitled-18-1789255842646-e6a6d1131b.png",
+      "components": [
+        "shell.dock",
+        "shell.dock-tiles",
+        "service.background-tasks",
+        "edge.close-vs-quit"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Dark vs light-gray Dock indicators; exact colors unknown.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "intel-warning",
+      "source_id": "macstories-other",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/codex-image-sep-12-2026-07-40-00-pm-1789256432313-012650677e.png",
+      "components": [
+        "app.system-settings",
+        "arch.dyld",
+        "window.modal-windows"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Warning listing Intel apps; precise build unknown.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "network-finder",
+      "source_id": "macstories-performance",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-43645-pm2x-1789245518143-c153b2b818.png",
+      "components": [
+        "app.finder",
+        "hw.wi-fi",
+        "fs.hierarchy"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Network Finder listing; cannot quantify speed.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "spotlight-results",
+      "source_id": "macstories-performance",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-42054-pm2x-1789244723349-ec2e3419c2.png",
+      "components": [
+        "shell.spotlight",
+        "fs.spotlight-indexing",
+        "visual.selection-styles"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "observation": "Dark results, filter chips and multiple apps; redact personal content in derivatives.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "finder-sidebar-27",
+      "source_id": "macstories-sidebar",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/finder-sidebars-tahoe-golden-gate-1789225084243-d4ced91963.png",
+      "components": [
+        "app.finder",
+        "window.toolbar",
+        "visual.selection-styles",
+        "visual.depth"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era, exact point build unknown",
+      "observation": "Finder sidebar comparison: edge-attached sidebar and selection treatment. Prior Deep Research directly inspected; current session not re-opened.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "siri-voice-controls",
+      "source_id": "macstories-voice",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-23120-pm2x-1789237970380-0685af759f.png",
+      "components": [
+        "app.siri",
+        "ecosystem.siri",
+        "app.system-settings"
+      ],
+      "evidence_class": "EDITORIAL_SCREENSHOT_OR_COMPOSITE",
+      "release_scope": "27 release-era, exact point build unknown",
+      "observation": "Voice controls with accent, pace and expressivity; eligibility conditional. Prior Deep Research directly inspected; current session not re-opened.",
+      "verified": "existing atlas direct-image record",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "third-party copyright; link only"
+    },
+    {
+      "id": "apple-macos27-ui-kit-preview",
+      "source_id": "g27-18.apple-kit-preview",
+      "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-macOS27_2x.png",
+      "components": [
+        "visual.color",
+        "visual.typography",
+        "visual.iconography",
+        "visual.selection-styles",
+        "visual.spacing",
+        "visual.layout-grid"
+      ],
+      "evidence_class": "OFFICIAL_UI_KIT_PREVIEW",
+      "verified": "direct image opened",
+      "release_scope": "macOS 27 design-kit thumbnail; not a live OS screenshot",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "Apple; link only; verify Apple terms before using kit assets"
+    },
+    {
+      "id": "macos27-icon-appstore-preview",
+      "source_id": "g27-18.icon-appstore-preview",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/App%20Store.png",
+      "components": [
+        "app.app-store",
+        "visual.iconography"
+      ],
+      "evidence_class": "EXTRACTED_ICON_PREVIEW",
+      "verified": "GitHub binary path and blob SHA confirmed; image content not inspected",
+      "git_blob_sha": "b3f8595ebd8b92f946010bd29a32aea80c3c0d7a",
+      "release_scope": "macOS 27 extracted icon; build unspecified",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "No redistribution; repository disclaims Apple affiliation"
+    },
+    {
+      "id": "macos27-icon-maps-preview",
+      "source_id": "g27-18.icon-maps-preview",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/Maps.png",
+      "components": [
+        "app.maps",
+        "visual.iconography"
+      ],
+      "evidence_class": "EXTRACTED_ICON_PREVIEW",
+      "verified": "GitHub binary path and blob SHA confirmed; image content not inspected",
+      "git_blob_sha": "e1485a67f6f4f09624db3a13a25e4a9815947351",
+      "release_scope": "macOS 27 extracted icon; build unspecified",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "No redistribution; repository disclaims Apple affiliation"
+    },
+    {
+      "id": "macos27-icon-siri-preview",
+      "source_id": "g27-18.icon-siri-preview",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/Siri.png",
+      "components": [
+        "app.siri",
+        "visual.iconography"
+      ],
+      "evidence_class": "EXTRACTED_ICON_PREVIEW",
+      "verified": "GitHub binary path and blob SHA confirmed; image content not inspected",
+      "git_blob_sha": "f66401cded8d2d780840b8f1b3d91fb42a619102",
+      "release_scope": "macOS 27 extracted icon; build unspecified",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false,
+      "license": "No redistribution; repository disclaims Apple affiliation"
+    }
+  ],
+  "resources": [
+    {
+      "id": "apple-macos27-figma-kit",
+      "source_id": "g27-18.apple-kit-figma",
+      "url": "https://www.figma.com/community/file/1651309434229735362/macos-27",
+      "kind": "official-design-kit",
+      "status": "link verified from Apple page; not downloaded",
+      "scope": "macOS 27 UI Kit"
+    },
+    {
+      "id": "apple-macos27-sketch-kit",
+      "source_id": "g27-18.apple-kit-sketch",
+      "url": "https://www.sketch.com/s/57153a31-3379-4737-8ac6-dbfd6525f052",
+      "kind": "official-design-kit",
+      "status": "link verified from Apple page; not downloaded",
+      "scope": "macOS 27 UI Kit"
+    },
+    {
+      "id": "macos27-extracted-icon-collection",
+      "source_id": "g27-18.icons-folder",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/tree/main/Application%20Icons",
+      "kind": "icon-package-directory",
+      "status": "49 extracted .icon packages reported; reconstructed, not original source"
+    },
+    {
+      "id": "apple-hig-materials",
+      "source_id": "g27-18.apple-materials",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+      "kind": "official-guidance",
+      "status": "indexed source; page has component examples"
+    },
+    {
+      "id": "apple-hig-color",
+      "source_id": "g27-18.apple-color",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+      "kind": "official-guidance",
+      "status": "indexed source; dynamic system colors"
+    },
+    {
+      "id": "apple-hig-layout",
+      "source_id": "g27-18.apple-layout",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout",
+      "kind": "official-guidance",
+      "status": "full markdown retrieved"
+    },
+    {
+      "id": "apple-hig-typography",
+      "source_id": "g27-18.apple-typography",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "kind": "official-guidance",
+      "status": "full markdown retrieved; macOS type-style table"
+    },
+    {
+      "id": "apple-hig-motion",
+      "source_id": "g27-18.apple-motion",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/motion",
+      "kind": "official-guidance",
+      "status": "full markdown retrieved"
+    },
+    {
+      "id": "512pixels-library",
+      "source_id": "g27-18.gallery-index",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/",
+      "kind": "historical-screenshot-archive",
+      "status": "current index shows macOS 26 as newest"
+    },
+    {
+      "id": "512pixels-compare",
+      "source_id": "g27-18.gallery-compare",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/compare/",
+      "kind": "historical-visual-comparison",
+      "status": "publisher warns results may be imperfect"
+    }
+  ],
+  "gallery_audit": {
+    "source_id": "gallery",
+    "parent_index_url": "https://512pixels.net/projects/aqua-screenshot-library/",
+    "parent_index_status": "DIRECT_TEXT",
+    "latest_visible_release": "macOS 26 Tahoe",
+    "legacy_target_url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+    "legacy_target_status": "UNVERIFIED_CACHE_MISS",
+    "affected_selector_count": 156,
+    "resolved_binary_count": 0,
+    "verified_gallery_images": 0,
+    "interpretation": "All 156 old gallery selectors are labels linked to an unverified route, not 156 verified image files."
+  },
+  "project_assessments": [
+    {
+      "id": "apple-design-system",
+      "url": "https://github.com/mjmirza/apple-design-system",
+      "status": "DISCOVERY_INDEX_ONLY_LICENSE_REVIEW_REQUIRED",
+      "strengths": [
+        "named component/foundation/pattern catalog",
+        "Apple source discovery",
+        "download/extraction workflow"
+      ],
+      "risks": [
+        "README badges say MIT and CC BY 4.0 while LICENSE says ORA 2.3 and NOTICE says ORA 1.0",
+        "its own CREDITS describes Apple kit/font/SF Symbols restrictions for Apple-platform mockups",
+        "DMG enumeration and gallery scripts use macOS hdiutil, so not runnable on Fedora",
+        "fetcher has speculative URL probes and no SHA-256/signature verification",
+        "current macOS 27 Figma/Sketch kit is not a confirmed direct-download entry"
+      ],
+      "decision": "Use names as discovery leads only; do not execute scripts, ingest as licensed training corpus, or reuse assets until license and provenance are reconciled."
+    },
+    {
+      "id": "512pixels",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/",
+      "status": "HISTORICAL_ARCHIVE_ONLY",
+      "strengths": [
+        "longitudinal macOS screenshot history",
+        "cross-release compare UI"
+      ],
+      "risks": [
+        "current index lists macOS 26 Tahoe as newest",
+        "27 Golden Gate route unverified",
+        "publisher warns comparison results may be imperfect"
+      ],
+      "decision": "Use for history and older UI; not as macOS 27 reference until direct route and media verified."
+    },
+    {
+      "id": "macOS27-system-icons",
+      "url": "https://github.com/ljmng7/macOS27-system-icons",
+      "status": "ICON_REFERENCE_ONLY",
+      "strengths": [
+        "49 extracted .icon packages",
+        "three preview PNGs"
+      ],
+      "risks": [
+        "reconstructed packages may differ from original Icon Composer sources",
+        "exact build not specified",
+        "no clear asset redistribution license"
+      ],
+      "decision": "Link-only qualitative icon comparison; no asset bundling or geometry acceptance."
+    },
+    {
+      "id": "pyguitest",
+      "url": "https://github.com/ctrondlp/pyguitest",
+      "status": "POTENTIAL_CROSS_PLATFORM_TEST_HARNESS_BETA",
+      "strengths": [
+        "mouse/keyboard/window/accessibility/screenshot providers",
+        "GNOME, KDE and Hyprland backends",
+        "explicit validation ladder"
+      ],
+      "risks": [
+        "macOS validation described on one Mac 26 machine",
+        "no macOS 27 evidence",
+        "GPL-2.0-or-later",
+        "not installed or executed"
+      ],
+      "decision": "Evaluate later as a test driver, not as a reference source; verify installed session capabilities before relying on it."
+    },
+    {
+      "id": "naturo",
+      "url": "https://github.com/AcePeak/naturo",
+      "status": "NOT_SUITABLE_CURRENTLY",
+      "strengths": [
+        "Windows UIA and agent integration"
+      ],
+      "risks": [
+        "Windows primary; macOS coming soon; Linux placeholder"
+      ],
+      "decision": "Do not use for current Mac/Fedora capture workflow."
+    },
+    {
+      "id": "visual-regression-scanner",
+      "url": "https://github.com/michaelblaess/visual-regression-scanner",
+      "status": "WEB_ONLY",
+      "strengths": [
+        "pixel diff",
+        "stored baselines",
+        "HTML/JSON reports"
+      ],
+      "risks": [
+        "Playwright website/sitemap capture only; not native desktop"
+      ],
+      "decision": "Borrow comparison ideas only; do not use as native shell test runner."
+    },
+    {
+      "id": "Mac-Icon-Extracor",
+      "url": "https://github.com/Clayton630/Mac-Icon-Extracor",
+      "status": "MACOS_EXTRACTION_UTILITY",
+      "strengths": [
+        "extracts .icon packages from local Mac apps"
+      ],
+      "risks": [
+        "macOS tool; cannot run on Fedora; extracted output may not retain source metadata"
+      ],
+      "decision": "Potential future reference-machine extraction step only."
+    }
+  ],
+  "stats": {
+    "existing_editorial_direct_images": 15,
+    "new_reference_image_links": 4,
+    "total_image_links": 19,
+    "legacy_gallery_selectors": 156,
+    "verified_legacy_gallery_images": 0,
+    "project_assessments": 7
+  }
+}
