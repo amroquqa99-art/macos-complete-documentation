@@ -56,3 +56,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-06 shared interaction layer
 
 [Shared control and interaction contracts](G27_06_UNIFIED_CONTROLS.md) and [control catalog](23_DESIGN_TOKENS/g27-control-contracts.json). Apply one semantic action and state model across shell and cooperating GTK/Qt clients; nonparticipating apps require separately tested adapters or native fallback. These are independent contracts, not measured Apple geometry. G27-05 remains open.
+
+## G27-07 typography, assets and display handoff
+
+[Typography and display contracts](G27_07_TYPOGRAPHY_DISPLAY.md) · [published text styles](23_DESIGN_TOKENS/g27-published-text-styles.json). Apple HIG values are authoring guidance, not measured shell-specific typography. Select and pin licensed independent assets after visual and shaping tests; preserve text scaling, display scale and locale as independent settings. Runtime metrics still require paired capture.
