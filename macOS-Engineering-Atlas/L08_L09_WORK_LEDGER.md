@@ -1,6 +1,6 @@
 # L08/L09 component work ledger — 2026-11-30
 
-Derived from components.csv and relations.csv on the branch based on b6e0d744c8fa4f375d5ff879858d5976378b7d5d, including L08ad and L08ae additions. Evidence-edge counts are discovery signals only, not coverage percentages. All rows remain open pending claim-by-claim audit, completeness and scoped acceptance. A later run must reconcile new candidates with the catalog and refresh this ledger, rather than declaring completion from counts.
+Derived from components.csv and relations.csv on the branch based on b6e0d744c8fa4f375d5ff879858d5976378b7d5d, including L08ad–L08af additions. Evidence-edge counts are discovery signals only, not coverage percentages. All rows remain open pending claim-by-claim audit, completeness and scoped acceptance. A later run must reconcile new candidates with the catalog and refresh this ledger, rather than declaring completion from counts.
 
 Acceptance per component: version-scoped source review; behavior, controls, states, error paths, settings, shortcuts, accessibility where applicable; architecture/dependencies and independent Linux translation boundaries; reference fixtures and executed available tests; explicit blockers and unresolved conflicts; review with CI and no fabricated observations. L08 includes native applications; L09 includes architecture, files, services and cross-cutting subsystem dependencies. Overlap with earlier phases does not certify depth. Reference Mac measurement and independent reviewer are currently unavailable; keep these gates open.
 
@@ -71,9 +71,9 @@ Acceptance per component: version-scoped source review; behavior, controls, stat
 | L08 | app.books | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/books.md |
 | L08 | app.maps | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/maps.md |
 | L08 | app.contacts | 35 | evidence present; audit/depth pending | 10_NATIVE_APPLICATIONS/contacts.md |
-| L08 | app.calculator | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/calculator.md |
-| L08 | app.clock | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/clock.md |
-| L08 | app.weather | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/weather.md |
+| L08 | app.calculator | 11 | partial; indexed guide review and fixtures, empirical gates open | 10_NATIVE_APPLICATIONS/calculator.md |
+| L08 | app.clock | 8 | partial; indexed guide review and fixtures, empirical gates open | 10_NATIVE_APPLICATIONS/clock.md |
+| L08 | app.weather | 9 | partial; indexed guide review and fixtures, empirical gates open | 10_NATIVE_APPLICATIONS/weather.md |
 | L08 | app.freeform | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/freeform.md |
 | L08 | app.journal | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/journal.md |
 | L08 | app.terminal | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/terminal.md |
