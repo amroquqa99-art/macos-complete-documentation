@@ -19,3 +19,12 @@
 - `g27-22.instant-hotspot-carrier-gate`: Instant Hotspot connects an eligible Apple device to an iPhone/iPad Personal Hotspot without manually entering a password, but the provider device still needs an activated carrier plan that includes Personal Hotspot.
 
 [Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+### Developer-level input and platform edge cases
+
+- `g27-22.autounlock-legacy-watch-compatibility`: General Auto Unlock is listed at macOS High Sierra 10.13+ and watchOS 3+; Apple Watch Series 2 and earlier can use Auto Unlock with macOS Sierra 10.12+. Approving Mac administrator-password requests additionally requires watchOS 6+ and macOS Catalina 10.15+.
+- `g27-22.iphone-mirroring-region-gate`: Apple's current support guide states that iPhone Mirroring is unavailable in the European Union at the time of publication and that VPN configurations blocking local networking can interfere. Region availability is mutable and must be rechecked at deployment time.
+- `g27-22.instant-hotspot-provider-models`: The hotspot provider may be iPhone 5+ or supported cellular iPad: iPad Pro all, iPad 4+, iPad Air all and iPad mini all. The provider must have an activated carrier plan with Personal Hotspot; the Mac connecting device has its own model floor.
+- `g27-22.airdrop-no-wifi-network`: AirDrop can work without a shared Wi-Fi network, but Wi-Fi and Bluetooth radios still need to be enabled. Do not confuse absence of a Wi-Fi access point with Wi-Fi radio disabled.
+- `g27-22.handoff-facetime-version-floor`: Generic Handoff is listed from iOS 8 and OS X Yosemite, but handing off a FaceTime call requires iOS/iPadOS 16+ and macOS Ventura 13+.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
