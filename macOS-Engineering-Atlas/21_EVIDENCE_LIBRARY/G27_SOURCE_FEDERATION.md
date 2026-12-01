@@ -7,7 +7,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 
 | Metric | Count |
 |---|---:|
-| source routes | 140 |
+| source routes | 155 |
 | direct_images | 15 |
 | gallery_selectors | 156 |
 | components | 390 |
@@ -104,3 +104,12 @@ Every row remains OPEN for measured acceptance. For each component, record state
 - [NSWindow](https://developer.apple.com/documentation/appkit/nswindow) · [ToolbarStyle](https://developer.apple.com/documentation/appkit/nswindow/toolbarstyle-swift.enum/unified) · [NSToolbar](https://developer.apple.com/documentation/appkit/nstoolbar/) · [NSToolbarItemGroup](https://developer.apple.com/documentation/appkit/nstoolbaritemgroup).
 - [NSSplitViewItem full-height layout](https://developer.apple.com/documentation/appkit/nssplitviewitem/allowsfullheightlayout) · [NSBackgroundExtensionView](https://developer.apple.com/documentation/appkit/nsbackgroundextensionview) · [NSScrollEdgeEffectStyle](https://developer.apple.com/documentation/appkit/nsscrolledgeeffectstyle) · [Titlebar accessory](https://developer.apple.com/documentation/appkit/nstitlebaraccessoryviewcontroller).
 - [G27-19 detailed contract and visual references](../G27_19_WINDOW_GLASS_CHROME.md) · [44 state fixtures](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json).
+
+## G27-20 menu bar and menu sources
+
+- [The Menu Bar HIG](https://developer.apple.com/design/human-interface-guidelines/the-menu-bar) — exact menu order, app menu, File/Edit/Format/View/Window/Help responsibilities, menu extras, space pressure and full-screen behavior.
+- [Menus HIG](https://developer.apple.com/design/human-interface-guidelines/menus) — icon consistency and dynamic modifier-key alternates.
+- [NSMenuItem](https://developer.apple.com/documentation/appkit/nsmenuitem) · [ImageVisibility](https://developer.apple.com/documentation/appkit/nsmenuitem/imagevisibility) · [NSMenuDelegate](https://developer.apple.com/documentation/appkit/nsmenudelegate).
+- [NSStatusItem](https://developer.apple.com/documentation/appkit/nsstatusitem) · [NSStatusBar.statusItem(withLength:)](https://developer.apple.com/documentation/appkit/nsstatusbar/statusitem%28withlength%3A%29) · [SwiftUI MenuBarExtra](https://developer.apple.com/documentation/swiftui/menubarextra) · [MenuBarExtraStyle](https://developer.apple.com/documentation/swiftui/menubarextrastyle).
+- [NSApplication.PresentationOptions](https://developer.apple.com/documentation/appkit/nsapplication/presentationoptions-swift.struct) — app-level full-screen/kiosk presentation constraints, not global Dock settings.
+- [G27-20 full specification and 44 fixtures](../G27_20_MENU_BAR_MENUS.md).
