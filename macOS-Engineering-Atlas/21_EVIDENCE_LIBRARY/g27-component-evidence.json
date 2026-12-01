@@ -6,14 +6,14 @@
     "gallery_selectors": 156,
     "components": 390,
     "component_direct": 41,
-    "component_gallery": 75,
+    "component_gallery": 73,
     "component_missing": 270,
     "gallery_selectors_verified": 0,
     "gallery_selectors_unverified": 156,
     "component_gallery_verified": 0,
-    "component_gallery_unverified": 75,
+    "component_gallery_unverified": 73,
     "new_reference_assets": 4,
-    "component_reference_only": 4,
+    "component_reference_only": 6,
     "official_direct_images": 6
   },
   "components": [
@@ -4146,7 +4146,7 @@
       "reference_assets": [
         "macos27-icon-maps-preview"
       ],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_audit_status": "EXTRACTED_ICON_PREVIEW_LINK_ONLY",
       "visual_evidence_classes": []
     },
     {
@@ -4581,7 +4581,7 @@
       "reference_assets": [
         "macos27-icon-appstore-preview"
       ],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_audit_status": "EXTRACTED_ICON_PREVIEW_LINK_ONLY",
       "visual_evidence_classes": []
     },
     {
