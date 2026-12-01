@@ -11,3 +11,12 @@
 | Verification | `WIN-21`: أنهِ تطبيقًا داعمًا بنافذتين، وأعد فتحه تحت الإعدادين. / Compare both quit policies with two restorable windows. |
 
 **Evidence / الدليل:** `windows.restore-identity`; crash recovery and exact geometry are separate unmeasured cases / التعافي من التعطل والهندسة الدقيقة حالتان غير مقاستين.
+
+## G27-01 — Golden Gate experience contracts
+
+- `g27.restore-error`: The restoration completion callback must run even when creating a window fails.
+- `g27.restore-state`: Restorable AppKit windows may retain placement and frontmost, minimized or fullscreen state; application UI identifiers and restoration callbacks are separate from document data.
+
+Independent implementation boundary: Persist window and document identity separately. Complete every restore result once, even on error. Clamp inaccessible geometry on removed displays as a candidate Linux fallback, not Apple behavior.
+
+[Experience plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.
