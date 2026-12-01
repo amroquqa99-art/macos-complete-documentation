@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "reference": {
+    "stable": "27.2.1",
+    "build": "26B131",
+    "checked": "2026-12-01"
+  },
+  "sources": [
+    {
+      "id": "release",
+      "type": "official",
+      "url": "https://developer.apple.com/news/releases/",
+      "access": "DIRECT_TEXT",
+      "notes": "Stable and beta build separation; 27.2.1 26B131 Nov 9; 27.3 beta 2 Nov 16.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "update",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/127257",
+      "access": "DIRECT_TEXT",
+      "notes": "27.2 personal context, Messages suggestions, Photos shared albums, SynthID, Podcasts Home, FaceTime interpreters.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "guide",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/welcome/27",
+      "access": "INDEXED",
+      "notes": "27 user workflows; inspect specific child pages.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "whats-new",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/apd07d671600/27/mac",
+      "access": "INDEXED",
+      "notes": "Feature discovery.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "release-notes",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes?changes=latest_minor",
+      "access": "INDEXED",
+      "notes": "27 SDK APIs and regressions; not universal runtime availability.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "beta-notes",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/macos-release-notes/macos-27_3-release-notes",
+      "access": "INDEXED",
+      "notes": "27.3 beta; excluded from stable baseline.",
+      "accessed": "2026-12-01",
+      "scope": "beta-only"
+    },
+    {
+      "id": "apple-product",
+      "type": "official",
+      "url": "https://www.apple.com/os/macos/",
+      "access": "INDEXED",
+      "notes": "Product illustrations and feature descriptions; marketing not measurement.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "design-kit",
+      "type": "official",
+      "url": "https://developer.apple.com/design/resources/",
+      "access": "DIRECT_TEXT",
+      "notes": "27 Figma and Sketch templates; actual kit not downloaded; license limits.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "design-news",
+      "type": "official",
+      "url": "https://developer.apple.com/design/whats-new/",
+      "access": "INDEXED",
+      "notes": "Sep 17 updated components, colors and icons.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "wwdc",
+      "type": "official",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/102/?id=506",
+      "access": "INDEXED",
+      "notes": "Unified toolbar, show borders, layered icons; not final capture.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "display-guide",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh40768/27/mac/27",
+      "access": "INDEXED_429",
+      "notes": "Display settings, capability gates; direct request rate-limited.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "compat",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/127255",
+      "access": "INDEXED",
+      "notes": "Apple silicon compatibility; model-specific features differ.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "security",
+      "type": "official",
+      "url": "https://support.apple.com/en-by/149718",
+      "access": "INDEXED",
+      "notes": "27.2.1 security fixes.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "enterprise",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/148830",
+      "access": "INDEXED",
+      "notes": "27 managed-device variants.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "gallery",
+      "type": "independent-gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "access": "DIRECT_TEXT",
+      "notes": "Named screenshot gallery; direct media URLs not exposed by parser; point build unknown.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "gallery-compare",
+      "type": "independent-gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/compare/",
+      "access": "DIRECT_TEXT",
+      "notes": "Historical visual comparison.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "macstories",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/",
+      "access": "DIRECT_TEXT",
+      "notes": "15-page review TOC; selected pages 2, 10, 13 inspected.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "macstories-design",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/2/",
+      "access": "DIRECT_TEXT",
+      "notes": "Menu icon restraint, toolbar and transparency.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "macstories-performance",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/10/",
+      "access": "DIRECT_TEXT",
+      "notes": "Subjective everyday responsiveness observations, not benchmark.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "macstories-other",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/13/",
+      "access": "DIRECT_TEXT",
+      "notes": "Display restoration, 4K/120Hz example, background Dock indicator and pull-to-refresh.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "sixcolors",
+      "type": "independent-review",
+      "url": "https://sixcolors.com/post/2026/09/macos-27-golden-gate-review-bridging-the-tahoe-gap/",
+      "access": "DIRECT_TEXT",
+      "notes": "26/27 Finder, Photos, corners, traffic lights and sidebars comparison.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "ars",
+      "type": "independent-review",
+      "url": "https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/",
+      "access": "DIRECT_TEXT",
+      "notes": "Matched M1 storage comparison, beta 7 not stable.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "macrumors",
+      "type": "independent-review",
+      "url": "https://www.macrumors.com/2026/09/17/new-features-changes-macos-27/",
+      "access": "DIRECT_TEXT",
+      "notes": "50 illustrated features; only inspected sections support claims.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "osimulator",
+      "type": "simulation",
+      "url": "https://www.osimulator.com/os/macos/",
+      "access": "DIRECT_TEXT",
+      "notes": "Settings simulator; not native screenshots.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "defaults",
+      "type": "independent-project",
+      "url": "https://macos-defaults.com/",
+      "access": "DIRECT_TEXT",
+      "notes": "Dock/Finder/mouse/trackpad/Mission Control preference demos; verify version.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "defaults-repo",
+      "type": "independent-project",
+      "url": "https://github.com/yannbertrand/macos-defaults",
+      "access": "INDEXED",
+      "notes": "Differential settings research; no live write commands.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "hammerspoon",
+      "type": "independent-project",
+      "url": "https://www.hammerspoon.org/docs/",
+      "access": "INDEXED",
+      "notes": "Window, input, screen, audio and event API discovery.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "hs-window",
+      "type": "independent-project",
+      "url": "https://www.hammerspoon.org/docs/hs.window.html",
+      "access": "INDEXED",
+      "notes": "Coordinate and Space constraints; private APIs fragile.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "hs-spaces",
+      "type": "independent-project",
+      "url": "https://www.hammerspoon.org/docs/hs.spaces.html",
+      "access": "INDEXED",
+      "notes": "Space/fullscreen constraints; verify stable build.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "hs-eventtap",
+      "type": "independent-project",
+      "url": "https://www.hammerspoon.org/docs/hs.eventtap.html",
+      "access": "INDEXED",
+      "notes": "Secure Input constraints; no bypass.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "yabai",
+      "type": "independent-project",
+      "url": "https://github.com/asmvik/yabai",
+      "access": "INDEXED",
+      "notes": "Window management and Spaces; version-gated; no security weakening.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "spacekit",
+      "type": "independent-project",
+      "url": "https://github.com/cehbz/spacekit/blob/main/macos-spaces-research.md",
+      "access": "INDEXED",
+      "notes": "Older 26.5.1 observations; not 27.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "betterdisplay",
+      "type": "independent-project",
+      "url": "https://github.com/waydabber/betterdisplay",
+      "access": "INDEXED",
+      "notes": "Display scaling, HDR, DDC, virtual displays; third-party app not stock OS.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "asahi",
+      "type": "independent-project",
+      "url": "https://asahilinux.org/docs/platform/introduction/",
+      "access": "INDEXED",
+      "notes": "Apple silicon boot and hardware; not Intel laptop.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "apple-oss",
+      "type": "official-source",
+      "url": "https://github.com/apple-oss-distributions",
+      "access": "INDEXED",
+      "notes": "Pin distribution tag and license; closed shell not included.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "mscp",
+      "type": "independent-project",
+      "url": "https://pages.nist.gov/macos_security/",
+      "access": "INDEXED",
+      "notes": "27 security compliance baseline; not visual benchmark.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "sofa",
+      "type": "independent-project",
+      "url": "https://sofa.macadmins.io/",
+      "access": "INDEXED",
+      "notes": "Release metadata; cross-check against Apple.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "eclectic-boot",
+      "type": "independent-project",
+      "url": "https://eclecticlight.co/2026/09/29/create-an-external-boot-disk-in-golden-gate/",
+      "access": "INDEXED",
+      "notes": "27 external boot/APFS research.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "eclectic-mints",
+      "type": "independent-project",
+      "url": "https://eclecticlight.co/mints-a-multifunction-utility/",
+      "access": "INDEXED",
+      "notes": "Diagnostic logs and subsystems.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "nbc-air",
+      "type": "benchmark",
+      "url": "https://www.notebookcheck.net/Insane-performance-and-efficiency-without-fans-Apple-MacBook-Air-13-M5-Entry-Review.1242707.0.html",
+      "access": "DIRECT_TEXT",
+      "notes": "March 2026 hardware review predates 27; hardware metrics only.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "nbc-pro",
+      "type": "benchmark",
+      "url": "https://www.notebookcheck.net/Apple-MacBook-Pro-M5-2025-review-The-fastest-single-core-performance-in-the-world.1144391.0.html",
+      "access": "INDEXED",
+      "notes": "2025 hardware review, display PWM and response; predates 27.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "computerbase",
+      "type": "benchmark",
+      "url": "https://www.computerbase.de/artikel/prozessoren/apple-m6-m5-m4-m3-m2-m1-benchmarks.99501/",
+      "access": "INDEXED",
+      "notes": "Mixed chips and 26/27; confounded.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "beta-benchmark",
+      "type": "individual-test",
+      "url": "https://preslav.me/2026/07/29/installing-macos-27-m1/",
+      "access": "INDEXED",
+      "notes": "M1 Mini Sequoia versus beta; not stable.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "wayland-color",
+      "type": "linux-upstream",
+      "url": "https://wayland.freedesktop.org/docs/book/Color.html",
+      "access": "INDEXED",
+      "notes": "Content image descriptions and output preferences; probe actual protocol.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "wayland-arch",
+      "type": "linux-upstream",
+      "url": "https://wayland.freedesktop.org/docs/book/Architecture.html",
+      "access": "INDEXED",
+      "notes": "Compositor ownership and atomic KMS.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "mutter-display",
+      "type": "linux-upstream-mirror",
+      "url": "https://browse.dgit.debian.org/mutter.git/tree/data/dbus-interfaces/org.gnome.Mutter.DisplayConfig.xml",
+      "access": "INDEXED",
+      "notes": "Interface mirror; pin installed version.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "drm",
+      "type": "linux-upstream",
+      "url": "https://docs.kernel.org/gpu/drm-kms.html",
+      "access": "INDEXED",
+      "notes": "HDR properties, display pipeline; probe driver, no raw writes.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "air-spec",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/126320",
+      "access": "INDEXED",
+      "notes": "M5 Air physical display/battery; not all Macs.",
+      "accessed": "2026-12-01",
+      "scope": "see notes; not necessarily 26B131"
+    }
+  ]
+}

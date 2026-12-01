@@ -228,3 +228,7 @@ PR54 merged at a7fbbbec7c286a2b46de33e7f8d43bfd498b00d5 after CI 46715089228 pas
 ## G27-12 — Lifecycle and power (partial)
 
 G27-11 merged at aa850e24dab36f57f0e5fa7e3ece4508df922f15 after successful Verify Media run 46717404709. Added 30 candidate capabilities, 42 unexecuted fixtures, 13 indexed source records and scoped claims across seven records, and seven synthetic policy tests. Apple full lock/sleep pages returned 429; claims use indexed evidence only. CI, paired runtime capture and independent review pending. G27-05 remains open. Next: display/hardware integration and remaining apps/services.
+
+## G27-13 — External research federation, release deltas and display contracts (partial)
+
+G27-12 merged at b0f94807ea49b97177e971e9bdd7b53bef0b9044 after successful Verify Media run 46720482392. G27-13 adds 48 external sources, 13 direct editorial image links inspected visually, 155 named gallery selectors, 378 component-to-source routes, 20 release-ledger rows including beta exclusion, nine editorial observations, ten display domains and five benchmark source profiles. 37 component rows have direct editorial image links, 78 have gallery selectors only, 263 have neither. No point-build calibration or independent review. Apple display page returned 429; indexed evidence marked separately. CI pending. Next: resolve gallery individual media URLs; deepen app and service records; capture reference hardware.
