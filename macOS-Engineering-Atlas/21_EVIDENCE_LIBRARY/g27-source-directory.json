@@ -136,8 +136,8 @@
       "id": "gallery",
       "type": "independent-gallery",
       "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
-      "access": "DIRECT_TEXT",
-      "notes": "Named screenshot gallery; direct media URLs not exposed by parser; point build unknown.",
+      "access": "UNVERIFIED_ROUTE",
+      "notes": "Legacy target route is not verified. The current parent library index lists macOS 26 Tahoe as newest; direct route retrieval failed. 156 selector records are not confirmed screenshots.",
       "accessed": "2026-12-01",
       "scope": "see notes; not necessarily 26B131"
     },
@@ -806,6 +806,321 @@
       "notes": "Design guidance distinguishes spinners and progress bars and cautions against distracting shape changes.",
       "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-18.apple-resources",
+      "type": "official",
+      "url": "https://developer.apple.com/design/resources/",
+      "access": "DIRECT_TEXT",
+      "notes": "Apple Design Resources page lists the macOS 27 UI Kit for Figma and Sketch; official thumbnail, SF Pro, SF Arabic and SF Symbols resources.",
+      "accessed": "2026-12-01",
+      "scope": "current page 2026-12-01; design kit version 27; not point-build capture"
+    },
+    {
+      "id": "g27-18.apple-design-news",
+      "type": "official",
+      "url": "https://developer.apple.com/design/whats-new/",
+      "access": "DIRECT_TEXT",
+      "notes": "Apple lists Updated macOS UI Kit for Figma and Sketch (June 23 and June 8, 2026), and SF Symbols 8 beta (June 8).",
+      "accessed": "2026-12-01",
+      "scope": "current page 2026-12-01; version naming cross-check required"
+    },
+    {
+      "id": "g27-18.apple-kit-announcement",
+      "type": "official",
+      "url": "https://developer.apple.com/news/?id=e2lxw9l1",
+      "access": "DIRECT_TEXT",
+      "notes": "June 23, 2026 announcement: macOS 27 Figma and Sketch kits, Liquid Glass updates, expanded component/state support, code-aligned naming, improved resizing, macOS Dark Mode.",
+      "accessed": "2026-12-01",
+      "scope": "official announcement; not native runtime"
+    },
+    {
+      "id": "g27-18.apple-materials",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+      "access": "INDEXED",
+      "notes": "Liquid Glass is a functional layer; standard materials structure the content layer; regular/clear variants; material appearance responds to settings.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG; not exact 26B131 capture"
+    },
+    {
+      "id": "g27-18.apple-color",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+      "access": "INDEXED",
+      "notes": "Semantic system colors adapt to appearance/accessibility; avoid hard-coded values; values can change; test color profiles and translucency.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG; values are not fixed screenshot samples"
+    },
+    {
+      "id": "g27-18.apple-layout",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Markdown read; hierarchy, alignment, grouping, progressive disclosure, resizing and macOS bottom-edge/camera-housing guidance.",
+      "accessed": "2026-12-01",
+      "scope": "HIG markdown retrieved 2026-12-01; cross-platform with macOS section"
+    },
+    {
+      "id": "g27-18.apple-typography",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Markdown read; macOS default/minimum sizes and built-in text-style point sizes, weights and line heights.",
+      "accessed": "2026-12-01",
+      "scope": "HIG markdown retrieved 2026-12-01; design recommendations, not measured app output"
+    },
+    {
+      "id": "g27-18.apple-motion",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/motion.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Markdown read; motion varies by input, should be brief, purposeful, optional and cancelable; reduce motion and feedback guidance.",
+      "accessed": "2026-12-01",
+      "scope": "HIG markdown retrieved 2026-12-01; not a timing table for 26B131"
+    },
+    {
+      "id": "g27-18.apple-macos",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-macos/",
+      "access": "INDEXED",
+      "notes": "macOS guidance for resizable windows, menu bar, keyboard shortcuts, high precision input and personalization.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG; updated October 28, 2026"
+    },
+    {
+      "id": "g27-18.appkit-visual-effect",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsvisualeffectview",
+      "access": "INDEXED",
+      "notes": "AppKit translucency/vibrancy; material, blending mode, appearance and system settings affect result.",
+      "accessed": "2026-12-01",
+      "scope": "rolling API documentation; not measured 26B131"
+    },
+    {
+      "id": "g27-18.appkit-window",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow",
+      "access": "INDEXED",
+      "notes": "Backing coordinate conversions and window/screen geometry.",
+      "accessed": "2026-12-01",
+      "scope": "rolling API documentation; not measured 26B131"
+    },
+    {
+      "id": "g27-18.appkit-scale",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/backingscalefactor",
+      "access": "INDEXED",
+      "notes": "Backing scale factor 2.0 for high-resolution scaled modes and 1.0 otherwise; not physical density; avoid using it to drive layout.",
+      "accessed": "2026-12-01",
+      "scope": "rolling API documentation; point/pixel conversion reference"
+    },
+    {
+      "id": "g27-18.apple-kit-preview",
+      "type": "official",
+      "url": "https://developer.apple.com/design/resources/images/thumbnails/Thumbnail-UIKit-macOS27_2x.png",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "notes": "Official macOS 27 UI Kit thumbnail directly opened; component/control preview, not a live system screenshot.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 design-kit preview; not calibrated"
+    },
+    {
+      "id": "g27-18.apple-kit-figma",
+      "type": "official",
+      "url": "https://www.figma.com/community/file/1651309434229735362/macos-27",
+      "access": "LINK_ONLY",
+      "notes": "Exact Figma community link published by Apple Design Resources; direct Figma fetch not available in this research session.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 UI Kit; link verified from Apple's resource page"
+    },
+    {
+      "id": "g27-18.apple-kit-sketch",
+      "type": "official",
+      "url": "https://www.sketch.com/s/57153a31-3379-4737-8ac6-dbfd6525f052",
+      "access": "LINK_ONLY",
+      "notes": "Exact Sketch Cloud link published by Apple Design Resources; direct Sketch fetch not available in this research session.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 UI Kit; link verified from Apple's resource page"
+    },
+    {
+      "id": "g27-18.design-catalog-readme",
+      "type": "independent-project",
+      "url": "https://github.com/mjmirza/apple-design-system/blob/main/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Third-party Apple design-system index; catalog and resource discovery only, not authoritative OS behavior.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; third-party catalog"
+    },
+    {
+      "id": "g27-18.design-catalog-license",
+      "type": "independent-project",
+      "url": "https://github.com/mjmirza/apple-design-system/blob/main/LICENSE",
+      "access": "DIRECT_TEXT",
+      "notes": "Actual LICENSE file identifies OpenRoots Agent License 2.3; conflicts with README badges claiming MIT code and CC BY 4.0 docs.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; licensing discrepancy; do not assume reuse rights"
+    },
+    {
+      "id": "g27-18.design-catalog-notice",
+      "type": "independent-project",
+      "url": "https://github.com/mjmirza/apple-design-system/blob/main/NOTICE",
+      "access": "DIRECT_TEXT",
+      "notes": "NOTICE says OpenRoots Agent License 1.0 with 2029 Apache-2.0 fallback; conflicts with LICENSE 2.3.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; licensing discrepancy"
+    },
+    {
+      "id": "g27-18.design-catalog-credits",
+      "type": "independent-project",
+      "url": "https://github.com/mjmirza/apple-design-system/blob/main/CREDITS.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Credits explain Apple ownership and state Apple design resources are licensed for mockups of software running only on Apple OS; actual terms need direct review.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; third-party explanation, not legal advice"
+    },
+    {
+      "id": "g27-18.gallery-index",
+      "type": "independent-gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/",
+      "access": "DIRECT_TEXT",
+      "notes": "Current visible index lists macOS 26 Tahoe as newest; archive supports historical releases.",
+      "accessed": "2026-12-01",
+      "scope": "direct page opened 2026-12-01"
+    },
+    {
+      "id": "g27-18.gallery-compare",
+      "type": "independent-gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/compare/",
+      "access": "DIRECT_TEXT",
+      "notes": "Interactive historical screenshot comparison; publisher warns results may be imperfect.",
+      "accessed": "2026-12-01",
+      "scope": "direct page opened 2026-12-01; not 27 point-build source"
+    },
+    {
+      "id": "g27-18.gallery-27-route",
+      "type": "independent-gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "access": "UNVERIFIED_ROUTE",
+      "notes": "Legacy atlas route could not be independently retrieved; current parent index does not list macOS 27. All 156 old selectors remain unresolved labels, not screenshots.",
+      "accessed": "2026-12-01",
+      "scope": "cache miss on direct route; target page and binaries unverified"
+    },
+    {
+      "id": "g27-18.icons-readme",
+      "type": "independent-project",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Repository reports 49 extracted macOS 27 app icon packages; explicitly warns reconstructed .icon files may differ from original Icon Composer sources.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; exact point build not specified"
+    },
+    {
+      "id": "g27-18.icons-folder",
+      "type": "independent-project",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/tree/main/Application%20Icons",
+      "access": "DIRECT_TEXT",
+      "notes": "GitHub directory lists extracted .icon packages for system apps; not original Apple source files.",
+      "accessed": "2026-12-01",
+      "scope": "directory listing opened; use link-only"
+    },
+    {
+      "id": "g27-18.icon-extractor",
+      "type": "independent-project",
+      "url": "https://github.com/Clayton630/Mac-Icon-Extracor/blob/main/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Small macOS tool generates .icon packages from local macOS apps; not usable on Fedora as a local extraction step.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; macOS-only extraction utility"
+    },
+    {
+      "id": "g27-18.icon-appstore-preview",
+      "type": "independent-project",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/App%20Store.png",
+      "access": "GITHUB_BLOB_PATH_VERIFIED",
+      "notes": "GitHub API confirmed exact binary path and blob SHA b3f8595ebd8b92f946010bd29a32aea80c3c0d7a; content not visually inspected in this session.",
+      "accessed": "2026-12-01",
+      "scope": "extracted preview; exact build unknown"
+    },
+    {
+      "id": "g27-18.icon-maps-preview",
+      "type": "independent-project",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/Maps.png",
+      "access": "GITHUB_BLOB_PATH_VERIFIED",
+      "notes": "GitHub API confirmed exact binary path and blob SHA e1485a67f6f4f09624db3a13a25e4a9815947351; content not visually inspected in this session.",
+      "accessed": "2026-12-01",
+      "scope": "extracted preview; exact build unknown"
+    },
+    {
+      "id": "g27-18.icon-siri-preview",
+      "type": "independent-project",
+      "url": "https://github.com/ljmng7/macOS27-system-icons/blob/main/assets/Siri.png",
+      "access": "GITHUB_BLOB_PATH_VERIFIED",
+      "notes": "GitHub API confirmed exact binary path and blob SHA f66401cded8d2d780840b8f1b3d91fb42a619102; content not visually inspected in this session.",
+      "accessed": "2026-12-01",
+      "scope": "extracted preview; exact build unknown"
+    },
+    {
+      "id": "g27-18.pyguitest-readme",
+      "type": "automation-tool",
+      "url": "https://github.com/ctrondlp/pyguitest/blob/main/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Cross-platform desktop automation, screenshot and accessibility automation; beta; GNOME/KDE/Hyprland and macOS backends; README says macOS validation on one Mac 26 machine.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; GPL-2.0-or-later; not executed"
+    },
+    {
+      "id": "g27-18.pyguitest-validation",
+      "type": "automation-tool",
+      "url": "https://github.com/ctrondlp/pyguitest/blob/main/docs/validation.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Validation ladder distinguishes implemented, unit-tested, live-session-tested and non-vacuously proven; Mac 26 one-machine coverage, no macOS 27 proof.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; test-harness candidate only"
+    },
+    {
+      "id": "g27-18.naturo-readme",
+      "type": "automation-tool",
+      "url": "https://github.com/AcePeak/naturo/blob/main/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Windows 10/11 primary and full; macOS coming soon, Linux backend placeholder. Not suitable for current Linux/macOS reference workflow.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; MIT; no install"
+    },
+    {
+      "id": "g27-18.visual-regression-scanner-readme",
+      "type": "automation-tool",
+      "url": "https://github.com/michaelblaess/visual-regression-scanner/blob/main/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Playwright sitemap/webpage screenshot pixel-diff tool; browser-only, not native desktop capture.",
+      "accessed": "2026-12-01",
+      "scope": "read 2026-12-01; Apache-2.0; methodology reference only"
+    },
+    {
+      "id": "g27-18.ars-review",
+      "type": "independent-review",
+      "url": "https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/",
+      "access": "INDEXED",
+      "notes": "Editorial comparisons of Liquid Glass, window corners, title bars, traffic lights, sidebars and app icons.",
+      "accessed": "2026-12-01",
+      "scope": "indexed review; exact point build and capture conditions not established"
+    },
+    {
+      "id": "g27-18.sixcolors-review",
+      "type": "independent-review",
+      "url": "https://sixcolors.com/post/2026/09/macos-27-golden-gate-review-bridging-the-tahoe-gap/",
+      "access": "INDEXED",
+      "notes": "Editorial observations and screenshots comparing Finder, Photos, sidebars, menus and app behavior across macOS 26/27.",
+      "accessed": "2026-12-01",
+      "scope": "indexed review; exact point build not established"
+    },
+    {
+      "id": "g27-18.macstories-review",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/",
+      "access": "INDEXED",
+      "notes": "Editorial review with dedicated design, icons, transparency, toolbars, sidebars and corner-radius sections.",
+      "accessed": "2026-12-01",
+      "scope": "indexed review; exact point build not established"
     }
   ]
 }
