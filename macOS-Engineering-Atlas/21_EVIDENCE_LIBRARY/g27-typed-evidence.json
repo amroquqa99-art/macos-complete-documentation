@@ -4939,7 +4939,8 @@
         "g27-19.window-titlebar-api",
         "g27-22.iphone-mirroring-app-adaptivity",
         "g27-22.iphone-mirroring-resize",
-        "g27-22.iphone-mirroring-window-presets"
+        "g27-22.iphone-mirroring-window-presets",
+        "g27-23.review-app-ui-observations"
       ],
       "visual_ids": [
         "finder-windows"
@@ -4979,7 +4980,8 @@
         "g27-19.toolbar-style-enum",
         "g27-19.splitview-separator",
         "g27-19.rtl-titlebar",
-        "g27-19.toolbar-item-groups"
+        "g27-19.toolbar-item-groups",
+        "g27-23.review-app-ui-observations"
       ],
       "visual_ids": [
         "glass",
