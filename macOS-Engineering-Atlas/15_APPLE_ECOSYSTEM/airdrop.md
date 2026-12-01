@@ -16,3 +16,8 @@
 - `g27-22.airdrop-performance-qualitative`: A macOS 27 review reports much faster multi-image AirDrop transfers than earlier releases, but publishes no controlled throughput, latency, file-size matrix or exact 27.2.1 capture. Treat this as a qualitative lead, not a benchmark number.
 
 [Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+### Developer-level input and platform edge cases
+
+- `g27-22.airdrop-no-wifi-network`: AirDrop can work without a shared Wi-Fi network, but Wi-Fi and Bluetooth radios still need to be enabled. Do not confuse absence of a Wi-Fi access point with Wi-Fi radio disabled.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
