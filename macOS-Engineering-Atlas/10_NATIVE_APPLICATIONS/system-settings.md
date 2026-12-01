@@ -49,3 +49,9 @@ Independent Linux candidate: Separate pane navigation, local preference, request
 - `g27-22.icloud-optimization-quota`: Optimize Mac Storage can keep older documents in iCloud when space is needed while retaining full local contents when space is available. If iCloud storage is full, a new document can remain on the Mac and upload when space becomes available. Third-party sync of Desktop/Documents can conflict with Apple's folder migration.
 
 [Full feature matrix, exact image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+### Developer-level input and platform edge cases
+
+- `g27-22.iphone-mirroring-multiple-devices`: A Mac can be configured with more than one iPhone for Mirroring, but only one iPhone can be connected at a time. Device selection is a separate setting from notification permissions.
+- `g27-22.iphone-mirroring-setup-authentication`: First connection may require the iPhone passcode and Trust This Computer/Allow accessory prompts. The user chooses Ask Every Time or Authenticate Automatically; notification permission is a separate opt-in.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
