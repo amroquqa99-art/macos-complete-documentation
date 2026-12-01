@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 181,
+    "sources": 204,
     "direct_images": 15,
     "gallery_selectors": 156,
     "components": 390,
@@ -518,7 +518,8 @@
         "g27-20.hig-menu-bar",
         "g27-20.nsstatusitem",
         "g27-20.presentation-options",
-        "g27-21.support-control-center"
+        "g27-21.support-control-center",
+        "g27-22.fast-user-switching"
       ],
       "visual_ids": [
         "menus",
@@ -695,7 +696,8 @@
         "g27-21.support-control-center",
         "g27-21.widgetkit-controls",
         "g27-21.notification-interruption-level",
-        "g27-21.nsdocktile"
+        "g27-21.nsdocktile",
+        "g27-22.fast-user-switching"
       ],
       "visual_ids": [
         "gallery-021",
@@ -914,7 +916,15 @@
         "defaults",
         "apple-product",
         "g27-21.support-notification-settings",
-        "g27-21.notification-interruption-level"
+        "g27-21.notification-interruption-level",
+        "g27-22.lock-screen-settings",
+        "g27-22.filevault-overview",
+        "g27-22.touch-id-support",
+        "g27-22.apple-watch-unlock",
+        "g27-22.platform-sso-deployment",
+        "g27-22.wwdc26-platform-sso",
+        "g27-22.platform-sso-updates",
+        "g27-22.local-authentication"
       ],
       "visual_ids": [
         "gallery-144"
@@ -935,7 +945,21 @@
         "gallery",
         "macstories-design",
         "defaults",
-        "apple-product"
+        "apple-product",
+        "g27-22.lock-screen-settings",
+        "g27-22.login-window-accessibility",
+        "g27-22.filevault-overview",
+        "g27-22.startup-methods",
+        "g27-22.safe-mode",
+        "g27-22.touch-id-support",
+        "g27-22.apple-watch-unlock",
+        "g27-22.fast-user-switching",
+        "g27-22.users-groups",
+        "g27-22.login-items-support",
+        "g27-22.platform-sso-deployment",
+        "g27-22.wwdc26-platform-sso",
+        "g27-22.platform-sso-updates",
+        "g27-22.local-authentication"
       ],
       "visual_ids": [
         "gallery-030",
@@ -957,7 +981,8 @@
         "gallery",
         "macstories-design",
         "defaults",
-        "apple-product"
+        "apple-product",
+        "g27-22.lock-screen-settings"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1546,7 +1571,8 @@
         "g27-18.design-catalog-readme",
         "g27-18.design-catalog-license",
         "g27-19.hig-sidebars",
-        "g27-21.support-siri-ai"
+        "g27-21.support-siri-ai",
+        "g27-22.lock-screen-settings"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1619,7 +1645,8 @@
         "g27-19.hig-sidebars",
         "g27-20.hig-menus",
         "g27-21.nsdocktile",
-        "g27-21.support-control-center"
+        "g27-21.support-control-center",
+        "g27-22.lock-screen-settings"
       ],
       "visual_ids": [
         "menus",
@@ -1683,7 +1710,8 @@
         "g27-19.wwdc26-102",
         "g27-19.hig-toolbars",
         "g27-20.hig-menus",
-        "g27-20.nsmenuitem"
+        "g27-20.nsmenuitem",
+        "g27-22.login-window-accessibility"
       ],
       "visual_ids": [
         "spotlight-results",
@@ -3045,7 +3073,8 @@
         "g27-20.hig-menu-bar",
         "g27-20.nsmenuitem",
         "g27-20.nsmenudelegate",
-        "g27-21.support-siri-ai"
+        "g27-21.support-siri-ai",
+        "g27-22.login-window-accessibility"
       ],
       "visual_ids": [
         "gallery-152"
@@ -4263,7 +4292,10 @@
         "g27-21.support-desktop-dock",
         "g27-21.support-control-center",
         "g27-21.support-notification-settings",
-        "g27-21.support-notification-summaries"
+        "g27-21.support-notification-summaries",
+        "g27-22.lock-screen-settings",
+        "g27-22.users-groups",
+        "g27-22.service-management"
       ],
       "visual_ids": [
         "glass",
@@ -5259,7 +5291,8 @@
         "guide",
         "eclectic-boot",
         "defaults",
-        "macstories-performance"
+        "macstories-performance",
+        "g27-22.secure-boot-chain"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5314,7 +5347,9 @@
         "guide",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "apple-oss",
+        "g27-22.login-items-support",
+        "g27-22.service-management"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5333,7 +5368,9 @@
         "guide",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "apple-oss",
+        "g27-22.login-items-support",
+        "g27-22.service-management"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5352,7 +5389,9 @@
         "guide",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "apple-oss",
+        "g27-22.login-items-support",
+        "g27-22.service-management"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5410,7 +5449,8 @@
         "eclectic-mints",
         "enterprise",
         "apple-oss",
-        "macstories-other"
+        "macstories-other",
+        "g27-22.login-items-support"
       ],
       "visual_ids": [
         "dock-background"
@@ -5431,7 +5471,9 @@
         "guide",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "apple-oss",
+        "g27-22.login-items-support",
+        "g27-22.service-management"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5570,7 +5612,12 @@
         "betterdisplay",
         "nbc-air",
         "nbc-pro",
-        "computerbase"
+        "computerbase",
+        "g27-22.filevault-overview",
+        "g27-22.secure-boot-chain",
+        "g27-22.startup-methods",
+        "g27-22.safe-mode",
+        "g27-22.login-items-support"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5948,7 +5995,8 @@
         "nbc-pro",
         "computerbase",
         "macstories-performance",
-        "gallery"
+        "gallery",
+        "g27-22.platform-sso-updates"
       ],
       "visual_ids": [
         "network-finder",
@@ -6036,7 +6084,12 @@
         "nbc-air",
         "nbc-pro",
         "computerbase",
-        "gallery"
+        "gallery",
+        "g27-22.touch-id-support",
+        "g27-22.local-authentication",
+        "g27-22.apple-watch-unlock",
+        "g27-22.fast-user-switching",
+        "g27-22.wwdc26-platform-sso"
       ],
       "visual_ids": [
         "gallery-146"
@@ -6185,7 +6238,9 @@
         "security",
         "mscp",
         "enterprise",
-        "release-notes"
+        "release-notes",
+        "g27-22.filevault-securetoken",
+        "g27-22.secure-boot-chain"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6203,7 +6258,15 @@
         "security",
         "mscp",
         "enterprise",
-        "release-notes"
+        "release-notes",
+        "g27-22.lock-screen-settings",
+        "g27-22.filevault-overview",
+        "g27-22.filevault-securetoken",
+        "g27-22.users-groups",
+        "g27-22.platform-sso-deployment",
+        "g27-22.wwdc26-platform-sso",
+        "g27-22.platform-sso-updates",
+        "g27-22.local-authentication"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6365,7 +6428,8 @@
         "security",
         "mscp",
         "enterprise",
-        "release-notes"
+        "release-notes",
+        "g27-22.local-authentication"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6423,7 +6487,10 @@
         "security",
         "mscp",
         "enterprise",
-        "release-notes"
+        "release-notes",
+        "g27-22.lock-screen-settings",
+        "g27-22.filevault-securetoken",
+        "g27-22.local-authentication"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6459,7 +6526,10 @@
         "security",
         "mscp",
         "enterprise",
-        "release-notes"
+        "release-notes",
+        "g27-22.secure-boot-chain",
+        "g27-22.startup-methods",
+        "g27-22.safe-mode"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6495,7 +6565,8 @@
         "guide",
         "update",
         "apple-product",
-        "macstories"
+        "macstories",
+        "g27-22.apple-watch-unlock"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6701,7 +6772,9 @@
         "update",
         "apple-product",
         "macstories",
-        "gallery"
+        "gallery",
+        "g27-22.touch-id-support",
+        "g27-22.apple-watch-unlock"
       ],
       "visual_ids": [
         "gallery-125"
@@ -8990,6 +9063,403 @@
       "value": null,
       "reference_measurement": null,
       "scope": "macOS 27.2.1 baseline; macOS 27.3+ future features explicitly gated"
+    },
+    {
+      "id": "g27-22.login-window-vs-lock-screen",
+      "source_id": "g27-22.lock-screen-settings",
+      "locator": "Lock Screen and login window",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "shell.lock-screen",
+        "shell.login-screen",
+        "security.filevault",
+        "security.authentication-dialogs",
+        "security.platform-sso"
+      ],
+      "statement": "A Lock Screen resumes an existing user session after idle/sleep; the login window starts or switches user sessions; FileVault unlock is a separate pre-boot gate before the data volume is available. Platform SSO can render distinct flows at all three gates.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.lock-screen-preferences",
+      "source_id": "g27-22.lock-screen-settings",
+      "locator": "Lock Screen settings",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "shell.lock-screen",
+        "shell.screen-saver",
+        "app.system-settings"
+      ],
+      "statement": "Separate battery and power-adapter inactivity timers, screen-saver start, password delay after display-off/screen-saver, password hints, locked message, and login-window controls. Do not collapse these into one timeout.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.login-window-options",
+      "source_id": "g27-22.lock-screen-settings",
+      "locator": "Login window options",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "shell.login-screen",
+        "shell.lock-screen",
+        "visual.typography",
+        "visual.iconography"
+      ],
+      "statement": "Login window can show a user list or name-and-password fields, password hints, locked message, Sleep/Restart/Shut Down buttons and accessibility options. These are settings, not a fixed universal screen layout.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.login-accessibility",
+      "source_id": "g27-22.login-window-accessibility",
+      "locator": "Login-window accessibility",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "shell.login-screen",
+        "input.keyboard",
+        "visual.selection-styles"
+      ],
+      "statement": "VoiceOver, Zoom, Accessibility Keyboard and Switch Control can be enabled for the login window and apply to all users; preserve focus, keyboard navigation and high-contrast states before a user session exists.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.filevault-encryption",
+      "source_id": "g27-22.filevault-overview",
+      "locator": "FileVault on Apple silicon and T2",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.filevault",
+        "shell.login-screen",
+        "shell.lock-screen",
+        "hw.boot"
+      ],
+      "statement": "Apple silicon/T2 data is encrypted automatically; FileVault adds a password gate to data access. FileVault also requires password after wake/screen saver. Only enabled users can unlock the encrypted volume directly.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.secure-token-bootstrap-token",
+      "source_id": "g27-22.filevault-securetoken",
+      "locator": "Secure Token and Bootstrap Token",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.filevault",
+        "security.secure-boot",
+        "security.authentication-dialogs"
+      ],
+      "statement": "APFS Secure Token is a password-wrapped key-encryption key. Bootstrap Token can grant Secure Token to users and authorize kernel extensions/software updates on Apple silicon; modern Apple silicon management should prefer PRK over IRK.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.secure-boot-chain",
+      "source_id": "g27-22.secure-boot-chain",
+      "locator": "Apple silicon boot chain",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "hw.boot",
+        "security.secure-boot",
+        "security.recovery-environment",
+        "fs.recovery"
+      ],
+      "statement": "Boot ROM hands off to LLB; LLB verifies firmware and LocalPolicy signed by Secure Enclave; iBoot verifies paired firmware, AuxKC and Signed System Volume. Full, Reduced and Permissive policies change what can boot.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.apple-silicon-startup-options",
+      "source_id": "g27-22.startup-methods",
+      "locator": "Apple silicon startup options",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "hw.boot",
+        "security.recovery-environment",
+        "shell.login-screen"
+      ],
+      "statement": "From shutdown, press and release power for normal boot; hold power for startup options/paired Recovery; double-press-and-hold for fallback Recovery. The selected volume and Options tile are distinct states.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.safe-mode-platform-differences",
+      "source_id": "g27-22.safe-mode",
+      "locator": "Safe Mode by architecture",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "hw.boot",
+        "security.recovery-environment",
+        "shell.login-screen"
+      ],
+      "statement": "Apple silicon: shut down, hold power to Loading Startup Options, select volume, hold Shift and choose Continue in Safe Mode. Intel: restart and hold Shift until login window. Do not share one key sequence across architectures.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.touch-id-session-policy",
+      "source_id": "g27-22.touch-id-support",
+      "locator": "Touch ID session policy",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "hw.touch-id",
+        "shell.login-screen",
+        "shell.lock-screen",
+        "ecosystem.apple-account"
+      ],
+      "statement": "After startup/restart, first login requires password. Later, Touch ID can unlock and log in to password-protected accounts; guest and sharing-only accounts cannot use it. Fast user switching by Touch ID requires the target user to have logged in by password once.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.touch-id-biometric-privacy",
+      "source_id": "g27-22.local-authentication",
+      "locator": "LocalAuthentication and Secure Enclave",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "hw.touch-id",
+        "security.authentication-dialogs",
+        "security.secure-enclave"
+      ],
+      "statement": "LAContext can evaluate Touch ID/Apple Watch/password policies and checks current availability. The Secure Enclave manages biometric data; apps receive only a success/failure result, never fingerprint images or templates.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.apple-watch-auto-unlock",
+      "source_id": "g27-22.apple-watch-unlock",
+      "locator": "Apple Watch Auto Unlock",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "hw.touch-id",
+        "shell.lock-screen",
+        "shell.login-screen",
+        "ecosystem.continuity",
+        "ecosystem.apple-account"
+      ],
+      "statement": "Requires Wi-Fi and Bluetooth, same Apple Account, two-factor authentication, watch passcode, unlocked/worn/near watch. First login after power-on, restart or logout still requires password; afterwards wake can auto-unlock. Double-click side button approves admin-password prompts.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.fast-user-switching",
+      "source_id": "g27-22.fast-user-switching",
+      "locator": "Fast User Switching",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "shell.login-screen",
+        "shell.menu-bar",
+        "shell.control-center",
+        "hw.touch-id"
+      ],
+      "statement": "User switching can be placed in menu bar or Control Center and preserves multiple logged-in sessions. Switching by Touch ID requires the destination account to have completed password login previously.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.automatic-login-filevault",
+      "source_id": "g27-22.users-groups",
+      "locator": "Automatic login restriction",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "shell.login-screen",
+        "security.filevault",
+        "app.system-settings"
+      ],
+      "statement": "Automatic login is disabled when FileVault is enabled. When enabled without FileVault, startup bypasses the login window and is a security-sensitive user preference.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.login-items-and-background",
+      "source_id": "g27-22.login-items-support",
+      "locator": "Login Items and background activity",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "service.login-items",
+        "service.background-tasks",
+        "service.launchd",
+        "service.daemons",
+        "service.agents",
+        "shell.login-screen"
+      ],
+      "statement": "Login Items open apps/documents/folders/server connections at login; App Background Activity runs tasks when the app is closed. Login Items, LaunchAgents and LaunchDaemons have different user/root/session scopes.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.smappservice-approval",
+      "source_id": "g27-22.service-management",
+      "locator": "SMAppService registration and approval",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "service.login-items",
+        "service.launchd",
+        "service.daemons",
+        "service.agents",
+        "app.system-settings"
+      ],
+      "statement": "SMAppService statuses are notRegistered, enabled, requiresApproval and notFound. requiresApproval means user action in System Settings; LaunchDaemons require admin approval and may run before any user logs in.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.platform-sso-login-ui-gate",
+      "source_id": "g27-22.platform-sso-deployment",
+      "locator": "Platform SSO login UI selection",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.platform-sso",
+        "shell.login-screen",
+        "shell.lock-screen",
+        "security.filevault"
+      ],
+      "statement": "In macOS 27.2, Platform SSO uses its own FileVault/Lock Screen/login UI when AuthenticationMethod is OpenID or login/unlock/FileVault policy requires Touch ID or TouchIDOrWatch. AlwaysUseLoginUI can force it for other auth methods.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.platform-sso-web-auth-qr",
+      "source_id": "g27-22.wwdc26-platform-sso",
+      "locator": "Platform SSO web authentication and QR",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.platform-sso",
+        "shell.login-screen",
+        "shell.lock-screen",
+        "security.filevault"
+      ],
+      "statement": "A secure web view can render at login, screen unlock and FileVault unlock, run modern multi-step authentication and scan QR codes. Camera capture runs in a separate secure system process; the web view receives decoded QR data only, never raw images/video.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.platform-sso-passkey-preboot",
+      "source_id": "g27-22.platform-sso-deployment",
+      "locator": "Platform SSO passkeys and preboot",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.platform-sso",
+        "security.filevault",
+        "shell.login-screen"
+      ],
+      "statement": "Passkeys are unavailable at FileVault unlock because the preboot environment lacks the required security/network protocols. Do not render a passkey option in the FileVault preboot state.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.platform-sso-network-captive",
+      "source_id": "g27-22.platform-sso-updates",
+      "locator": "Platform SSO network before FileVault unlock",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.platform-sso",
+        "security.filevault",
+        "shell.login-screen",
+        "shell.lock-screen",
+        "hw.wi-fi"
+      ],
+      "statement": "IdP access before volume unlock must work without VPN, relay or 802.1X. macOS 27 can allow alternate Wi-Fi and captive portal authentication at FileVault unlock, Lock Screen and login window via ForceWifiConfigurationOnLockScreen and ForceCaptivePortalConnectionFromLockScreen (both default false).",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.platform-sso-touchid-second-factor",
+      "source_id": "g27-22.wwdc26-platform-sso",
+      "locator": "Platform SSO Touch ID second factor",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.platform-sso",
+        "hw.touch-id",
+        "security.filevault",
+        "shell.login-screen",
+        "shell.lock-screen"
+      ],
+      "statement": "macOS 27 lets administrators require Touch ID in addition to organizational password at login, Lock Screen and FileVault unlock; RequireTouchIDOrWatch allows the configured alternate. This is an enterprise policy, not a universal consumer login prompt.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.platform-sso-authenticated-guest",
+      "source_id": "g27-22.wwdc26-platform-sso",
+      "locator": "Authenticated Guest Mode with FileVault",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.platform-sso",
+        "security.filevault",
+        "shell.login-screen",
+        "shell.lock-screen"
+      ],
+      "statement": "macOS 27 extends Platform SSO Authenticated Guest Mode to FileVault-protected Macs; configured shared-device users can authenticate to unlock FileVault and receive a temporary session.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.platform-sso-offline-auth",
+      "source_id": "g27-22.platform-sso-deployment",
+      "locator": "Platform SSO offline authentication",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.platform-sso",
+        "shell.login-screen",
+        "security.filevault"
+      ],
+      "statement": "If web authentication or IdP access is unavailable, a local account password can authenticate offline for a number of days defined by IT policy. Show a policy-bound offline state, not an indefinite cached login.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.login-items-startup-recovery",
+      "source_id": "g27-22.login-items-support",
+      "locator": "Suppressing Login Items for troubleshooting",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "service.login-items",
+        "shell.login-screen",
+        "hw.boot"
+      ],
+      "statement": "Holding Shift at login or during the startup progress bar temporarily suppresses login items/Finder windows. Reintroduce items one by one to isolate startup failures; a login item can cause a blank blue startup screen.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
+    },
+    {
+      "id": "g27-22.system-auth-ui-boundary",
+      "source_id": "g27-22.local-authentication",
+      "locator": "Application authentication versus system login",
+      "kind": "OFFICIAL_SUPPORT_API_WWDC",
+      "components": [
+        "security.authentication-dialogs",
+        "shell.login-screen",
+        "shell.lock-screen",
+        "security.filevault"
+      ],
+      "statement": "LocalAuthentication presents app-scoped authentication and returns a result; it is not a public API for drawing or replacing loginwindow, Lock Screen or FileVault preboot UI. Platform SSO is a separate managed system extension path.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 baseline; enterprise policy variants explicitly scoped"
     }
   ]
 }
