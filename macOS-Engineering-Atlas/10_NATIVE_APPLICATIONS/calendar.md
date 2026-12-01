@@ -80,3 +80,11 @@ Research 2026-11-30: searched Apple Calendar alerts, travel time, keyboard and f
 - `g27-21.notification-grouping-summaries`: threadIdentifier groups related notifications; categoryIdentifier selects actions; relevanceScore helps choose summary feature; summaryArgument adds context. Apple Intelligence can summarize long/stacked notifications and Reduce Interruptions Focus prioritizes likely-urgent items.
 
 [System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
+
+## G27-23 — Calendar natural-language events and scheduled Reminders
+
+- `g27-23.calendar-natural-language-events`: Quick Event parses natural-language event descriptions; Apple Intelligence can also update event details from a description. Show parsed date, time, participants and location and confirm ambiguity before saving.
+- `g27-23.calendar-scheduled-reminders`: scheduled Reminders can be shown, created, edited and completed in Calendar. All-day reminders appear in the all-day region; timed reminders occupy their scheduled time. Repeating instances are sequential and deleted reminders remain in Recently Deleted for 30 days.
+- The two newly linked Apple Calendar images are Tahoe 26-era support screenshots; they are legacy interaction references, not Golden Gate captures.
+
+[Full G27-23 native-app workflows and exact image references](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts and fixtures](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).
