@@ -14,3 +14,9 @@
 Independent implementation boundary: Separate outer window, nested control and icon-mask geometry. Candidate concentric geometry follows parent curvature with a lower bound; the exact Apple function and radius in points are unknown. Compare same window geometry at 1x/2x and fractional Linux scale.
 
 [Experience work plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.editorial-comparisons`: Independent reviews provide useful qualitative evidence for Liquid Glass, window corners, title bars, sidebars, toolbars and icons. Their compressed/composite images have unknown calibration and exact point-build capture conditions.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
