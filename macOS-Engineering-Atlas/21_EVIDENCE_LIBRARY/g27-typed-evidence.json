@@ -18,9 +18,10 @@
     "visual_evidence_status_counts": {
       "MISSING": 270,
       "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED": 39,
-      "UNVERIFIED_GALLERY_ROUTE_ONLY": 75,
+      "UNVERIFIED_GALLERY_ROUTE_ONLY": 73,
       "OFFICIAL_UI_KIT_PREVIEW_ONLY": 4,
-      "DIRECT_OFFICIAL_IMAGE_UNCALIBRATED": 2
+      "DIRECT_OFFICIAL_IMAGE_UNCALIBRATED": 2,
+      "EXTRACTED_ICON_PREVIEW_LINK_ONLY": 2
     }
   },
   "claims": [
@@ -6885,7 +6886,7 @@
       "reference_assets": [
         "macos27-icon-maps-preview"
       ],
-      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_status": "EXTRACTED_ICON_PREVIEW_LINK_ONLY",
       "visual_evidence_classes": []
     },
     {
@@ -7282,7 +7283,7 @@
       "reference_assets": [
         "macos27-icon-appstore-preview"
       ],
-      "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_status": "EXTRACTED_ICON_PREVIEW_LINK_ONLY",
       "visual_evidence_classes": []
     },
     {
