@@ -2164,7 +2164,8 @@
         "macstories-design",
         "sixcolors",
         "spacekit",
-        "yabai"
+        "yabai",
+        "g27-23.sixcolors-public-beta"
       ],
       "visual_ids": [
         "finder-windows"
@@ -2202,7 +2203,8 @@
         "macstories-sidebar",
         "sixcolors",
         "spacekit",
-        "yabai"
+        "yabai",
+        "g27-23.sixcolors-public-beta"
       ],
       "visual_ids": [
         "glass",
