@@ -7,7 +7,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 
 | Metric | Count |
 |---|---:|
-| source routes | 124 |
+| source routes | 140 |
 | direct_images | 15 |
 | gallery_selectors | 156 |
 | components | 390 |
@@ -96,3 +96,11 @@ Every row remains OPEN for measured acceptance. For each component, record state
 - [Extracted macOS 27 icons](https://github.com/ljmng7/macOS27-system-icons/tree/main/Application%20Icons) — 49 reconstructed packages; three linked previews; no exact build or redistribution rights.
 - [pyguitest](https://github.com/ctrondlp/pyguitest) — beta cross-platform test-harness candidate; its documented Mac validation is one Mac 26 machine. [Naturo](https://github.com/AcePeak/naturo) is Windows-first; [Visual Regression Scanner](https://github.com/michaelblaess/visual-regression-scanner) is web/Playwright-only.
 - [Full G27-18 audit, all 19 image links and measurement contract](../G27_18_VISUAL_MEASUREMENT.md).
+
+## G27-19 official window chrome sources
+
+- [WWDC26 Platforms State of the Union, session 102](https://developer.apple.com/videos/play/wwdc2026/102/) — 22:43–24:18: macOS 27 Liquid Glass diffusion/highlights, user slider, Show Borders, edge-to-edge sidebars, accent tint, tighter window radius and automatic toolbar scroll-edge effect.
+- [Toolbars HIG](https://developer.apple.com/design/human-interface-guidelines/toolbars) · [Sidebars HIG](https://developer.apple.com/design/human-interface-guidelines/sidebars) · [Scroll Views HIG](https://developer.apple.com/design/human-interface-guidelines/scroll-views).
+- [NSWindow](https://developer.apple.com/documentation/appkit/nswindow) · [ToolbarStyle](https://developer.apple.com/documentation/appkit/nswindow/toolbarstyle-swift.enum/unified) · [NSToolbar](https://developer.apple.com/documentation/appkit/nstoolbar/) · [NSToolbarItemGroup](https://developer.apple.com/documentation/appkit/nstoolbaritemgroup).
+- [NSSplitViewItem full-height layout](https://developer.apple.com/documentation/appkit/nssplitviewitem/allowsfullheightlayout) · [NSBackgroundExtensionView](https://developer.apple.com/documentation/appkit/nsbackgroundextensionview) · [NSScrollEdgeEffectStyle](https://developer.apple.com/documentation/appkit/nsscrolledgeeffectstyle) · [Titlebar accessory](https://developer.apple.com/documentation/appkit/nstitlebaraccessoryviewcontroller).
+- [G27-19 detailed contract and visual references](../G27_19_WINDOW_GLASS_CHROME.md) · [44 state fixtures](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json).
