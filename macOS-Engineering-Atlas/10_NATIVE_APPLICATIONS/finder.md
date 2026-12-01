@@ -124,7 +124,7 @@ Independent Linux candidate: Keep location, per-location view settings, toolbar/
 - `g27-22.icloud-drive-sync-state`: iCloud Drive requires the same Apple Account and Sync this Mac. Finder exposes sync status. Turning iCloud Drive off on one device means that device's documents/data are not kept current; an item appearing in Finder does not prove its full bytes are local.
 - `g27-22.icloud-sharing-permissions`: Shared files/folders distinguish Only Invited People from Anyone with the Link, Can View Only from Can Make Changes, and whether participants may add others. Stop sharing revokes access to the shared source, but a participant's independent copy may remain accessible.
 
-[Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+[Full feature matrix, image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
 ### Developer-level input and platform edge cases
 
 - `g27-22.iphone-mirroring-drag-drop`: Supported apps can transfer files, photos and videos between Mac and iPhone by dragging into or out of the Mirroring window. This is an app-supported transfer path, not a guarantee that every app exposes arbitrary filesystem access.
