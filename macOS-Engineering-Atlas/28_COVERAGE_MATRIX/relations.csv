@@ -535,6 +535,15 @@ app.shortcuts,app.feature.shortcuts,app
 app.siri,app.feature.siri,app
 app.stocks,app.feature.stocks,app
 app.system-information,app.feature.system-information,app
+app.system-settings,g27-09.auto-appearance,g27-09
+app.system-settings,g27-09.gsettings-binding,g27-09
+app.system-settings,g27-09.gsettings-observe,g27-09
+app.system-settings,g27-09.gsettings-staged,g27-09
+app.system-settings,g27-09.gsettings-writable,g27-09
+app.system-settings,g27-09.icon-style,g27-09
+app.system-settings,g27-09.scrollbar-click,g27-09
+app.system-settings,g27-09.scrollbar-mode,g27-09
+app.system-settings,g27-09.sidebar-size,g27-09
 app.system-settings,settings.navigation,settings
 app.terminal,app.feature.terminal,app
 app.terminal,terminal.l08ah-close-warning,terminal
@@ -1002,6 +1011,8 @@ service.launchd,service.bg-activity,service
 service.launchd,service.login-items,service
 service.login-items,service.bg-activity,service
 service.login-items,service.login-items,service
+service.network-configuration,g27-09.nm-checkpoint,g27-09
+service.network-configuration,g27-09.nm-permissions,g27-09
 service.network-configuration,service.nete,service
 service.network-configuration,service.wifi,service
 service.power-management,ax.zoom-options,ax
@@ -1009,6 +1020,7 @@ service.power-management,shell.lock-unlock,shell
 service.power-management,shell.saver-lifecycle,shell
 service.printing,service.print,service
 service.screen-sharing,service.screen-sharing,service
+service.software-update,g27-09.upgrade-entry,g27-09
 service.software-update,release.build,release
 service.software-update,service.update,service
 service.time-synchronization,fs.timemachine,fs

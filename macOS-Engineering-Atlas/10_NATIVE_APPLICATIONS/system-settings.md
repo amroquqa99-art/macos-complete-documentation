@@ -14,3 +14,19 @@
 | 24–25: implementation | اقتراح: يعلن موفّر كل صفحة إمكانية العرض وحالة الخيار ونتيجة الكتابة؛ لا تعرض نجاحاً قبل تأكيد المالك. / Candidate: each pane provider reports availability, current state and write outcome; await acknowledgement. |
 | 26–29: evidence, tests, acceptance, sources | `apple.settings.guide`, `apple.dock.settings`. سجّل قيمة التكبير، غيّرها وافحص الأثر، ثم استعد القيمة؛ تحقّق من بقاء الإعدادات غير المرتبطة مستقلة. / Record magnification, change, observe and restore; ensure unrelated settings are unaffected. |
 | 30–32: confidence, unknowns, limits | `VERIFIED_OFFICIAL` للتنقل والأمثلة، `UNKNOWN` لجرد المجموعات الكامل والافتراضات والسياسات وتوقيت كتابة التفضيلات. / Official for documented navigation; complete panes, defaults, policy and persistence timing unverified. |
+
+## G27-09 — Settings contracts (partial)
+
+- `g27-09.auto-appearance`: Automatic appearance uses the Night Shift schedule or sunrise/sunset if absent, and waits for at least one minute of inactivity before changing.
+- `g27-09.gsettings-binding`: GSettings property bindings can synchronize values and bind widget sensitivity to key writability.
+- `g27-09.gsettings-observe`: A changed signal requires rereading the value; the signal requires a prior read while a handler was connected.
+- `g27-09.gsettings-staged`: GSettings delayed mode stages changes in the instance until apply; revert drops pending changes, not changes already applied.
+- `g27-09.gsettings-writable`: Writability notification requires querying the current writability.
+- `g27-09.icon-style`: Icon/widget appearance offers default, dark, clear and tinted styles with conditional choices; Finder folder color controls change according to the selected style.
+- `g27-09.scrollbar-click`: Scrollbar track clicks can page or jump to clicked position; Option-click temporarily reverses the configured choice.
+- `g27-09.scrollbar-mode`: Scrollbar visibility may depend on input device, be limited to scrolling, or remain visible.
+- `g27-09.sidebar-size`: Sidebar icon size offers small, medium and large and also changes sidebar text size in participating apps.
+
+Independent Linux candidate: Separate pane navigation, local preference, requested backend value, confirmed value, hardware availability, writable state and permission. Automatic appearance waits for idle according to the guide; do not hardcode an unverified stock default. Icon/widget style, folder tint, sidebar text/icon scale and scrollbar behavior are separate settings. For GSettings connect observer before initial read, reread on notification, probe writability, avoid feedback loops and distinguish unapplied revert from compensating rollback after apply.
+
+[Settings and service handoff](../G27_09_SETTINGS_CONTRACTS.md). Reference-build geometry, defaults and behavior remain unmeasured.

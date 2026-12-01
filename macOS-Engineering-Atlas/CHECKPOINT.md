@@ -212,3 +212,7 @@ PR50 merged at 300cb35e0f33914c4f5c107ed9db003a8ce4ca37 after CI 46643108326 pas
 ## G27-08 — Finder interaction and file-operation handoff (partial)
 
 PR51 merged at 817f180b89df09b20dfc4011efd205aa91b82221 after CI 46644032822 succeeded. Added 9 sources and 12 scoped nonduplicate claims across six components. Direct 27 sidebar guide and GIO move/replace/trash docs; Finder settings, toolbar, path, tags, Quick Look and introductory organization guide direct requests returned HTTP 429, so only indexed statements used for those. Existing L08a–c records reused. Candidate view, preview, transfer and conflict policies, fixtures and tests; no runtime Mac/Linux equivalence, independent review or D_AI runtime. All acceptance OPEN. CI pending. Next System Settings; calibration G27-05 remains blocked.
+
+## G27-09 — Settings and service-binding contracts (partial)
+
+PR52 merged at 47823913d3ae6c4ae39d76163e1b9ebc45c7ea2a after CI 46711766224 succeeded. Added 6 sources and 12 scoped claims across three records. Direct Apple 27 Appearance guide, GIO and NetworkManager API documents; Apple upgrade route indexed only. Apple general settings, Dock and guide overview direct requests returned 429. No full inventory of Apple pane order or defaults claimed. Candidate pane map, settings ownership and rollback policies, reference fixtures and synthetic tests. No live host mutations, actual Apple measurements or independent review. CI pending; G27-05 remains open. Next P0 System Settings per-pane depth and accessibility/keyboard, then Spotlight and essential apps.

@@ -3895,6 +3895,42 @@
       "url": "https://docs.gtk.org/gio/method.File.trash.html",
       "version_scope": "GIO direct; mount support conditional; Linux API only",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-09-source.appearance",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp1225/27/mac/27",
+      "version_scope": "explicit macOS 27 guide directly inspected 2026-12-01, lines 224–247; not observed defaults",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-09-source.upgrade",
+      "url": "https://support.apple.com/en-us/127455",
+      "version_scope": "Apple macOS 27 upgrade article indexed excerpt; no direct inspection",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-09-source.gsettings",
+      "url": "https://docs.gtk.org/gio/class.Settings.html",
+      "version_scope": "rolling GIO documentation directly inspected lines 141–165; installed version unverified",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-09-source.changed",
+      "url": "https://docs.gtk.org/gio/signal.Settings.changed.html",
+      "version_scope": "GIO 2.91.0 direct lines 35–43; backend API",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-09-source.writable",
+      "url": "https://docs.gtk.org/gio/signal.Settings.writable-changed.html",
+      "version_scope": "GIO 2.91.0 direct lines 35–41; backend API",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-09-source.nm",
+      "url": "https://networkmanager.dev/docs/api/latest/gdbus-org.freedesktop.NetworkManager.html",
+      "version_scope": "rolling NetworkManager D-Bus manual directly inspected lines 215, 262–318, 387–400; installed version unverified",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -13747,6 +13783,114 @@
       ],
       "locator": "43–44",
       "statement": "A requested backup can fail separately; invalid names and non-regular targets have distinct errors. The candidate must not silently retry without backup."
+    },
+    {
+      "id": "g27-09.auto-appearance",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-09-source.appearance"
+      ],
+      "locator": "226–227",
+      "statement": "Automatic appearance uses the Night Shift schedule or sunrise/sunset if absent, and waits for at least one minute of inactivity before changing."
+    },
+    {
+      "id": "g27-09.icon-style",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-09-source.appearance"
+      ],
+      "locator": "231–237",
+      "statement": "Icon/widget appearance offers default, dark, clear and tinted styles with conditional choices; Finder folder color controls change according to the selected style."
+    },
+    {
+      "id": "g27-09.sidebar-size",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-09-source.appearance"
+      ],
+      "locator": "238",
+      "statement": "Sidebar icon size offers small, medium and large and also changes sidebar text size in participating apps."
+    },
+    {
+      "id": "g27-09.scrollbar-mode",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-09-source.appearance"
+      ],
+      "locator": "240–243",
+      "statement": "Scrollbar visibility may depend on input device, be limited to scrolling, or remain visible."
+    },
+    {
+      "id": "g27-09.scrollbar-click",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-09-source.appearance"
+      ],
+      "locator": "244–247",
+      "statement": "Scrollbar track clicks can page or jump to clicked position; Option-click temporarily reverses the configured choice."
+    },
+    {
+      "id": "g27-09.upgrade-entry",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-09-source.upgrade"
+      ],
+      "locator": "Indexed Software Update path",
+      "statement": "General > Software Update is a documented route to the macOS 27 upgrade."
+    },
+    {
+      "id": "g27-09.gsettings-staged",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-09-source.gsettings"
+      ],
+      "locator": "150–157",
+      "statement": "GSettings delayed mode stages changes in the instance until apply; revert drops pending changes, not changes already applied."
+    },
+    {
+      "id": "g27-09.gsettings-binding",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-09-source.gsettings"
+      ],
+      "locator": "158–161",
+      "statement": "GSettings property bindings can synchronize values and bind widget sensitivity to key writability."
+    },
+    {
+      "id": "g27-09.gsettings-observe",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-09-source.changed"
+      ],
+      "locator": "35–43",
+      "statement": "A changed signal requires rereading the value; the signal requires a prior read while a handler was connected."
+    },
+    {
+      "id": "g27-09.gsettings-writable",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-09-source.writable"
+      ],
+      "locator": "35–41",
+      "statement": "Writability notification requires querying the current writability."
+    },
+    {
+      "id": "g27-09.nm-checkpoint",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-09-source.nm"
+      ],
+      "locator": "262–296",
+      "statement": "NetworkManager supports per-device checkpoints with optional timed rollback; explicit rollback returns device-specific outcomes."
+    },
+    {
+      "id": "g27-09.nm-permissions",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-09-source.nm"
+      ],
+      "locator": "215, 313–318, 387–400",
+      "statement": "NetworkManager distinguishes allowed, authentication-required and denied permissions, signals authorization changes, and reports software versus hardware wireless enablement separately."
     }
   ]
 }
