@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 48,
-    "direct_images": 13,
+    "sources": 63,
+    "direct_images": 15,
     "gallery_selectors": 155,
     "components": 378,
     "component_direct": 37,
@@ -1377,10 +1377,12 @@
         "wwdc",
         "macstories-design",
         "sixcolors",
-        "macstories-performance"
+        "macstories-performance",
+        "macstories-sidebar"
       ],
       "visual_ids": [
-        "spotlight-results"
+        "spotlight-results",
+        "finder-sidebar-27"
       ],
       "visual_status": "DIRECT_EDITORIAL_IMAGE",
       "reference_build_capture": "MISSING",
@@ -1523,10 +1525,12 @@
         "design-news",
         "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "macstories-sidebar"
       ],
       "visual_ids": [
-        "photos-windows"
+        "photos-windows",
+        "finder-sidebar-27"
       ],
       "visual_status": "DIRECT_EDITORIAL_IMAGE",
       "reference_build_capture": "MISSING",
@@ -1678,13 +1682,15 @@
         "hs-spaces",
         "yabai",
         "spacekit",
-        "sixcolors"
+        "sixcolors",
+        "macstories-sidebar"
       ],
       "visual_ids": [
         "glass",
         "photos-toolbar",
         "finder-windows",
-        "photos-windows"
+        "photos-windows",
+        "finder-sidebar-27"
       ],
       "visual_status": "DIRECT_EDITORIAL_IMAGE",
       "reference_build_capture": "MISSING",
@@ -2877,7 +2883,8 @@
         "macrumors",
         "update",
         "sixcolors",
-        "macstories-performance"
+        "macstories-performance",
+        "macstories-sidebar"
       ],
       "visual_ids": [
         "finder-windows",
@@ -2888,7 +2895,8 @@
         "gallery-011",
         "gallery-012",
         "gallery-013",
-        "gallery-014"
+        "gallery-014",
+        "finder-sidebar-27"
       ],
       "visual_status": "DIRECT_EDITORIAL_IMAGE",
       "reference_build_capture": "MISSING",
@@ -3562,7 +3570,8 @@
         "macrumors",
         "update",
         "macstories-design",
-        "macstories-other"
+        "macstories-other",
+        "macstories-voice"
       ],
       "visual_ids": [
         "glass",
@@ -3578,7 +3587,8 @@
         "gallery-147",
         "gallery-148",
         "gallery-150",
-        "gallery-151"
+        "gallery-151",
+        "siri-voice-controls"
       ],
       "visual_status": "DIRECT_EDITORIAL_IMAGE",
       "reference_build_capture": "MISSING",
@@ -3848,12 +3858,14 @@
         "gallery",
         "macstories",
         "macrumors",
-        "update"
+        "update",
+        "macstories-voice"
       ],
       "visual_ids": [
         "ask-siri",
         "gallery-034",
-        "gallery-137"
+        "gallery-137",
+        "siri-voice-controls"
       ],
       "visual_status": "DIRECT_EDITORIAL_IMAGE",
       "reference_build_capture": "MISSING",
@@ -5783,10 +5795,12 @@
         "update",
         "apple-product",
         "macstories",
-        "macrumors"
+        "macrumors",
+        "macstories-voice"
       ],
       "visual_ids": [
-        "ask-siri"
+        "ask-siri",
+        "siri-voice-controls"
       ],
       "visual_status": "DIRECT_EDITORIAL_IMAGE",
       "reference_build_capture": "MISSING",
