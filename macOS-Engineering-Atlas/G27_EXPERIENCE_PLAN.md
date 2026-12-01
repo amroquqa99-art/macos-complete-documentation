@@ -83,7 +83,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 
 ## G27-13 source federation and displays
 
-[Source federation](21_EVIDENCE_LIBRARY/G27_SOURCE_FEDERATION.md) · [Display/release and benchmark evidence](G27_13_DISPLAY_AND_RELEASE_EVIDENCE.md). External discovery routes for all 378 components, 48 source records, 13 directly inspected editorial image URLs, 155 named gallery selectors. These are not measured reference coverage; no native 26B131 captures in this batch. All 378 acceptance states remain OPEN. Reconcile additional discoveries, including Stickies, with the catalog after evidence audit.
+[Source federation](21_EVIDENCE_LIBRARY/G27_SOURCE_FEDERATION.md) · [Display/release and benchmark evidence](G27_13_DISPLAY_AND_RELEASE_EVIDENCE.md). Historical G27-13 snapshot: 378 components, 48 source records, 13 direct editorial image URLs and 155 gallery selectors. Superseded by G27-18's 390-component and source-audit counts. These are not measured reference coverage; no native 26B131 captures in this batch. All 378 acceptance states remain OPEN. Reconcile additional discoveries, including Stickies, with the catalog after evidence audit.
 
 ## G27-14 — Typed evidence and Deep Research integration
 
@@ -100,3 +100,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-17 — Control microstates
 
 [Microstate contracts](G27_17_CONTROL_MICROSTATES.md): 14 indexed official claims, 38 proposed fixtures across 16 controls, 16 updated component records. No measured reference timings or geometry; empirical gates remain OPEN.
+
+## G27-18 — Visual measurement and source audit
+
+[Visual measurement and source audit](G27_18_VISUAL_MEASUREMENT.md) · [exact image/reference registry](23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [45-fixture measurement protocol](23_DESIGN_TOKENS/g27-18-measurement-protocol.json). Added 35 source records, 15 claims and 84 relations; extended 52 component records. Current federation: 124 source routes; 15 direct editorial images; four additional reference-image links. Crucially, the 156 legacy 512 Pixels gallery labels are marked UNVERIFIED_ROUTE because the current parent index lists macOS 26 as newest and the macOS 27 route was not verified. Do not count them as images. Apple HIG typography reference (13 pt default, 10 pt minimum and 11 built-in styles), material/color/motion rules and AppKit point-to-backing-pixel conversion are recorded. All 45 fixtures unexecuted; no measured pixels, colors, blur, shadow or timing values. All acceptance remains OPEN.
