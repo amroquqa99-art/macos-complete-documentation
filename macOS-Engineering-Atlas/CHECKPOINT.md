@@ -216,3 +216,7 @@ PR51 merged at 817f180b89df09b20dfc4011efd205aa91b82221 after CI 46644032822 suc
 ## G27-09 — Settings and service-binding contracts (partial)
 
 PR52 merged at 47823913d3ae6c4ae39d76163e1b9ebc45c7ea2a after CI 46711766224 succeeded. Added 6 sources and 12 scoped claims across three records. Direct Apple 27 Appearance guide, GIO and NetworkManager API documents; Apple upgrade route indexed only. Apple general settings, Dock and guide overview direct requests returned 429. No full inventory of Apple pane order or defaults claimed. Candidate pane map, settings ownership and rollback policies, reference fixtures and synthetic tests. No live host mutations, actual Apple measurements or independent review. CI pending; G27-05 remains open. Next P0 System Settings per-pane depth and accessibility/keyboard, then Spotlight and essential apps.
+
+## G27-10 — Keyboard and accessibility contracts (partial)
+
+PR53 merged at f967b5e5f8b5edfd6098dcbce8b04248a482f483 after CI 46713465839 passed. Added 9 sources and 15 scoped claims across six components. Direct explicit 27 Full Keyboard Access and intro guides; direct rolling Apple shortcuts and accessibility settings guides; 27 keyboard settings indexed only, direct 429. GTK, portal, AT-SPI and Orca documents directly inspected. No actual host bindings or reference Mac capture. Independent shortcut inventory, ownership/conflict policy and synthetic tests; empirical acceptance OPEN. CI pending. Next Spotlight, launcher and search actions; hardware calibration G27-05 remains open.
