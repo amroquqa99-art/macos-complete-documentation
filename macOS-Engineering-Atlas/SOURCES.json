@@ -4957,6 +4957,24 @@
       "url": "https://forums.macrumors.com/threads/three-ways-macos-27-improves-iphone-mirroring.2484166/",
       "accessed": "2026-12-01",
       "version_scope": "macOS 27 release-era forum image reference; exact point build unknown."
+    },
+    {
+      "id": "g27-22.developer-iphone-mirroring-tn3210",
+      "url": "https://developer.apple.com/documentation/technotes/tn3210-optimizing-your-app-for-iphone-mirroring",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Developer TN3210; macOS 27/iOS 27 app-compatibility guidance"
+    },
+    {
+      "id": "g27-22.developer-ios27-release-notes",
+      "url": "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes",
+      "accessed": "2026-12-01",
+      "version_scope": "iOS/iPadOS 27 release notes; release-specific resolved iPhone Mirroring resize regressions"
+    },
+    {
+      "id": "g27-22.developer-wwdc26-uikit-adaptivity",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/278/",
+      "accessed": "2026-12-01",
+      "version_scope": "WWDC26 UIKit app-adaptivity session; iPhone Mirroring resizable environment"
     }
   ],
   "claims": [
@@ -16420,6 +16438,243 @@
       ],
       "locator": "Instant Hotspot carrier and device gate",
       "statement": "Instant Hotspot connects an eligible Apple device to an iPhone/iPad Personal Hotspot without manually entering a password, but the provider device still needs an activated carrier plan that includes Personal Hotspot."
+    },
+    {
+      "id": "g27-22.autounlock-legacy-watch-compatibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "Legacy Auto Unlock compatibility",
+      "statement": "General Auto Unlock is listed at macOS High Sierra 10.13+ and watchOS 3+; Apple Watch Series 2 and earlier can use Auto Unlock with macOS Sierra 10.12+. Approving Mac administrator-password requests additionally requires watchOS 6+ and macOS Catalina 10.15+."
+    },
+    {
+      "id": "g27-22.universal-control-2015-imac-compatibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "Universal Control Mac model exception",
+      "statement": "The Universal Control Mac list includes iMac and iMac Pro introduced in 2017 or later, plus the 27-inch Retina 5K iMac (Late 2015); other Macs are 2016+ except the 13-inch MacBook Air (2017)."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-window-presets",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-iphone-mirroring-mac"
+      ],
+      "locator": "iPhone Mirroring window size controls",
+      "statement": "The View menu offers iPhone Size, Actual Size, Zoom In and Zoom Out; keyboard shortcuts include Command-plus, Command-minus and Command-0 for size presets, with Command-9 returning to iPhone Size. Apps can reopen at their last resized size."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-notifications-distance",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-iphone-mirroring-iphone"
+      ],
+      "locator": "Mirroring versus notification reachability",
+      "statement": "Interactive iPhone Mirroring requires the iPhone nearby and locked. Mirrored iPhone notifications can still appear when the iPhone is not nearby, provided the iPhone is powered on; notification mirroring is a separate service state."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-multiple-devices",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-iphone-mirroring-mac"
+      ],
+      "locator": "Multiple paired iPhones, one active session",
+      "statement": "A Mac can be configured with more than one iPhone for Mirroring, but only one iPhone can be connected at a time. Device selection is a separate setting from notification permissions."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-region-gate",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-iphone-mirroring-iphone"
+      ],
+      "locator": "iPhone Mirroring region and local-network gates",
+      "statement": "Apple's current support guide states that iPhone Mirroring is unavailable in the European Union at the time of publication and that VPN configurations blocking local networking can interfere. Region availability is mutable and must be rechecked at deployment time."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-indirect-input-event-types",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-iphone-mirroring-tn3210"
+      ],
+      "locator": "Indirect input event mapping",
+      "statement": "iPhone Mirroring maps Mac trackpad/mouse interaction to iPad-style indirect input: scroll uses UIEvent.EventType.scroll and pinch/rotate use UIEvent.EventType.transform. Trackpad/Magic Mouse scroll is continuous; a physical scroll-wheel mouse produces discrete scroll events."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-indirect-input-gestures",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-iphone-mirroring-tn3210"
+      ],
+      "locator": "UIKit indirect-input recognizer contract",
+      "statement": "Apps must support indirect input. Apple documents UIApplicationSupportsIndirectInputEvents and built-in UIPinchGestureRecognizer, UIRotationGestureRecognizer and UIPanGestureRecognizer with allowedScrollTypesMask for continuous trackpad versus discrete wheel input."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-custom-sheet-popover",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-iphone-mirroring-tn3210"
+      ],
+      "locator": "Mirroring sheet and popover dismissal",
+      "statement": "Custom sheets and popovers may not dismiss correctly with trackpad or mouse scrolling. Prefer system UISheetPresentationController or SwiftUI sheet; custom UIPanGestureRecognizer implementations should set allowedScrollTypesMask to .continuous or .all as appropriate."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-game-pointer",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-iphone-mirroring-tn3210"
+      ],
+      "locator": "Game pointer input in iPhone Mirroring",
+      "statement": "Pointer events introduced for indirect input do not support ordinary responder-based delivery for games. Apple directs game developers to Game Controller and GCMouse for pointer support rather than relying only on gesture recognizers."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-biometric-companion",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-iphone-mirroring-tn3210"
+      ],
+      "locator": "Biometric authentication during Mirroring",
+      "statement": "The iPhone's Face ID and Touch ID sensors are not accessible from the Mac Mirroring session. Apps that need biometric-gated actions should use companion-device authentication policies or companion-enabled Keychain access rather than assuming the iPhone sensor is forwarded."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-drag-drop",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-iphone-mirroring-tn3210",
+        "g27-22.support-iphone-mirroring-mac"
+      ],
+      "locator": "Mirroring drag-and-drop boundary",
+      "statement": "Supported apps can transfer files, photos and videos between Mac and iPhone by dragging into or out of the Mirroring window. This is an app-supported transfer path, not a guarantee that every app exposes arbitrary filesystem access."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-app-adaptivity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-iphone-mirroring-tn3210",
+        "g27-22.developer-wwdc26-uikit-adaptivity"
+      ],
+      "locator": "Resizable scene and layout contract",
+      "statement": "iOS 27 apps running in resizable iPhone Mirroring environments must adapt to changing scene bounds. Do not hard-code portrait orientation, device idiom or UIScreen.main as the scene's active display; use scene/window geometry, size classes and current traits."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-setup-authentication",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-iphone-mirroring-iphone"
+      ],
+      "locator": "Mirroring first-use authentication choices",
+      "statement": "First connection may require the iPhone passcode and Trust This Computer/Allow accessory prompts. The user chooses Ask Every Time or Authenticate Automatically; notification permission is a separate opt-in."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-live-activities",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-iphone-mirroring-iphone"
+      ],
+      "locator": "Live Activities and notification surface",
+      "statement": "Live Activities from iPhone appear in the Mac menu bar; selecting one can open the related app in iPhone Mirroring. Live Activities require macOS Tahoe 26 or later, while basic iPhone Mirroring begins at macOS Sequoia 15."
+    },
+    {
+      "id": "g27-22.sidecar-touch-event-routing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-sidecar-touch"
+      ],
+      "locator": "Sidecar touch does not enter the mouse responder path",
+      "statement": "Direct Sidecar touch is delivered only through gesture recognizers. AppKit does not send these touches through the responder chain, local/global event monitors, NSApp or sendEvent; keyboard and scroll-wheel input retain their normal paths."
+    },
+    {
+      "id": "g27-22.sidecar-hit-testing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-sidecar-touch"
+      ],
+      "locator": "Sidecar gesture recognizer hit-testing order",
+      "statement": "AppKit gathers candidate recognizers from the hit-tested topmost sibling view up to the window when a touch begins. A transparent overlay or covering view can prevent an underlying recognizer from being gathered; view hierarchy and hitTest behavior therefore affect touch."
+    },
+    {
+      "id": "g27-22.sidecar-gesture-lifecycle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-sidecar-touch"
+      ],
+      "locator": "Sidecar recognizer cancellation and terminal states",
+      "statement": "Custom recognizers must handle cancellation and transition to ended, failed or cancelled. A recognizer left active can block later recognizers. Prefer built-in NSClick, NSPress, NSPan, NSMagnification and NSRotation recognizers when they fit."
+    },
+    {
+      "id": "g27-22.sidecar-scroll-coordination",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-sidecar-touch"
+      ],
+      "locator": "Sidecar touch and scroll arbitration",
+      "statement": "A touch recognizer that should yield to scrolling must opt into cancellability by scroll gesture. AppKit's exclusive gesture behavior, recognizer gathering and scrolling relationships must be tested together rather than assuming iOS gesture arbitration."
+    },
+    {
+      "id": "g27-22.sidecar-touch-capability-detection",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-sidecar-touch"
+      ],
+      "locator": "Sidecar touch-capability detection scope",
+      "statement": "With a touch-capable Sidecar display connected, macOS 27's touch-capability query can report touch support for all displays, not only the Sidecar display. Avoid using a per-display boolean as a guarantee that every screen has a physical touch panel."
+    },
+    {
+      "id": "g27-22.sidecar-third-party-framework-emulation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-sidecar-touch"
+      ],
+      "locator": "Sidecar third-party framework mouse emulation",
+      "statement": "For non-touch-native embedded UI frameworks, AppKit can emulate mouse input from taps, pans, long presses, pinch and rotation. Apps adopting native touch can declare NSIsTouchNative to disable extra mouse emulation; test this boundary to avoid duplicate input."
+    },
+    {
+      "id": "g27-22.ios27-mirroring-release-regressions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-ios27-release-notes"
+      ],
+      "locator": "iOS 27 point-release resize regression history",
+      "statement": "Apple's iOS 27 release notes record resolved Mirroring issues involving resize after Home, app restart/freeze and iPhone Mini resizing. Treat these as point-release QA history, not current 27.2.1 defects unless reproduced on that exact build."
+    },
+    {
+      "id": "g27-22.instant-hotspot-provider-models",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "Instant Hotspot provider-device model floor",
+      "statement": "The hotspot provider may be iPhone 5+ or supported cellular iPad: iPad Pro all, iPad 4+, iPad Air all and iPad mini all. The provider must have an activated carrier plan with Personal Hotspot; the Mac connecting device has its own model floor."
+    },
+    {
+      "id": "g27-22.airplay-legacy-device-resolution",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "AirPlay lower-resolution compatibility fallback",
+      "statement": "Older iPhone, iPad and Mac models may still AirPlay to Mac at lower video resolutions when AirPlay Receiver is enabled and Allow AirPlay for is set to Everyone or Anyone on the Same Network."
+    },
+    {
+      "id": "g27-22.airdrop-no-wifi-network",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.apple-continuity-overview",
+        "g27-22.support-airdrop"
+      ],
+      "locator": "AirDrop does not require a shared Wi-Fi network",
+      "statement": "AirDrop can work without a shared Wi-Fi network, but Wi-Fi and Bluetooth radios still need to be enabled. Do not confuse absence of a Wi-Fi access point with Wi-Fi radio disabled."
+    },
+    {
+      "id": "g27-22.handoff-facetime-version-floor",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "FaceTime Handoff version floor",
+      "statement": "Generic Handoff is listed from iOS 8 and OS X Yosemite, but handing off a FaceTime call requires iOS/iPadOS 16+ and macOS Ventura 13+."
     }
   ]
 }
