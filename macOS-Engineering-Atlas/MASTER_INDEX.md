@@ -59,3 +59,4 @@
 - [G27-20 menu bar, app menus and status extras](G27_20_MENU_BAR_MENUS.md) · [Menu-bar contract and 44 fixtures](23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json)
 - [G27-21 Dock, Control Center, Notification Center, Spotlight and Siri AI](G27_21_DOCK_OVERLAYS_SPOTLIGHT.md) · [System overlay contracts and 67 fixtures](23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json)
 - [G27-22 Continuity, iCloud and cross-device behavior](G27_22_CONTINUITY_AND_ICLOUD.md) · [Feature contracts, compatibility matrix, exact image references and 66 fixtures](23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json)
+- [G27-23 native application workflows and macOS 27 deltas](G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts, exact image links and 68 fixtures](23_DESIGN_TOKENS/g27-23-native-app-contracts.json)
