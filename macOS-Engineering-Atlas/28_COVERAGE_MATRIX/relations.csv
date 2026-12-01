@@ -214,6 +214,8 @@ app.finder,g27-19.toolbar-layout-groups,g27-19
 app.finder,g27-19.toolbar-overflow,g27-19
 app.finder,g27-19.toolbar-scroll-edge,g27-19
 app.finder,g27-19.toolbar-style-enum,g27-19
+app.finder,g27-20.app-menu-structure,g27-20
+app.finder,g27-20.file-view-window-menus,g27-20
 app.finder,lineage.finder-favorites,lineage
 app.finder,lineage.finder-tabs-tags,lineage
 app.font-book,app.feature.font-book,app
@@ -956,6 +958,9 @@ input.keyboard,g27-17.key-routing,g27-17
 input.keyboard,g27-17.text-input,g27-17
 input.keyboard,g27-18.capture-automation,g27-18
 input.keyboard,g27-18.naturo-limit,g27-18
+input.keyboard,g27-20.menu-command-visibility,g27-20
+input.keyboard,g27-20.menu-item-state,g27-20
+input.keyboard,g27-20.menu-validation-lifecycle,g27-20
 input.keyboard,input.devices,input
 input.keyboard,input.key-routing,input
 input.keyboard-shortcuts,app.feature.shortcut-conflicts,app
@@ -965,6 +970,10 @@ input.keyboard-shortcuts,g27-10.gtk-scope,g27-10
 input.keyboard-shortcuts,g27-10.hide-minimize,g27-10
 input.keyboard-shortcuts,g27-10.portal-binding,g27-10
 input.keyboard-shortcuts,g27-10.portal-events,g27-10
+input.keyboard-shortcuts,g27-20.dynamic-menu-alternates,g27-20
+input.keyboard-shortcuts,g27-20.file-view-window-menus,g27-20
+input.keyboard-shortcuts,g27-20.menu-command-visibility,g27-20
+input.keyboard-shortcuts,g27-20.rtl-key-equivalents,g27-20
 input.keyboard-shortcuts,input.key-routing,input
 input.long-press,input.long-press-api,input
 input.modifier-keys,input.key-routing,input
@@ -1033,6 +1042,7 @@ motion.interruption,motion.l07-trees,motion
 motion.interruption,motion.spring-overlap,motion
 motion.loading,motion.progress-kind,motion
 motion.menu-expansion,g27-18.motion,g27-18
+motion.menu-expansion,g27-20.menu-validation-lifecycle,g27-20
 motion.menu-expansion,motion.menu-opening,motion
 motion.minimize,dock.presentation,dock
 motion.minimize,windows.commands,windows
@@ -1041,6 +1051,7 @@ motion.notification-appearance,motion.reduced,motion
 motion.notification-appearance,shell.notification-actions,shell
 motion.pointer-enter,g27-17.tracking,g27-17
 motion.pointer-enter,g27-18.motion,g27-18
+motion.pointer-enter,g27-20.menu-bar-extras,g27-20
 motion.pointer-enter,motion.tracking,motion
 motion.pointer-leave,motion.tracking,motion
 motion.pressed-state,g27-17.release,g27-17
@@ -1130,11 +1141,21 @@ service.user-notifications,shell.notification-actions,shell
 shell.apple-menu,shell.apple-menu-commands,shell
 shell.application-launcher,g27-11.apps-toggle,g27-11
 shell.application-launcher,g27-11.visible-apps,g27-11
+shell.application-launcher,g27-20.menubarextra-scenes,g27-20
 shell.application-launcher,shell.app-entry-points,shell
 shell.application-launcher,windows.spaces-routing,windows
 shell.application-menus,g27-02.glyph-restraint,g27-02
 shell.application-menus,g27-17.menu-state,g27-17
 shell.application-menus,g27-17.menu-validation,g27-17
+shell.application-menus,g27-20.app-menu-structure,g27-20
+shell.application-menus,g27-20.dynamic-menu-alternates,g27-20
+shell.application-menus,g27-20.file-view-window-menus,g27-20
+shell.application-menus,g27-20.menu-bar-order,g27-20
+shell.application-menus,g27-20.menu-command-visibility,g27-20
+shell.application-menus,g27-20.menu-icon-visibility,g27-20
+shell.application-menus,g27-20.menu-item-state,g27-20
+shell.application-menus,g27-20.menu-validation-lifecycle,g27-20
+shell.application-menus,g27-20.rtl-key-equivalents,g27-20
 shell.application-menus,shell.app-main-menu,shell
 shell.application-menus,windows.app-and-window-identity,windows
 shell.context-menus,g27-06.context-role,g27-06
@@ -1159,6 +1180,7 @@ shell.dock,g27-02.background-actions,g27-02
 shell.dock,g27-02.background-notice,g27-02
 shell.dock,g27-02.pin-drag,g27-02
 shell.dock,g27-18.editorial-comparisons,g27-18
+shell.dock,g27-20.fullscreen-presentation,g27-20
 shell.dock-badges,dock.presentation,dock
 shell.dock-badges,shell.dock-tile-content,shell
 shell.dock-tiles,dock.presentation,dock
@@ -1180,8 +1202,17 @@ shell.menu-bar,g27-18.materials,g27-18
 shell.menu-bar,g27-19.show-borders,g27-19
 shell.menu-bar,g27-19.toolbar-appearance,g27-19
 shell.menu-bar,g27-19.toolbar-layout-groups,g27-19
+shell.menu-bar,g27-20.app-menu-structure,g27-20
+shell.menu-bar,g27-20.fullscreen-presentation,g27-20
+shell.menu-bar,g27-20.menu-bar-extras,g27-20
+shell.menu-bar,g27-20.menu-bar-order,g27-20
+shell.menu-bar,g27-20.menu-title-space,g27-20
 shell.menu-bar,shell.menu-bar-regions,shell
 shell.menu-bar,shell.status-items,shell
+shell.menu-extras,g27-20.menu-bar-extras,g27-20
+shell.menu-extras,g27-20.menu-bar-order,g27-20
+shell.menu-extras,g27-20.menu-title-space,g27-20
+shell.menu-extras,g27-20.menubarextra-scenes,g27-20
 shell.menu-extras,shell.status-items,shell
 shell.mission-control,g27-03.overview-entry,g27-03
 shell.mission-control,shell.mission-control-entry-scope,shell
@@ -1228,6 +1259,7 @@ visual.accent-colors,g27-19.sidebar-edge-accent,g27-19
 visual.accent-colors,visual.accent-api,visual
 visual.alignment,g27-18.layout,g27-18
 visual.alignment,g27-19.rtl-titlebar,g27-19
+visual.alignment,g27-20.rtl-key-equivalents,g27-20
 visual.alignment,visual.layout-adaptivity,visual
 visual.blur,g27-04.gtk-snapshot,g27-04
 visual.blur,g27-04.qt-shader-fallback,g27-04
@@ -1278,6 +1310,7 @@ visual.iconography,g27-18.sf-symbols-version,g27-18
 visual.iconography,g27-19.sidebar-edge-accent,g27-19
 visual.iconography,g27-19.sidebar-sizing-behavior,g27-19
 visual.iconography,g27-19.toolbar-appearance,g27-19
+visual.iconography,g27-20.menu-icon-visibility,g27-20
 visual.iconography,g27.layered-icons,g27
 visual.iconography,visual.interface-icons,visual
 visual.layout-grid,g27-18.backing-scale,g27-18
@@ -1327,6 +1360,8 @@ visual.selection-styles,g27-17.outline,g27-17
 visual.selection-styles,g27-18.apple-kit,g27-18
 visual.selection-styles,g27-19.show-borders,g27-19
 visual.selection-styles,g27-19.toolbar-appearance,g27-19
+visual.selection-styles,g27-20.menu-icon-visibility,g27-20
+visual.selection-styles,g27-20.menu-item-state,g27-20
 visual.selection-styles,visual.appearance-modes,visual
 visual.semantic-colors,g27-18.color,g27-18
 visual.semantic-colors,visual.semantic-label,visual
@@ -1377,6 +1412,7 @@ window.fill,windows.title-bar-actions,windows
 window.floating-panels,windows.panel-key-policy,windows
 window.focus,windows.focus-separation,windows
 window.full-screen,g27-19.window-titlebar-api,g27-19
+window.full-screen,g27-20.fullscreen-presentation,g27-20
 window.full-screen,windows.full-screen-controls,windows
 window.lifecycle,g27-19.window-titlebar-api,g27-19
 window.lifecycle,windows.close-veto,windows
@@ -1397,6 +1433,7 @@ window.popovers,g27-06.popover-draft,g27-06
 window.popovers,g27-06.qt-popup,g27-06
 window.popovers,g27-17.popover,g27-17
 window.popovers,g27-19.window-radius,g27-19
+window.popovers,g27-20.menubarextra-scenes,g27-20
 window.popovers,windows.popover-anchor,windows
 window.resize,g27-19.sidebar-sizing-behavior,g27-19
 window.resize,g27-19.toolbar-item-groups,g27-19
