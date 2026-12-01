@@ -81,3 +81,15 @@ Research 2026-11-30: searched Apple Safari web apps Add to Dock, extensions priv
 Independent Linux design: separate reading-list entry identity, read status and offline snapshot availability. Stage snapshot writes before advertising offline readiness. Render extracted articles in a restricted origin with scripts disabled, independently sanitize content, and block remote resources by default in offline mode; Mozilla Readability is a candidate, not Apple Reader internals. Distinguish reversible hidden-item preferences from content blocking. Clear selected browser metadata without deleting user-owned downloads; communicate sync propagation and the limits of remote erasure. Treat credential/card import as a sensitive operation, never log raw values and do not automatically delete source files. See [fixtures](../25_TEST_SCENARIOS/safari-l08t.md).
 
 Research 2026-11-30: searched Apple Safari Reading List offline, Reader fonts, history metadata, site cookies, restore closed windows, AutoFill and browsing-data import; Mozilla Readability sanitization. Indexed full guide text and scoped excerpts read; direct Apple 120682 returned HTTP 429. Mozilla documentation supports independent implementation only; no independent verification of Safari behavior. Unknown: exact article extraction algorithm, offline asset completeness, stale snapshot handling, profile-specific deletion scope, session restoration crash behavior, migration fidelity, bookmark management details, accessibility and animation metrics. No Mac runtime or independent reviewer.
+
+## G27-23 — Safari 27 AI tab organization and page monitoring
+
+- `g27-23.safari-auto-topic-groups`: Safari Settings > Tabs > Organize tabs offers Automatically Create Topics, Show Related Tabs or Never. AI topic groups are distinct from manual Tab Groups.
+- `g27-23.safari-notify-me`: Page menu > Notify Me accepts a natural-language page-change condition and schedule, then raises a Safari notification. Test permission, static pages and authenticated/dynamic pages separately.
+- `g27-23.safari-describe-extension`: natural-language custom-extension creation must be reviewable; generated code/privileges are not automatically trusted.
+- `g27-23.safari-tab-retention-layout`: automatic tab closure is one day, one week, one month or manual. Separate/Compact layout, tab-bar color, title visibility and new-tab activation are independent settings.
+- `g27-23.apple-intelligence-eligibility`: check hardware, language, region and feature-specific quota/eligibility.
+- `g27-23.safari-notify-me-review-limits`: Ars review reports hourly as the fastest observed schedule and limitations on login/dynamic pages; reviewer observation only.
+- `g27-23.safari-topic-threshold-conflict`: Apple guide says two or more related tabs can trigger a topic; Ars observed at least three. Preserve as unresolved until native test.
+
+[Full G27-23 native-app workflows and exact image references](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts and fixtures](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).

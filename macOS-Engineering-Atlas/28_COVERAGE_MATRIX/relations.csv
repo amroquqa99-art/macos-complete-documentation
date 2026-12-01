@@ -10,6 +10,7 @@ app.activity-monitor,activity-monitor.l08ai-signal-auth,activity-monitor
 app.activity-monitor,activity-monitor.l08ai-sleep,activity-monitor
 app.activity-monitor,app.feature.activity-monitor,app
 app.activity-monitor,g27-12.memory,g27-12
+app.activity-monitor,g27-23.activity-monitor-coverage,g27-23
 app.airport-utility,g27-16.airport-utility,g27-16
 app.app-store,app.feature.app-store,app
 app.app-store,g27-18.icon-extraction,g27-18
@@ -74,6 +75,8 @@ app.calendar,calendar.l08o-xdg-actions,calendar
 app.calendar,calendar.l08o-xdg-lifecycle,calendar
 app.calendar,g27-21.notification-grouping-summaries,g27-21
 app.calendar,g27-21.notification-permission,g27-21
+app.calendar,g27-23.calendar-natural-language-events,g27-23
+app.calendar,g27-23.calendar-scheduled-reminders,g27-23
 app.chess,app.feature.chess,app
 app.clock,app.feature.clock,app
 app.clock,clock.l08af-alarm-options,clock
@@ -225,6 +228,10 @@ app.finder,g27-22.airdrop-accept-destination,g27-22
 app.finder,g27-22.icloud-drive-sync-state,g27-22
 app.finder,g27-22.icloud-sharing-permissions,g27-22
 app.finder,g27-22.iphone-mirroring-drag-drop,g27-22
+app.finder,g27-23.apple-intelligence-eligibility,g27-23
+app.finder,g27-23.finder-ai-file-names,g27-23
+app.finder,g27-23.finder-column-sizing,g27-23
+app.finder,g27-23.review-app-ui-observations,g27-23
 app.finder,lineage.finder-favorites,lineage
 app.finder,lineage.finder-tabs-tags,lineage
 app.font-book,app.feature.font-book,app
@@ -260,6 +267,10 @@ app.mail,g27-21.dock-badges,g27-21
 app.mail,g27-21.notification-grouping-summaries,g27-21
 app.mail,g27-21.notification-permission,g27-21
 app.mail,g27-21.spotlight-private-index,g27-21
+app.mail,g27-23.apple-intelligence-eligibility,g27-23
+app.mail,g27-23.mail-categories,g27-23
+app.mail,g27-23.mail-priority-messages,g27-23
+app.mail,g27-23.mail-summary-smart-reply,g27-23
 app.mail,mail.l08p-category,mail
 app.mail,mail.l08p-outbox,mail
 app.mail,mail.l08p-privacy-block,mail
@@ -362,6 +373,11 @@ app.notes,app.feature.notes,app
 app.notes,app.feature.notes-audio-summary,app
 app.notes,app.feature.notes-sync,app
 app.notes,app.feature.writing-tools-scope,app
+app.notes,g27-23.apple-intelligence-eligibility,g27-23
+app.notes,g27-23.notes-audio-summary,g27-23
+app.notes,g27-23.notes-audio-transcription,g27-23
+app.notes,g27-23.notes-inline-math,g27-23
+app.notes,g27-23.notes-markdown-interchange,g27-23
 app.notes,notes.l08i-convert,notes
 app.notes,notes.l08i-delete-cloud,notes
 app.notes,notes.l08i-delete-local,notes
@@ -409,6 +425,12 @@ app.photos,g27-19.toolbar-layout-groups,g27-19
 app.photos,g27-19.toolbar-overflow,g27-19
 app.photos,g27-19.toolbar-scroll-edge,g27-19
 app.photos,g27-19.toolbar-style-enum,g27-19
+app.photos,g27-23.apple-intelligence-eligibility,g27-23
+app.photos,g27-23.photos-ai-editing-tools,g27-23
+app.photos,g27-23.photos-nondestructive-crop,g27-23
+app.photos,g27-23.photos-shared-albums-27,g27-23
+app.photos,g27-23.photos-synthid-27-2,g27-23
+app.photos,g27-23.review-app-ui-observations,g27-23
 app.photos,photos.l08u-additional,photos
 app.photos,photos.l08u-album-remove,photos
 app.photos,photos.l08u-consolidate,photos
@@ -460,6 +482,10 @@ app.photos,photos.l08w-people-view,photos
 app.photos,photos.l08w-search-text,photos
 app.podcasts,app.feature.podcasts,app
 app.preview,app.feature.preview,app
+app.preview,g27-23.preview-background-autofill,g27-23
+app.preview,g27-23.preview-layered-file-editing,g27-23
+app.preview,g27-23.preview-rendering-workflows,g27-23
+app.preview,g27-23.preview-usd-formats,g27-23
 app.preview,preview.l08-annotations,preview
 app.preview,preview.l08-crop,preview
 app.preview,preview.l08-force-touch,preview
@@ -536,6 +562,13 @@ app.safari,app.feature.safari-navigation,app
 app.safari,app.feature.safari-organize,app
 app.safari,app.feature.safari-reading,app
 app.safari,app.feature.safari-sync,app
+app.safari,g27-23.apple-intelligence-eligibility,g27-23
+app.safari,g27-23.safari-auto-topic-groups,g27-23
+app.safari,g27-23.safari-describe-extension,g27-23
+app.safari,g27-23.safari-notify-me,g27-23
+app.safari,g27-23.safari-notify-me-review-limits,g27-23
+app.safari,g27-23.safari-tab-retention-layout,g27-23
+app.safari,g27-23.safari-topic-threshold-conflict,g27-23
 app.safari,safari.l08r-group-move,safari
 app.safari,safari.l08r-group-pin,safari
 app.safari,safari.l08r-group-revoke,safari
@@ -1691,6 +1724,7 @@ window.title-bar,g27-19.window-titlebar-api,g27-19
 window.title-bar,g27-22.iphone-mirroring-app-adaptivity,g27-22
 window.title-bar,g27-22.iphone-mirroring-resize,g27-22
 window.title-bar,g27-22.iphone-mirroring-window-presets,g27-22
+window.title-bar,g27-23.review-app-ui-observations,g27-23
 window.title-bar,windows.title-bar-actions,windows
 window.title-bar,windows.title-visibility,windows
 window.toolbar,g27-06.search-history,g27-06
@@ -1711,6 +1745,7 @@ window.toolbar,g27-19.toolbar-layout-groups,g27-19
 window.toolbar,g27-19.toolbar-overflow,g27-19
 window.toolbar,g27-19.toolbar-scroll-edge,g27-19
 window.toolbar,g27-19.toolbar-style-enum,g27-19
+window.toolbar,g27-23.review-app-ui-observations,g27-23
 window.toolbar,g27.hard-edge,g27
 window.toolbar,g27.scroll-edge,g27
 window.toolbar,g27.sidebar,g27
