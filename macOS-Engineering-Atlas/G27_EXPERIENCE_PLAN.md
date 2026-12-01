@@ -64,3 +64,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-08 Finder handoff
 
 [File workflows and implementation contracts](G27_08_FINDER_WORKFLOWS.md). Preserve prior L08a–c Finder evidence. Separate navigation, projection, preview, index and file mutation. Test GIO/GVfs capability per mount, not by OS name. No Apple file-provider or private Finder compatibility implied.
+
+## G27-09 System Settings handoff
+
+[Settings and service contracts](G27_09_SETTINGS_CONTRACTS.md) · [candidate setting catalog](23_DESIGN_TOKENS/g27-settings-catalog.json). Keep UI preference, backend owner, authorization, requested and confirmed values separate; staged changes are not global transactions. The macOS 27 Appearance guide has specific mode, folder-color, sidebar-size and scroll-bar rules. Other pane entries are implementation candidates, not a verified full Mac inventory.
