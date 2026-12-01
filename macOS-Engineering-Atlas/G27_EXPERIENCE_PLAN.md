@@ -76,3 +76,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-11 Spotlight handoff
 
 [Search, actions and clipboard contracts](G27_11_SPOTLIGHT_ACTIONS.md) · [capability inventory](23_DESIGN_TOKENS/g27-search-capabilities.json). Route providers by consent and scope, do not dispatch actions from search strings. GNOME SearchProvider2 is a candidate local provider interface, not a complete Spotlight replacement. Clipboard history requires an authorized compositor route; no bypass for unavailable capability. Optional AI is separate from baseline search.
+
+## G27-12 lifecycle and resource handoff
+
+[Lifecycle and power contracts](G27_12_LIFECYCLE_POWER.md) · [capability and fixture catalog](23_DESIGN_TOKENS/g27-lifecycle-capabilities.json). Separate firmware, disk unlock, greeter, lock, sleep, wake and session termination; never fake authorization or completion. Resource goals are Linux targets, not reference measurements. All 42 fixtures unexecuted; host and independent verification pending.

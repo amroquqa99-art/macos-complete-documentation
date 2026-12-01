@@ -9,6 +9,7 @@ app.activity-monitor,activity-monitor.l08ai-quit,activity-monitor
 app.activity-monitor,activity-monitor.l08ai-signal-auth,activity-monitor
 app.activity-monitor,activity-monitor.l08ai-sleep,activity-monitor
 app.activity-monitor,app.feature.activity-monitor,app
+app.activity-monitor,g27-12.memory,g27-12
 app.app-store,app.feature.app-store,app
 app.audio-midi-setup,app.feature.audio-midi-setup,app
 app.automator,app.feature.automator,app
@@ -842,6 +843,7 @@ hw.audio-devices,sound.settings,sound
 hw.battery-management,hw.battery,hw
 hw.bluetooth,input.devices,input
 hw.bluetooth,shell.control-interaction,shell
+hw.boot,g27-12.plymouth,g27-12
 hw.boot,hw.startup-options,hw
 hw.boot,sound.chime,sound
 hw.camera,hw.camera,hw
@@ -862,6 +864,8 @@ hw.fan-behavior,hw.fans,hw
 hw.fan-behavior,hw.power-modes,hw
 hw.hdr,hw.displays,hw
 hw.keyboard-backlight,hw.keyboard-light,hw
+hw.lid,g27-12.lid,g27-12
+hw.lid,g27-12.lid-owner,g27-12
 hw.lid,hw.power-transitions,hw
 hw.lid,hw.sleep-policy,hw
 hw.microphone,shell.control-privacy,shell
@@ -872,6 +876,10 @@ hw.power-modes,hw.power-modes,hw
 hw.restart,hw.power-transitions,hw
 hw.retina-rendering,hw.backing-scale,hw
 hw.shutdown,hw.power-transitions,hw
+hw.sleep,g27-12.inhibit,g27-12
+hw.sleep,g27-12.kernel-sleep,g27-12
+hw.sleep,g27-12.login1,g27-12
+hw.sleep,g27-12.sleep,g27-12
 hw.sleep,hw.sleep-policy,hw
 hw.sleep,shell.saver-lifecycle,shell
 hw.thermal-management,hw.fans,hw
@@ -1040,6 +1048,8 @@ service.network-configuration,g27-09.nm-permissions,g27-09
 service.network-configuration,service.nete,service
 service.network-configuration,service.wifi,service
 service.power-management,ax.zoom-options,ax
+service.power-management,g27-12.runtime-pm,g27-12
+service.power-management,g27-12.upower,g27-12
 service.power-management,shell.lock-unlock,shell
 service.power-management,shell.saver-lifecycle,shell
 service.printing,service.print,service
@@ -1083,7 +1093,10 @@ shell.dock-tiles,dock.presentation,dock
 shell.dock-tiles,shell.dock-tile-content,shell
 shell.dynamic-wallpaper,shell.wallpaper-kinds,shell
 shell.hot-corners,shell.hot-corner-binding,shell
+shell.lock-screen,g27-12.keys,g27-12
+shell.lock-screen,g27-12.lock,g27-12
 shell.lock-screen,shell.lock-unlock,shell
+shell.login-screen,g27-12.auto-login,g27-12
 shell.login-screen,shell.login-presentation,shell
 shell.menu-bar,g27-02.battery-layout,g27-02
 shell.menu-bar,g27-02.overflow,g27-02

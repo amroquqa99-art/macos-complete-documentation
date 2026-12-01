@@ -1,0 +1,500 @@
+{
+  "reference_build": "26B131",
+  "scope": "candidate-not-measured",
+  "capabilities": [
+    {
+      "id": "cold-boot",
+      "atlas_component": "hw.boot",
+      "candidate_owner": "firmware/bootloader/initramfs/Plymouth",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "boot-options",
+      "atlas_component": "hw.boot",
+      "candidate_owner": "firmware/bootloader",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "startup-audio",
+      "atlas_component": "sound.startup-chime",
+      "candidate_owner": "platform audio; optional",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "disk-unlock",
+      "atlas_component": "security.filevault",
+      "candidate_owner": "cryptsetup/initramfs",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "login",
+      "atlas_component": "shell.login-screen",
+      "candidate_owner": "GDM/PAM",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "login-accessibility",
+      "atlas_component": "shell.login-screen",
+      "candidate_owner": "GDM accessibility",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "wrong-credential",
+      "atlas_component": "shell.login-screen",
+      "candidate_owner": "PAM",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "lock",
+      "atlas_component": "shell.lock-screen",
+      "candidate_owner": "GNOME Shell session lock",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "unlock",
+      "atlas_component": "shell.lock-screen",
+      "candidate_owner": "PAM/authorized session",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "screen-off",
+      "atlas_component": "service.power-management",
+      "candidate_owner": "GNOME power owner",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "idle-saver",
+      "atlas_component": "shell.screen-saver",
+      "candidate_owner": "shell idle policy",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "switch-user",
+      "atlas_component": "shell.login-screen",
+      "candidate_owner": "GDM/logind",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "logout",
+      "atlas_component": "service.login-items",
+      "candidate_owner": "session manager",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "sleep",
+      "atlas_component": "hw.sleep",
+      "candidate_owner": "logind/kernel",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "wake",
+      "atlas_component": "hw.wake",
+      "candidate_owner": "kernel/logind/shell",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "lid-event",
+      "atlas_component": "hw.lid",
+      "candidate_owner": "single detected lid owner",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "battery",
+      "atlas_component": "hw.battery-management",
+      "candidate_owner": "UPower",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "charge",
+      "atlas_component": "hw.charging",
+      "candidate_owner": "UPower/platform",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "profile",
+      "atlas_component": "hw.power-modes",
+      "candidate_owner": "detected profile service",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "low-battery",
+      "atlas_component": "edge.low-battery",
+      "candidate_owner": "power owner",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "thermal",
+      "atlas_component": "hw.thermal-management",
+      "candidate_owner": "firmware/kernel",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "fan",
+      "atlas_component": "hw.fan-behavior",
+      "candidate_owner": "firmware/kernel",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "restart",
+      "atlas_component": "hw.restart",
+      "candidate_owner": "session manager/logind",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "poweroff",
+      "atlas_component": "hw.shutdown",
+      "candidate_owner": "session manager/logind",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "recovery",
+      "atlas_component": "security.recovery-environment",
+      "candidate_owner": "Fedora recovery",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "restore",
+      "atlas_component": "window.restoration",
+      "candidate_owner": "cooperating applications",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "memory",
+      "atlas_component": "app.activity-monitor",
+      "candidate_owner": "procfs/PSI",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "gpu-idle",
+      "atlas_component": "service.power-management",
+      "candidate_owner": "kernel runtime PM",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "secure-boot",
+      "atlas_component": "security.secure-boot",
+      "candidate_owner": "UEFI/bootloader",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "update-reboot",
+      "atlas_component": "security.system-updates",
+      "candidate_owner": "distribution update owner",
+      "binding": null,
+      "reference_measurement": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "B01",
+      "capability": "cold-boot",
+      "protocol": "Power off fully; record power event, first visible frame, firmware handoff, splash, greeter, authenticated ready; five cold runs; no progress inferred.",
+      "executed": false
+    },
+    {
+      "id": "B02",
+      "capability": "boot-options",
+      "protocol": "Enter documented startup options on reference; compare only equivalent selection/recovery affordances; do not change default disk.",
+      "executed": false
+    },
+    {
+      "id": "B03",
+      "capability": "startup-audio",
+      "protocol": "Compare enabled/disabled audio, headphones, muted and unavailable audio hardware; log onset separately.",
+      "executed": false
+    },
+    {
+      "id": "B04",
+      "capability": "disk-unlock",
+      "protocol": "With encryption enabled, observe distinct pre-session authentication and greeter; reject invalid credential; do not log secrets.",
+      "executed": false
+    },
+    {
+      "id": "B05",
+      "capability": "cold-boot",
+      "protocol": "Boot with missing network and slow disk; preserve actionable diagnostics and recovery path.",
+      "executed": false
+    },
+    {
+      "id": "B06",
+      "capability": "secure-boot",
+      "protocol": "Read-only verify signed boot chain remains unchanged before/after styling; do not disable Secure Boot.",
+      "executed": false
+    },
+    {
+      "id": "B07",
+      "capability": "cold-boot",
+      "protocol": "External display and different scales; observe blank frames, handoff flash, logo placement and real progress availability.",
+      "executed": false
+    },
+    {
+      "id": "L01",
+      "capability": "login",
+      "protocol": "Observe normal login, name/list modes when available, password input, focus and Return; record first interactive desktop.",
+      "executed": false
+    },
+    {
+      "id": "L02",
+      "capability": "wrong-credential",
+      "protocol": "Wrong credential then valid credential; verify failure remains at authentication surface.",
+      "executed": false
+    },
+    {
+      "id": "L03",
+      "capability": "login-accessibility",
+      "protocol": "Keyboard-only login, high contrast, screen reader, reduced motion and Arabic keyboard; no inaccessible fallback.",
+      "executed": false
+    },
+    {
+      "id": "L04",
+      "capability": "switch-user",
+      "protocol": "Two accounts; switch without ending first session; no cross-session content disclosure.",
+      "executed": false
+    },
+    {
+      "id": "L05",
+      "capability": "lock",
+      "protocol": "Lock with active video, notifications and open private window; ensure capture/input blocked behind lock.",
+      "executed": false
+    },
+    {
+      "id": "L06",
+      "capability": "unlock",
+      "protocol": "Failed unlock, successful unlock, optional biometric unavailable; no simulated authentication.",
+      "executed": false
+    },
+    {
+      "id": "L07",
+      "capability": "lock",
+      "protocol": "Disconnect external display and connect new display while locked; no unsecured frame.",
+      "executed": false
+    },
+    {
+      "id": "L08",
+      "capability": "idle-saver",
+      "protocol": "Idle timeout, explicit lock and saver transition; separately record display-off and authentication policy.",
+      "executed": false
+    },
+    {
+      "id": "L09",
+      "capability": "unlock",
+      "protocol": "Wake with expired authentication policy and with grace period where configured; reference outcomes depend on settings.",
+      "executed": false
+    },
+    {
+      "id": "L10",
+      "capability": "login",
+      "protocol": "Check automatic login only on permitted test configuration; distinguish from post-lock authentication.",
+      "executed": false
+    },
+    {
+      "id": "S01",
+      "capability": "sleep",
+      "protocol": "Request sleep from menu with AC and battery; record requested, prepared and observed suspended states.",
+      "executed": false
+    },
+    {
+      "id": "S02",
+      "capability": "wake",
+      "protocol": "Wake with lid, keyboard or power button only if supported; measure first frame and authenticated readiness separately.",
+      "executed": false
+    },
+    {
+      "id": "S03",
+      "capability": "lid-event",
+      "protocol": "Close lid undocked, docked and with external display; identify policy owner and actual state.",
+      "executed": false
+    },
+    {
+      "id": "S04",
+      "capability": "sleep",
+      "protocol": "With a controlled blocking inhibitor, report denial; never silently force suspend.",
+      "executed": false
+    },
+    {
+      "id": "S05",
+      "capability": "sleep",
+      "protocol": "With delay inhibitor, verify finite deadline and release; no indefinite spinner.",
+      "executed": false
+    },
+    {
+      "id": "S06",
+      "capability": "wake",
+      "protocol": "Repeated suspend/resume with Wi-Fi, Bluetooth and audio; confirm device recovery separately from screen readiness.",
+      "executed": false
+    },
+    {
+      "id": "S07",
+      "capability": "wake",
+      "protocol": "Simulated backend error or stale resume signal; preserve lock and show recovery; no false ready state.",
+      "executed": false
+    },
+    {
+      "id": "S08",
+      "capability": "sleep",
+      "protocol": "Identify available kernel sleep mode; compare energy only within declared mode and conditions.",
+      "executed": false
+    },
+    {
+      "id": "P01",
+      "capability": "battery",
+      "protocol": "Compare percentage, charging status and time estimate; unavailable estimate remains unknown.",
+      "executed": false
+    },
+    {
+      "id": "P02",
+      "capability": "charge",
+      "protocol": "AC attach/detach; verify state changes without permanent polling.",
+      "executed": false
+    },
+    {
+      "id": "P03",
+      "capability": "profile",
+      "protocol": "Request available profile; backend rejects or changes profile; UI displays confirmed state.",
+      "executed": false
+    },
+    {
+      "id": "P04",
+      "capability": "low-battery",
+      "protocol": "Use simulated low/critical battery events; no real deep discharge required.",
+      "executed": false
+    },
+    {
+      "id": "P05",
+      "capability": "thermal",
+      "protocol": "Run a bounded workload; log thermal throttling and policy; stop on unsafe temperature.",
+      "executed": false
+    },
+    {
+      "id": "P06",
+      "capability": "gpu-idle",
+      "protocol": "Compare idle integrated-only and discrete GPU active sessions; check actual runtime status without forced PCI writes.",
+      "executed": false
+    },
+    {
+      "id": "P07",
+      "capability": "memory",
+      "protocol": "Record system available memory, process PSS, swap, pressure and cache over 10 minutes after settling.",
+      "executed": false
+    },
+    {
+      "id": "P08",
+      "capability": "memory",
+      "protocol": "Repeat fixed workload with and without customization; compare responsiveness and pressure, not RSS sum.",
+      "executed": false
+    },
+    {
+      "id": "P09",
+      "capability": "fan",
+      "protocol": "Record fan observation if exposed; missing sensor stays unknown; never override firmware thermal safety.",
+      "executed": false
+    },
+    {
+      "id": "E01",
+      "capability": "logout",
+      "protocol": "Open unsaved test document; request logout; cancel and confirm paths separately.",
+      "executed": false
+    },
+    {
+      "id": "E02",
+      "capability": "restart",
+      "protocol": "Restart through ordinary menu; separate authorization, app veto, shutdown initiation and subsequent boot.",
+      "executed": false
+    },
+    {
+      "id": "E03",
+      "capability": "poweroff",
+      "protocol": "Power off after saving; verify final frame and actual powered-off state with external observation.",
+      "executed": false
+    },
+    {
+      "id": "E04",
+      "capability": "poweroff",
+      "protocol": "Simulated duplicate power request; one transaction only; stale response ignored.",
+      "executed": false
+    },
+    {
+      "id": "E05",
+      "capability": "restore",
+      "protocol": "Restart with restore enabled/disabled and unavailable file; do not invent restoration of unsupported apps.",
+      "executed": false
+    },
+    {
+      "id": "E06",
+      "capability": "update-reboot",
+      "protocol": "Observe update-requested reboot without interrupting update; no fabricated progress.",
+      "executed": false
+    },
+    {
+      "id": "E07",
+      "capability": "recovery",
+      "protocol": "Verify documented recovery entry and exit in disposable VM/reference device; no destructive operation.",
+      "executed": false
+    },
+    {
+      "id": "E08",
+      "capability": "logout",
+      "protocol": "Multiple sessions and unauthorized shutdown request; keep backend authentication/inhibitors authoritative.",
+      "executed": false
+    }
+  ]
+}

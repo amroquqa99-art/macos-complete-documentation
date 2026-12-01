@@ -224,3 +224,7 @@ PR53 merged at f967b5e5f8b5edfd6098dcbce8b04248a482f483 after CI 46713465839 pas
 ## G27-11 — Spotlight, Apps, clipboard and actions (partial)
 
 PR54 merged at a7fbbbec7c286a2b46de33e7f8d43bfd498b00d5 after CI 46715089228 passed. Added 8 sources and 15 scoped claims across seven components. Direct Apple 27 overview (IE) and actions guides, GNOME/GIO/GDK, XML-derived Wayland staging protocol; Apple shortcut article indexed; clipboard-history detail/keyboard/Apps guide direct retrieval limited by HTTP 429. No claims about clipboard retention or exact search ranking. Mutter 51 support table is secondary evidence, not a host probe. Added independent provider/action/clipboard contracts, candidate inventory and tests. No runtime Mac or Linux measurement, independent reviewer or D_AI runtime. CI pending. All empirical acceptance OPEN. Next P0 boot-to-session/login/lock and power lifecycle; G27-05 remains open.
+
+## G27-12 — Lifecycle and power (partial)
+
+G27-11 merged at aa850e24dab36f57f0e5fa7e3ece4508df922f15 after successful Verify Media run 46717404709. Added 30 candidate capabilities, 42 unexecuted fixtures, 13 indexed source records and scoped claims across seven records, and seven synthetic policy tests. Apple full lock/sleep pages returned 429; claims use indexed evidence only. CI, paired runtime capture and independent review pending. G27-05 remains open. Next: display/hardware integration and remaining apps/services.

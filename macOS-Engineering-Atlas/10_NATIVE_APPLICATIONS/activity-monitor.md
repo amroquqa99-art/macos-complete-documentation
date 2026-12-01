@@ -25,3 +25,9 @@
 Use stable process identities including start time rather than PID alone. Compute rates from timestamped counters and represent missing samples explicitly. Linux PSI is not Apple's composite memory metric; label it separately and never invent energy conversion to watts. Normal exit, force termination and explicit signals must have independent authorization, target revalidation and confirmation paths.
 
 [Reference fixtures](../25_TEST_SCENARIOS/l08ai-system-utilities.md). Remaining gaps: sampling precision, CPU normalization, disk/network/GPU counters, diagnostics, energy formula, accessibility and process races. No empirical reference-build results.
+
+## G27-12 — Lifecycle and resource contracts (partial)
+
+- `g27-12.memory`: Indexed rolling Activity Monitor guide. Memory pressure depends on multiple indicators including free memory, swap rate, wired and file-cached memory.
+
+[Lifecycle handoff](../G27_12_LIFECYCLE_POWER.md). Indexed evidence and independent candidate contract only; no host binding or measured reference behavior.
