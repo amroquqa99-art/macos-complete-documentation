@@ -4033,6 +4033,84 @@
       "url": "https://wayland.app/protocols/ext-data-control-v1",
       "version_scope": "Direct XML-derived protocol documentation lines 91–101,195–216,346–370; nonofficial support table, not host probe.",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-12-source.sleep",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mh10330/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed macOS 27 guide; direct request HTTP 429. Sleep/wake guidance distinguishes waking from cold startup; eligible Touch ID or Apple Watch can replace password entry."
+    },
+    {
+      "id": "g27-12-source.lock",
+      "url": "https://support.apple.com/en-am/guide/mac-help/mh11784/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed rolling guide; direct request HTTP 429. Lock Screen settings include login-window power buttons and login accessibility options."
+    },
+    {
+      "id": "g27-12-source.keys",
+      "url": "https://support.apple.com/en-ie/102650",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed rolling Apple shortcut article. Control-Command-Q locks the screen; Option selection of logout, shutdown or restart bypasses the confirmation dialog."
+    },
+    {
+      "id": "g27-12-source.auto-login",
+      "url": "https://support.apple.com/en-my/102316",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed rolling Apple support article. Automatic login during startup does not imply automatic unlock after sleep, logout or switching users."
+    },
+    {
+      "id": "g27-12-source.lid",
+      "url": "https://support.apple.com/en-tm/120622",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed Apple silicon laptop guidance. Supported Apple silicon laptops can start when their lid opens or external power is attached; this is hardware-dependent."
+    },
+    {
+      "id": "g27-12-source.memory",
+      "url": "https://support.apple.com/en-euro/guide/activity-monitor/-actmntr1004/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed rolling Activity Monitor guide. Memory pressure depends on multiple indicators including free memory, swap rate, wired and file-cached memory."
+    },
+    {
+      "id": "g27-12-source.login1",
+      "url": "https://www.freedesktop.org/software/systemd/man/256/org.freedesktop.login1.html",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed upstream version 256 manual; not installed-host evidence. PrepareForSleep signals bracket sleep transitions; delay inhibitors allow bounded preparation."
+    },
+    {
+      "id": "g27-12-source.inhibit",
+      "url": "https://wiki.freedesktop.org/Software/systemd/inhibit/",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed upstream systemd guidance. Listening for preparation signals without a delay inhibitor is racy; delay ownership and deadlines matter."
+    },
+    {
+      "id": "g27-12-source.lid-owner",
+      "url": "https://www.freedesktop.org/software/systemd/man/latest/logind.conf.html",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed rolling upstream manual. A low-level inhibitor can transfer responsibility for lid/key handling from logind; do not create two competing handlers."
+    },
+    {
+      "id": "g27-12-source.kernel-sleep",
+      "url": "https://docs.kernel.org/admin-guide/pm/sleep-states.html",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed rolling upstream kernel documentation. Supported system sleep states are kernel and platform dependent; suspend-to-RAM and suspend-to-idle must not be equated."
+    },
+    {
+      "id": "g27-12-source.runtime-pm",
+      "url": "https://docs.kernel.org/power/runtime_pm.html",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed rolling upstream kernel documentation. Device runtime power state and system-wide sleep state are distinct."
+    },
+    {
+      "id": "g27-12-source.plymouth",
+      "url": "https://www.freedesktop.org/projects/plymouth/",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed upstream project overview. Plymouth supports boot-time splash themes; firmware-owned screens are not covered by that claim."
+    },
+    {
+      "id": "g27-12-source.upower",
+      "url": "https://upower.freedesktop.org/docs/upower.1.html",
+      "accessed": "2026-12-01",
+      "version_scope": "Indexed upstream CLI manual. UPower exposes battery and device information with enumeration and monitoring commands."
     }
   ],
   "claims": [
@@ -14263,6 +14341,123 @@
       ],
       "locator": "91–101,195–216,361",
       "statement": "Staging data-control protocol requires privileged access, has per-seat offers invalidated on replacement, and is not listed as supported by Mutter 51 in the inspected third-party support table. Probe actual capability."
+    },
+    {
+      "id": "g27-12.sleep",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.sleep"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed macOS 27 guide; direct request HTTP 429. Sleep/wake guidance distinguishes waking from cold startup; eligible Touch ID or Apple Watch can replace password entry."
+    },
+    {
+      "id": "g27-12.lock",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.lock"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed rolling guide; direct request HTTP 429. Lock Screen settings include login-window power buttons and login accessibility options."
+    },
+    {
+      "id": "g27-12.keys",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.keys"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed rolling Apple shortcut article. Control-Command-Q locks the screen; Option selection of logout, shutdown or restart bypasses the confirmation dialog."
+    },
+    {
+      "id": "g27-12.auto-login",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.auto-login"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed rolling Apple support article. Automatic login during startup does not imply automatic unlock after sleep, logout or switching users."
+    },
+    {
+      "id": "g27-12.lid",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.lid"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed Apple silicon laptop guidance. Supported Apple silicon laptops can start when their lid opens or external power is attached; this is hardware-dependent."
+    },
+    {
+      "id": "g27-12.memory",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.memory"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed rolling Activity Monitor guide. Memory pressure depends on multiple indicators including free memory, swap rate, wired and file-cached memory."
+    },
+    {
+      "id": "g27-12.login1",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.login1"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed upstream version 256 manual; not installed-host evidence. PrepareForSleep signals bracket sleep transitions; delay inhibitors allow bounded preparation."
+    },
+    {
+      "id": "g27-12.inhibit",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.inhibit"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed upstream systemd guidance. Listening for preparation signals without a delay inhibitor is racy; delay ownership and deadlines matter."
+    },
+    {
+      "id": "g27-12.lid-owner",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.lid-owner"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed rolling upstream manual. A low-level inhibitor can transfer responsibility for lid/key handling from logind; do not create two competing handlers."
+    },
+    {
+      "id": "g27-12.kernel-sleep",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.kernel-sleep"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed rolling upstream kernel documentation. Supported system sleep states are kernel and platform dependent; suspend-to-RAM and suspend-to-idle must not be equated."
+    },
+    {
+      "id": "g27-12.runtime-pm",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.runtime-pm"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed rolling upstream kernel documentation. Device runtime power state and system-wide sleep state are distinct."
+    },
+    {
+      "id": "g27-12.plymouth",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.plymouth"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed upstream project overview. Plymouth supports boot-time splash themes; firmware-owned screens are not covered by that claim."
+    },
+    {
+      "id": "g27-12.upower",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-12-source.upower"
+      ],
+      "locator": "Indexed source excerpt; not a full-page or host verification.",
+      "statement": "Indexed upstream CLI manual. UPower exposes battery and device information with enumeration and monitoring commands."
     }
   ]
 }
