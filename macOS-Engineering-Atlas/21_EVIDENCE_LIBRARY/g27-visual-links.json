@@ -1,0 +1,1621 @@
+{
+  "schema_version": 1,
+  "reference_note": "Link only; third-party release-era images, not calibrated 26B131 capture",
+  "visuals": [
+    {
+      "id": "menus",
+      "source_id": "macstories-design",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/download-1789223230153-5996c7aeb0.png",
+      "components": [
+        "shell.application-menus",
+        "visual.iconography",
+        "shell.menu-bar",
+        "app.preview"
+      ],
+      "observation": "Tahoe vs 27 Preview File menu; compare separators, disabled items, glyph density and selection. Composite, scale unknown.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "glass",
+      "source_id": "macstories-design",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/liquid-glass-slider-comparison-1789219103054-3a50da3f6a.png",
+      "components": [
+        "visual.liquid-glass",
+        "visual.opacity",
+        "visual.transparency",
+        "visual.blur",
+        "window.toolbar",
+        "app.system-settings"
+      ],
+      "observation": "Three transparency slider positions; rendered preview, not calibrated alpha.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "photos-toolbar",
+      "source_id": "macstories-design",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/photos-toolbar-tahoe-golden-gate-1789224483885-d740064450.png",
+      "components": [
+        "app.photos",
+        "window.toolbar",
+        "visual.visual-hierarchy",
+        "window.traffic-lights"
+      ],
+      "observation": "Stacked Photos comparison; different content, structural only.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "finder-windows",
+      "source_id": "sixcolors",
+      "url": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/09/two-windows-gg-tahoe-6c.jpg?quality=90&ssl=1&w=1380",
+      "components": [
+        "app.finder",
+        "window.toolbar",
+        "window.title-bar",
+        "visual.corner-radii",
+        "visual.iconography"
+      ],
+      "observation": "Finder window comparison; compressed crop.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "photos-windows",
+      "source_id": "sixcolors",
+      "url": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/09/photos-compare-tahoe-gg-6c.jpg?quality=90&ssl=1&w=1380",
+      "components": [
+        "app.photos",
+        "window.toolbar",
+        "visual.depth"
+      ],
+      "observation": "Photos 26/27 toolbar and sidebar comparison; compressed crop.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "ask-siri",
+      "source_id": "macrumors",
+      "url": "https://images.macrumors.com/t/P_erTa0tR8ku-_oeZMFBlSdH8E0%3D/400x0/article-new/2026/09/ask-siri-or-search.jpg?lossy=",
+      "components": [
+        "shell.spotlight",
+        "app.siri",
+        "ecosystem.siri"
+      ],
+      "observation": "Search or Ask; 400px derivative; eligibility separate.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "appearance",
+      "source_id": "macrumors",
+      "url": "https://images.macrumors.com/t/pAlhrUChLSidaD15haI6QV_YAAc%3D/400x0/article-new/2026/09/liquid-glass-slider.jpg?lossy=",
+      "components": [
+        "app.system-settings",
+        "visual.dark-appearance",
+        "visual.liquid-glass"
+      ],
+      "observation": "Dark Appearance; annotated derivative.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "visual-intelligence",
+      "source_id": "macrumors",
+      "url": "https://images.macrumors.com/t/550VYcnNAEUviazU2rP_qljTs9k%3D/400x0/article-new/2026/09/visual-intelligence-macos.jpg?lossy=",
+      "components": [
+        "ecosystem.visual-intelligence",
+        "shell.system-overlays"
+      ],
+      "observation": "Screen selection and contextual actions; derivative.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "displays",
+      "source_id": "macstories-other",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-72307-pm2x-1789255418656-aba6d25239.png",
+      "components": [
+        "hw.external-displays",
+        "hw.display-scaling",
+        "hw.adaptive-refresh-rate",
+        "window.multiple-displays",
+        "app.system-settings"
+      ],
+      "observation": "Two displays, scale previews, color profile, 120 Hz, rotation, TV, Night Shift.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "dock-background",
+      "source_id": "macstories-other",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/untitled-18-1789255842646-e6a6d1131b.png",
+      "components": [
+        "shell.dock",
+        "shell.dock-tiles",
+        "service.background-tasks",
+        "edge.close-vs-quit"
+      ],
+      "observation": "Dark vs light-gray Dock indicators; exact colors unknown.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "intel-warning",
+      "source_id": "macstories-other",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/codex-image-sep-12-2026-07-40-00-pm-1789256432313-012650677e.png",
+      "components": [
+        "app.system-settings",
+        "arch.dyld",
+        "window.modal-windows"
+      ],
+      "observation": "Warning listing Intel apps; precise build unknown.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "network-finder",
+      "source_id": "macstories-performance",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-43645-pm2x-1789245518143-c153b2b818.png",
+      "components": [
+        "app.finder",
+        "hw.wi-fi",
+        "fs.hierarchy"
+      ],
+      "observation": "Network Finder listing; cannot quantify speed.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "spotlight-results",
+      "source_id": "macstories-performance",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-42054-pm2x-1789244723349-ec2e3419c2.png",
+      "components": [
+        "shell.spotlight",
+        "fs.spotlight-indexing",
+        "visual.selection-styles"
+      ],
+      "observation": "Dark results, filter chips and multiple apps; redact personal content in derivatives.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-001",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Desktop",
+      "components": [
+        "shell.desktop"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-002",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "About This Mac",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-003",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "System Profiler",
+      "components": [
+        "app.system-information"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-004",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Stacks Desktop",
+      "components": [
+        "shell.desktop-icons"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-005",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Stacks Desktop Widgets",
+      "components": [
+        "shell.widgets"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-006",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Apple Menu",
+      "components": [
+        "shell.apple-menu"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-007",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder Menu",
+      "components": [
+        "shell.application-menus"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-008",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Go Menu",
+      "components": [
+        "app.finder"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-009",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Go to Folder",
+      "components": [
+        "app.finder"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-010",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Connect to Server",
+      "components": [
+        "app.finder"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-011",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Network",
+      "components": [
+        "app.finder"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-012",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Home",
+      "components": [
+        "app.finder"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-013",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Customize Folder",
+      "components": [
+        "app.finder"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-014",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Gallery View",
+      "components": [
+        "app.finder"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-015",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Quick Look",
+      "components": [
+        "fs.quick-look"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-016",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Quick Look Markup",
+      "components": [
+        "fs.file-previews"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-017",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Get Info",
+      "components": [
+        "fs.metadata"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-018",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Search",
+      "components": [
+        "fs.finder-search"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-019",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Applications",
+      "components": [
+        "shell.application-launcher"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-020",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Applications: Utilities",
+      "components": [
+        "shell.application-launcher"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-021",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Control Center",
+      "components": [
+        "shell.control-center"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-022",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Control Center: Editing",
+      "components": [
+        "shell.control-center"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-023",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "App Switcher",
+      "components": [
+        "window.focus"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-024",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Force Quit",
+      "components": [
+        "edge.unresponsive-window"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-025",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Copy",
+      "components": [
+        "fs.copy"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-026",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Replace",
+      "components": [
+        "fs.conflicts"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-027",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Empty Trash",
+      "components": [
+        "fs.trash"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-028",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Accessory Permission",
+      "components": [
+        "security.app-permissions"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-029",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Finder: Eject Warning",
+      "components": [
+        "hw.device-disconnection"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-030",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Fast User Switching",
+      "components": [
+        "shell.login-screen"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-031",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Login Window",
+      "components": [
+        "shell.login-screen"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-032",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Spotlight: Search",
+      "components": [
+        "shell.spotlight"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-033",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Spotlight: Actions",
+      "components": [
+        "shell.spotlight"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-034",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Siri",
+      "components": [
+        "app.siri"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-035",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Write with Siri",
+      "components": [
+        "ecosystem.writing-tools"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-036",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Mission Control",
+      "components": [
+        "shell.mission-control"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-037",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Stage Manager",
+      "components": [
+        "shell.stage-manager"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-038",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Window Management",
+      "components": [
+        "window.tiling"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-039",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Menu Bar: Time Machine",
+      "components": [
+        "shell.menu-extras"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-040",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Time Machine",
+      "components": [
+        "app.time-machine"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-041",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Apps",
+      "components": [
+        "shell.application-launcher"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-042",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Apps: Category",
+      "components": [
+        "shell.application-launcher"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-043",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Notification Center",
+      "components": [
+        "shell.notification-center"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-044",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dictation",
+      "components": [
+        "input.dictation"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-045",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "TextEdit",
+      "components": [
+        "app.textedit"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-046",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "TextEdit: Open",
+      "components": [
+        "app.textedit"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-047",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Print",
+      "components": [
+        "service.printing"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-048",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Activity Monitor",
+      "components": [
+        "app.activity-monitor"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-049",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "App Store",
+      "components": [
+        "app.app-store"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-050",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Automator",
+      "components": [
+        "app.automator"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-051",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Books",
+      "components": [
+        "app.books"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-052",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Calculator",
+      "components": [
+        "app.calculator"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-053",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Calendar",
+      "components": [
+        "app.calendar"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-054",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Calendar: Settings",
+      "components": [
+        "app.calendar"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-055",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Clock",
+      "components": [
+        "app.clock"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-056",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Chess",
+      "components": [
+        "app.chess"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-057",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Console",
+      "components": [
+        "app.console"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-058",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Contacts",
+      "components": [
+        "app.contacts"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-059",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Disk Utility",
+      "components": [
+        "app.disk-utility"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-060",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dictionary",
+      "components": [
+        "app.dictionary"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-061",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Find My",
+      "components": [
+        "app.find-my"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-062",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "FaceTime",
+      "components": [
+        "app.facetime"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-063",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Font Book",
+      "components": [
+        "app.font-book"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-064",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "iPhone Mirroring",
+      "components": [
+        "ecosystem.iphone-mirroring"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-065",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "iPhone Mirroring: Settings",
+      "components": [
+        "ecosystem.iphone-mirroring"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-066",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Mail",
+      "components": [
+        "app.mail"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-067",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Mail: Draft Warning",
+      "components": [
+        "app.mail"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-068",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Mail: Settings",
+      "components": [
+        "app.mail"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-069",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Maps",
+      "components": [
+        "app.maps"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-070",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Messages",
+      "components": [
+        "app.messages"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-071",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Music",
+      "components": [
+        "app.music"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-072",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Music: Settings",
+      "components": [
+        "app.music"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-073",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "News",
+      "components": [
+        "app.news"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-074",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Notes",
+      "components": [
+        "app.notes"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-075",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Passwords",
+      "components": [
+        "app.passwords"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-076",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Photo Booth",
+      "components": [
+        "app.photo-booth"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-077",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Photos",
+      "components": [
+        "app.photos"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-078",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Podcasts",
+      "components": [
+        "app.podcasts"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-079",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Podcasts: Settings",
+      "components": [
+        "app.podcasts"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-080",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Preview",
+      "components": [
+        "app.preview"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-081",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Preview: Search",
+      "components": [
+        "app.preview"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-082",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "QuickTime",
+      "components": [
+        "app.quicktime-player"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-083",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Script Editor",
+      "components": [
+        "app.script-editor"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-084",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Shortcuts",
+      "components": [
+        "app.shortcuts"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-085",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Reminders",
+      "components": [
+        "app.reminders"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-086",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Stocks",
+      "components": [
+        "app.stocks"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-087",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Tips",
+      "components": [
+        "app.tips"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-088",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Voice Memos",
+      "components": [
+        "app.voice-memos"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-089",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "TV",
+      "components": [
+        "app.tv"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-090",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "TV: Settings",
+      "components": [
+        "app.tv"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-091",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Weather",
+      "components": [
+        "app.weather"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-092",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Safari 27",
+      "components": [
+        "app.safari"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-093",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Safari 27: Start Page",
+      "components": [
+        "app.safari"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-094",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Safari 27: Tab Overview",
+      "components": [
+        "app.safari"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-095",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Safari 27: Picture in Picture",
+      "components": [
+        "app.safari"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-096",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Safari 27: Reader Mode",
+      "components": [
+        "app.safari"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-097",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Safari 27: Sharing",
+      "components": [
+        "app.safari"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-098",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Safari 27: Settings",
+      "components": [
+        "app.safari"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
+    }
+  ]
+}
