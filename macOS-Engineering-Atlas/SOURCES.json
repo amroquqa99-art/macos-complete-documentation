@@ -3985,6 +3985,54 @@
       "url": "https://gnome.pages.gitlab.gnome.org/orca/help/nb/introduction.html",
       "version_scope": "direct lines 4–15; Linux accessibility candidate only",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-11-source.overview",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchlp1008/27/mac/27",
+      "version_scope": "Explicit 27 family; directly inspected lines 241–261. Euro regional copy returned 429.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-11-source.actions",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl4953dfeb/27/mac/27",
+      "version_scope": "Explicit 27 family; directly inspected lines 241–302.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-11-source.keys",
+      "url": "https://support.apple.com/en-lb/102650",
+      "version_scope": "Rolling support article indexed excerpt; direct 429.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-11-source.gnome",
+      "url": "https://developer.gnome.org/documentation/tutorials/search-provider.html",
+      "version_scope": "Direct lines 95–188, 308; Linux API guidance, host not tested.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-11-source.apps",
+      "url": "https://docs.gtk.org/gio/type_func.AppInfo.get_all.html",
+      "version_scope": "GIO 2.91.0 directly inspected lines 33–36.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-11-source.launch",
+      "url": "https://docs.gtk.org/gio/method.AppInfo.launch.html",
+      "version_scope": "GIO 2.91.0 directly inspected lines 35–42.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-11-source.clipboard",
+      "url": "https://docs.gtk.org/gdk4/method.Clipboard.read_async.html",
+      "version_scope": "GDK 4.24.1 directly inspected lines 38–69.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-11-source.data-control",
+      "url": "https://wayland.app/protocols/ext-data-control-v1",
+      "version_scope": "Direct XML-derived protocol documentation lines 91–101,195–216,346–370; nonofficial support table, not host probe.",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -14080,6 +14128,141 @@
       ],
       "locator": "372–398,439–458",
       "statement": "AT-SPI exposes action invocation and focus requests separately; geometry is meaningful only for visible and showing objects."
+    },
+    {
+      "id": "g27-11.file-location",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.overview"
+      ],
+      "locator": "250",
+      "statement": "Holding Command on a selected file exposes its location in the Finder workflow; exact presentation not measured."
+    },
+    {
+      "id": "g27-11.inline-tools",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.overview"
+      ],
+      "locator": "252–253",
+      "statement": "The 27 guide documents inline arithmetic, unit/currency conversion and word definitions."
+    },
+    {
+      "id": "g27-11.history-search",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.overview"
+      ],
+      "locator": "253",
+      "statement": "Spotlight supports finding previously copied text and files; retention, default enablement and exclusions not established by this excerpt."
+    },
+    {
+      "id": "g27-11.actions-filter",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.actions"
+      ],
+      "locator": "249–253",
+      "statement": "Command-3 or the Shortcuts control narrows the search to actions."
+    },
+    {
+      "id": "g27-11.action-arguments",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.actions"
+      ],
+      "locator": "278–282",
+      "statement": "Selecting an action may expose required fields; Escape returns to search and Return runs the filled action."
+    },
+    {
+      "id": "g27-11.quick-key",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.actions"
+      ],
+      "locator": "283–299",
+      "statement": "A quick key can be assigned or edited, can take an inline argument, and suggested keys may be assigned after a first execution."
+    },
+    {
+      "id": "g27-11.action-examples",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.actions"
+      ],
+      "locator": "255–277",
+      "statement": "The documented action examples include text transformation, bounded random number, translation, adding a file to a note, music recognition and communication."
+    },
+    {
+      "id": "g27-11.conditional-model",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.actions"
+      ],
+      "locator": "242–260,300–302",
+      "statement": "Use Model requires Apple Intelligence; conversational actions require Siri AI enabled, with beta, language, hardware and service limits."
+    },
+    {
+      "id": "g27-11.apps-toggle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-11-source.keys"
+      ],
+      "locator": "Indexed Fn-Shift-A excerpt",
+      "statement": "The rolling Apple keyboard guide documents Fn-Shift-A for Apps in Tahoe or later and Launchpad on earlier systems."
+    },
+    {
+      "id": "g27-11.provider-lifecycle",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-11-source.gnome"
+      ],
+      "locator": "100–130,154–157",
+      "statement": "GNOME SearchProvider2 distinguishes initial/refined queries, result metadata and activation. Providers should support overlapping asynchronous requests without opening or changing application UI just to search."
+    },
+    {
+      "id": "g27-11.provider-settings",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-11-source.gnome"
+      ],
+      "locator": "139–152,166–188",
+      "statement": "GNOME provider registration uses a desktop ID and D-Bus identity; user settings control provider inclusion and order. Result activation is distinct from launching a full search view."
+    },
+    {
+      "id": "g27-11.visible-apps",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-11-source.apps"
+      ],
+      "locator": "33–36",
+      "statement": "GIO app enumeration includes some entries excluded from display; should_show is needed for presentation filtering. Hidden entries are omitted."
+    },
+    {
+      "id": "g27-11.launch-not-ready",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-11-source.launch"
+      ],
+      "locator": "35–42",
+      "statement": "Successful GIO launch does not guarantee successful startup; file and URI arguments and activation context have separate handling."
+    },
+    {
+      "id": "g27-11.mime-read",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-11-source.clipboard"
+      ],
+      "locator": "38–69",
+      "statement": "GDK asynchronous clipboard reads negotiate MIME type preferences and support cancellation, without establishing a global clipboard-history privilege."
+    },
+    {
+      "id": "g27-11.data-control",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-11-source.data-control"
+      ],
+      "locator": "91–101,195–216,361",
+      "statement": "Staging data-control protocol requires privileged access, has per-seat offers invalidated on replacement, and is not listed as supported by Mutter 51 in the inspected third-party support table. Probe actual capability."
     }
   ]
 }
