@@ -56,3 +56,7 @@ Candidate Linux contract: Dispatch one configured action only; Fill, Zoom and fu
 - `g27-22.iphone-mirroring-app-adaptivity`: iOS 27 apps running in resizable iPhone Mirroring environments must adapt to changing scene bounds. Do not hard-code portrait orientation, device idiom or UIScreen.main as the scene's active display; use scene/window geometry, size classes and current traits.
 
 [Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+
+## G27-23 secondary review evidence
+
+- `g27-23.review-app-ui-observations`: independent macOS 27 reviews report app/sidebar and window-chrome refinements. These are state-discovery leads only; do not infer exact titlebar geometry, radii or material values from review images. See [G27-23 visual references](../G27_23_NATIVE_APP_WORKFLOWS.md).
