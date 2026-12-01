@@ -13,7 +13,7 @@ The Apple Platforms State of the Union (WWDC26 session 102) documents the follow
 - Every macOS window receives the same tighter corner radius. Apple does not publish a numeric radius in this session.
 - A uniform toolbar edge effect appears automatically when content scrolls beneath floating bars; existing scroll-edge APIs can customize it.
 
-[WWDC26 session 102](https://developer.apple.com/videos/play/wwdc2026/102/) · [Apple Sidebars HIG](https://developer.apple.com/design/human-interface-guidelines/sidebars) · [Apple Toolbars HIG](https://developer.apple.com/design/human-interface-guidelines/toolbars)
+[WWDC26 session 102](https://developer.apple.com/videos/play/wwdc2026/102/) · [Apple Sidebars HIG](https://developer.apple.com/design/human-interface-guidelines/sidebars) · [Apple Toolbars HIG](https://developer.apple.com/design/human-interface-guidelines/toolbars) · [Apple Scroll Views HIG](https://developer.apple.com/design/human-interface-guidelines/scroll-views)
 
 ## Window anatomy and AppKit contract
 
@@ -117,6 +117,6 @@ The Apple HIG pages above also embed official toolbar anatomy, standard/compact 
 
 - 16 official sources and 15 claims added.
 - 28 component records linked to those claims.
-- 43 proposed fixtures; zero reference or target captures.
+- 44 proposed fixtures; zero reference or target captures.
 - No numeric corner radius, toolbar height, sidebar width, blur radius or scroll-edge timing claimed.
 - No Mac hardware, host changes, independent reviewer or D_AI runtime. D_AI core/research instructions were read; native mission/evidence tools are not connected in this session.
