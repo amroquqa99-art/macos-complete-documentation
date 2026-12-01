@@ -4993,6 +4993,192 @@
       "url": "https://support.apple.com/en-gb/120684",
       "accessed": "2026-12-01",
       "version_scope": "Apple Support article published 2026-04-14; iPhone notification and Live Activity behavior on Mac"
+    },
+    {
+      "id": "g27-23.apple-safari-tab-settings-27",
+      "url": "https://support.apple.com/en-euro/guide/safari/ibrw1045/27.0/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide; no native capture"
+    },
+    {
+      "id": "g27-23.apple-safari-notify-me-27",
+      "url": "https://support.apple.com/en-ie/guide/safari/ak35p2kk9h5r/27.0/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Intelligence eligibility applies"
+    },
+    {
+      "id": "g27-23.apple-intelligence-cross-app-27",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/dom122pp864g/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide; eligibility/limits apply"
+    },
+    {
+      "id": "g27-23.apple-macos27-whats-new",
+      "url": "https://support.apple.com/en-lb/127257",
+      "accessed": "2026-12-01",
+      "version_scope": "Release overview; not point-build capture"
+    },
+    {
+      "id": "g27-23.apple-mail-priority-27",
+      "url": "https://support.apple.com/en-ie/guide/mail/mlhlp1003/16.0/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 Mail guide"
+    },
+    {
+      "id": "g27-23.apple-mail-read-respond-27",
+      "url": "https://support.apple.com/guide/mail/read-and-respond-to-emails-mlhlp1010/16.0/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 Mail guide"
+    },
+    {
+      "id": "g27-23.apple-mail-guide-27",
+      "url": "https://support.apple.com/guide/mail/welcome/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Search index identifies macOS 27"
+    },
+    {
+      "id": "g27-23.apple-calendar-events",
+      "url": "https://support.apple.com/guide/calendar/add-modify-or-delete-events-icalwr13-events/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Direct snapshot exposes Tahoe 26 selector; general workflow only"
+    },
+    {
+      "id": "g27-23.apple-calendar-reminders",
+      "url": "https://support.apple.com/guide/calendar/use-reminders-icl873b9a527/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Direct snapshot exposes Tahoe 26 selector; legacy visual"
+    },
+    {
+      "id": "g27-23.apple-notes-audio-27",
+      "url": "https://support.apple.com/en-gb/guide/notes/apdb5106e334/4.13/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide; transcript/summary language differs"
+    },
+    {
+      "id": "g27-23.apple-notes-import-export",
+      "url": "https://support.apple.com/guide/notes/import-export-and-print-notes-not201900c07/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current guide; version not captured"
+    },
+    {
+      "id": "g27-23.apple-notes-user-guide-27",
+      "url": "https://support.apple.com/en-gb/guide/notes/welcome/4.13/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-23.apple-photos-edit-27",
+      "url": "https://support.apple.com/en-euro/guide/photos/pht304c2ace6/12.0/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-23.apple-photos-extend-reframe",
+      "url": "https://support.apple.com/guide/photos/crop-extend-reframe-straighten-photos-videos-pht13f0918f0/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Includes macOS 27.2+ note"
+    },
+    {
+      "id": "g27-23.apple-photos-clean-up",
+      "url": "https://support.apple.com/en-gb/guide/photos/pht5c38b77c5/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Intelligence restrictions apply"
+    },
+    {
+      "id": "g27-23.apple-shared-album-upgrade",
+      "url": "https://support.apple.com/en-ie/108916",
+      "accessed": "2026-12-01",
+      "version_scope": "2026 feature scope; regional caveat"
+    },
+    {
+      "id": "g27-23.apple-preview-3d",
+      "url": "https://support.apple.com/guide/preview/view-3d-files-prvw11474/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current guide; macOS 27 indexed result"
+    },
+    {
+      "id": "g27-23.apple-preview-3d-formats",
+      "url": "https://support.apple.com/en-euro/guide/preview/prvwenxw4tm2/11.0/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-23.apple-preview-guide-27",
+      "url": "https://support.apple.com/guide/preview/welcome/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Search index identifies macOS 27"
+    },
+    {
+      "id": "g27-23.apple-activity-monitor-27",
+      "url": "https://support.apple.com/guide/activity-monitor/welcome/10.14/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide; metrics unmeasured"
+    },
+    {
+      "id": "g27-23.sixcolors-public-beta",
+      "url": "https://sixcolors.com/post/2026/07/first-look-macos-golden-gate-public-beta/",
+      "accessed": "2026-12-01",
+      "version_scope": "Qualitative, not final point-build benchmark"
+    },
+    {
+      "id": "g27-23.mactechnews-finder",
+      "url": "https://www.mactechnews.de/news/article/macOS-27-Golden-Gate-Bilder-aus-der-neuen-macOS-Generation-189522.html",
+      "accessed": "2026-12-01",
+      "version_scope": "German UI; point build unknown"
+    },
+    {
+      "id": "g27-23.macstories-finder",
+      "url": "https://www.macstories.net/stories/macos-27-golden-gate-the-macstories-public-beta-preview/",
+      "accessed": "2026-12-01",
+      "version_scope": "Point build unknown"
+    },
+    {
+      "id": "g27-23.digitaltrends-safari",
+      "url": "https://www.digitaltrends.com/phones/apple-could-deliver-automatic-tab-groups-in-safari-for-ios-27-and-macos/",
+      "accessed": "2026-12-01",
+      "version_scope": "Composite, not Mac-only geometry"
+    },
+    {
+      "id": "g27-23.notebookcheck-preview",
+      "url": "https://www.notebookcheck.org/El-MacBook-se-llena-de-inteligencia-artificial-Apple-presenta-macOS-27-Golden-Gate.1318115.0.html",
+      "accessed": "2026-12-01",
+      "version_scope": "PDF view, not 3D viewport"
+    },
+    {
+      "id": "g27-23.apple-macos27-overview",
+      "url": "https://www.apple.com/uk/os/macos/",
+      "accessed": "2026-12-01",
+      "version_scope": "Marketing, not calibrated"
+    },
+    {
+      "id": "g27-23.apple-macstudio-mail",
+      "url": "https://www.apple.com/ee/mac-studio/",
+      "accessed": "2026-12-01",
+      "version_scope": "Exact build unknown"
+    },
+    {
+      "id": "g27-23.apple-notes-audio-image",
+      "url": "https://help.apple.com/assets/65D6A774A895C41FFF00E6B0/65D6A775B86F84A5280B6AFD/id_ID/15bf2cda4099136e234b1543b94ca468.png",
+      "accessed": "2026-12-01",
+      "version_scope": "Legacy 2024 image, not macOS 27"
+    },
+    {
+      "id": "g27-23.apple-wwdc26-intelligence",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-unveils-next-generation-of-apple-intelligence-siri-ai-and-more/",
+      "accessed": "2026-12-01",
+      "version_scope": "Announcement/marketing scope"
+    },
+    {
+      "id": "g27-23.tinhte-reframe",
+      "url": "https://tinhte.vn/thread/thu-reframe-va-clean-up-len-macos-27-ngon-hon-truoc-nhieu-nha-anh-em.4150653/",
+      "accessed": "2026-12-01",
+      "version_scope": "Exact build unknown"
+    },
+    {
+      "id": "macrumors",
+      "url": "https://www.macrumors.com/2026/09/17/new-features-changes-macos-27/",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 illustrated feature roundup; indexed; point build unknown"
     }
   ],
   "claims": [
@@ -16699,6 +16885,279 @@
       ],
       "locator": "FaceTime Handoff version floor",
       "statement": "Generic Handoff is listed from iOS 8 and OS X Yosemite, but handing off a FaceTime call requires iOS/iPadOS 16+ and macOS Ventura 13+."
+    },
+    {
+      "id": "g27-23.finder-ai-file-names",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.fs.findersettings",
+        "apple.finder.l08-rename"
+      ],
+      "locator": "Finder Settings > General > Suggest File Names",
+      "statement": "Apple Intelligence filename suggestions in supported create/rename/save/edit flows; preserve manual naming and feature eligibility gates."
+    },
+    {
+      "id": "g27-23.finder-column-sizing",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "macrumors"
+      ],
+      "locator": "Finder column-resize context menu",
+      "statement": "MacRumors reports column autosize/reset commands; release-era observation only, not Apple API contract."
+    },
+    {
+      "id": "g27-23.safari-auto-topic-groups",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "safari-source.l08r-groups",
+        "g27-23.apple-safari-tab-settings-27"
+      ],
+      "locator": "Safari > Settings > Tabs > Organize tabs",
+      "statement": "Automatically Create Topics, Show Related Tabs or Never; Apple says two or more related tabs can surface a topic. Manual Tab Groups remain separate."
+    },
+    {
+      "id": "g27-23.safari-notify-me",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-safari-notify-me-27",
+        "g27-23.apple-intelligence-cross-app-27"
+      ],
+      "locator": "Safari Page menu > Notify Me",
+      "statement": "Natural-language page-change condition and schedule; Safari notification; eligibility and notification permission gates."
+    },
+    {
+      "id": "g27-23.safari-describe-extension",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-intelligence-cross-app-27",
+        "g27-23.apple-macos27-whats-new"
+      ],
+      "locator": "Safari Page menu > Describe Extension",
+      "statement": "Generate a custom site extension from natural-language instructions; review before granting trust."
+    },
+    {
+      "id": "g27-23.safari-tab-retention-layout",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-safari-tab-settings-27"
+      ],
+      "locator": "Safari Settings > Tabs",
+      "statement": "Auto-close one day/week/month/manual; Separate/Compact layout, tab color/title and new-tab activation are independent settings."
+    },
+    {
+      "id": "g27-23.mail-priority-messages",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-mail-priority-27"
+      ],
+      "locator": "Mail > View > Show Priority Messages",
+      "statement": "Priority Messages surfaces time-sensitive mail; AI-dependent, not a replacement for VIPs, rules or unread filters."
+    },
+    {
+      "id": "g27-23.mail-summary-smart-reply",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-mail-read-respond-27",
+        "mail-source.l08q-conversation"
+      ],
+      "locator": "Mail message/conversation reading pane",
+      "statement": "AI message/thread summaries and Smart Reply are suggestions; preserve source thread and require user verification and explicit send."
+    },
+    {
+      "id": "g27-23.mail-categories",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-mail-guide-27"
+      ],
+      "locator": "Mail inbox categories",
+      "statement": "Primary, Transactions, Updates and Promotions; preserve access to underlying mailbox."
+    },
+    {
+      "id": "g27-23.calendar-natural-language-events",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-calendar-events",
+        "g27-23.apple-intelligence-cross-app-27"
+      ],
+      "locator": "Calendar > Create Quick Event",
+      "statement": "Natural-language event creation and AI event updates; confirm ambiguous date/time/participants/location before saving."
+    },
+    {
+      "id": "g27-23.calendar-scheduled-reminders",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-calendar-reminders",
+        "reminders-source.l08k-calendar27"
+      ],
+      "locator": "Calendar > Scheduled Reminders",
+      "statement": "Calendar shows/creates/edits/completes scheduled reminders; all-day/timed placement, sequential repeat instances and 30-day Recently Deleted."
+    },
+    {
+      "id": "g27-23.notes-audio-transcription",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-notes-audio-27",
+        "g27-23.apple-notes-user-guide-27"
+      ],
+      "locator": "Notes > Record Audio",
+      "statement": "Audio inside notes with live searchable transcript; test permission, language, save/share/delete and search."
+    },
+    {
+      "id": "g27-23.notes-audio-summary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-notes-audio-27",
+        "g27-23.apple-intelligence-cross-app-27"
+      ],
+      "locator": "Notes recording > Summary",
+      "statement": "AI transcript summaries have different language eligibility from audio transcription."
+    },
+    {
+      "id": "g27-23.notes-markdown-interchange",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-notes-import-export",
+        "g27-23.apple-notes-user-guide-27"
+      ],
+      "locator": "Notes > File > Import/Export; Copy as Markdown",
+      "statement": "Import Markdown/TXT/RTF/RTFD/HTML/ENEX; preserve folder structure; export PDF/Markdown and Copy as Markdown."
+    },
+    {
+      "id": "g27-23.notes-inline-math",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-notes-user-guide-27"
+      ],
+      "locator": "Notes editor > expression followed by equals",
+      "statement": "Inline supported calculations after equals; variables documented; test locale separators."
+    },
+    {
+      "id": "g27-23.photos-ai-editing-tools",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-photos-edit-27",
+        "g27-23.apple-photos-extend-reframe",
+        "g27-23.apple-photos-clean-up",
+        "g27-23.apple-macos27-whats-new"
+      ],
+      "locator": "Photos > Edit > Tools",
+      "statement": "Clean Up, Extend and Reframe are AI operations with device/language/region and possible server usage constraints."
+    },
+    {
+      "id": "g27-23.photos-nondestructive-crop",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-photos-extend-reframe",
+        "g27-23.apple-photos-edit-27"
+      ],
+      "locator": "Photos > Edit > Crop / Revert to Original",
+      "statement": "Crop affects all uses; duplicate to preserve original; test save/revert separately."
+    },
+    {
+      "id": "g27-23.photos-synthid-27-2",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-photos-extend-reframe"
+      ],
+      "locator": "Photos AI edit output; macOS 27.2+",
+      "statement": "Most AI-created/edited images in macOS 27.2+ include hidden SynthID watermark; preserve qualifier most."
+    },
+    {
+      "id": "g27-23.photos-shared-albums-27",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-shared-album-upgrade"
+      ],
+      "locator": "Photos > Shared Albums",
+      "statement": "Full-resolution sharing, filters/sorting, emoji reactions, link invites and web contributors; older albums require upgrade."
+    },
+    {
+      "id": "g27-23.preview-background-autofill",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-preview-guide-27"
+      ],
+      "locator": "Preview > Image > Remove Background; PDF AutoFill",
+      "statement": "Background removal and PDF AutoFill; distinguish AutoFill, markup signature and cryptographic signature."
+    },
+    {
+      "id": "g27-23.preview-usd-formats",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-preview-3d",
+        "g27-23.apple-preview-3d-formats"
+      ],
+      "locator": "Preview > File > Open; USD/USDA/USDC/USDZ",
+      "statement": "Preview opens USD-family formats; USD may reference external textures, USDZ is self-contained."
+    },
+    {
+      "id": "g27-23.preview-layered-file-editing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-preview-3d-formats"
+      ],
+      "locator": "Preview single-layer versus multi-layer USD",
+      "statement": "Single-layer USD edits directly; multi-layer/other formats save first edit to a copy."
+    },
+    {
+      "id": "g27-23.preview-rendering-workflows",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-preview-3d"
+      ],
+      "locator": "Preview > View > 3D Rendering / Hierarchy / Cameras",
+      "statement": "RealityKit, OpenUSD Storm, Raytracer and Photoreal modes; hierarchy, cameras, navigation and animation. Some controls disabled in Photoreal/playback."
+    },
+    {
+      "id": "g27-23.activity-monitor-coverage",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-activity-monitor-27"
+      ],
+      "locator": "Activity Monitor panes and View menu",
+      "statement": "CPU/GPU, memory, energy, disk, network, cache, diagnostics and process termination; proprietary energy/pressure formulas undisclosed."
+    },
+    {
+      "id": "g27-23.apple-intelligence-eligibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-23.apple-intelligence-cross-app-27",
+        "g27-23.apple-wwdc26-intelligence",
+        "g27-23.apple-safari-tab-settings-27",
+        "g27-23.apple-mail-priority-27"
+      ],
+      "locator": "Apple Intelligence availability across apps",
+      "statement": "Feature-specific hardware/language/region eligibility and possible daily limits; use per-feature matrix, not global AI flag."
+    },
+    {
+      "id": "g27-23.review-app-ui-observations",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-23.sixcolors-public-beta",
+        "g27-18.ars-review"
+      ],
+      "locator": "Independent macOS 27 visual review observations",
+      "statement": "Reviewers report Finder/Photos sidebar, toolbar and window-corner refinements; state discovery only, not exact geometry or benchmarks."
+    },
+    {
+      "id": "g27-23.safari-notify-me-review-limits",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-18.ars-review",
+        "g27-23.apple-safari-notify-me-27"
+      ],
+      "locator": "Ars review: Notify Me limitations",
+      "statement": "Reviewer observed hourly as fastest check and limitations on login/dynamic pages; not Apple service guarantee."
+    },
+    {
+      "id": "g27-23.safari-topic-threshold-conflict",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "safari-source.l08r-groups",
+        "g27-18.ars-review"
+      ],
+      "locator": "Apple guide versus review: topic threshold",
+      "statement": "Apple says two or more related tabs; Ars describes at least three. Unresolved pending 26B131 test."
     }
   ]
 }
