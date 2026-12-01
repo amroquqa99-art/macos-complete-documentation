@@ -78,7 +78,7 @@ SwiftUI `MenuBarExtra` is a persistent menu-bar scene with automatic, menu and w
 
 ## Test plan
 
-The [machine-readable contract](23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) defines 45 fixtures: menu order, app menu, disabled vs hidden commands, icon visibility modes, dynamic alternates, validation timing, standard shortcuts, Arabic RTL shortcuts, menu-bar extras width/overflow/removal, MenuBarExtra menu/window styles, and full-screen visibility constraints.
+The [machine-readable contract](23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) defines 44 fixtures: menu order, app menu, disabled vs hidden commands, icon visibility modes, dynamic alternates, validation timing, standard shortcuts, Arabic RTL shortcuts, menu-bar extras width/overflow/removal, MenuBarExtra menu/window styles, and full-screen visibility constraints.
 
 All reference/target captures, geometry, interaction traces and measurements are null; acceptance remains OPEN. No menu width, row height, tracking delay or animation timing is guessed.
 
@@ -86,6 +86,6 @@ All reference/target captures, geometry, interaction traces and measurements are
 
 - 15 official source records and 13 claims added.
 - 15 component records linked.
-- 45 fixtures proposed; zero executed.
+- 44 fixtures proposed; zero executed.
 - The direct menu screenshot is editorial, not a calibrated native capture.
 - No Mac hardware, host changes, independent reviewer or D_AI runtime. D_AI core/research instructions were read; native mission/evidence tools are not connected.
