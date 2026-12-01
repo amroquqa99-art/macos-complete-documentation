@@ -11,3 +11,9 @@
 | Verification | `WIN-14`: في تطبيقين، قارن تغيير التطبيق مع `orderFront` داخل التطبيق الحالي. / Compare switching apps with ordering a window within the active app. |
 
 **Evidence / الدليل:** `windows.app-and-window-identity`, `windows.focus-separation` (`VERIFIED_OFFICIAL`). Other focus/accessibility variants remain unobserved / النسخ الأخرى غير مرصودة.
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.sidebar-edge-accent`: macOS 27 sidebars expand to window edges while refracting app content and wallpaper; sidebar icons regain the app accent color to clarify the key window, with per-item tint support in List and Label APIs.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
