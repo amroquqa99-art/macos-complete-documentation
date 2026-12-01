@@ -4852,7 +4852,7 @@
     },
     {
       "id": "g27-22.support-sidecar-mac",
-      "url": "https://support.apple.com/en-us/102597",
+      "url": "https://support.apple.com/en-gb/102597",
       "accessed": "2026-12-01",
       "version_scope": "General support article; older screenshots are not macOS 27 captures."
     },
@@ -4975,6 +4975,24 @@
       "url": "https://developer.apple.com/videos/play/wwdc2026/278/",
       "accessed": "2026-12-01",
       "version_scope": "WWDC26 UIKit app-adaptivity session; iPhone Mirroring resizable environment"
+    },
+    {
+      "id": "g27-22.support-universal-clipboard-overview",
+      "url": "https://support.apple.com/en-gb/102430",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Support article; Universal Clipboard requirements, transient clipboard lifetime and payload types"
+    },
+    {
+      "id": "g27-22.support-universal-control-overview",
+      "url": "https://support.apple.com/en-gb/102459",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Support article; Universal Control topology, display independence, pointer transition, drag/drop and disconnect"
+    },
+    {
+      "id": "g27-22.support-iphone-notifications-live-activities",
+      "url": "https://support.apple.com/en-gb/120684",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Support article published 2026-04-14; iPhone notification and Live Activity behavior on Mac"
     }
   ],
   "claims": [
@@ -16233,6 +16251,7 @@
       "status": "VERIFIED_OFFICIAL",
       "sources": [
         "g27-22.support-universal-clipboard",
+        "g27-22.support-universal-clipboard-overview",
         "g27-22.support-continuity-matrix"
       ],
       "locator": "Universal Clipboard lifetime and payload scope",
@@ -16288,6 +16307,7 @@
       "status": "VERIFIED_OFFICIAL",
       "sources": [
         "g27-22.support-universal-control",
+        "g27-22.support-universal-control-overview",
         "g27-22.support-continuity-matrix"
       ],
       "locator": "Universal Control device topology",
@@ -16307,7 +16327,8 @@
       "status": "VERIFIED_OFFICIAL",
       "sources": [
         "g27-22.support-sidecar-mac",
-        "g27-22.support-universal-control"
+        "g27-22.support-universal-control",
+        "g27-22.support-universal-control-overview"
       ],
       "locator": "Sidecar versus Universal Control",
       "statement": "Sidecar makes the iPad an external Mac display (extend or mirror); Universal Control leaves iPad apps on the iPad and shares Mac input. These are different display and input topologies and must not be merged into one mode."
@@ -16470,7 +16491,8 @@
       "id": "g27-22.iphone-mirroring-notifications-distance",
       "status": "VERIFIED_OFFICIAL",
       "sources": [
-        "g27-22.support-iphone-mirroring-iphone"
+        "g27-22.support-iphone-mirroring-iphone",
+        "g27-22.support-iphone-notifications-live-activities"
       ],
       "locator": "Mirroring versus notification reachability",
       "statement": "Interactive iPhone Mirroring requires the iPhone nearby and locked. Mirrored iPhone notifications can still appear when the iPhone is not nearby, provided the iPhone is powered on; notification mirroring is a separate service state."
@@ -16479,7 +16501,8 @@
       "id": "g27-22.iphone-mirroring-multiple-devices",
       "status": "VERIFIED_OFFICIAL",
       "sources": [
-        "g27-22.support-iphone-mirroring-mac"
+        "g27-22.support-iphone-mirroring-mac",
+        "g27-22.support-iphone-notifications-live-activities"
       ],
       "locator": "Multiple paired iPhones, one active session",
       "statement": "A Mac can be configured with more than one iPhone for Mirroring, but only one iPhone can be connected at a time. Device selection is a separate setting from notification permissions."
@@ -16571,7 +16594,8 @@
       "id": "g27-22.iphone-mirroring-live-activities",
       "status": "VERIFIED_OFFICIAL",
       "sources": [
-        "g27-22.support-iphone-mirroring-iphone"
+        "g27-22.support-iphone-mirroring-iphone",
+        "g27-22.support-iphone-notifications-live-activities"
       ],
       "locator": "Live Activities and notification surface",
       "statement": "Live Activities from iPhone appear in the Mac menu bar; selecting one can open the related app in iPhone Mirroring. Live Activities require macOS Tahoe 26 or later, while basic iPhone Mirroring begins at macOS Sequoia 15."
