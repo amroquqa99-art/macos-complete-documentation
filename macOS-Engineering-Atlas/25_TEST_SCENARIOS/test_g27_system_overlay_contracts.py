@@ -48,7 +48,7 @@ class SystemOverlayContracts(unittest.TestCase):
         self.assertEqual(len(f["siri_ai"]["supported_languages"]),6)
         self.assertEqual(f["siri_ai"]["unsupported_language_example"],"Arabic")
         self.assertTrue(any("M1 or later" in x for x in f["siri_ai"]["hardware"]))
-        self.assertEqual(f["future"]["live_activities_mac"],"macOS 27.3 or later only; outside inherited 27.2.1 baseline")
+        self.assertEqual(f["future"]["live_activities_mac"],"macOS 27.3 or later only; outside 27.2.1 baseline")
 
     def test_sources_relations_and_component_docs(self):
         registry=load("SOURCES.json")
