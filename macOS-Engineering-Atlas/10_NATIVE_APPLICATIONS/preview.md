@@ -67,3 +67,12 @@ Research 2026-11-30: queries Apple Preview add delete move pages, combine PDFs, 
 Independent Linux design: keep pixel dimensions separate from physical print size and density. Use rational geometry for proportional fit; pixel rounding is a candidate policy, not a measured Apple rule. Distinguish assigning ICC metadata, converting pixels and soft proofing; retain embedded profiles unless explicitly changed. Warn before exporting transparency to a backend without alpha support; do not silently overwrite source or flatten transparent pixels. Probe encoder availability and report unsupported formats. Pillow ImageCms is a candidate for ICC conversion, not evidence of ColorSync parity. See [image fixtures](../25_TEST_SCENARIOS/preview-l08f.md).
 
 Research 2026-11-30: indexed Apple sections for resize, export (26), background removal, profiles (27), markup, keyboard shortcuts and background setting; indexed Pillow 13.0.0 ImageCms reference and ImageMagick ICC discussion cross-check assignment versus conversion conceptually, not Preview behavior. Exact interpolation, metadata retention, HDR, encoding quality mapping, segmentation model and batch failure semantics remain unmeasured. Next: native app expansion (TextEdit), retain Preview runtime gaps.
+
+## G27-23 — Preview PDF and 3D USD workflows
+
+- `g27-23.preview-background-autofill`: Preview 27 advertises image background removal and enhanced PDF AutoFill. AutoFill, markup signatures and cryptographic digital signatures are distinct.
+- `g27-23.preview-usd-formats`: USD, USDA, USDC and USDZ are supported. USD assets may reference external textures; USDZ is self-contained and preferred for portable sharing.
+- `g27-23.preview-layered-file-editing`: single-layer USD-family files edit directly; multi-layer/other formats save the first edit to a copy, preserving the original.
+- `g27-23.preview-rendering-workflows`: RealityKit, OpenUSD Storm, Raytracer and Photoreal modes expose different controls; hierarchy, cameras, navigation and animation add state. Photoreal/playback disable some editing controls.
+
+[Full G27-23 native-app workflows and exact image references](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts and fixtures](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).
