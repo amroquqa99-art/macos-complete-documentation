@@ -11,4 +11,4 @@
 
 - `g27-22.icloud-desktop-documents-delete`: Enabling Desktop & Documents moves those folders into iCloud Drive. Deleting a synced item on one device deletes it across devices using that account; Recently Deleted retains it for 30 days. Remove Download frees local storage without deleting the cloud item.
 
-[Full feature matrix, exact image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+[Full feature matrix, exact image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
