@@ -1214,6 +1214,30 @@
       "interaction_trace": null,
       "measurement": null,
       "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-sync-conflict-resolution",
+      "surface": "iCloud Drive",
+      "precondition": "same test document edited offline on two devices",
+      "goal": "Capture conflict copy naming, winner selection and user recovery; do not assume last-writer-wins",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.handoff-network-loss",
+      "surface": "Handoff",
+      "precondition": "eligible app activity published, then local network/radios changed before acceptance",
+      "goal": "Record whether activity remains discoverable, expires or reports connection failure",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
     }
   ],
   "known_unknowns": [
@@ -1235,7 +1259,7 @@
   "stats": {
     "sources_added": 23,
     "claims_added": 25,
-    "fixtures": 64,
+    "fixtures": 66,
     "visual_references": 8,
     "reference_capture_executed": 0,
     "target_capture_executed": 0,
