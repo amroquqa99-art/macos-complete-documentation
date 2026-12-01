@@ -176,3 +176,7 @@ PR40 merged at c9707f54b9074f0e757d8637f13590feb7cfbab5 after CI 46608894200 suc
 ## L08ah — Terminal session and profile contracts (partial)
 
 PR42 merged at 24f520a2e6c4152c9282a311b34f09897337969a after CI 46610152979 succeeded. Added eight source records, fourteen scoped claims and derived relations for Terminal. Three rolling Apple guides were directly inspected; five direct requests returned HTTP 429 and are restricted to indexed evidence. Included macOS 27 and 26.4+ scoped descriptions without inferring behavior on 26B131. Candidate policy tests and unexecuted fixtures; no reference runtime or independent reviewer. CI pending. Continue Terminal rendering and PTY/keyboard details, then remaining native apps and L09.
+
+## L08ai — Activity Monitor, Disk Utility and Console (partial)
+
+PR43 merged at 1970e129a16463c417b1635175ec815b438a6c30 after CI 46610612174 succeeded. Added 12 sources and 20 claims, including two explicitly Linux-only backend comparisons. Directly inspected Apple repair article dated September 14, 2026; eight other selected guide URLs returned HTTP 429 (indexed text retained); two explicit macOS 27 guides inspected via index only. Additional failed fetches of Console live messages and reports were not used. Candidate policy tests and unexecuted fixtures. No Mac runtime or independent reviewer. CI pending; continue storage and log utilities, then remaining apps and L09. No acceptance gates closed.
