@@ -3355,6 +3355,54 @@
       "url": "https://support.apple.com/en-gw/guide/weather-mac/apdw6e8e3a44/mac",
       "version_scope": "rolling guide, indexed full body",
       "accessed": "2026-11-30"
+    },
+    {
+      "id": "l08ag-source.ff-lock",
+      "url": "https://support.apple.com/en-ph/guide/freeform/frfmf86d53af/mac",
+      "version_scope": "rolling guide; preceding direct audit, current indexed excerpt and direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ag-source.ff-share",
+      "url": "https://support.apple.com/en-mide/guide/freeform/frfma5307056b/mac",
+      "version_scope": "rolling guide; preceding direct audit, current indexed excerpt and direct HTTP 429; folder version unpinned",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ag-source.ff-collab26",
+      "url": "https://support.apple.com/en-gb/guide/freeform/frfm4e6e2c9a6/4.0/mac/26",
+      "version_scope": "macOS 26; preceding indexed excerpt",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ag-source.ff-scenes",
+      "url": "https://support.apple.com/guide/freeform/navigate-and-present-scenes-frfm7cc55b64/mac",
+      "version_scope": "rolling guide; preceding indexed excerpt; direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ag-source.ff-review15",
+      "url": "https://www.macstories.net/stories/macos-sequoia-the-macstories-review/5/",
+      "version_scope": "macOS 15 secondary review; directly rechecked lines 73–81",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ag-source.journal-review26",
+      "url": "https://www.macstories.net/stories/macos-26-tahoe-the-macstories-review/5/",
+      "version_scope": "macOS 26 secondary review; directly rechecked lines 101–115",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ag-source.journal-guide",
+      "url": "https://support.apple.com/en-euro/guide/journal/welcome/mac",
+      "version_scope": "rolling guide; preceding indexed excerpt",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ag-source.journal-export",
+      "url": "https://support.apple.com/en-lamr/guide/journal/dev883fc2329/mac",
+      "version_scope": "rolling guide; preceding direct audit, current indexed excerpt and direct HTTP 429",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -11863,6 +11911,98 @@
       ],
       "locator": "Add a location to your list",
       "statement": "Home and Work search results require Weather location access."
+    },
+    {
+      "id": "freeform.l08ag-lock",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ag-source.ff-lock"
+      ],
+      "locator": "Final note",
+      "statement": "Locked items must be unlocked before movement, clipboard operations, resizing, rotation or alignment; the preceding audit also records grouping and stacking restrictions."
+    },
+    {
+      "id": "freeform.l08ag-permissions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ag-source.ff-share"
+      ],
+      "locator": "Manage sharing",
+      "statement": "Board access and editing privileges can be configured, including individual changes and removal."
+    },
+    {
+      "id": "freeform.l08ag-stop-sharing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ag-source.ff-share"
+      ],
+      "locator": "Stop sharing",
+      "statement": "When sharing stops, the owner retains the board and participants lose the shared listing, according to the preceding direct audit."
+    },
+    {
+      "id": "freeform.l08ag-collaboration26",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ag-source.ff-collab26"
+      ],
+      "locator": "Indexed collaboration section",
+      "statement": "In the macOS 26 guide, editing a shared board depends on authorization from its owner."
+    },
+    {
+      "id": "freeform.l08ag-scenes15",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "l08ag-source.ff-scenes",
+        "l08ag-source.ff-review15"
+      ],
+      "locator": "Freeform section, lines 73–81 of review",
+      "statement": "The macOS 15 review describes saved canvas views that can be navigated, reordered and printed or saved as PDF."
+    },
+    {
+      "id": "freeform.l08ag-canvas15",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "l08ag-source.ff-review15"
+      ],
+      "locator": "Freeform section, lines 79–80",
+      "statement": "The macOS 15 review reports optional grid snapping and panning by dragging while holding Space."
+    },
+    {
+      "id": "freeform.l08ag-folder-sharing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ag-source.ff-share"
+      ],
+      "locator": "Share a folder; preceding direct audit",
+      "statement": "The preceding audit records inherited access to later additions in a shared top-level folder; applicability to the reference build remains unverified."
+    },
+    {
+      "id": "journal.l08ag-journals26",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "l08ag-source.journal-review26",
+        "l08ag-source.journal-guide"
+      ],
+      "locator": "Journal section, lines 101–115 of review",
+      "statement": "The macOS 26 review describes separate journals, multimedia entries and iCloud synchronization."
+    },
+    {
+      "id": "journal.l08ag-export",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ag-source.journal-export"
+      ],
+      "locator": "Print or export entries, lines 58–93",
+      "statement": "The rolling guide describes printing one or multiple entries, selecting a date range and exporting PDF."
+    },
+    {
+      "id": "journal.l08ag-toolbar26",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "l08ag-source.journal-review26"
+      ],
+      "locator": "Journal section, lines 114–115",
+      "statement": "The macOS 26 reviewer reports a difference in toolbar translucency between browsing and editing; no opacity or timing measurement is established."
     }
   ]
 }

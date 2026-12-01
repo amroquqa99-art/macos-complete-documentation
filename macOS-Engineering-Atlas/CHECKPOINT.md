@@ -168,3 +168,7 @@ PR38 merged at a919cab36e499bd178262c0437ff0e4694c80989 after CI 46520827303 suc
 ## L08af — Calculator, Clock and Weather (partial)
 
 PR39 merged at e334cdf094833fddeb0f14019dcdc547b0fac88f after CI 46521359644 succeeded. Added 17 source records and 25 scoped claims across three utility apps, with candidate fixtures/tests. Indexed guide bodies read via targeted search; no direct fetch or HTTP failure asserted for these sources. Weather overview and stopwatch explicitly scoped to the versions shown by their guides, not proven on 26B131. No reference Mac or independent review. Continued multi-app batching to reduce overhead; refresh ledger and audit sources, then remaining native apps before L09. No stage accepted yet.
+
+## L08ag — Freeform and Journal (partial)
+
+PR40 merged at c9707f54b9074f0e757d8637f13590feb7cfbab5 after CI 46608894200 succeeded. Rebased by creating a new branch from that merge and preserving the two research/test files from draft PR41, avoiding history rewrite. Integrated 8 source records and ten scoped claims, updated component records, relations and ledger. Reopened both independent review articles; three Apple direct retries returned HTTP 429; indexed excerpts and preceding audit remain explicitly scoped. No reference Mac or independent reviewer. CI pending. Next: other native apps, retain Freeform and Journal gaps; L08 and L09 remain open.
