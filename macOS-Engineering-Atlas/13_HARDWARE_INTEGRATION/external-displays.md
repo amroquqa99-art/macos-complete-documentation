@@ -16,3 +16,10 @@
 - `g27-22.sidecar-direct-touch-27`: With macOS 27 and iPadOS 27, Sidecar adds expanded finger touch interaction with Mac windows and menus on the iPad. Earlier behavior centered on Apple Pencil, pointer devices and a limited set of gestures; this is a versioned change, not a universal older-build capability.
 
 [Full feature matrix, exact image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+### Developer-level input and platform edge cases
+
+- `g27-22.universal-control-2015-imac-compatibility`: The Universal Control Mac list includes iMac and iMac Pro introduced in 2017 or later, plus the 27-inch Retina 5K iMac (Late 2015); other Macs are 2016+ except the 13-inch MacBook Air (2017).
+- `g27-22.sidecar-touch-capability-detection`: With a touch-capable Sidecar display connected, macOS 27's touch-capability query can report touch support for all displays, not only the Sidecar display. Avoid using a per-display boolean as a guarantee that every screen has a physical touch panel.
+- `g27-22.airplay-legacy-device-resolution`: Older iPhone, iPad and Mac models may still AirPlay to Mac at lower video resolutions when AirPlay Receiver is enabled and Allow AirPlay for is set to Everyone or Anyone on the Same Network.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
