@@ -347,7 +347,7 @@
   "discovery_candidates": [
     {
       "id": "app.stickies",
-      "status": "DISCOVERY_CANDIDATE_NOT_IN_CATALOG",
+      "status": "MIGRATED_TO_CANONICAL_CATALOG",
       "source_ids": [
         "g27-15.stickies",
         "g27-15.gallery"
@@ -379,7 +379,8 @@
         "export preserves original notes",
         "test mixed Arabic and English text"
       ],
-      "acceptance": "OPEN"
+      "acceptance": "OPEN",
+      "canonical_record": "10_NATIVE_APPLICATIONS/stickies.md"
     }
   ],
   "media_candidates": [

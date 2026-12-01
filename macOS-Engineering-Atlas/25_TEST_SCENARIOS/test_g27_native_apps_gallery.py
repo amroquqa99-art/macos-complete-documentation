@@ -58,7 +58,12 @@ class StateDeltaTests(unittest.TestCase):
             self.assertEqual(row["acceptance"],"OPEN")
             self.assertIsNone(row["measurement"])
         for row in d["discovery_candidates"]:
-            self.assertNotIn(row["id"],ids)
+            if row["status"] == "MIGRATED_TO_CANONICAL_CATALOG":
+                self.assertIn(row["id"],ids)
+                self.assertTrue((ROOT/row["canonical_record"]).is_file())
+            else:
+                self.assertEqual(row["status"],"DISCOVERY_CANDIDATE_NOT_IN_CATALOG")
+                self.assertNotIn(row["id"],ids)
             self.assertEqual(row["acceptance"],"OPEN")
         for row in d["media_candidates"]:
             self.assertIn(row["component_id"],ids)

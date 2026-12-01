@@ -377,3 +377,15 @@ history.macos,DEFER_HISTORY,20_HISTORICAL_EVOLUTION/macos.md,OPEN
 history.powerpc-to-intel,DEFER_HISTORY,20_HISTORICAL_EVOLUTION/powerpc-to-intel.md,OPEN
 history.intel-to-apple-silicon,DEFER_HISTORY,20_HISTORICAL_EVOLUTION/intel-to-apple-silicon.md,OPEN
 history.golden-gate,DEFER_HISTORY,20_HISTORICAL_EVOLUTION/golden-gate.md,OPEN
+app.stickies,P1,10_NATIVE_APPLICATIONS/stickies.md,OPEN
+app.magnifier,P0,10_NATIVE_APPLICATIONS/magnifier.md,OPEN
+app.directory-utility,P1,10_NATIVE_APPLICATIONS/directory-utility.md,OPEN
+app.dvd-player,P1,10_NATIVE_APPLICATIONS/dvd-player.md,OPEN
+app.phone,P1,10_NATIVE_APPLICATIONS/phone.md,OPEN
+app.imovie,P1,10_NATIVE_APPLICATIONS/imovie.md,OPEN
+app.garageband,P1,10_NATIVE_APPLICATIONS/garageband.md,OPEN
+app.pages,P1,10_NATIVE_APPLICATIONS/pages.md,OPEN
+app.numbers,P1,10_NATIVE_APPLICATIONS/numbers.md,OPEN
+app.keynote,P1,10_NATIVE_APPLICATIONS/keynote.md,OPEN
+app.airport-utility,P2,10_NATIVE_APPLICATIONS/airport-utility.md,OPEN
+app.boot-camp-assistant,P2,10_NATIVE_APPLICATIONS/boot-camp-assistant.md,OPEN

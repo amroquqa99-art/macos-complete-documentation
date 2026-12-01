@@ -19,3 +19,7 @@ The digest establishes byte identity against the manifest. Source placement supp
 ## G27-15 supplemental state evidence
 
 [Native app state delta](g27-native-app-state-delta.json) · [Conservative gallery resolver](resolve_g27_gallery.py) · [Research handoff](../G27_15_NATIVE_APP_STATES_AND_GALLERY.md). No new verified image binaries; candidates kept separate.
+
+## G27-16 native inventory
+
+[Scoped native app inventory](g27-native-inventory.json) and [inventory reconciliation](../G27_16_NATIVE_INVENTORY.md). Current totals are computed from the catalog and graph, not earlier checkpoint snapshots. Stickies gallery label linked, no resolved image binary.

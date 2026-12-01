@@ -377,3 +377,15 @@ history.macos,macOS,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/ma
 history.powerpc-to-intel,PowerPC to Intel,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/powerpc-to-intel.md
 history.intel-to-apple-silicon,Intel to Apple Silicon,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/intel-to-apple-silicon.md
 history.golden-gate,Golden Gate,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/golden-gate.md
+app.stickies,Stickies,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/stickies.md
+app.magnifier,Magnifier,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/magnifier.md
+app.directory-utility,Directory Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/directory-utility.md
+app.dvd-player,DVD Player,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/dvd-player.md
+app.phone,Phone,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/phone.md
+app.imovie,iMovie,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/imovie.md
+app.garageband,GarageBand,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/garageband.md
+app.pages,Pages,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/pages.md
+app.numbers,Numbers,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/numbers.md
+app.keynote,Keynote,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/keynote.md
+app.airport-utility,AirPort Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/airport-utility.md
+app.boot-camp-assistant,Boot Camp Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/boot-camp-assistant.md

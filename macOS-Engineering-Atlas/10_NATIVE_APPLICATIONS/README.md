@@ -68,3 +68,22 @@
 ## توسيع الجرد / Inventory reconciliation
 
 يسرد دليل Apple أيضًا AirPort Utility وDirectory Utility وDVD Player وiPhone Mirroring وMagnifier وPhone وStickies. GarageBand وiMovie وiWork مذكورة بإتاحة تنزيل عند غيابها؛ وBoot Camp Assistant مقيّد بـIntel. هذه قائمة مرشحة للمطابقة، وليست تأكيدًا للتثبيت على `26B131`. / The guide lists additional entries and some optional downloads. Boot Camp Assistant applies to Intel. Reconcile these candidates against a clean reference install before claiming availability.
+
+## G27-16 — Scoped inventory migration
+
+The following records are now catalogued; actual clean-install presence has not been measured. Optional and legacy records are not mandatory clean-install parity requirements. The older candidate list above is retained as history; AirPort Utility is explicitly discontinued according to Apple's compatibility notice.
+
+- [Stickies](stickies.md) — `CURRENT_GUIDE_LISTED`
+- [Magnifier](magnifier.md) — `CURRENT_GUIDE_LISTED`
+- [Directory Utility](directory-utility.md) — `CURRENT_GUIDE_LISTED`
+- [DVD Player](dvd-player.md) — `CURRENT_GUIDE_LISTED`
+- [Phone](phone.md) — `CURRENT_GUIDE_LISTED`
+- [iMovie](imovie.md) — `OPTIONAL_APP`
+- [GarageBand](garageband.md) — `OPTIONAL_APP`
+- [Pages](pages.md) — `OPTIONAL_APP`
+- [Numbers](numbers.md) — `OPTIONAL_APP`
+- [Keynote](keynote.md) — `OPTIONAL_APP`
+- [AirPort Utility](airport-utility.md) — `LEGACY_UPGRADE_RETAINED`
+- [Boot Camp Assistant](boot-camp-assistant.md) — `LEGACY_INTEL_ONLY`
+
+[Machine-readable inventory](../21_EVIDENCE_LIBRARY/g27-native-inventory.json).

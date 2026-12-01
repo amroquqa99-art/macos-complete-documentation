@@ -2453,12 +2453,21 @@
       "license": "third-party copyright; link only",
       "calibrated": false,
       "inspection_provenance": "Deep Research report 2026-12-01; not independently reopened in integration turn"
+    },
+    {
+      "id": "gallery-stickies",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Stickies",
+      "components": [
+        "app.stickies"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown",
+      "license": "link only",
+      "calibrated": false
     }
   ],
-  "unmapped_gallery_labels": [
-    {
-      "selector": "Stickies",
-      "reason": "No component ID in current inventory; discovery candidate for next catalog audit."
-    }
-  ]
+  "unmapped_gallery_labels": []
 }
