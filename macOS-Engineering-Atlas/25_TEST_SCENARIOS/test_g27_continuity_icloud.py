@@ -80,7 +80,7 @@ class ContinuityICloudContracts(unittest.TestCase):
         self.assertIn("iphone-mirroring-resize", deltas)
         self.assertEqual(deltas["airdrop-code"]["status"], "inherited macOS 26.2+ behavior")
         self.assertIn("iPad", contract["feature_contracts"]["sidecar"]["topology"])
-        self.assertIn("independent screens", contract["feature_contracts"]["universal_control"]["display_semantics"])
+        self.assertIn("each device retains its own screen", contract["feature_contracts"]["universal_control"]["display_semantics"])
         self.assertIn("30 days", contract["feature_contracts"]["airdrop"]["unknown_sender"])
         self.assertIn("Remove Download", contract["feature_contracts"]["icloud_drive"]["storage"])
 
