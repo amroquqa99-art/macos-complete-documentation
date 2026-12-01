@@ -36,3 +36,13 @@
 | 30 | Confidence | `VERIFIED_OFFICIAL` لخيارات Apple الموثقة؛ `INFERRED` لنموذج الحالات. / Official for documented controls; inferred for the visibility abstraction. |
 | 31 | Unknowns | علاقة موضع المؤشر بأحجام الجيران، عكس الاتجاه، حدود الالتقاط وسلوك RTL. / Neighbor response, reversal, hit thresholds and RTL behavior remain unknown. |
 | 32 | Limitations | لا وصول هنا إلى تشغيل الإصدار أو التقاط الإطارات، ولا ربط للواجهة بشيفرة داخلية. / No runtime capture or attribution to private implementation. |
+
+## G27-02 — Current shell behavior (partial)
+
+- `g27-02.background-notice`: macOS 27 announces the first instance of an app continuing background execution after Quit and identifies that state on Dock hover.
+- `g27-02.background-actions`: The Dock can reopen such an app or request that its background execution stop via a contextual action.
+- `g27-02.pin-drag`: Dragging an app onto the Dock adds it; dragging an item away until the removal cue is visible removes the shortcut.
+
+Candidate Linux contract: Keep pinned shortcut, open windows, foreground process, background work, notification-once and badge as orthogonal states. Never infer background work from PID existence alone. Stop requires confirmed service identity and authorization; no arbitrary process killing. Reordering must preserve launch identity.
+
+[Cross-component fixtures and handoff](../G27_02_SHELL_CONTRACTS.md). Reference geometry and timing remain unmeasured.
