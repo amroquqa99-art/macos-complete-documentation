@@ -4819,6 +4819,144 @@
       "url": "https://developer.apple.com/documentation/widgetkit/developing-a-widgetkit-strategy",
       "accessed": "2026-12-01",
       "version_scope": "macOS 27.3+ only; outside inherited 27.2.1 baseline"
+    },
+    {
+      "id": "g27-22.support-continuity-matrix",
+      "url": "https://support.apple.com/en-gb/108046",
+      "accessed": "2026-12-01",
+      "version_scope": "Feature-specific minimum compatibility; not every model or region is eligible."
+    },
+    {
+      "id": "g27-22.support-airdrop",
+      "url": "https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current Mac User Guide; 26.2+ AirDrop code behavior is inherited by 27.2.1."
+    },
+    {
+      "id": "g27-22.support-handoff",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/mchl732d3c0a/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-universal-clipboard",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl70368996/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-universal-control",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl412faecf/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-sidecar-mac",
+      "url": "https://support.apple.com/en-us/102597",
+      "accessed": "2026-12-01",
+      "version_scope": "General support article; older screenshots are not macOS 27 captures."
+    },
+    {
+      "id": "g27-22.support-sidecar-ipad-27",
+      "url": "https://support.apple.com/guide/ipad/use-your-ipad-as-a-second-display-ipad2b1aa3be/27/ipados/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 / iPadOS 27 user guide."
+    },
+    {
+      "id": "g27-22.developer-sidecar-touch",
+      "url": "https://developer.apple.com/documentation/technotes/tn3212-adopting-gesture-recognizers-for-sidecar-touch-support",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 developer technote."
+    },
+    {
+      "id": "g27-22.support-iphone-mirroring-iphone",
+      "url": "https://support.apple.com/guide/iphone/control-your-iphone-from-your-mac-iph505911a40/27/ios/27",
+      "accessed": "2026-12-01",
+      "version_scope": "iOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-iphone-mirroring-mac",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl444d53a6/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-continuity-camera",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl77879b8a/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-airplay",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchld7e543a0/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-icloud-drive",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchle5a61431/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple Support guide; verify UI labels against 27.2.1."
+    },
+    {
+      "id": "g27-22.support-icloud-desktop-docs",
+      "url": "https://support.apple.com/en-us/109344",
+      "accessed": "2026-12-01",
+      "version_scope": "Published July 27, 2026; macOS 26 or later guidance."
+    },
+    {
+      "id": "g27-22.support-icloud-share",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl91854a7a/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-icloud-storage",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/sysp4ee93ca4/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-autounlock",
+      "url": "https://support.apple.com/en-gb/guide/watch/apd4200675b8/27/watchos/27",
+      "accessed": "2026-12-01",
+      "version_scope": "watchOS 27 user guide."
+    },
+    {
+      "id": "g27-22.apple-continuity-overview",
+      "url": "https://www.apple.com/macos/continuity/",
+      "accessed": "2026-12-01",
+      "version_scope": "Current Apple marketing overview; version/build of imagery not declared."
+    },
+    {
+      "id": "g27-22.developer-nsuseractivity",
+      "url": "https://developer.apple.com/documentation/foundation/nsuseractivity",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Foundation API documentation."
+    },
+    {
+      "id": "g27-22.review-macstories",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/10/",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 release-era review; qualitative only."
+    },
+    {
+      "id": "g27-22.review-ars-iphone-mirroring",
+      "url": "https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 release-era review."
+    },
+    {
+      "id": "g27-22.review-macrumors-sidecar",
+      "url": "https://www.macrumors.com/2026/06/09/macos-27-brings-direct-touch-control-to-sidecar/",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 WWDC-era report; exact point build unknown."
+    },
+    {
+      "id": "g27-22.review-macrumors-iphone-mirroring",
+      "url": "https://forums.macrumors.com/threads/three-ways-macos-27-improves-iphone-mirroring.2484166/",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 release-era forum image reference; exact point build unknown."
     }
   ],
   "claims": [
@@ -16041,6 +16179,247 @@
       ],
       "locator": "System-owned surface boundary",
       "statement": "Public APIs customize app integrations (Dock tile/menu, Control widgets, notification content/actions, Spotlight indexing), not the complete system Dock/Control Center/Notification Center/Spotlight UI. Exact shell geometry requires native reference captures."
+    },
+    {
+      "id": "g27-22.continuity-feature-prerequisites",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-matrix",
+        "g27-22.apple-continuity-overview"
+      ],
+      "locator": "Feature-specific eligibility",
+      "statement": "Continuity is a family of independent features, not one universal compatibility switch. Device generation, OS version, account identity, radio state, proximity, region, carrier plan and per-feature settings must be evaluated separately."
+    },
+    {
+      "id": "g27-22.handoff-entry-points",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-handoff",
+        "g27-22.apple-continuity-overview"
+      ],
+      "locator": "Handoff discovery and entry",
+      "statement": "When a supported activity is available nearby, the Handoff affordance appears at the Dock's right end (or bottom when Dock is vertical); Command-Tab can switch to the app carrying the activity. On iPhone it appears in the App Switcher; on iPad at the Dock's right end."
+    },
+    {
+      "id": "g27-22.handoff-app-eligibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-handoff",
+        "g27-22.developer-nsuseractivity"
+      ],
+      "locator": "Activity publication contract",
+      "statement": "Handoff is app-activity-driven, not a generic remote desktop. Apps must publish eligible NSUserActivity; eligibility, expiration and handoff failure are explicit API states. Unsupported apps do not gain continuation merely because devices share an account."
+    },
+    {
+      "id": "g27-22.universal-clipboard-lifetime",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-universal-clipboard",
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "Universal Clipboard lifetime and payload scope",
+      "statement": "Universal Clipboard behaves like ordinary copy/paste across eligible nearby Apple devices; copied content is available only for a short time. Text and media sharing is distinct from whole-file Mac-to-Mac transfer, which has a separate minimum OS requirement."
+    },
+    {
+      "id": "g27-22.airdrop-encryption-range",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-airdrop"
+      ],
+      "locator": "AirDrop transport and consent",
+      "statement": "AirDrop transfers are encrypted and the recipient can accept or decline. Both radios must be enabled and devices ordinarily within 10 m; after a transfer is initiated, it can continue over the internet if Bluetooth or Wi-Fi range is left."
+    },
+    {
+      "id": "g27-22.airdrop-code-30-day",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-airdrop"
+      ],
+      "locator": "AirDrop non-contact verification",
+      "statement": "On macOS 26.2 or later, an unknown sender may be required to enter an AirDrop code generated by the receiver. After successful approval, the sender is remembered for 30 days; the receiver can revoke that trust via Contacts > Other Known > Forget This Person."
+    },
+    {
+      "id": "g27-22.airdrop-accept-destination",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-airdrop"
+      ],
+      "locator": "AirDrop acceptance and save destination",
+      "statement": "Devices signed in to the same Apple Account automatically accept and save transfers. Other transfers require explicit acceptance. The destination depends on item type and receiving app; if AirDrop is open in Finder, the accept/decline prompt appears in Finder rather than Notification Center."
+    },
+    {
+      "id": "g27-22.airdrop-transfer-choice",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-airdrop"
+      ],
+      "locator": "AirDrop versus sync",
+      "statement": "Apple positions AirDrop for a small selection of files; many-file transfers should use device sync or iCloud. A file transfer is not equivalent to a continuously synchronized shared folder."
+    },
+    {
+      "id": "g27-22.airdrop-performance-qualitative",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-22.review-macstories"
+      ],
+      "locator": "Qualitative performance report",
+      "statement": "A macOS 27 review reports much faster multi-image AirDrop transfers than earlier releases, but publishes no controlled throughput, latency, file-size matrix or exact 27.2.1 capture. Treat this as a qualitative lead, not a benchmark number."
+    },
+    {
+      "id": "g27-22.universal-control-topology",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-universal-control",
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "Universal Control device topology",
+      "statement": "Universal Control can connect one Mac to up to two other nearby Mac/iPad devices. Each device retains its own display and apps; the pointer crosses display boundaries and the Mac keyboard/mouse can type, drag and drop across devices."
+    },
+    {
+      "id": "g27-22.universal-control-reconnect",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-universal-control"
+      ],
+      "locator": "Universal Control connection lifecycle",
+      "statement": "Devices must be awake and unlocked to establish a session. After setup, eligible nearby devices can automatically reconnect; Advanced settings separately control automatic reconnect, pointer/keyboard sharing and push-through at screen edges."
+    },
+    {
+      "id": "g27-22.sidecar-vs-universal-control",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-sidecar-mac",
+        "g27-22.support-universal-control"
+      ],
+      "locator": "Sidecar versus Universal Control",
+      "statement": "Sidecar makes the iPad an external Mac display (extend or mirror); Universal Control leaves iPad apps on the iPad and shares Mac input. These are different display and input topologies and must not be merged into one mode."
+    },
+    {
+      "id": "g27-22.sidecar-direct-touch-27",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-sidecar-ipad-27",
+        "g27-22.review-macrumors-sidecar"
+      ],
+      "locator": "Sidecar direct touch in macOS 27",
+      "statement": "With macOS 27 and iPadOS 27, Sidecar adds expanded finger touch interaction with Mac windows and menus on the iPad. Earlier behavior centered on Apple Pencil, pointer devices and a limited set of gestures; this is a versioned change, not a universal older-build capability."
+    },
+    {
+      "id": "g27-22.sidecar-gesture-recognizers",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.developer-sidecar-touch"
+      ],
+      "locator": "Sidecar touch developer input contract",
+      "statement": "Apple's TN3212 identifies gesture recognizers as the supported path for iPadOS 27 Sidecar touch. Code relying on tracking loops or mouseDown/mouseDragged/mouseUp requires review; do not assume synthesized mouse events cover every touch gesture."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-resize",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-iphone-mirroring-iphone",
+        "g27-22.support-iphone-mirroring-mac",
+        "g27-22.review-ars-iphone-mirroring"
+      ],
+      "locator": "Resizable iPhone Mirroring windows",
+      "statement": "macOS 27 supports resizing the iPhone Mirroring window for compatible iOS 27 devices/apps. Some apps adapt their layouts; others scale. App sizes can be remembered per app. View presets can restore iPhone size or choose actual/zoomed sizes."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-eligibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-matrix",
+        "g27-22.support-iphone-mirroring-iphone"
+      ],
+      "locator": "iPhone Mirroring eligibility",
+      "statement": "The iPhone must be nearby and locked, both devices need Wi-Fi/Bluetooth and the same Apple Account, and the published proximity limit is 10 m. General feature support and the newer resizing capability have different OS/model requirements."
+    },
+    {
+      "id": "g27-22.iphone-mirroring-exclusions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-iphone-mirroring-iphone"
+      ],
+      "locator": "iPhone Mirroring privacy and feature exclusions",
+      "statement": "The mirrored session does not expose iPhone camera or microphone. Some Continuity features, including Continuity Camera and AirPlay, are unavailable on the Mac while iPhone Mirroring is active; DRM providers may separately restrict video playback."
+    },
+    {
+      "id": "g27-22.continuity-camera-modes",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-camera",
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "Continuity Camera modes and trust",
+      "statement": "Treat webcam/microphone streaming separately from taking a photo or scanning a document into a Mac app. Wireless use requires nearby devices, Wi-Fi/Bluetooth and the same Apple Account; USB may require Trust This Computer/Allow accessory. Some microphone use cases require a stationary landscape iPhone with its screen off."
+    },
+    {
+      "id": "g27-22.airplay-receiver-authorization",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-airplay",
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "AirPlay Receiver policy",
+      "statement": "AirPlay Receiver is a distinct Mac setting. The receiver can allow the current Apple Account user, anyone on the same network or everyone; a password can be required. Discovery, authorization and an active stream are separate states."
+    },
+    {
+      "id": "g27-22.icloud-drive-sync-state",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-icloud-drive"
+      ],
+      "locator": "iCloud Drive sync and local availability",
+      "statement": "iCloud Drive requires the same Apple Account and Sync this Mac. Finder exposes sync status. Turning iCloud Drive off on one device means that device's documents/data are not kept current; an item appearing in Finder does not prove its full bytes are local."
+    },
+    {
+      "id": "g27-22.icloud-desktop-documents-delete",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-icloud-desktop-docs",
+        "g27-22.support-icloud-drive"
+      ],
+      "locator": "Desktop/Documents migration and deletion",
+      "statement": "Enabling Desktop & Documents moves those folders into iCloud Drive. Deleting a synced item on one device deletes it across devices using that account; Recently Deleted retains it for 30 days. Remove Download frees local storage without deleting the cloud item."
+    },
+    {
+      "id": "g27-22.icloud-optimization-quota",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-icloud-drive",
+        "g27-22.support-icloud-storage",
+        "g27-22.support-icloud-desktop-docs"
+      ],
+      "locator": "iCloud storage optimization and quota",
+      "statement": "Optimize Mac Storage can keep older documents in iCloud when space is needed while retaining full local contents when space is available. If iCloud storage is full, a new document can remain on the Mac and upload when space becomes available. Third-party sync of Desktop/Documents can conflict with Apple's folder migration."
+    },
+    {
+      "id": "g27-22.icloud-sharing-permissions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-icloud-share"
+      ],
+      "locator": "iCloud Drive collaboration permissions",
+      "statement": "Shared files/folders distinguish Only Invited People from Anyone with the Link, Can View Only from Can Make Changes, and whether participants may add others. Stop sharing revokes access to the shared source, but a participant's independent copy may remain accessible."
+    },
+    {
+      "id": "g27-22.autounlock-prerequisites",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-autounlock",
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "Apple Watch Auto Unlock prerequisites",
+      "statement": "Auto Unlock requires a compatible Mac, same Apple Account with two-factor authentication, Wi-Fi/Bluetooth, an Apple Watch passcode, and a watch that is on-wrist and unlocked. This is a wake/unlock convenience, not a replacement for FileVault or local account authentication."
+    },
+    {
+      "id": "g27-22.instant-hotspot-carrier-gate",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.support-continuity-matrix"
+      ],
+      "locator": "Instant Hotspot carrier and device gate",
+      "statement": "Instant Hotspot connects an eligible Apple device to an iPhone/iPad Personal Hotspot without manually entering a password, but the provider device still needs an activated carrier plan that includes Personal Hotspot."
     }
   ]
 }
