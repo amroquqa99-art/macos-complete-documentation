@@ -57,3 +57,4 @@
 - [G27-18 visual measurement and image source audit](G27_18_VISUAL_MEASUREMENT.md) · [Visual reference registry](23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol (45 fixtures)](23_DESIGN_TOKENS/g27-18-measurement-protocol.json)
 - [G27-19 window chrome, toolbars, sidebars and Liquid Glass](G27_19_WINDOW_GLASS_CHROME.md) · [Window chrome contracts and 44 fixtures](23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json)
 - [G27-20 menu bar, app menus and status extras](G27_20_MENU_BAR_MENUS.md) · [Menu-bar contract and 44 fixtures](23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json)
+- [G27-21 Dock, Control Center, Notification Center, Spotlight and Siri AI](G27_21_DOCK_OVERLAYS_SPOTLIGHT.md) · [System overlay contracts and 67 fixtures](23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json)
