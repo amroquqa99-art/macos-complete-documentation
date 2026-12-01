@@ -12,4 +12,4 @@
 - `g27-22.iphone-mirroring-exclusions`: The mirrored session does not expose iPhone camera or microphone. Some Continuity features, including Continuity Camera and AirPlay, are unavailable on the Mac while iPhone Mirroring is active; DRM providers may separately restrict video playback.
 - `g27-22.continuity-camera-modes`: Treat webcam/microphone streaming separately from taking a photo or scanning a document into a Mac app. Wireless use requires nearby devices, Wi-Fi/Bluetooth and the same Apple Account; USB may require Trust This Computer/Allow accessory. Some microphone use cases require a stationary landscape iPhone with its screen off.
 
-[Full feature matrix, exact image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+[Full feature matrix, exact image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
