@@ -2165,6 +2165,24 @@
       "notes": "macOS 27 developer-beta Reframe screenshot.",
       "accessed": "2026-12-01",
       "scope": "Exact build unknown"
+    },
+    {
+      "id": "apple.fs.findersettings",
+      "type": "official",
+      "url": "https://support.apple.com/guide/mac-help/change-finder-settings-on-mac-mchlp2803/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Apple macOS 27 Finder settings guide; existing global source bridged into source federation.",
+      "accessed": "2026-11-30",
+      "scope": "27 family"
+    },
+    {
+      "id": "safari-source.l08r-groups",
+      "type": "official",
+      "url": "https://support.apple.com/en-au/guide/safari/ibrwa2d73908/27.0/mac/27",
+      "access": "INDEXED_429",
+      "notes": "Apple Safari macOS 27 topic-group guide; indexed excerpts, direct page returned 429.",
+      "accessed": "2026-11-30",
+      "scope": "macOS 27; indexed excerpts; direct 429"
     }
   ]
 }
