@@ -18,3 +18,9 @@
 Independent candidate: Only sample authorized scene content; ordinary apps use their own texture domain. Probe compositor support separately and fall back to opaque semantic material if shader fails. Do not infer Apple's kernel.
 
 [Calibration and rendering handoff](../G27_04_VISUAL_MOTION_RENDERING_CONTRACTS.md). Reference measurements remain UNKNOWN.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.materials`: Apple separates Liquid Glass as a functional controls/navigation layer from standard content-layer materials. Regular and clear variants serve different backdrops; AppKit material and blending mode are context- and settings-dependent.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
