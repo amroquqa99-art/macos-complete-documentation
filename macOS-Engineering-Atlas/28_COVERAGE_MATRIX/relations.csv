@@ -1153,6 +1153,14 @@ security.gatekeeper,security.launch-policy,security
 security.keychain,security.keychain-implementations,security
 security.notarization,security.launch-policy,security
 security.notarization,security.malware-defense,security
+security.platform-sso,g27-22.login-window-vs-lock-screen,g27-22
+security.platform-sso,g27-22.platform-sso-authenticated-guest,g27-22
+security.platform-sso,g27-22.platform-sso-login-ui-gate,g27-22
+security.platform-sso,g27-22.platform-sso-network-captive,g27-22
+security.platform-sso,g27-22.platform-sso-offline-auth,g27-22
+security.platform-sso,g27-22.platform-sso-passkey-preboot,g27-22
+security.platform-sso,g27-22.platform-sso-touchid-second-factor,g27-22
+security.platform-sso,g27-22.platform-sso-web-auth-qr,g27-22
 security.privacy-indicators,security.indicator-policy,security
 security.recovery-environment,g27-22.apple-silicon-startup-options,g27-22
 security.recovery-environment,g27-22.safe-mode-platform-differences,g27-22
