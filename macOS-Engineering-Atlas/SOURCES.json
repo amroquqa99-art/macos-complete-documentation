@@ -3781,6 +3781,66 @@
       "url": "https://doc.qt.io/qt-6.11/qml-qtquick-controls-popup.html",
       "version_scope": "Qt 6.11.3 directly read lines 620–628, 750–767; Linux candidate API only",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.composer",
+      "url": "https://developer.apple.com/documentation/xcode/creating-your-app-icon-using-icon-composer.md",
+      "version_scope": "Direct Markdown lines 79–125; explicit 26/27 preview capability, not runtime",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.icon",
+      "url": "https://developer.apple.com/icon-composer/",
+      "version_scope": "Direct lines 133–168; rolling tool documentation",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.display",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlbc4c53ca/27/mac/27",
+      "version_scope": "27 family indexed excerpt; direct UK and NZ requests HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.gtk",
+      "url": "https://docs.gtk.org/gtk4/coordinates.html",
+      "version_scope": "Direct lines 26–43; toolkit docs, installed API availability unknown",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.pango",
+      "url": "https://docs.gtk.org/Pango/pango_bidi.html",
+      "version_scope": "Direct lines 11–16; toolkit documentation",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.qt",
+      "url": "https://doc.qt.io/qt-6.12/highdpi.html",
+      "version_scope": "Qt 6.12 direct lines 37–51; candidate",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.mirror",
+      "url": "https://doc.qt.io/qt-6.12/qml-qtquick-layoutmirroring.html",
+      "version_scope": "Qt 6.12.1 direct lines 34–37,84–88; candidate",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.inter",
+      "url": "https://github.com/rsms/inter",
+      "version_scope": "Direct project README lines 273–285; license at inspection, pin exact release before use",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.noto",
+      "url": "https://github.com/notofonts/arabic",
+      "version_scope": "Direct project README lines 213–215; license at inspection",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-07-source.lucide",
+      "url": "https://lucide.dev/license/",
+      "version_scope": "Direct lines 75–92; ISC and listed Feather MIT notices",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -13390,6 +13450,141 @@
       ],
       "locator": "620–628, 750–767",
       "statement": "Qt Quick Popup separates requested focus from active focus and provides explicit dismissal policy; default outside-press closure must not be assumed suitable for every modal workflow."
+    },
+    {
+      "id": "g27-07.style-table",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.typography"
+      ],
+      "locator": "336–349",
+      "statement": "Apple publishes 11 macOS text styles with size, weight, leading and emphasis; these are design specifications, not sampled stock-shell metrics."
+    },
+    {
+      "id": "g27-07.leading",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.typography"
+      ],
+      "locator": "336–349",
+      "statement": "Published macOS text-style line heights vary by role; body uses 16 pt for 13 pt text. Do not apply a global line-height multiplier."
+    },
+    {
+      "id": "g27-07.emphasis",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.visual.typography"
+      ],
+      "locator": "336–349",
+      "statement": "Published emphasis weight depends on role; headline uses Bold normally and Heavy when emphasized, unlike regular body."
+    },
+    {
+      "id": "g27-07.variant-preview",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-07-source.composer"
+      ],
+      "locator": "79–110",
+      "statement": "Icon Composer previews default, dark and mono appearances, with clear and tinted mono options, and explicitly compares macOS 26 and 27 effects."
+    },
+    {
+      "id": "g27-07.edge-light",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-07-source.icon"
+      ],
+      "locator": "148–150,158–168",
+      "statement": "The current Icon Composer documents inside/outside/automatic highlight alignment and top-origin illumination; these are authoring controls, not measured Dock lighting."
+    },
+    {
+      "id": "g27-07.alignment",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.rtl-guidance"
+      ],
+      "locator": "27–33",
+      "statement": "Apple guidance distinguishes paragraph alignment by script from consistent item alignment in a mixed-script list."
+    },
+    {
+      "id": "g27-07.numerals",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "apple.ax.rtl-guidance"
+      ],
+      "locator": "43–64",
+      "statement": "Locale can change numeral representation, but digits within a number retain order; progress sequences can reverse with the control direction."
+    },
+    {
+      "id": "g27-07.text-size",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-07-source.display"
+      ],
+      "locator": "Indexed section on text size",
+      "statement": "The 27 guide documents an Accessibility Display text-size slider separately from display resolution. App coverage and defaults are not established."
+    },
+    {
+      "id": "g27-07.gtk-scale",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-07-source.gtk"
+      ],
+      "locator": "26–43",
+      "statement": "GTK distinguishes fractional surface scale from integer ceiling scale-factor; widget transforms complicate logical-to-device conversion."
+    },
+    {
+      "id": "g27-07.qt-dpr",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-07-source.qt"
+      ],
+      "locator": "37–51",
+      "statement": "Qt distinguishes per-window device pixel ratio from raw image pixels; moving a window between screens can change the ratio."
+    },
+    {
+      "id": "g27-07.pango-bidi",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-07-source.pango"
+      ],
+      "locator": "11–16",
+      "statement": "Pango handles bidirectional text and exposes base-direction controls; do not reverse stored strings."
+    },
+    {
+      "id": "g27-07.qt-mirror",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-07-source.mirror"
+      ],
+      "locator": "34–37,84–88",
+      "statement": "Qt Quick supports opt-in layout mirroring with separately controlled child inheritance."
+    },
+    {
+      "id": "g27-07.inter-license",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-07-source.inter"
+      ],
+      "locator": "273–285",
+      "statement": "Inter is distributed under OFL 1.1 with a reserved font name; exact release notices must accompany redistribution."
+    },
+    {
+      "id": "g27-07.noto-license",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-07-source.noto"
+      ],
+      "locator": "213–215",
+      "statement": "Noto Arabic project declares OFL 1.1; verify exact selected font artifact and notices."
+    },
+    {
+      "id": "g27-07.lucide-license",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-07-source.lucide"
+      ],
+      "locator": "75–92",
+      "statement": "Lucide license page specifies ISC and identifies Feather-derived icons subject to MIT notices; it is a candidate independent glyph source, not SF Symbols equivalence."
     }
   ]
 }
