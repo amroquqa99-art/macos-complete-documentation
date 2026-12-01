@@ -532,7 +532,10 @@ app.screen-sharing,app.feature.screen-sharing,app
 app.screenshot,app.feature.screenshot,app
 app.script-editor,app.feature.script-editor,app
 app.shortcuts,app.feature.shortcuts,app
+app.shortcuts,g27-11.action-examples,g27-11
+app.shortcuts,g27-11.quick-key,g27-11
 app.siri,app.feature.siri,app
+app.siri,g27-11.conditional-model,g27-11
 app.stocks,app.feature.stocks,app
 app.system-information,app.feature.system-information,app
 app.system-settings,g27-09.auto-appearance,g27-09
@@ -804,6 +807,8 @@ fs.recovery,fs.timemachine,fs
 fs.snapshots,fs.apfs,fs
 fs.snapshots,fs.timemachine,fs
 fs.spotlight-indexing,fs.metadataquery,fs
+fs.spotlight-indexing,g27-11.provider-lifecycle,g27-11
+fs.spotlight-indexing,g27-11.provider-settings,g27-11
 fs.spotlight-indexing,spotlight.actions,spotlight
 fs.symbolic-links,fs.filemanager,fs
 fs.tags,finder.views,finder
@@ -881,6 +886,9 @@ input.accessibility-input,g27-10.osk-appearance,g27-10
 input.accessibility-input,g27-10.slow-sticky,g27-10
 input.accessibility-input,input.voice-mode,input
 input.accessibility-input,shell.overlay-shortcut-branch,shell
+input.clipboard,g27-11.data-control,g27-11
+input.clipboard,g27-11.history-search,g27-11
+input.clipboard,g27-11.mime-read,g27-11
 input.clipboard,input.pasteboard-api,input
 input.dictation,input.dictation-mode,input
 input.dictation,input.voice-mode,input
@@ -1021,6 +1029,7 @@ service.daemons,service.process,service
 service.daemons,service.xpc,service
 service.launch-services,fs.open,fs
 service.launch-services,fs.trash,fs
+service.launch-services,g27-11.launch-not-ready,g27-11
 service.launch-services,shell.app-entry-points,shell
 service.launchd,service.bg-activity,service
 service.launchd,service.login-items,service
@@ -1043,6 +1052,8 @@ service.time-synchronization,shell.lock-unlock,shell
 service.user-notifications,service.focus-silence,service
 service.user-notifications,shell.notification-actions,shell
 shell.apple-menu,shell.apple-menu-commands,shell
+shell.application-launcher,g27-11.apps-toggle,g27-11
+shell.application-launcher,g27-11.visible-apps,g27-11
 shell.application-launcher,shell.app-entry-points,shell
 shell.application-launcher,windows.spaces-routing,windows
 shell.application-menus,g27-02.glyph-restraint,g27-02
@@ -1091,6 +1102,10 @@ shell.screen-saver,shell.saver-lifecycle,shell
 shell.screen-saver,shell.wallpaper-kinds,shell
 shell.spaces,g27-03.app-routing,g27-03
 shell.spaces,windows.spaces-routing,windows
+shell.spotlight,g27-11.action-arguments,g27-11
+shell.spotlight,g27-11.actions-filter,g27-11
+shell.spotlight,g27-11.file-location,g27-11
+shell.spotlight,g27-11.inline-tools,g27-11
 shell.spotlight,g27.excluded-apps,g27
 shell.spotlight,g27.siri-search,g27
 shell.spotlight,spotlight.actions,spotlight
