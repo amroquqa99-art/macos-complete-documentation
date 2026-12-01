@@ -1,391 +1,392 @@
 id,name,section,state,record
-arch.darwin,Darwin,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/darwin.md
-arch.xnu,XNU,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/xnu.md
-arch.mach,Mach,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/mach.md
-arch.bsd,BSD,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/bsd.md
-arch.i-o-kit,I/O Kit,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/i-o-kit.md
-arch.process-lifecycle,Process Lifecycle,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/process-lifecycle.md
-arch.virtual-memory,Virtual Memory,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/virtual-memory.md
-arch.cpu-scheduling,CPU Scheduling,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/cpu-scheduling.md
-arch.gpu-scheduling,GPU Scheduling,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/gpu-scheduling.md
-arch.ipc,IPC,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/ipc.md
-arch.xpc,XPC,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/xpc.md
+app.activity-monitor,Activity Monitor,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/activity-monitor.md
+app.airport-utility,AirPort Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/airport-utility.md
+app.app-store,App Store,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/app-store.md
+app.audio-midi-setup,Audio MIDI Setup,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/audio-midi-setup.md
+app.automator,Automator,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/automator.md
+app.bluetooth-file-exchange,Bluetooth File Exchange,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/bluetooth-file-exchange.md
+app.books,Books,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/books.md
+app.boot-camp-assistant,Boot Camp Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/boot-camp-assistant.md
+app.calculator,Calculator,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/calculator.md
+app.calendar,Calendar,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/calendar.md
+app.chess,Chess,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/chess.md
+app.clock,Clock,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/clock.md
+app.colorsync-utility,ColorSync Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/colorsync-utility.md
+app.console,Console,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/console.md
+app.contacts,Contacts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/contacts.md
+app.dictionary,Dictionary,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/dictionary.md
+app.digital-color-meter,Digital Color Meter,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/digital-color-meter.md
+app.directory-utility,Directory Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/directory-utility.md
+app.disk-utility,Disk Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/disk-utility.md
+app.dvd-player,DVD Player,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/dvd-player.md
+app.facetime,FaceTime,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/facetime.md
+app.feedback-assistant,Feedback Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/feedback-assistant.md
+app.find-my,Find My,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/find-my.md
+app.finder,Finder,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/finder.md
+app.font-book,Font Book,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/font-book.md
+app.freeform,Freeform,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/freeform.md
+app.games,Games,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/games.md
+app.garageband,GarageBand,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/garageband.md
+app.grapher,Grapher,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/grapher.md
+app.home,Home,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/home.md
+app.image-capture,Image Capture,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/image-capture.md
+app.image-playground,Image Playground,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/image-playground.md
+app.imovie,iMovie,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/imovie.md
+app.journal,Journal,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/journal.md
+app.keychain-access,Keychain Access,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/keychain-access.md
+app.keynote,Keynote,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/keynote.md
+app.magnifier,Magnifier,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/magnifier.md
+app.mail,Mail,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/mail.md
+app.maps,Maps,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/maps.md
+app.messages,Messages,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/messages.md
+app.migration-assistant,Migration Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/migration-assistant.md
+app.music,Music,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/music.md
+app.news,News,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/news.md
+app.notes,Notes,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/notes.md
+app.numbers,Numbers,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/numbers.md
+app.pages,Pages,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/pages.md
+app.passwords,Passwords,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/passwords.md
+app.phone,Phone,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/phone.md
+app.photo-booth,Photo Booth,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/photo-booth.md
+app.photos,Photos,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/photos.md
+app.podcasts,Podcasts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/podcasts.md
+app.preview,Preview,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/preview.md
+app.print-center,Print Center,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/print-center.md
+app.quicktime-player,QuickTime Player,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/quicktime-player.md
+app.reminders,Reminders,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/reminders.md
+app.safari,Safari,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/safari.md
+app.screen-sharing,Screen Sharing,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/screen-sharing.md
+app.screenshot,Screenshot,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/screenshot.md
+app.script-editor,Script Editor,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/script-editor.md
+app.shortcuts,Shortcuts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/shortcuts.md
+app.siri,Siri,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/siri.md
+app.stickies,Stickies,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/stickies.md
+app.stocks,Stocks,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/stocks.md
+app.system-information,System Information,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/system-information.md
+app.system-settings,System Settings,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/system-settings.md
+app.terminal,Terminal,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/terminal.md
+app.textedit,TextEdit,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/textedit.md
+app.time-machine,Time Machine,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/time-machine.md
+app.tips,Tips,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/tips.md
+app.tv,TV,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/tv.md
+app.voice-memos,Voice Memos,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/voice-memos.md
+app.voiceover-utility,VoiceOver Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/voiceover-utility.md
+app.weather,Weather,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/weather.md
+app.wireless-diagnostics,Wireless Diagnostics,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/wireless-diagnostics.md
 arch.appkit,AppKit,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/appkit.md
-arch.swiftui,SwiftUI,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/swiftui.md
-arch.foundation,Foundation,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/foundation.md
+arch.bsd,BSD,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/bsd.md
+arch.core-animation,Core Animation,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-animation.md
+arch.core-audio,Core Audio,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-audio.md
 arch.core-foundation,Core Foundation,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-foundation.md
 arch.core-graphics,Core Graphics,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-graphics.md
-arch.core-animation,Core Animation,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-animation.md
 arch.core-image,Core Image,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-image.md
-arch.metal,Metal,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/metal.md
-arch.windowserver,WindowServer,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/windowserver.md
-arch.quartz,Quartz,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/quartz.md
-arch.core-text,Core Text,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-text.md
-arch.core-audio,Core Audio,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-audio.md
 arch.core-media,Core Media,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-media.md
+arch.core-text,Core Text,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/core-text.md
+arch.cpu-scheduling,CPU Scheduling,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/cpu-scheduling.md
+arch.darwin,Darwin,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/darwin.md
 arch.driverkit,DriverKit,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/driverkit.md
-arch.mach-o,Mach-O,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/mach-o.md
 arch.dyld,dyld,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/dyld.md
-shell.desktop,Desktop,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/desktop.md
-shell.menu-bar,Menu Bar,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/menu-bar.md
-shell.apple-menu,Apple Menu,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/apple-menu.md
-shell.application-menus,Application Menus,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/application-menus.md
-shell.menu-extras,Menu Extras,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/menu-extras.md
-shell.dock,Dock,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock.md
-shell.dock-tiles,Dock Tiles,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock-tiles.md
-shell.dock-badges,Dock Badges,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock-badges.md
-shell.control-center,Control Center,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/control-center.md
-shell.notification-center,Notification Center,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/notification-center.md
-shell.widgets,Widgets,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/widgets.md
-shell.spotlight,Spotlight,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spotlight.md
-shell.mission-control,Mission Control,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/mission-control.md
-shell.spaces,Spaces,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spaces.md
-shell.stage-manager,Stage Manager,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/stage-manager.md
-shell.application-launcher,Application Launcher,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/application-launcher.md
-shell.hot-corners,Hot Corners,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/hot-corners.md
-shell.lock-screen,Lock Screen,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/lock-screen.md
-shell.login-screen,Login Screen,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/login-screen.md
-shell.screen-saver,Screen Saver,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/screen-saver.md
-shell.wallpaper,Wallpaper,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/wallpaper.md
-shell.dynamic-wallpaper,Dynamic Wallpaper,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dynamic-wallpaper.md
-shell.cursor,Cursor,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/cursor.md
-shell.desktop-icons,Desktop Icons,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/desktop-icons.md
-shell.context-menus,Context Menus,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/context-menus.md
-shell.system-overlays,System Overlays,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/system-overlays.md
-visual.color,Color,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/color.md
-visual.semantic-colors,Semantic Colors,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/semantic-colors.md
-visual.accent-colors,Accent Colors,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/accent-colors.md
-visual.opacity,Opacity,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/opacity.md
-visual.vibrancy,Vibrancy,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/vibrancy.md
-visual.transparency,Transparency,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/transparency.md
-visual.blur,Blur,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/blur.md
-visual.liquid-glass,Liquid Glass,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/liquid-glass.md
-visual.reflection,Reflection,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/reflection.md
-visual.refraction,Refraction,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/refraction.md
-visual.distortion,Distortion,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/distortion.md
-visual.gradients,Gradients,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/gradients.md
-visual.shadows,Shadows,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/shadows.md
-visual.borders,Borders,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/borders.md
-visual.corner-radii,Corner Radii,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/corner-radii.md
-visual.spacing,Spacing,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/spacing.md
-visual.padding,Padding,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/padding.md
-visual.alignment,Alignment,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/alignment.md
-visual.layout-grid,Layout Grid,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/layout-grid.md
-visual.typography,Typography,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/typography.md
-visual.font-weights,Font Weights,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/font-weights.md
-visual.line-heights,Line Heights,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/line-heights.md
-visual.iconography,Iconography,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/iconography.md
-visual.sf-symbols,SF Symbols,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/sf-symbols.md
-visual.selection-styles,Selection Styles,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/selection-styles.md
-visual.focus-indicator,Focus Indicator,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/focus-indicator.md
-visual.light-appearance,Light Appearance,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/light-appearance.md
-visual.dark-appearance,Dark Appearance,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/dark-appearance.md
-visual.high-contrast,High Contrast,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/high-contrast.md
-visual.reduced-transparency,Reduced Transparency,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/reduced-transparency.md
-visual.responsive-layout,Responsive Layout,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/responsive-layout.md
-visual.visual-hierarchy,Visual Hierarchy,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/visual-hierarchy.md
-visual.depth,Depth,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/depth.md
-window.lifecycle,Lifecycle,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/lifecycle.md
-window.focus,Focus,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/focus.md
-window.z-order,Z-order,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/z-order.md
-window.stacking,Stacking,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/stacking.md
-window.active-and-inactive-windows,Active and Inactive Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/active-and-inactive-windows.md
-window.traffic-lights,Traffic Lights,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/traffic-lights.md
-window.title-bar,Title Bar,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/title-bar.md
-window.toolbar,Toolbar,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/toolbar.md
-window.shadow,Shadow,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/shadow.md
-window.resize,Resize,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/resize.md
-window.drag,Drag,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/drag.md
-window.minimize,Minimize,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/minimize.md
-window.fill,Fill,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/fill.md
-window.zoom,Zoom,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/zoom.md
-window.full-screen,Full Screen,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/full-screen.md
-window.split-view,Split View,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/split-view.md
-window.tiling,Tiling,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/tiling.md
-window.tabs,Tabs,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/tabs.md
-window.sheets,Sheets,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/sheets.md
-window.modal-windows,Modal Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/modal-windows.md
-window.popovers,Popovers,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/popovers.md
-window.floating-panels,Floating Panels,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/floating-panels.md
-window.utility-windows,Utility Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/utility-windows.md
-window.multiple-displays,Multiple Displays,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/multiple-displays.md
-window.restoration,Restoration,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/restoration.md
+arch.foundation,Foundation,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/foundation.md
+arch.gpu-scheduling,GPU Scheduling,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/gpu-scheduling.md
+arch.i-o-kit,I/O Kit,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/i-o-kit.md
+arch.ipc,IPC,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/ipc.md
+arch.mach,Mach,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/mach.md
+arch.mach-o,Mach-O,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/mach-o.md
+arch.metal,Metal,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/metal.md
+arch.process-lifecycle,Process Lifecycle,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/process-lifecycle.md
+arch.quartz,Quartz,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/quartz.md
+arch.swiftui,SwiftUI,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/swiftui.md
+arch.virtual-memory,Virtual Memory,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/virtual-memory.md
+arch.windowserver,WindowServer,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/windowserver.md
+arch.xnu,XNU,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/xnu.md
+arch.xpc,XPC,04_SYSTEM_ARCHITECTURE,specified,04_SYSTEM_ARCHITECTURE/xpc.md
+ax.arabic-support,Arabic Support,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/arabic-support.md
+ax.color-filters,Color Filters,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/color-filters.md
+ax.full-keyboard-access,Full Keyboard Access,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/full-keyboard-access.md
+ax.increased-contrast,Increased Contrast,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/increased-contrast.md
+ax.internationalization,Internationalization,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/internationalization.md
+ax.language-switching,Language Switching,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/language-switching.md
+ax.live-captions,Live Captions,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/live-captions.md
+ax.reduced-motion,Reduced Motion,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/reduced-motion.md
+ax.reduced-transparency,Reduced Transparency,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/reduced-transparency.md
+ax.regional-formatting,Regional Formatting,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/regional-formatting.md
+ax.rtl-layout,RTL Layout,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/rtl-layout.md
+ax.switch-control,Switch Control,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/switch-control.md
+ax.voice-control,Voice Control,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/voice-control.md
+ax.voiceover,VoiceOver,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/voiceover.md
+ax.zoom,Zoom,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/zoom.md
+ecosystem.airdrop,AirDrop,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/airdrop.md
+ecosystem.airplay,AirPlay,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/airplay.md
+ecosystem.apple-account,Apple Account,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/apple-account.md
+ecosystem.apple-intelligence,Apple Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/apple-intelligence.md
+ecosystem.continuity,Continuity,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/continuity.md
+ecosystem.continuity-camera,Continuity Camera,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/continuity-camera.md
+ecosystem.find-my,Find My,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/find-my.md
+ecosystem.handoff,Handoff,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/handoff.md
+ecosystem.icloud,iCloud,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/icloud.md
+ecosystem.instant-hotspot,Instant Hotspot,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/instant-hotspot.md
+ecosystem.iphone-mirroring,iPhone Mirroring,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/iphone-mirroring.md
+ecosystem.notification-intelligence,Notification Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/notification-intelligence.md
+ecosystem.private-cloud-compute,Private Cloud Compute,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/private-cloud-compute.md
+ecosystem.sidecar,Sidecar,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/sidecar.md
+ecosystem.siri,Siri,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/siri.md
+ecosystem.universal-clipboard,Universal Clipboard,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/universal-clipboard.md
+ecosystem.universal-control,Universal Control,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/universal-control.md
+ecosystem.visual-intelligence,Visual Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/visual-intelligence.md
+ecosystem.writing-tools,Writing Tools,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/writing-tools.md
+edge.active-application-menu,Active Application Menu,18_EDGE_CASES,specified,18_EDGE_CASES/active-application-menu.md
+edge.backdrop-appearance,Backdrop Appearance,18_EDGE_CASES,specified,18_EDGE_CASES/backdrop-appearance.md
+edge.close-vs-quit,Close vs Quit,18_EDGE_CASES,specified,18_EDGE_CASES/close-vs-quit.md
+edge.concurrent-animations,Concurrent Animations,18_EDGE_CASES,specified,18_EDGE_CASES/concurrent-animations.md
+edge.contextual-cursor,Contextual Cursor,18_EDGE_CASES,specified,18_EDGE_CASES/contextual-cursor.md
+edge.display-disconnect,Display Disconnect,18_EDGE_CASES,specified,18_EDGE_CASES/display-disconnect.md
+edge.empty-state,Empty State,18_EDGE_CASES,specified,18_EDGE_CASES/empty-state.md
+edge.error-recovery,Error Recovery,18_EDGE_CASES,specified,18_EDGE_CASES/error-recovery.md
+edge.gesture-conflict,Gesture Conflict,18_EDGE_CASES,specified,18_EDGE_CASES/gesture-conflict.md
+edge.invalid-drop,Invalid Drop,18_EDGE_CASES,specified,18_EDGE_CASES/invalid-drop.md
+edge.low-battery,Low Battery,18_EDGE_CASES,specified,18_EDGE_CASES/low-battery.md
+edge.menu-at-screen-edge,Menu at Screen Edge,18_EDGE_CASES,specified,18_EDGE_CASES/menu-at-screen-edge.md
+edge.no-windows,No Windows,18_EDGE_CASES,specified,18_EDGE_CASES/no-windows.md
+edge.restore-window-position,Restore Window Position,18_EDGE_CASES,specified,18_EDGE_CASES/restore-window-position.md
+edge.screen-size-and-accessibility,Screen Size and Accessibility,18_EDGE_CASES,specified,18_EDGE_CASES/screen-size-and-accessibility.md
+edge.unresponsive-window,Unresponsive Window,18_EDGE_CASES,specified,18_EDGE_CASES/unresponsive-window.md
+edge.user-privileges,User Privileges,18_EDGE_CASES,specified,18_EDGE_CASES/user-privileges.md
+edge.weak-connectivity,Weak Connectivity,18_EDGE_CASES,specified,18_EDGE_CASES/weak-connectivity.md
+fs.aliases,Aliases,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/aliases.md
+fs.apfs,APFS,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/apfs.md
+fs.backup,Backup,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/backup.md
+fs.bundles,Bundles,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/bundles.md
+fs.conflicts,Conflicts,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/conflicts.md
+fs.copy,Copy,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/copy.md
+fs.dmg,DMG,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/dmg.md
+fs.extended-attributes,Extended Attributes,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/extended-attributes.md
+fs.external-storage,External Storage,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/external-storage.md
+fs.file-associations,File Associations,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/file-associations.md
+fs.file-previews,File Previews,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/file-previews.md
+fs.finder-search,Finder Search,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/finder-search.md
+fs.hierarchy,Hierarchy,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/hierarchy.md
+fs.icloud-drive,iCloud Drive,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/icloud-drive.md
+fs.metadata,Metadata,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/metadata.md
+fs.move,Move,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/move.md
+fs.packages,Packages,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/packages.md
+fs.permissions,Permissions,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/permissions.md
+fs.pkg,PKG,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/pkg.md
+fs.quick-look,Quick Look,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/quick-look.md
+fs.recovery,Recovery,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/recovery.md
+fs.snapshots,Snapshots,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/snapshots.md
+fs.spotlight-indexing,Spotlight Indexing,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/spotlight-indexing.md
+fs.symbolic-links,Symbolic Links,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/symbolic-links.md
+fs.tags,Tags,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/tags.md
+fs.trash,Trash,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/trash.md
+history.classic-mac-os,Classic Mac OS,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/classic-mac-os.md
+history.golden-gate,Golden Gate,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/golden-gate.md
+history.intel-to-apple-silicon,Intel to Apple Silicon,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/intel-to-apple-silicon.md
+history.mac-os-x,Mac OS X,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/mac-os-x.md
+history.macos,macOS,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/macos.md
+history.nextstep,NeXTSTEP,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/nextstep.md
+history.os-x,OS X,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/os-x.md
+history.powerpc-to-intel,PowerPC to Intel,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/powerpc-to-intel.md
+history.system-1-0,System 1.0,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/system-1-0.md
+hw.adaptive-refresh-rate,Adaptive Refresh Rate,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/adaptive-refresh-rate.md
+hw.audio-devices,Audio Devices,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/audio-devices.md
+hw.battery-management,Battery Management,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/battery-management.md
+hw.bluetooth,Bluetooth,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/bluetooth.md
+hw.boot,Boot,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/boot.md
+hw.camera,Camera,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/camera.md
+hw.charging,Charging,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/charging.md
+hw.device-connection,Device Connection,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/device-connection.md
+hw.device-disconnection,Device Disconnection,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/device-disconnection.md
+hw.display-scaling,Display Scaling,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/display-scaling.md
+hw.external-displays,External Displays,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/external-displays.md
+hw.fan-behavior,Fan Behavior,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/fan-behavior.md
+hw.hdr,HDR,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/hdr.md
+hw.keyboard-backlight,Keyboard Backlight,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/keyboard-backlight.md
+hw.lid,Lid,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/lid.md
+hw.microphone,Microphone,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/microphone.md
+hw.night-shift,Night Shift,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/night-shift.md
+hw.notch-aware-layout,Notch-aware Layout,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/notch-aware-layout.md
+hw.power-modes,Power Modes,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/power-modes.md
+hw.restart,Restart,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/restart.md
+hw.retina-rendering,Retina Rendering,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/retina-rendering.md
+hw.shutdown,Shutdown,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/shutdown.md
+hw.sleep,Sleep,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/sleep.md
+hw.thermal-management,Thermal Management,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/thermal-management.md
+hw.touch-id,Touch ID,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/touch-id.md
+hw.true-tone,True Tone,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/true-tone.md
+hw.wake,Wake,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/wake.md
+hw.wi-fi,Wi-Fi,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/wi-fi.md
+input.accessibility-input,Accessibility Input,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/accessibility-input.md
+input.clipboard,Clipboard,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/clipboard.md
+input.dictation,Dictation,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/dictation.md
+input.double-click,Double Click,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/double-click.md
+input.drag-and-drop,Drag and Drop,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/drag-and-drop.md
+input.force-touch,Force Touch,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/force-touch.md
+input.gesture-thresholds,Gesture Thresholds,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/gesture-thresholds.md
+input.haptic-feedback,Haptic Feedback,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/haptic-feedback.md
+input.input-sources,Input Sources,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/input-sources.md
+input.keyboard,Keyboard,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/keyboard.md
+input.keyboard-shortcuts,Keyboard Shortcuts,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/keyboard-shortcuts.md
+input.long-press,Long Press,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/long-press.md
+input.modifier-keys,Modifier Keys,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/modifier-keys.md
+input.momentum-scrolling,Momentum Scrolling,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/momentum-scrolling.md
+input.mouse,Mouse,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/mouse.md
+input.multi-touch,Multi-touch,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/multi-touch.md
+input.pointer-acceleration,Pointer Acceleration,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/pointer-acceleration.md
+input.scroll-direction,Scroll Direction,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/scroll-direction.md
+input.secondary-click,Secondary Click,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/secondary-click.md
+input.text-selection,Text Selection,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/text-selection.md
+input.trackpad,Trackpad,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/trackpad.md
+input.voice-control,Voice Control,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/voice-control.md
+motion.app-launch-bounce,App Launch Bounce,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/app-launch-bounce.md
+motion.button-feedback,Button Feedback,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/button-feedback.md
+motion.cursor-change,Cursor Change,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/cursor-change.md
+motion.dock-magnification,Dock Magnification,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/dock-magnification.md
+motion.drag-and-drop,Drag and Drop,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/drag-and-drop.md
+motion.elastic-overscroll,Elastic Overscroll,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/elastic-overscroll.md
+motion.focus-change,Focus Change,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/focus-change.md
+motion.full-screen,Full Screen,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/full-screen.md
+motion.genie-effect,Genie Effect,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/genie-effect.md
+motion.gesture-driven-animation,Gesture Driven Animation,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/gesture-driven-animation.md
 motion.hover,Hover,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/hover.md
+motion.idle,Idle,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/idle.md
+motion.interruption,Interruption,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/interruption.md
+motion.loading,Loading,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/loading.md
+motion.menu-expansion,Menu Expansion,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/menu-expansion.md
+motion.minimize,Minimize,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/minimize.md
+motion.mission-control,Mission Control,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/mission-control.md
+motion.notification-appearance,Notification Appearance,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/notification-appearance.md
 motion.pointer-enter,Pointer Enter,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/pointer-enter.md
 motion.pointer-leave,Pointer Leave,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/pointer-leave.md
 motion.pressed-state,Pressed State,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/pressed-state.md
-motion.button-feedback,Button Feedback,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/button-feedback.md
-motion.focus-change,Focus Change,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/focus-change.md
-motion.dock-magnification,Dock Magnification,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/dock-magnification.md
-motion.app-launch-bounce,App Launch Bounce,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/app-launch-bounce.md
-motion.minimize,Minimize,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/minimize.md
-motion.window-opening,Window Opening,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/window-opening.md
-motion.window-closing,Window Closing,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/window-closing.md
-motion.genie-effect,Genie Effect,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/genie-effect.md
-motion.scale-effect,Scale Effect,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/scale-effect.md
-motion.full-screen,Full Screen,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/full-screen.md
-motion.space-switching,Space Switching,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/space-switching.md
-motion.mission-control,Mission Control,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/mission-control.md
-motion.menu-expansion,Menu Expansion,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/menu-expansion.md
-motion.notification-appearance,Notification Appearance,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/notification-appearance.md
-motion.widget-transition,Widget Transition,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/widget-transition.md
-motion.scroll-physics,Scroll Physics,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/scroll-physics.md
-motion.elastic-overscroll,Elastic Overscroll,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/elastic-overscroll.md
-motion.drag-and-drop,Drag and Drop,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/drag-and-drop.md
-motion.selection,Selection,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/selection.md
-motion.loading,Loading,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/loading.md
 motion.progress,Progress,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/progress.md
-motion.cursor-change,Cursor Change,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/cursor-change.md
-motion.wallpaper-transition,Wallpaper Transition,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/wallpaper-transition.md
-motion.idle,Idle,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/idle.md
-motion.interruption,Interruption,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/interruption.md
-motion.gesture-driven-animation,Gesture Driven Animation,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/gesture-driven-animation.md
 motion.reduced-motion,Reduced Motion,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/reduced-motion.md
-input.keyboard,Keyboard,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/keyboard.md
-input.mouse,Mouse,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/mouse.md
-input.trackpad,Trackpad,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/trackpad.md
-input.multi-touch,Multi-touch,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/multi-touch.md
-input.force-touch,Force Touch,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/force-touch.md
-input.haptic-feedback,Haptic Feedback,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/haptic-feedback.md
-input.pointer-acceleration,Pointer Acceleration,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/pointer-acceleration.md
-input.scroll-direction,Scroll Direction,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/scroll-direction.md
-input.momentum-scrolling,Momentum Scrolling,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/momentum-scrolling.md
-input.gesture-thresholds,Gesture Thresholds,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/gesture-thresholds.md
-input.keyboard-shortcuts,Keyboard Shortcuts,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/keyboard-shortcuts.md
-input.modifier-keys,Modifier Keys,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/modifier-keys.md
-input.drag-and-drop,Drag and Drop,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/drag-and-drop.md
-input.text-selection,Text Selection,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/text-selection.md
-input.clipboard,Clipboard,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/clipboard.md
-input.double-click,Double Click,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/double-click.md
-input.long-press,Long Press,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/long-press.md
-input.secondary-click,Secondary Click,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/secondary-click.md
-input.voice-control,Voice Control,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/voice-control.md
-input.dictation,Dictation,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/dictation.md
-input.input-sources,Input Sources,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/input-sources.md
-input.accessibility-input,Accessibility Input,09_INPUT_AND_GESTURES,specified,09_INPUT_AND_GESTURES/accessibility-input.md
-app.finder,Finder,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/finder.md
-app.safari,Safari,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/safari.md
-app.preview,Preview,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/preview.md
-app.notes,Notes,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/notes.md
-app.reminders,Reminders,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/reminders.md
-app.calendar,Calendar,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/calendar.md
-app.mail,Mail,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/mail.md
-app.messages,Messages,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/messages.md
-app.facetime,FaceTime,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/facetime.md
-app.photos,Photos,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/photos.md
-app.music,Music,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/music.md
-app.tv,TV,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/tv.md
-app.podcasts,Podcasts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/podcasts.md
-app.books,Books,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/books.md
-app.maps,Maps,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/maps.md
-app.contacts,Contacts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/contacts.md
-app.calculator,Calculator,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/calculator.md
-app.clock,Clock,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/clock.md
-app.weather,Weather,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/weather.md
-app.freeform,Freeform,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/freeform.md
-app.journal,Journal,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/journal.md
-app.terminal,Terminal,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/terminal.md
-app.activity-monitor,Activity Monitor,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/activity-monitor.md
-app.disk-utility,Disk Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/disk-utility.md
-app.console,Console,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/console.md
-app.migration-assistant,Migration Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/migration-assistant.md
-app.time-machine,Time Machine,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/time-machine.md
-app.screenshot,Screenshot,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/screenshot.md
-app.quicktime-player,QuickTime Player,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/quicktime-player.md
-app.textedit,TextEdit,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/textedit.md
-app.automator,Automator,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/automator.md
-app.shortcuts,Shortcuts,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/shortcuts.md
-app.voice-memos,Voice Memos,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/voice-memos.md
-app.passwords,Passwords,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/passwords.md
-app.app-store,App Store,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/app-store.md
-app.system-settings,System Settings,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/system-settings.md
-app.font-book,Font Book,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/font-book.md
-app.keychain-access,Keychain Access,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/keychain-access.md
-app.digital-color-meter,Digital Color Meter,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/digital-color-meter.md
-app.audio-midi-setup,Audio MIDI Setup,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/audio-midi-setup.md
-app.chess,Chess,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/chess.md
-app.dictionary,Dictionary,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/dictionary.md
-app.home,Home,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/home.md
-app.image-capture,Image Capture,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/image-capture.md
-app.photo-booth,Photo Booth,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/photo-booth.md
-app.stocks,Stocks,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/stocks.md
-app.news,News,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/news.md
-app.games,Games,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/games.md
-app.find-my,Find My,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/find-my.md
-app.tips,Tips,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/tips.md
-app.siri,Siri,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/siri.md
-app.image-playground,Image Playground,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/image-playground.md
-app.colorsync-utility,ColorSync Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/colorsync-utility.md
-app.grapher,Grapher,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/grapher.md
-app.script-editor,Script Editor,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/script-editor.md
-app.system-information,System Information,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/system-information.md
-app.wireless-diagnostics,Wireless Diagnostics,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/wireless-diagnostics.md
-app.screen-sharing,Screen Sharing,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/screen-sharing.md
-app.bluetooth-file-exchange,Bluetooth File Exchange,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/bluetooth-file-exchange.md
-app.voiceover-utility,VoiceOver Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/voiceover-utility.md
-app.feedback-assistant,Feedback Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/feedback-assistant.md
-app.print-center,Print Center,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/print-center.md
-fs.apfs,APFS,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/apfs.md
-fs.hierarchy,Hierarchy,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/hierarchy.md
-fs.permissions,Permissions,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/permissions.md
-fs.metadata,Metadata,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/metadata.md
-fs.extended-attributes,Extended Attributes,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/extended-attributes.md
-fs.tags,Tags,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/tags.md
-fs.finder-search,Finder Search,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/finder-search.md
-fs.spotlight-indexing,Spotlight Indexing,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/spotlight-indexing.md
-fs.quick-look,Quick Look,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/quick-look.md
-fs.file-previews,File Previews,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/file-previews.md
-fs.file-associations,File Associations,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/file-associations.md
-fs.trash,Trash,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/trash.md
-fs.aliases,Aliases,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/aliases.md
-fs.symbolic-links,Symbolic Links,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/symbolic-links.md
-fs.copy,Copy,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/copy.md
-fs.move,Move,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/move.md
-fs.conflicts,Conflicts,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/conflicts.md
-fs.packages,Packages,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/packages.md
-fs.bundles,Bundles,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/bundles.md
-fs.dmg,DMG,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/dmg.md
-fs.pkg,PKG,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/pkg.md
-fs.snapshots,Snapshots,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/snapshots.md
-fs.backup,Backup,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/backup.md
-fs.recovery,Recovery,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/recovery.md
-fs.external-storage,External Storage,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/external-storage.md
-fs.icloud-drive,iCloud Drive,11_FILE_SYSTEM,specified,11_FILE_SYSTEM/icloud-drive.md
-service.launchd,launchd,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/launchd.md
-service.daemons,Daemons,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/daemons.md
+motion.scale-effect,Scale Effect,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/scale-effect.md
+motion.scroll-physics,Scroll Physics,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/scroll-physics.md
+motion.selection,Selection,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/selection.md
+motion.space-switching,Space Switching,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/space-switching.md
+motion.wallpaper-transition,Wallpaper Transition,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/wallpaper-transition.md
+motion.widget-transition,Widget Transition,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/widget-transition.md
+motion.window-closing,Window Closing,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/window-closing.md
+motion.window-opening,Window Opening,08_MOTION_AND_ANIMATION,specified,08_MOTION_AND_ANIMATION/window-opening.md
+security.app-permissions,App Permissions,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/app-permissions.md
+security.app-sandbox,App Sandbox,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/app-sandbox.md
+security.authentication-dialogs,Authentication Dialogs,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/authentication-dialogs.md
+security.code-signing,Code Signing,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/code-signing.md
+security.filevault,FileVault,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/filevault.md
+security.gatekeeper,Gatekeeper,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/gatekeeper.md
+security.keychain,Keychain,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/keychain.md
+security.notarization,Notarization,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/notarization.md
+security.platform-sso,Platform Single Sign-On,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/platform-sso.md
+security.privacy-indicators,Privacy Indicators,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/privacy-indicators.md
+security.recovery-environment,Recovery Environment,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/recovery-environment.md
+security.secure-boot,Secure Boot,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/secure-boot.md
+security.secure-enclave,Secure Enclave,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/secure-enclave.md
+security.signed-system-volume,Signed System Volume,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/signed-system-volume.md
+security.sip,SIP,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/sip.md
+security.system-updates,System Updates,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/system-updates.md
+security.tcc,TCC,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/tcc.md
+security.xprotect,XProtect,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/xprotect.md
 service.agents,Agents,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/agents.md
-service.launch-services,Launch Services,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/launch-services.md
-service.user-notifications,User Notifications,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/user-notifications.md
 service.background-tasks,Background Tasks,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/background-tasks.md
+service.daemons,Daemons,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/daemons.md
+service.launch-services,Launch Services,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/launch-services.md
+service.launchd,launchd,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/launchd.md
 service.login-items,Login Items,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/login-items.md
+service.network-configuration,Network Configuration,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/network-configuration.md
+service.power-management,Power Management,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/power-management.md
 service.printing,Printing,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/printing.md
 service.screen-sharing,Screen Sharing,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/screen-sharing.md
 service.software-update,Software Update,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/software-update.md
-service.network-configuration,Network Configuration,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/network-configuration.md
 service.time-synchronization,Time Synchronization,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/time-synchronization.md
-service.power-management,Power Management,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/power-management.md
-hw.boot,Boot,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/boot.md
-hw.sleep,Sleep,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/sleep.md
-hw.wake,Wake,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/wake.md
-hw.shutdown,Shutdown,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/shutdown.md
-hw.restart,Restart,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/restart.md
-hw.battery-management,Battery Management,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/battery-management.md
-hw.thermal-management,Thermal Management,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/thermal-management.md
-hw.fan-behavior,Fan Behavior,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/fan-behavior.md
-hw.power-modes,Power Modes,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/power-modes.md
-hw.display-scaling,Display Scaling,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/display-scaling.md
-hw.retina-rendering,Retina Rendering,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/retina-rendering.md
-hw.hdr,HDR,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/hdr.md
-hw.true-tone,True Tone,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/true-tone.md
-hw.night-shift,Night Shift,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/night-shift.md
-hw.adaptive-refresh-rate,Adaptive Refresh Rate,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/adaptive-refresh-rate.md
-hw.external-displays,External Displays,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/external-displays.md
-hw.bluetooth,Bluetooth,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/bluetooth.md
-hw.wi-fi,Wi-Fi,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/wi-fi.md
-hw.audio-devices,Audio Devices,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/audio-devices.md
-hw.microphone,Microphone,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/microphone.md
-hw.camera,Camera,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/camera.md
-hw.touch-id,Touch ID,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/touch-id.md
-hw.notch-aware-layout,Notch-aware Layout,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/notch-aware-layout.md
-hw.keyboard-backlight,Keyboard Backlight,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/keyboard-backlight.md
-hw.charging,Charging,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/charging.md
-hw.lid,Lid,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/lid.md
-hw.device-connection,Device Connection,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/device-connection.md
-hw.device-disconnection,Device Disconnection,13_HARDWARE_INTEGRATION,specified,13_HARDWARE_INTEGRATION/device-disconnection.md
-security.secure-boot,Secure Boot,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/secure-boot.md
-security.filevault,FileVault,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/filevault.md
-security.gatekeeper,Gatekeeper,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/gatekeeper.md
-security.xprotect,XProtect,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/xprotect.md
-security.sip,SIP,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/sip.md
-security.app-sandbox,App Sandbox,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/app-sandbox.md
-security.tcc,TCC,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/tcc.md
-security.keychain,Keychain,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/keychain.md
-security.code-signing,Code Signing,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/code-signing.md
-security.notarization,Notarization,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/notarization.md
-security.secure-enclave,Secure Enclave,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/secure-enclave.md
-security.app-permissions,App Permissions,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/app-permissions.md
-security.privacy-indicators,Privacy Indicators,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/privacy-indicators.md
-security.authentication-dialogs,Authentication Dialogs,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/authentication-dialogs.md
-security.system-updates,System Updates,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/system-updates.md
-security.recovery-environment,Recovery Environment,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/recovery-environment.md
-security.signed-system-volume,Signed System Volume,14_SECURITY_AND_PRIVACY,specified,14_SECURITY_AND_PRIVACY/signed-system-volume.md
-ecosystem.continuity,Continuity,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/continuity.md
-ecosystem.handoff,Handoff,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/handoff.md
-ecosystem.universal-clipboard,Universal Clipboard,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/universal-clipboard.md
-ecosystem.airdrop,AirDrop,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/airdrop.md
-ecosystem.airplay,AirPlay,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/airplay.md
-ecosystem.sidecar,Sidecar,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/sidecar.md
-ecosystem.universal-control,Universal Control,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/universal-control.md
-ecosystem.iphone-mirroring,iPhone Mirroring,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/iphone-mirroring.md
-ecosystem.continuity-camera,Continuity Camera,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/continuity-camera.md
-ecosystem.instant-hotspot,Instant Hotspot,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/instant-hotspot.md
-ecosystem.icloud,iCloud,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/icloud.md
-ecosystem.apple-account,Apple Account,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/apple-account.md
-ecosystem.find-my,Find My,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/find-my.md
-ecosystem.siri,Siri,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/siri.md
-ecosystem.apple-intelligence,Apple Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/apple-intelligence.md
-ecosystem.writing-tools,Writing Tools,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/writing-tools.md
-ecosystem.notification-intelligence,Notification Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/notification-intelligence.md
-ecosystem.visual-intelligence,Visual Intelligence,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/visual-intelligence.md
-ecosystem.private-cloud-compute,Private Cloud Compute,15_APPLE_ECOSYSTEM,specified,15_APPLE_ECOSYSTEM/private-cloud-compute.md
-ax.voiceover,VoiceOver,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/voiceover.md
-ax.voice-control,Voice Control,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/voice-control.md
-ax.zoom,Zoom,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/zoom.md
-ax.switch-control,Switch Control,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/switch-control.md
-ax.full-keyboard-access,Full Keyboard Access,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/full-keyboard-access.md
-ax.reduced-motion,Reduced Motion,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/reduced-motion.md
-ax.increased-contrast,Increased Contrast,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/increased-contrast.md
-ax.reduced-transparency,Reduced Transparency,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/reduced-transparency.md
-ax.color-filters,Color Filters,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/color-filters.md
-ax.live-captions,Live Captions,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/live-captions.md
-ax.rtl-layout,RTL Layout,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/rtl-layout.md
-ax.arabic-support,Arabic Support,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/arabic-support.md
-ax.internationalization,Internationalization,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/internationalization.md
-ax.language-switching,Language Switching,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/language-switching.md
-ax.regional-formatting,Regional Formatting,16_ACCESSIBILITY,specified,16_ACCESSIBILITY/regional-formatting.md
-sound.startup-chime,Startup Chime,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/startup-chime.md
-sound.alert-sounds,Alert Sounds,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/alert-sounds.md
-sound.volume-feedback,Volume Feedback,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/volume-feedback.md
-sound.trash-sound,Trash Sound,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/trash-sound.md
-sound.notifications,Notifications,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/notifications.md
-sound.device-audio-routing,Device Audio Routing,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/device-audio-routing.md
+service.user-notifications,User Notifications,12_SYSTEM_SERVICES,specified,12_SYSTEM_SERVICES/user-notifications.md
+shell.apple-menu,Apple Menu,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/apple-menu.md
+shell.application-launcher,Application Launcher,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/application-launcher.md
+shell.application-menus,Application Menus,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/application-menus.md
+shell.context-menus,Context Menus,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/context-menus.md
+shell.control-center,Control Center,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/control-center.md
+shell.cursor,Cursor,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/cursor.md
+shell.desktop,Desktop,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/desktop.md
+shell.desktop-icons,Desktop Icons,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/desktop-icons.md
+shell.dock,Dock,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock.md
+shell.dock-badges,Dock Badges,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock-badges.md
+shell.dock-tiles,Dock Tiles,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dock-tiles.md
+shell.dynamic-wallpaper,Dynamic Wallpaper,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/dynamic-wallpaper.md
+shell.hot-corners,Hot Corners,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/hot-corners.md
+shell.lock-screen,Lock Screen,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/lock-screen.md
+shell.login-screen,Login Screen,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/login-screen.md
+shell.menu-bar,Menu Bar,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/menu-bar.md
+shell.menu-extras,Menu Extras,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/menu-extras.md
+shell.mission-control,Mission Control,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/mission-control.md
+shell.notification-center,Notification Center,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/notification-center.md
+shell.screen-saver,Screen Saver,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/screen-saver.md
+shell.spaces,Spaces,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spaces.md
+shell.spotlight,Spotlight,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/spotlight.md
+shell.stage-manager,Stage Manager,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/stage-manager.md
+shell.system-overlays,System Overlays,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/system-overlays.md
+shell.wallpaper,Wallpaper,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/wallpaper.md
+shell.widgets,Widgets,05_DESKTOP_SHELL,specified,05_DESKTOP_SHELL/widgets.md
 sound.accessibility-audio,Accessibility Audio,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/accessibility-audio.md
-edge.no-windows,No Windows,18_EDGE_CASES,specified,18_EDGE_CASES/no-windows.md
-edge.active-application-menu,Active Application Menu,18_EDGE_CASES,specified,18_EDGE_CASES/active-application-menu.md
-edge.close-vs-quit,Close vs Quit,18_EDGE_CASES,specified,18_EDGE_CASES/close-vs-quit.md
-edge.contextual-cursor,Contextual Cursor,18_EDGE_CASES,specified,18_EDGE_CASES/contextual-cursor.md
-edge.unresponsive-window,Unresponsive Window,18_EDGE_CASES,specified,18_EDGE_CASES/unresponsive-window.md
-edge.menu-at-screen-edge,Menu at Screen Edge,18_EDGE_CASES,specified,18_EDGE_CASES/menu-at-screen-edge.md
-edge.restore-window-position,Restore Window Position,18_EDGE_CASES,specified,18_EDGE_CASES/restore-window-position.md
-edge.backdrop-appearance,Backdrop Appearance,18_EDGE_CASES,specified,18_EDGE_CASES/backdrop-appearance.md
-edge.display-disconnect,Display Disconnect,18_EDGE_CASES,specified,18_EDGE_CASES/display-disconnect.md
-edge.gesture-conflict,Gesture Conflict,18_EDGE_CASES,specified,18_EDGE_CASES/gesture-conflict.md
-edge.concurrent-animations,Concurrent Animations,18_EDGE_CASES,specified,18_EDGE_CASES/concurrent-animations.md
-edge.invalid-drop,Invalid Drop,18_EDGE_CASES,specified,18_EDGE_CASES/invalid-drop.md
-edge.error-recovery,Error Recovery,18_EDGE_CASES,specified,18_EDGE_CASES/error-recovery.md
-edge.empty-state,Empty State,18_EDGE_CASES,specified,18_EDGE_CASES/empty-state.md
-edge.weak-connectivity,Weak Connectivity,18_EDGE_CASES,specified,18_EDGE_CASES/weak-connectivity.md
-edge.low-battery,Low Battery,18_EDGE_CASES,specified,18_EDGE_CASES/low-battery.md
-edge.user-privileges,User Privileges,18_EDGE_CASES,specified,18_EDGE_CASES/user-privileges.md
-edge.screen-size-and-accessibility,Screen Size and Accessibility,18_EDGE_CASES,specified,18_EDGE_CASES/screen-size-and-accessibility.md
-history.system-1-0,System 1.0,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/system-1-0.md
-history.classic-mac-os,Classic Mac OS,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/classic-mac-os.md
-history.nextstep,NeXTSTEP,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/nextstep.md
-history.mac-os-x,Mac OS X,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/mac-os-x.md
-history.os-x,OS X,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/os-x.md
-history.macos,macOS,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/macos.md
-history.powerpc-to-intel,PowerPC to Intel,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/powerpc-to-intel.md
-history.intel-to-apple-silicon,Intel to Apple Silicon,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/intel-to-apple-silicon.md
-history.golden-gate,Golden Gate,20_HISTORICAL_EVOLUTION,specified,20_HISTORICAL_EVOLUTION/golden-gate.md
-app.stickies,Stickies,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/stickies.md
-app.magnifier,Magnifier,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/magnifier.md
-app.directory-utility,Directory Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/directory-utility.md
-app.dvd-player,DVD Player,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/dvd-player.md
-app.phone,Phone,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/phone.md
-app.imovie,iMovie,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/imovie.md
-app.garageband,GarageBand,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/garageband.md
-app.pages,Pages,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/pages.md
-app.numbers,Numbers,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/numbers.md
-app.keynote,Keynote,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/keynote.md
-app.airport-utility,AirPort Utility,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/airport-utility.md
-app.boot-camp-assistant,Boot Camp Assistant,10_NATIVE_APPLICATIONS,specified,10_NATIVE_APPLICATIONS/boot-camp-assistant.md
+sound.alert-sounds,Alert Sounds,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/alert-sounds.md
+sound.device-audio-routing,Device Audio Routing,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/device-audio-routing.md
+sound.notifications,Notifications,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/notifications.md
+sound.startup-chime,Startup Chime,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/startup-chime.md
+sound.trash-sound,Trash Sound,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/trash-sound.md
+sound.volume-feedback,Volume Feedback,17_SOUND_DESIGN,specified,17_SOUND_DESIGN/volume-feedback.md
+visual.accent-colors,Accent Colors,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/accent-colors.md
+visual.alignment,Alignment,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/alignment.md
+visual.blur,Blur,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/blur.md
+visual.borders,Borders,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/borders.md
+visual.color,Color,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/color.md
+visual.corner-radii,Corner Radii,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/corner-radii.md
+visual.dark-appearance,Dark Appearance,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/dark-appearance.md
+visual.depth,Depth,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/depth.md
+visual.distortion,Distortion,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/distortion.md
+visual.focus-indicator,Focus Indicator,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/focus-indicator.md
+visual.font-weights,Font Weights,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/font-weights.md
+visual.gradients,Gradients,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/gradients.md
+visual.high-contrast,High Contrast,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/high-contrast.md
+visual.iconography,Iconography,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/iconography.md
+visual.layout-grid,Layout Grid,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/layout-grid.md
+visual.light-appearance,Light Appearance,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/light-appearance.md
+visual.line-heights,Line Heights,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/line-heights.md
+visual.liquid-glass,Liquid Glass,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/liquid-glass.md
+visual.opacity,Opacity,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/opacity.md
+visual.padding,Padding,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/padding.md
+visual.reduced-transparency,Reduced Transparency,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/reduced-transparency.md
+visual.reflection,Reflection,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/reflection.md
+visual.refraction,Refraction,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/refraction.md
+visual.responsive-layout,Responsive Layout,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/responsive-layout.md
+visual.selection-styles,Selection Styles,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/selection-styles.md
+visual.semantic-colors,Semantic Colors,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/semantic-colors.md
+visual.sf-symbols,SF Symbols,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/sf-symbols.md
+visual.shadows,Shadows,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/shadows.md
+visual.spacing,Spacing,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/spacing.md
+visual.transparency,Transparency,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/transparency.md
+visual.typography,Typography,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/typography.md
+visual.vibrancy,Vibrancy,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/vibrancy.md
+visual.visual-hierarchy,Visual Hierarchy,06_VISUAL_DESIGN_SYSTEM,specified,06_VISUAL_DESIGN_SYSTEM/visual-hierarchy.md
+window.active-and-inactive-windows,Active and Inactive Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/active-and-inactive-windows.md
+window.drag,Drag,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/drag.md
+window.fill,Fill,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/fill.md
+window.floating-panels,Floating Panels,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/floating-panels.md
+window.focus,Focus,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/focus.md
+window.full-screen,Full Screen,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/full-screen.md
+window.lifecycle,Lifecycle,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/lifecycle.md
+window.minimize,Minimize,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/minimize.md
+window.modal-windows,Modal Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/modal-windows.md
+window.multiple-displays,Multiple Displays,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/multiple-displays.md
+window.popovers,Popovers,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/popovers.md
+window.resize,Resize,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/resize.md
+window.restoration,Restoration,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/restoration.md
+window.shadow,Shadow,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/shadow.md
+window.sheets,Sheets,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/sheets.md
+window.split-view,Split View,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/split-view.md
+window.stacking,Stacking,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/stacking.md
+window.tabs,Tabs,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/tabs.md
+window.tiling,Tiling,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/tiling.md
+window.title-bar,Title Bar,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/title-bar.md
+window.toolbar,Toolbar,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/toolbar.md
+window.traffic-lights,Traffic Lights,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/traffic-lights.md
+window.utility-windows,Utility Windows,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/utility-windows.md
+window.z-order,Z-order,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/z-order.md
+window.zoom,Zoom,07_WINDOW_MANAGEMENT,specified,07_WINDOW_MANAGEMENT/zoom.md
