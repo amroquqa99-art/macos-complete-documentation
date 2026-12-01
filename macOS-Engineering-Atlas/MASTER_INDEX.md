@@ -47,3 +47,5 @@
 
 - [G27 external source federation](21_EVIDENCE_LIBRARY/G27_SOURCE_FEDERATION.md) — AI-readable source/visual route for every catalog ID.
 - [G27-13 display, release and benchmark evidence](G27_13_DISPLAY_AND_RELEASE_EVIDENCE.md)
+
+- [G27-14 typed evidence and interaction contracts](G27_14_TYPED_EVIDENCE_AND_INTERACTION.md) · [Machine-readable typed graph](21_EVIDENCE_LIBRARY/g27-typed-evidence.json)
