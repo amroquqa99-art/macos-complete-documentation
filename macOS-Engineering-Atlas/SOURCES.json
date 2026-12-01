@@ -16032,7 +16032,7 @@
     },
     {
       "id": "g27-21.system-ui-integration-boundary",
-      "status": "ANALYSIS",
+      "status": "SUPPORTED_SECONDARY",
       "sources": [
         "g27-21.nsdocktile",
         "g27-21.widgetkit-controls",
