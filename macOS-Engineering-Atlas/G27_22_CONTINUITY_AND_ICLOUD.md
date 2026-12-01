@@ -104,6 +104,8 @@ These are **reference links**, not calibrated 26B131 screenshots. Release scope 
 - [Apple Handoff marketing image](https://www.apple.com/v/macos/continuity/i/images/overview/handoff__c0k3tk2pdrcm_large.jpg) — official, release/build unspecified.
 - [Apple AirDrop marketing image](https://www.apple.com/v/macos/continuity/i/images/overview/airdrop__gjojbqtad0ia_large.jpg) — official, release/build unspecified.
 - [Apple Continuity Camera hardware image](https://www.apple.com/v/macos/continuity/i/images/overview/continuity_camera_hw__fcfehzu72zmi_large.jpg) — official, release/build unspecified.
+- [Apple Sidecar and Universal Control marketing image](https://www.apple.com/v/macos/continuity/i/images/overview/universal_control_sidecar__bflco3png3de_large.jpg) — official; demonstrates Sidecar with Apple Pencil, not macOS 27 finger touch.
+- [Apple AirPlay marketing image](https://www.apple.com/v/macos/continuity/i/images/overview/airplay__q655q706p0iu_large.jpg) — official, release/build unspecified.
 - [Apple Sidecar support hero](https://cdsassets.apple.com/live/7WUAS350/images/macos/sequoia/macos-sequoia-macbook-air-13in-ipados-18-ipad-pro-11in-sidecar-display-hero.png) — macOS 15/iPadOS 18; legacy visual only.
 - [Apple iCloud settings screenshot](https://cdsassets.apple.com/live/7WUAS350/images/icloud/macos-tahoe-26-system-settings-apple-account-icloud-see-all.png) — macOS 26; navigation reference only.
 - [macOS 27 Sidecar touch screenshot](https://images.macrumors.com/article-new/2026/06/macos-sidecar.jpg) — independent release-era image; exact point build unknown.
