@@ -21,3 +21,13 @@
 Independent implementation boundary: Maintain action IDs, keyboard focus and overflow independently of scroll presentation. Candidate states: no underlap, underlap, hard edge when free-floating title text requires it. No measured transition threshold.
 
 [Experience plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.
+
+## G27-06 — Shared interaction semantics (partial)
+
+- `g27-06.search-history`: Apple's design guidance supports recent-search menus, removable history, distinguishable suggestions, scope controls, token filters and explicit empty-result presentation.
+- `g27-06.search-overflow`: Toolbar search can shrink to an icon at narrow widths; activation expands the field and moves excess toolbar items to an overflow menu.
+- `g27-06.search-placement`: WWDC26 recommends toolbar search for multi-column or detail-content search, and sidebar placement when the sidebar content is the search scope.
+
+Independent Linux candidate: Search scope, text, tokens, query generation, focus, expansion and action overflow are independent. Do not lose typed text, cursor position or command IDs when width changes. Cancel stale results and show scope, pending, empty and failure separately.
+
+[Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.
