@@ -17,7 +17,13 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 | component_reference_only | 6 |
 | verified_gallery_images | 0 |
 | G27-18 reference image links | 4 |
-| G27-22 reference image links | 16 |\n| G27-23 reference image links | 12 |\n| official direct image links (all rounds) | 6 |\n| G27-23 source routes | 30 |\n| G27-23 claims | 28 |\n| G27-23 relations | 35 |\n| G27-23 fixtures | 68 |
+| G27-22 reference image links | 16 |
+| G27-23 reference image links | 12 |
+| official direct image links (all rounds) | 6 |
+| G27-23 source routes | 30 |
+| G27-23 claims | 28 |
+| G27-23 relations | 35 |
+| G27-23 fixtures | 68 |
 | G27-22 sources | 29 |
 | G27-22 claims | 51 |
 | G27-22 relations | 119 |
