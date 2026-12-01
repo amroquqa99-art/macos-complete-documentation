@@ -3,28 +3,28 @@
 Reference: 27.2.1 (26B131), 2026-11-09; verified 2026-12-01. Apple lists 27.3 beta 2 (26C5047e), Nov 16, separately. This is a research index, NOT full coverage or acceptance. Read the existing [experience plan](../G27_EXPERIENCE_PLAN.md).
 
 ## AI retrieval contract
-Join the exact component ID in [component evidence routes](g27-component-evidence.json) to the specification, [source directory](g27-source-directory.json) and [visual links](g27-visual-links.json). Route = discovery lead, not proof. Open the precise source before asserting a feature; resolve versions, hardware, region, account and accessibility. DIRECT_IMAGE_INSPECTED means an editorial image was opened and visually inspected; GALLERY_LABEL_ONLY is only a selector, not a media file. The 156 legacy selectors now have route_verification=UNVERIFIED because the current parent archive index lists macOS 26 as newest and the macOS 27 route could not be verified. No captures are calibrated to 26B131. Do not infer motion, pixel dimensions, alpha or timing from compressed images. No third-party images or fonts redistributed. No digests invented. Record image provenance and license before retaining copies.
+Join the exact component ID in [component evidence routes](g27-component-evidence.json) to the specification, [source directory](g27-source-directory.json) and [visual links](g27-visual-links.json). Route = discovery lead, not proof. Open the precise source before asserting a feature; resolve versions, hardware, region, account and accessibility. DIRECT_IMAGE_INSPECTED means the image was opened/rendered and visually inspected; evidence_class distinguishes official marketing/support images from independent editorial/beta screenshots. GALLERY_LABEL_ONLY is only a selector, not a media file. The 156 legacy selectors now have route_verification=UNVERIFIED because the current parent archive index lists macOS 26 as newest and the macOS 27 route could not be verified. No captures are calibrated to 26B131. Do not infer motion, pixel dimensions, alpha or timing from compressed images. No third-party images or fonts redistributed. No digests invented. Record image provenance and license before retaining copies.
 
 | Metric | Count |
 |---|---:|
-| source routes | 210 |
-| direct_images | 15 |
+| source routes | 240 |
+| direct_images | 27 |
 | gallery_selectors | 156 |
 | components | 390 |
-| component_direct | 37 |
-| component_gallery (unverified only) | 77 |
+| component_direct | 41 |
+| component_gallery (unverified only) | 73 |
 | component_missing | 270 |
 | component_reference_only | 6 |
 | verified_gallery_images | 0 |
 | G27-18 reference image links | 4 |
-| G27-22 reference image links | 16 |
+| G27-22 reference image links | 16 |\n| G27-23 reference image links | 12 |\n| official direct image links (all rounds) | 6 |\n| G27-23 source routes | 30 |\n| G27-23 claims | 28 |\n| G27-23 relations | 35 |\n| G27-23 fixtures | 68 |
 | G27-22 sources | 29 |
 | G27-22 claims | 51 |
 | G27-22 relations | 119 |
 | G27-22 fixtures | 84 |
-| global source records | 833 |
-| global claims | 1288 |
-| evidence relations | 1733 |
+| global source records | 864 |
+| global claims | 1316 |
+| evidence relations | 1768 |
 
 ## Source directory
 - [release](https://developer.apple.com/news/releases/) — official; DIRECT_TEXT. Stable and beta build separation; 27.2.1 26B131 Nov 9; 27.3 beta 2 Nov 16.
@@ -150,3 +150,13 @@ Every row remains OPEN for measured acceptance. For each component, record state
 - [TN3210: iPhone Mirroring app compatibility](https://developer.apple.com/documentation/technotes/tn3210-optimizing-your-app-for-iphone-mirroring) · [iOS 27 release notes](https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes) · [WWDC26 UIKit adaptivity](https://developer.apple.com/videos/play/wwdc2026/278/).
 - [MacStories macOS 27 review](https://www.macstories.net/stories/macos-27-the-macstories-review/10/) · [Ars Technica macOS 27 review](https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/) · [MacRumors Sidecar touch report](https://www.macrumors.com/2026/06/09/macos-27-brings-direct-touch-control-to-sidecar/).
 - [G27-22 specification, exact image URLs and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md).
+
+## G27-23 native app evidence federation
+
+[Full app workflow and exact image list](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contract](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).
+
+Official sources: [Safari Tabs](https://support.apple.com/en-euro/guide/safari/ibrw1045/27.0/mac/27), [Safari Notify Me](https://support.apple.com/en-ie/guide/safari/ak35p2kk9h5r/27.0/mac/27), [Apple Intelligence workflows](https://support.apple.com/en-ie/guide/mac-help/dom122pp864g/27/mac/27), [macOS 27 What's New](https://support.apple.com/en-lb/127257), [Mail Priority](https://support.apple.com/en-ie/guide/mail/mlhlp1003/16.0/mac/27), [Notes audio](https://support.apple.com/en-gb/guide/notes/apdb5106e334/4.13/mac/27), [Photos editing](https://support.apple.com/en-euro/guide/photos/pht304c2ace6/12.0/mac/27), [Photos Extend/Reframe and SynthID](https://support.apple.com/guide/photos/crop-extend-reframe-straighten-photos-videos-pht13f0918f0/mac), [Shared Albums](https://support.apple.com/en-ie/108916), [Preview USD formats](https://support.apple.com/en-euro/guide/preview/prvwenxw4tm2/11.0/mac/27), [Activity Monitor](https://support.apple.com/guide/activity-monitor/welcome/10.14/mac/27).
+
+Independent review and image routes: [Six Colors public-beta review](https://sixcolors.com/post/2026/07/first-look-macos-golden-gate-public-beta/), [MacTechNews Finder screenshot](https://data.mactechnews.de/594650.png), [MacStories Finder screenshot](https://cdn.macstories.net/images/uploads/2026/07/12/screenshot-2026-07-12-at-34436-pm-1783885502672-aa4ee3eb48.png), [Digital Trends Safari composite](https://www.digitaltrends.com/tachyon/2026/05/Safari-on-all-Apple-Devices.jpg?resize=1800%2C1080), [Notebookcheck Preview screenshot](https://www.notebookcheck.org/fileadmin/Notebooks/News/_nc5/macOS27.jpg), [Tinhte Reframe beta screenshot](https://photo2.tinhte.vn/data/attachment-files/2026/06/9038907_Screenshot_2026-06-11_at_16.39.10.jpg). Official marketing and legacy support image links are itemized in G27-23. All images are link-only; no redistribution or calibration is claimed.
+
+Important evidence limits: Calendar screenshots are Tahoe 26-era; the Notes screenshot is a 2024-era support asset; WWDC/product images are marketing; Safari topic-group threshold conflicts between Apple's guide and one review. None is a calibrated 26B131 capture.
