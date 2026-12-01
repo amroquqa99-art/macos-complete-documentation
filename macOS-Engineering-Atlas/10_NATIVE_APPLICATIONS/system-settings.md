@@ -39,3 +39,19 @@ Independent Linux candidate: Separate pane navigation, local preference, request
 - `g27-21.notification-summary-language-gate`: Notification summaries and Reduce Interruptions depend on Apple Intelligence being available for the device language and region; show an unavailable/disabled state when unsupported rather than rendering a functioning summary.
 
 [System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
+## G27-22 — Continuity, cross-device behavior and iCloud
+
+**حدود الإصدار / Version boundary:** macOS 27.2.1 (26B131) unless a minimum OS or inherited 26.2+ behavior is explicitly stated. These are documented contracts, not native captures.
+
+- `g27-22.universal-control-reconnect`: Devices must be awake and unlocked to establish a session. After setup, eligible nearby devices can automatically reconnect; Advanced settings separately control automatic reconnect, pointer/keyboard sharing and push-through at screen edges.
+- `g27-22.continuity-camera-modes`: Treat webcam/microphone streaming separately from taking a photo or scanning a document into a Mac app. Wireless use requires nearby devices, Wi-Fi/Bluetooth and the same Apple Account; USB may require Trust This Computer/Allow accessory. Some microphone use cases require a stationary landscape iPhone with its screen off.
+- `g27-22.airplay-receiver-authorization`: AirPlay Receiver is a distinct Mac setting. The receiver can allow the current Apple Account user, anyone on the same network or everyone; a password can be required. Discovery, authorization and an active stream are separate states.
+- `g27-22.icloud-optimization-quota`: Optimize Mac Storage can keep older documents in iCloud when space is needed while retaining full local contents when space is available. If iCloud storage is full, a new document can remain on the Mac and upload when space becomes available. Third-party sync of Desktop/Documents can conflict with Apple's folder migration.
+
+[Full feature matrix, exact image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+### Developer-level input and platform edge cases
+
+- `g27-22.iphone-mirroring-multiple-devices`: A Mac can be configured with more than one iPhone for Mirroring, but only one iPhone can be connected at a time. Device selection is a separate setting from notification permissions.
+- `g27-22.iphone-mirroring-setup-authentication`: First connection may require the iPhone passcode and Trust This Computer/Allow accessory prompts. The user chooses Ask Every Time or Authenticate Automatically; notification permission is a separate opt-in.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).

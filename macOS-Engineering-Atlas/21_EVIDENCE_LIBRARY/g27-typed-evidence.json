@@ -4,8 +4,8 @@
   "classification_note": "Provisional, nonexclusive evidence requirements assigned by family plus explicit overrides; requires record-by-record review. NOT_PRIMARY_EVIDENCE is not an assertion that visual material cannot exist.",
   "stats": {
     "component_count": 390,
-    "claims": 111,
-    "components_with_new_claims": 123,
+    "claims": 162,
+    "components_with_new_claims": 140,
     "required_evidence_counts": {
       "visual": 260,
       "behavior": 321,
@@ -1774,6 +1774,737 @@
       "value": null,
       "reference_measurement": null,
       "scope": "macOS 27.2.1 baseline; macOS 27.3+ future features explicitly gated"
+    },
+    {
+      "id": "g27-22.continuity-feature-prerequisites",
+      "source_id": "g27-22.support-continuity-matrix",
+      "locator": "Feature-specific eligibility",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.continuity",
+        "ecosystem.apple-account"
+      ],
+      "statement": "Continuity is a family of independent features, not one universal compatibility switch. Device generation, OS version, account identity, radio state, proximity, region, carrier plan and per-feature settings must be evaluated separately.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.handoff-entry-points",
+      "source_id": "g27-22.support-handoff",
+      "locator": "Handoff discovery and entry",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.handoff",
+        "ecosystem.continuity",
+        "shell.dock"
+      ],
+      "statement": "When a supported activity is available nearby, the Handoff affordance appears at the Dock's right end (or bottom when Dock is vertical); Command-Tab can switch to the app carrying the activity. On iPhone it appears in the App Switcher; on iPad at the Dock's right end.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.handoff-app-eligibility",
+      "source_id": "g27-22.support-handoff",
+      "locator": "Activity publication contract",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.handoff",
+        "ecosystem.continuity"
+      ],
+      "statement": "Handoff is app-activity-driven, not a generic remote desktop. Apps must publish eligible NSUserActivity; eligibility, expiration and handoff failure are explicit API states. Unsupported apps do not gain continuation merely because devices share an account.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.universal-clipboard-lifetime",
+      "source_id": "g27-22.support-universal-clipboard-overview",
+      "locator": "Universal Clipboard lifetime and payload scope",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.universal-clipboard",
+        "ecosystem.continuity"
+      ],
+      "statement": "Universal Clipboard behaves like ordinary copy/paste across eligible nearby Apple devices; copied content is available only for a short time. Text and media sharing is distinct from whole-file Mac-to-Mac transfer, which has a separate minimum OS requirement.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.airdrop-encryption-range",
+      "source_id": "g27-22.support-airdrop",
+      "locator": "AirDrop transport and consent",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.airdrop",
+        "ecosystem.continuity"
+      ],
+      "statement": "AirDrop transfers are encrypted and the recipient can accept or decline. Both radios must be enabled and devices ordinarily within 10 m; after a transfer is initiated, it can continue over the internet if Bluetooth or Wi-Fi range is left.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.airdrop-code-30-day",
+      "source_id": "g27-22.support-airdrop",
+      "locator": "AirDrop non-contact verification",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.airdrop",
+        "ecosystem.apple-account"
+      ],
+      "statement": "On macOS 26.2 or later, an unknown sender may be required to enter an AirDrop code generated by the receiver. After successful approval, the sender is remembered for 30 days; the receiver can revoke that trust via Contacts > Other Known > Forget This Person.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.airdrop-accept-destination",
+      "source_id": "g27-22.support-airdrop",
+      "locator": "AirDrop acceptance and save destination",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.airdrop",
+        "app.finder"
+      ],
+      "statement": "Devices signed in to the same Apple Account automatically accept and save transfers. Other transfers require explicit acceptance. The destination depends on item type and receiving app; if AirDrop is open in Finder, the accept/decline prompt appears in Finder rather than Notification Center.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.airdrop-transfer-choice",
+      "source_id": "g27-22.support-airdrop",
+      "locator": "AirDrop versus sync",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.airdrop",
+        "ecosystem.icloud",
+        "fs.icloud-drive"
+      ],
+      "statement": "Apple positions AirDrop for a small selection of files; many-file transfers should use device sync or iCloud. A file transfer is not equivalent to a continuously synchronized shared folder.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.airdrop-performance-qualitative",
+      "source_id": "g27-22.review-macstories",
+      "locator": "Qualitative performance report",
+      "kind": "SECONDARY_REVIEW",
+      "components": [
+        "ecosystem.airdrop"
+      ],
+      "statement": "A macOS 27 review reports much faster multi-image AirDrop transfers than earlier releases, but publishes no controlled throughput, latency, file-size matrix or exact 27.2.1 capture. Treat this as a qualitative lead, not a benchmark number.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.universal-control-topology",
+      "source_id": "g27-22.support-universal-control-overview",
+      "locator": "Universal Control device topology",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.universal-control",
+        "ecosystem.continuity",
+        "hw.external-displays"
+      ],
+      "statement": "Universal Control can connect one Mac to up to two other nearby Mac/iPad devices. Each device retains its own display and apps; the pointer crosses display boundaries and the Mac keyboard/mouse can type, drag and drop across devices.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.universal-control-reconnect",
+      "source_id": "g27-22.support-universal-control",
+      "locator": "Universal Control connection lifecycle",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.universal-control",
+        "app.system-settings"
+      ],
+      "statement": "Devices must be awake and unlocked to establish a session. After setup, eligible nearby devices can automatically reconnect; Advanced settings separately control automatic reconnect, pointer/keyboard sharing and push-through at screen edges.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-vs-universal-control",
+      "source_id": "g27-22.support-sidecar-mac",
+      "locator": "Sidecar versus Universal Control",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "ecosystem.universal-control",
+        "hw.external-displays"
+      ],
+      "statement": "Sidecar makes the iPad an external Mac display (extend or mirror); Universal Control leaves iPad apps on the iPad and shares Mac input. These are different display and input topologies and must not be merged into one mode.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-direct-touch-27",
+      "source_id": "g27-22.support-sidecar-ipad-27",
+      "locator": "Sidecar direct touch in macOS 27",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "hw.external-displays"
+      ],
+      "statement": "With macOS 27 and iPadOS 27, Sidecar adds expanded finger touch interaction with Mac windows and menus on the iPad. Earlier behavior centered on Apple Pencil, pointer devices and a limited set of gestures; this is a versioned change, not a universal older-build capability.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-gesture-recognizers",
+      "source_id": "g27-22.developer-sidecar-touch",
+      "locator": "Sidecar touch developer input contract",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "input.gesture-thresholds"
+      ],
+      "statement": "Apple's TN3212 identifies gesture recognizers as the supported path for iPadOS 27 Sidecar touch. Code relying on tracking loops or mouseDown/mouseDragged/mouseUp requires review; do not assume synthesized mouse events cover every touch gesture.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-resize",
+      "source_id": "g27-22.support-iphone-mirroring-iphone",
+      "locator": "Resizable iPhone Mirroring windows",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "window.resize",
+        "window.title-bar"
+      ],
+      "statement": "macOS 27 supports resizing the iPhone Mirroring window for compatible iOS 27 devices/apps. Some apps adapt their layouts; others scale. App sizes can be remembered per app. View presets can restore iPhone size or choose actual/zoomed sizes.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-eligibility",
+      "source_id": "g27-22.support-continuity-matrix",
+      "locator": "iPhone Mirroring eligibility",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "ecosystem.apple-account"
+      ],
+      "statement": "The iPhone must be nearby and locked, both devices need Wi-Fi/Bluetooth and the same Apple Account, and the published proximity limit is 10 m. General feature support and the newer resizing capability have different OS/model requirements.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-exclusions",
+      "source_id": "g27-22.support-iphone-mirroring-iphone",
+      "locator": "iPhone Mirroring privacy and feature exclusions",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "ecosystem.continuity-camera",
+        "ecosystem.airplay",
+        "hw.camera"
+      ],
+      "statement": "The mirrored session does not expose iPhone camera or microphone. Some Continuity features, including Continuity Camera and AirPlay, are unavailable on the Mac while iPhone Mirroring is active; DRM providers may separately restrict video playback.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.continuity-camera-modes",
+      "source_id": "g27-22.support-continuity-camera",
+      "locator": "Continuity Camera modes and trust",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.continuity-camera",
+        "hw.camera",
+        "app.system-settings"
+      ],
+      "statement": "Treat webcam/microphone streaming separately from taking a photo or scanning a document into a Mac app. Wireless use requires nearby devices, Wi-Fi/Bluetooth and the same Apple Account; USB may require Trust This Computer/Allow accessory. Some microphone use cases require a stationary landscape iPhone with its screen off.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.airplay-receiver-authorization",
+      "source_id": "g27-22.support-airplay",
+      "locator": "AirPlay Receiver policy",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.airplay",
+        "app.system-settings"
+      ],
+      "statement": "AirPlay Receiver is a distinct Mac setting. The receiver can allow the current Apple Account user, anyone on the same network or everyone; a password can be required. Discovery, authorization and an active stream are separate states.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.icloud-drive-sync-state",
+      "source_id": "g27-22.support-icloud-drive",
+      "locator": "iCloud Drive sync and local availability",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.icloud",
+        "fs.icloud-drive",
+        "app.finder"
+      ],
+      "statement": "iCloud Drive requires the same Apple Account and Sync this Mac. Finder exposes sync status. Turning iCloud Drive off on one device means that device's documents/data are not kept current; an item appearing in Finder does not prove its full bytes are local.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.icloud-desktop-documents-delete",
+      "source_id": "g27-22.support-icloud-desktop-docs",
+      "locator": "Desktop/Documents migration and deletion",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.icloud",
+        "fs.icloud-drive",
+        "fs.trash"
+      ],
+      "statement": "Enabling Desktop & Documents moves those folders into iCloud Drive. Deleting a synced item on one device deletes it across devices using that account; Recently Deleted retains it for 30 days. Remove Download frees local storage without deleting the cloud item.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.icloud-optimization-quota",
+      "source_id": "g27-22.support-icloud-drive",
+      "locator": "iCloud storage optimization and quota",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.icloud",
+        "fs.icloud-drive",
+        "app.system-settings"
+      ],
+      "statement": "Optimize Mac Storage can keep older documents in iCloud when space is needed while retaining full local contents when space is available. If iCloud storage is full, a new document can remain on the Mac and upload when space becomes available. Third-party sync of Desktop/Documents can conflict with Apple's folder migration.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.icloud-sharing-permissions",
+      "source_id": "g27-22.support-icloud-share",
+      "locator": "iCloud Drive collaboration permissions",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.icloud",
+        "fs.icloud-drive",
+        "app.finder",
+        "ecosystem.apple-account"
+      ],
+      "statement": "Shared files/folders distinguish Only Invited People from Anyone with the Link, Can View Only from Can Make Changes, and whether participants may add others. Stop sharing revokes access to the shared source, but a participant's independent copy may remain accessible.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.autounlock-prerequisites",
+      "source_id": "g27-22.support-autounlock",
+      "locator": "Apple Watch Auto Unlock prerequisites",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.apple-account",
+        "ecosystem.continuity",
+        "security.authentication-dialogs"
+      ],
+      "statement": "Auto Unlock requires a compatible Mac, same Apple Account with two-factor authentication, Wi-Fi/Bluetooth, an Apple Watch passcode, and a watch that is on-wrist and unlocked. This is a wake/unlock convenience, not a replacement for FileVault or local account authentication.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.instant-hotspot-carrier-gate",
+      "source_id": "g27-22.support-continuity-matrix",
+      "locator": "Instant Hotspot carrier and device gate",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.instant-hotspot",
+        "ecosystem.continuity"
+      ],
+      "statement": "Instant Hotspot connects an eligible Apple device to an iPhone/iPad Personal Hotspot without manually entering a password, but the provider device still needs an activated carrier plan that includes Personal Hotspot.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless a feature's explicit minimum-version or inherited 26.2+ rule is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.autounlock-legacy-watch-compatibility",
+      "source_id": "g27-22.support-continuity-matrix",
+      "locator": "Legacy Auto Unlock compatibility",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.apple-account",
+        "ecosystem.continuity"
+      ],
+      "statement": "General Auto Unlock is listed at macOS High Sierra 10.13+ and watchOS 3+; Apple Watch Series 2 and earlier can use Auto Unlock with macOS Sierra 10.12+. Approving Mac administrator-password requests additionally requires watchOS 6+ and macOS Catalina 10.15+.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.universal-control-2015-imac-compatibility",
+      "source_id": "g27-22.support-continuity-matrix",
+      "locator": "Universal Control Mac model exception",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.universal-control",
+        "hw.external-displays"
+      ],
+      "statement": "The Universal Control Mac list includes iMac and iMac Pro introduced in 2017 or later, plus the 27-inch Retina 5K iMac (Late 2015); other Macs are 2016+ except the 13-inch MacBook Air (2017).",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-window-presets",
+      "source_id": "g27-22.support-iphone-mirroring-mac",
+      "locator": "iPhone Mirroring window size controls",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "window.resize",
+        "window.title-bar"
+      ],
+      "statement": "The View menu offers iPhone Size, Actual Size, Zoom In and Zoom Out; keyboard shortcuts include Command-plus, Command-minus and Command-0 for size presets, with Command-9 returning to iPhone Size. Apps can reopen at their last resized size.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-notifications-distance",
+      "source_id": "g27-22.support-iphone-notifications-live-activities",
+      "locator": "Mirroring versus notification reachability",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "shell.menu-bar"
+      ],
+      "statement": "Interactive iPhone Mirroring requires the iPhone nearby and locked. Mirrored iPhone notifications can still appear when the iPhone is not nearby, provided the iPhone is powered on; notification mirroring is a separate service state.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-multiple-devices",
+      "source_id": "g27-22.support-iphone-notifications-live-activities",
+      "locator": "Multiple paired iPhones, one active session",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "app.system-settings"
+      ],
+      "statement": "A Mac can be configured with more than one iPhone for Mirroring, but only one iPhone can be connected at a time. Device selection is a separate setting from notification permissions.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-region-gate",
+      "source_id": "g27-22.support-iphone-mirroring-iphone",
+      "locator": "iPhone Mirroring region and local-network gates",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "ecosystem.continuity"
+      ],
+      "statement": "Apple's current support guide states that iPhone Mirroring is unavailable in the European Union at the time of publication and that VPN configurations blocking local networking can interfere. Region availability is mutable and must be rechecked at deployment time.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-indirect-input-event-types",
+      "source_id": "g27-22.developer-iphone-mirroring-tn3210",
+      "locator": "Indirect input event mapping",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "input.gesture-thresholds"
+      ],
+      "statement": "iPhone Mirroring maps Mac trackpad/mouse interaction to iPad-style indirect input: scroll uses UIEvent.EventType.scroll and pinch/rotate use UIEvent.EventType.transform. Trackpad/Magic Mouse scroll is continuous; a physical scroll-wheel mouse produces discrete scroll events.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-indirect-input-gestures",
+      "source_id": "g27-22.developer-iphone-mirroring-tn3210",
+      "locator": "UIKit indirect-input recognizer contract",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "input.gesture-thresholds"
+      ],
+      "statement": "Apps must support indirect input. Apple documents UIApplicationSupportsIndirectInputEvents and built-in UIPinchGestureRecognizer, UIRotationGestureRecognizer and UIPanGestureRecognizer with allowedScrollTypesMask for continuous trackpad versus discrete wheel input.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-custom-sheet-popover",
+      "source_id": "g27-22.developer-iphone-mirroring-tn3210",
+      "locator": "Mirroring sheet and popover dismissal",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "window.sheets",
+        "window.popovers"
+      ],
+      "statement": "Custom sheets and popovers may not dismiss correctly with trackpad or mouse scrolling. Prefer system UISheetPresentationController or SwiftUI sheet; custom UIPanGestureRecognizer implementations should set allowedScrollTypesMask to .continuous or .all as appropriate.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-game-pointer",
+      "source_id": "g27-22.developer-iphone-mirroring-tn3210",
+      "locator": "Game pointer input in iPhone Mirroring",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring"
+      ],
+      "statement": "Pointer events introduced for indirect input do not support ordinary responder-based delivery for games. Apple directs game developers to Game Controller and GCMouse for pointer support rather than relying only on gesture recognizers.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-biometric-companion",
+      "source_id": "g27-22.developer-iphone-mirroring-tn3210",
+      "locator": "Biometric authentication during Mirroring",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "ecosystem.apple-account",
+        "security.authentication-dialogs"
+      ],
+      "statement": "The iPhone's Face ID and Touch ID sensors are not accessible from the Mac Mirroring session. Apps that need biometric-gated actions should use companion-device authentication policies or companion-enabled Keychain access rather than assuming the iPhone sensor is forwarded.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-drag-drop",
+      "source_id": "g27-22.developer-iphone-mirroring-tn3210",
+      "locator": "Mirroring drag-and-drop boundary",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "app.finder"
+      ],
+      "statement": "Supported apps can transfer files, photos and videos between Mac and iPhone by dragging into or out of the Mirroring window. This is an app-supported transfer path, not a guarantee that every app exposes arbitrary filesystem access.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-app-adaptivity",
+      "source_id": "g27-22.developer-iphone-mirroring-tn3210",
+      "locator": "Resizable scene and layout contract",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "window.resize",
+        "window.title-bar"
+      ],
+      "statement": "iOS 27 apps running in resizable iPhone Mirroring environments must adapt to changing scene bounds. Do not hard-code portrait orientation, device idiom or UIScreen.main as the scene's active display; use scene/window geometry, size classes and current traits.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-setup-authentication",
+      "source_id": "g27-22.support-iphone-mirroring-iphone",
+      "locator": "Mirroring first-use authentication choices",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "ecosystem.apple-account",
+        "app.system-settings"
+      ],
+      "statement": "First connection may require the iPhone passcode and Trust This Computer/Allow accessory prompts. The user chooses Ask Every Time or Authenticate Automatically; notification permission is a separate opt-in.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-live-activities",
+      "source_id": "g27-22.support-iphone-notifications-live-activities",
+      "locator": "Live Activities and notification surface",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "shell.menu-bar"
+      ],
+      "statement": "Live Activities from iPhone appear in the Mac menu bar; selecting one can open the related app in iPhone Mirroring. Live Activities require macOS Tahoe 26 or later, while basic iPhone Mirroring begins at macOS Sequoia 15.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-touch-event-routing",
+      "source_id": "g27-22.developer-sidecar-touch",
+      "locator": "Sidecar touch does not enter the mouse responder path",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "input.gesture-thresholds"
+      ],
+      "statement": "Direct Sidecar touch is delivered only through gesture recognizers. AppKit does not send these touches through the responder chain, local/global event monitors, NSApp or sendEvent; keyboard and scroll-wheel input retain their normal paths.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-hit-testing",
+      "source_id": "g27-22.developer-sidecar-touch",
+      "locator": "Sidecar gesture recognizer hit-testing order",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "input.gesture-thresholds"
+      ],
+      "statement": "AppKit gathers candidate recognizers from the hit-tested topmost sibling view up to the window when a touch begins. A transparent overlay or covering view can prevent an underlying recognizer from being gathered; view hierarchy and hitTest behavior therefore affect touch.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-gesture-lifecycle",
+      "source_id": "g27-22.developer-sidecar-touch",
+      "locator": "Sidecar recognizer cancellation and terminal states",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "input.gesture-thresholds"
+      ],
+      "statement": "Custom recognizers must handle cancellation and transition to ended, failed or cancelled. A recognizer left active can block later recognizers. Prefer built-in NSClick, NSPress, NSPan, NSMagnification and NSRotation recognizers when they fit.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-scroll-coordination",
+      "source_id": "g27-22.developer-sidecar-touch",
+      "locator": "Sidecar touch and scroll arbitration",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "input.gesture-thresholds"
+      ],
+      "statement": "A touch recognizer that should yield to scrolling must opt into cancellability by scroll gesture. AppKit's exclusive gesture behavior, recognizer gathering and scrolling relationships must be tested together rather than assuming iOS gesture arbitration.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-touch-capability-detection",
+      "source_id": "g27-22.developer-sidecar-touch",
+      "locator": "Sidecar touch-capability detection scope",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "hw.external-displays"
+      ],
+      "statement": "With a touch-capable Sidecar display connected, macOS 27's touch-capability query can report touch support for all displays, not only the Sidecar display. Avoid using a per-display boolean as a guarantee that every screen has a physical touch panel.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.sidecar-third-party-framework-emulation",
+      "source_id": "g27-22.developer-sidecar-touch",
+      "locator": "Sidecar third-party framework mouse emulation",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.sidecar",
+        "input.gesture-thresholds"
+      ],
+      "statement": "For non-touch-native embedded UI frameworks, AppKit can emulate mouse input from taps, pans, long presses, pinch and rotation. Apps adopting native touch can declare NSIsTouchNative to disable extra mouse emulation; test this boundary to avoid duplicate input.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.ios27-mirroring-release-regressions",
+      "source_id": "g27-22.developer-ios27-release-notes",
+      "locator": "iOS 27 point-release resize regression history",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.iphone-mirroring",
+        "window.resize"
+      ],
+      "statement": "Apple's iOS 27 release notes record resolved Mirroring issues involving resize after Home, app restart/freeze and iPhone Mini resizing. Treat these as point-release QA history, not current 27.2.1 defects unless reproduced on that exact build.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.instant-hotspot-provider-models",
+      "source_id": "g27-22.support-continuity-matrix",
+      "locator": "Instant Hotspot provider-device model floor",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.instant-hotspot",
+        "ecosystem.continuity"
+      ],
+      "statement": "The hotspot provider may be iPhone 5+ or supported cellular iPad: iPad Pro all, iPad 4+, iPad Air all and iPad mini all. The provider must have an activated carrier plan with Personal Hotspot; the Mac connecting device has its own model floor.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.airplay-legacy-device-resolution",
+      "source_id": "g27-22.support-continuity-matrix",
+      "locator": "AirPlay lower-resolution compatibility fallback",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.airplay",
+        "hw.external-displays"
+      ],
+      "statement": "Older iPhone, iPad and Mac models may still AirPlay to Mac at lower video resolutions when AirPlay Receiver is enabled and Allow AirPlay for is set to Everyone or Anyone on the Same Network.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.airdrop-no-wifi-network",
+      "source_id": "g27-22.apple-continuity-overview",
+      "locator": "AirDrop does not require a shared Wi-Fi network",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.airdrop",
+        "ecosystem.continuity"
+      ],
+      "statement": "AirDrop can work without a shared Wi-Fi network, but Wi-Fi and Bluetooth radios still need to be enabled. Do not confuse absence of a Wi-Fi access point with Wi-Fi radio disabled.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-22.handoff-facetime-version-floor",
+      "source_id": "g27-22.support-continuity-matrix",
+      "locator": "FaceTime Handoff version floor",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ecosystem.handoff",
+        "ecosystem.continuity"
+      ],
+      "statement": "Generic Handoff is listed from iOS 8 and OS X Yosemite, but handing off a FaceTime call requires iOS/iPadOS 16+ and macOS Ventura 13+.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
     }
   ],
   "components": [
@@ -2272,18 +3003,20 @@
       "claim_ids": [
         "g27-14.status-focus",
         "g27-18.apple-kit",
-        "g27-18.materials",
-        "g27-18.layout",
         "g27-18.capture-automation",
+        "g27-18.layout",
+        "g27-18.materials",
         "g27-19.show-borders",
-        "g27-19.toolbar-layout-groups",
         "g27-19.toolbar-appearance",
+        "g27-19.toolbar-layout-groups",
+        "g27-20.app-menu-structure",
+        "g27-20.fullscreen-presentation",
+        "g27-20.menu-bar-extras",
         "g27-20.menu-bar-order",
         "g27-20.menu-title-space",
-        "g27-20.app-menu-structure",
-        "g27-20.menu-bar-extras",
-        "g27-20.fullscreen-presentation",
-        "g27-21.control-center-privacy-indicators"
+        "g27-21.control-center-privacy-indicators",
+        "g27-22.iphone-mirroring-live-activities",
+        "g27-22.iphone-mirroring-notifications-distance"
       ],
       "visual_ids": [
         "menus",
@@ -2294,7 +3027,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "iphone-live-activity-menu-tahoe26"
+      ],
       "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
@@ -2387,11 +3122,12 @@
       "claim_ids": [
         "g27-18.editorial-comparisons",
         "g27-20.fullscreen-presentation",
-        "g27-21.dock-preferences",
-        "g27-21.dock-tile-contract",
         "g27-21.dock-menu",
+        "g27-21.dock-preferences",
         "g27-21.dock-running-recents",
-        "g27-21.system-ui-integration-boundary"
+        "g27-21.dock-tile-contract",
+        "g27-21.system-ui-integration-boundary",
+        "g27-22.handoff-entry-points"
       ],
       "visual_ids": [
         "dock-background",
@@ -3689,18 +4425,21 @@
       "claim_ids": [
         "g27-14.scroll-edge",
         "g27-18.capture-automation",
+        "g27-18.editorial-comparisons",
         "g27-18.naturo-limit",
         "g27-18.web-scanner-limit",
-        "g27-18.editorial-comparisons",
-        "g27-19.window-radius",
+        "g27-19.rtl-titlebar",
         "g27-19.show-borders",
+        "g27-19.splitview-separator",
+        "g27-19.toolbar-appearance",
         "g27-19.toolbar-layout-groups",
         "g27-19.toolbar-overflow",
-        "g27-19.toolbar-appearance",
-        "g27-19.window-titlebar-api",
         "g27-19.toolbar-style-enum",
-        "g27-19.splitview-separator",
-        "g27-19.rtl-titlebar"
+        "g27-19.window-radius",
+        "g27-19.window-titlebar-api",
+        "g27-22.iphone-mirroring-app-adaptivity",
+        "g27-22.iphone-mirroring-resize",
+        "g27-22.iphone-mirroring-window-presets"
       ],
       "visual_ids": [
         "finder-windows"
@@ -3781,10 +4520,14 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
+        "g27-19.sidebar-sizing-behavior",
+        "g27-19.toolbar-item-groups",
         "g27-19.toolbar-overflow",
         "g27-19.window-titlebar-api",
-        "g27-19.sidebar-sizing-behavior",
-        "g27-19.toolbar-item-groups"
+        "g27-22.ios27-mirroring-release-regressions",
+        "g27-22.iphone-mirroring-app-adaptivity",
+        "g27-22.iphone-mirroring-resize",
+        "g27-22.iphone-mirroring-window-presets"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
@@ -3955,9 +4698,10 @@
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
         "g27-14.graceful-quit",
-        "g27-17.save-panel",
         "g27-17.disclosure",
-        "g27-19.window-radius"
+        "g27-17.save-panel",
+        "g27-19.window-radius",
+        "g27-22.iphone-mirroring-custom-sheet-popover"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
@@ -3999,7 +4743,8 @@
       "claim_ids": [
         "g27-17.popover",
         "g27-19.window-radius",
-        "g27-20.menubarextra-scenes"
+        "g27-20.menubarextra-scenes",
+        "g27-22.iphone-mirroring-custom-sheet-popover"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
@@ -4881,7 +5626,16 @@
         "instrumented"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.iphone-mirroring-indirect-input-event-types",
+        "g27-22.iphone-mirroring-indirect-input-gestures",
+        "g27-22.sidecar-gesture-lifecycle",
+        "g27-22.sidecar-gesture-recognizers",
+        "g27-22.sidecar-hit-testing",
+        "g27-22.sidecar-scroll-coordination",
+        "g27-22.sidecar-third-party-framework-emulation",
+        "g27-22.sidecar-touch-event-routing"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
@@ -5120,26 +5874,30 @@
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
         "g27-14.sidebar",
-        "g27-17.save-panel",
         "g27-17.outline",
-        "g27-18.layout",
+        "g27-17.save-panel",
         "g27-18.capture-automation",
-        "g27-18.web-scanner-limit",
         "g27-18.editorial-comparisons",
+        "g27-18.layout",
+        "g27-18.web-scanner-limit",
         "g27-19.liquid-glass-diffusion",
+        "g27-19.sidebar-background-extension",
         "g27-19.sidebar-edge-accent",
-        "g27-19.toolbar-scroll-edge",
+        "g27-19.sidebar-sizing-behavior",
+        "g27-19.toolbar-item-groups",
         "g27-19.toolbar-layout-groups",
         "g27-19.toolbar-overflow",
+        "g27-19.toolbar-scroll-edge",
         "g27-19.toolbar-style-enum",
-        "g27-19.sidebar-sizing-behavior",
-        "g27-19.sidebar-background-extension",
-        "g27-19.toolbar-item-groups",
         "g27-20.app-menu-structure",
         "g27-20.file-view-window-menus",
         "g27-21.dock-menu",
         "g27-21.spotlight-browse-modes",
-        "g27-21.spotlight-private-index"
+        "g27-21.spotlight-private-index",
+        "g27-22.airdrop-accept-destination",
+        "g27-22.icloud-drive-sync-state",
+        "g27-22.icloud-sharing-permissions",
+        "g27-22.iphone-mirroring-drag-drop"
       ],
       "visual_ids": [
         "finder-windows",
@@ -5851,10 +6609,16 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-21.dock-preferences",
         "g27-21.control-center-customization",
+        "g27-21.dock-preferences",
         "g27-21.notification-settings-privacy",
-        "g27-21.notification-summary-language-gate"
+        "g27-21.notification-summary-language-gate",
+        "g27-22.airplay-receiver-authorization",
+        "g27-22.continuity-camera-modes",
+        "g27-22.icloud-optimization-quota",
+        "g27-22.iphone-mirroring-multiple-devices",
+        "g27-22.iphone-mirroring-setup-authentication",
+        "g27-22.universal-control-reconnect"
       ],
       "visual_ids": [
         "glass",
@@ -6566,7 +7330,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.icloud-desktop-documents-delete"
+      ],
       "visual_ids": [
         "gallery-027"
       ],
@@ -6812,14 +7578,22 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.airdrop-transfer-choice",
+        "g27-22.icloud-desktop-documents-delete",
+        "g27-22.icloud-drive-sync-state",
+        "g27-22.icloud-optimization-quota",
+        "g27-22.icloud-sharing-permissions"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "icloud-settings-tahoe26"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -7360,7 +8134,13 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.m6-display"
+        "g27-14.m6-display",
+        "g27-22.airplay-legacy-device-resolution",
+        "g27-22.sidecar-direct-touch-27",
+        "g27-22.sidecar-touch-capability-detection",
+        "g27-22.sidecar-vs-universal-control",
+        "g27-22.universal-control-2015-imac-compatibility",
+        "g27-22.universal-control-topology"
       ],
       "visual_ids": [
         "displays",
@@ -7456,7 +8236,10 @@
         "instrumented"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.continuity-camera-modes",
+        "g27-22.iphone-mirroring-exclusions"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
@@ -7843,7 +8626,10 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.autounlock-prerequisites",
+        "g27-22.iphone-mirroring-biometric-companion"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "OPEN",
@@ -7916,7 +8702,21 @@
         "architecture"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.airdrop-encryption-range",
+        "g27-22.airdrop-no-wifi-network",
+        "g27-22.autounlock-legacy-watch-compatibility",
+        "g27-22.autounlock-prerequisites",
+        "g27-22.continuity-feature-prerequisites",
+        "g27-22.handoff-app-eligibility",
+        "g27-22.handoff-entry-points",
+        "g27-22.handoff-facetime-version-floor",
+        "g27-22.instant-hotspot-carrier-gate",
+        "g27-22.instant-hotspot-provider-models",
+        "g27-22.iphone-mirroring-region-gate",
+        "g27-22.universal-clipboard-lifetime",
+        "g27-22.universal-control-topology"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "OPEN",
@@ -7933,14 +8733,20 @@
         "architecture"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.handoff-app-eligibility",
+        "g27-22.handoff-entry-points",
+        "g27-22.handoff-facetime-version-floor"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "handoff-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -7950,14 +8756,18 @@
         "architecture"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.universal-clipboard-lifetime"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "universal-clipboard-transfer-ventura"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -7968,14 +8778,24 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.airdrop-accept-destination",
+        "g27-22.airdrop-code-30-day",
+        "g27-22.airdrop-encryption-range",
+        "g27-22.airdrop-no-wifi-network",
+        "g27-22.airdrop-performance-qualitative",
+        "g27-22.airdrop-transfer-choice"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "airdrop-marketing",
+        "airdrop-support-guide"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -7985,14 +8805,20 @@
         "architecture"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.airplay-legacy-device-resolution",
+        "g27-22.airplay-receiver-authorization",
+        "g27-22.iphone-mirroring-exclusions"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "airplay-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8003,14 +8829,29 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.sidecar-direct-touch-27",
+        "g27-22.sidecar-gesture-lifecycle",
+        "g27-22.sidecar-gesture-recognizers",
+        "g27-22.sidecar-hit-testing",
+        "g27-22.sidecar-scroll-coordination",
+        "g27-22.sidecar-third-party-framework-emulation",
+        "g27-22.sidecar-touch-capability-detection",
+        "g27-22.sidecar-touch-event-routing",
+        "g27-22.sidecar-vs-universal-control"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "sidecar-macos15-hero",
+        "sidecar-touch-g27",
+        "sidecar-window-move-sequoia",
+        "universal-control-sidecar-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8020,14 +8861,23 @@
         "architecture"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.sidecar-vs-universal-control",
+        "g27-22.universal-control-2015-imac-compatibility",
+        "g27-22.universal-control-reconnect",
+        "g27-22.universal-control-topology"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "universal-control-hero-ventura",
+        "universal-control-pointer-push-ventura",
+        "universal-control-sidecar-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8038,7 +8888,25 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.ios27-mirroring-release-regressions",
+        "g27-22.iphone-mirroring-app-adaptivity",
+        "g27-22.iphone-mirroring-biometric-companion",
+        "g27-22.iphone-mirroring-custom-sheet-popover",
+        "g27-22.iphone-mirroring-drag-drop",
+        "g27-22.iphone-mirroring-eligibility",
+        "g27-22.iphone-mirroring-exclusions",
+        "g27-22.iphone-mirroring-game-pointer",
+        "g27-22.iphone-mirroring-indirect-input-event-types",
+        "g27-22.iphone-mirroring-indirect-input-gestures",
+        "g27-22.iphone-mirroring-live-activities",
+        "g27-22.iphone-mirroring-multiple-devices",
+        "g27-22.iphone-mirroring-notifications-distance",
+        "g27-22.iphone-mirroring-region-gate",
+        "g27-22.iphone-mirroring-resize",
+        "g27-22.iphone-mirroring-setup-authentication",
+        "g27-22.iphone-mirroring-window-presets"
+      ],
       "visual_ids": [
         "gallery-064",
         "gallery-065"
@@ -8048,7 +8916,11 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "iphone-live-activity-menu-tahoe26",
+        "iphone-mirroring-g27",
+        "iphone-notifications-tahoe26"
+      ],
       "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
@@ -8058,14 +8930,19 @@
         "architecture"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.continuity-camera-modes",
+        "g27-22.iphone-mirroring-exclusions"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "OPEN",
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "continuity-camera-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8075,7 +8952,10 @@
         "architecture"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.instant-hotspot-carrier-gate",
+        "g27-22.instant-hotspot-provider-models"
+      ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
       "architecture_requirement": "OPEN",
@@ -8093,7 +8973,13 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.airdrop-transfer-choice",
+        "g27-22.icloud-desktop-documents-delete",
+        "g27-22.icloud-drive-sync-state",
+        "g27-22.icloud-optimization-quota",
+        "g27-22.icloud-sharing-permissions"
+      ],
       "visual_ids": [
         "gallery-149"
       ],
@@ -8102,7 +8988,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "icloud-settings-tahoe26"
+      ],
       "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
@@ -8113,7 +9001,16 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-22.airdrop-code-30-day",
+        "g27-22.autounlock-legacy-watch-compatibility",
+        "g27-22.autounlock-prerequisites",
+        "g27-22.continuity-feature-prerequisites",
+        "g27-22.icloud-sharing-permissions",
+        "g27-22.iphone-mirroring-biometric-companion",
+        "g27-22.iphone-mirroring-eligibility",
+        "g27-22.iphone-mirroring-setup-authentication"
+      ],
       "visual_ids": [
         "gallery-125"
       ],

@@ -59,7 +59,7 @@ class SourceFederation(unittest.TestCase):
             self.assertEqual(row["reference_build_capture"],"MISSING")
             self.assertEqual(row["behavior_measurement"],"OPEN")
             self.assertEqual(row["implementation_acceptance"],"OPEN")
-            expected_audit="DIRECT_EDITORIAL_IMAGE_UNCALIBRATED" if any(v["access"]=="DIRECT_IMAGE_INSPECTED" for v in expected) else "OFFICIAL_UI_KIT_PREVIEW_ONLY" if "apple-macos27-ui-kit-preview" in row["reference_assets"] else "EXTRACTED_ICON_PREVIEW_LINK_ONLY" if row["reference_assets"] else "UNVERIFIED_GALLERY_ROUTE_ONLY" if any(v["source_id"]=="gallery" for v in expected) else "MISSING"
+            expected_audit="DIRECT_EDITORIAL_IMAGE_UNCALIBRATED" if any(v["access"]=="DIRECT_IMAGE_INSPECTED" for v in expected) else "OFFICIAL_UI_KIT_PREVIEW_ONLY" if "apple-macos27-ui-kit-preview" in row["reference_assets"] else "EXTRACTED_ICON_PREVIEW_LINK_ONLY" if any("icon-" in x for x in row["reference_assets"]) else "UNVERIFIED_GALLERY_ROUTE_ONLY" if any(v["source_id"]=="gallery" for v in expected) else "MISSING"
             self.assertEqual(row["visual_audit_status"],expected_audit)
 
     def test_recount(self):

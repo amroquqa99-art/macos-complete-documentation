@@ -1634,6 +1634,267 @@
       "notes": "Live Activities appear in the Mac menu bar when mirrored from a nearby iPhone; creating Live Activities for Mac apps requires macOS 27.3 or later.",
       "accessed": "2026-12-01",
       "scope": "macOS 27.3+ only; outside inherited 27.2.1 baseline"
+    },
+    {
+      "id": "g27-22.support-continuity-matrix",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/108046",
+      "access": "DIRECT_TEXT",
+      "notes": "Apple's feature matrix lists device/OS minimums for AirDrop, AirPlay, Auto Unlock, Continuity Camera, Handoff, Instant Hotspot, iPhone Mirroring, Sidecar, Universal Clipboard and Universal Control.",
+      "accessed": "2026-12-01",
+      "scope": "Feature-specific minimum compatibility; not every model or region is eligible."
+    },
+    {
+      "id": "g27-22.support-airdrop",
+      "type": "support",
+      "url": "https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac",
+      "access": "DIRECT_TEXT",
+      "notes": "Encrypted transfers; Wi-Fi/Bluetooth; 10 m; same-account auto-accept; AirDrop code for noncontacts; 30-day known-person window; transfer may continue over internet after leaving radio range; destination behavior.",
+      "accessed": "2026-12-01",
+      "scope": "Current Mac User Guide; 26.2+ AirDrop code behavior is inherited by 27.2.1."
+    },
+    {
+      "id": "g27-22.support-handoff",
+      "type": "support",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/mchl732d3c0a/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Handoff icon appears in Dock or App Switcher; Command-Tab can switch to handoff app; supported-app and Wi-Fi/Bluetooth/account/proximity requirements.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-universal-clipboard",
+      "type": "support",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl70368996/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Universal Clipboard requirements; copied content is available for a short time; same Apple Account, Wi-Fi, Bluetooth, Handoff and proximity; small selections use case.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-universal-control",
+      "type": "support",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl412faecf/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Up to two other nearby Mac/iPad devices; independent screens/apps; pointer transition, drag/drop, keyboard input; Advanced toggles and automatic reconnect.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-sidecar-mac",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/102597",
+      "access": "DIRECT_TEXT",
+      "notes": "Direct Apple Support article: Sidecar display topology, window movement, gestures, Pencil, wired/wireless requirements and exact model compatibility.",
+      "accessed": "2026-12-01",
+      "scope": "General support article; older screenshots are not macOS 27 captures."
+    },
+    {
+      "id": "g27-22.support-sidecar-ipad-27",
+      "type": "support",
+      "url": "https://support.apple.com/guide/ipad/use-your-ipad-as-a-second-display-ipad2b1aa3be/27/ipados/27",
+      "access": "INDEXED",
+      "notes": "macOS 27 and iPadOS 27 Sidecar supports expanded direct touch interaction with Mac windows and menus; USB/wireless, same-account, Wi-Fi/Bluetooth/Handoff prerequisites.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 / iPadOS 27 user guide."
+    },
+    {
+      "id": "g27-22.developer-sidecar-touch",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/technotes/tn3212-adopting-gesture-recognizers-for-sidecar-touch-support",
+      "access": "INDEXED",
+      "notes": "TN3212 says gesture recognizers are the supported way to receive Sidecar iPadOS 27 touch; tracking loops and mouseDown/mouseDragged/mouseUp code require review.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 developer technote."
+    },
+    {
+      "id": "g27-22.support-iphone-mirroring-iphone",
+      "type": "support",
+      "url": "https://support.apple.com/guide/iphone/control-your-iphone-from-your-mac-iph505911a40/27/ios/27",
+      "access": "INDEXED",
+      "notes": "Locked nearby iPhone, same Apple Account, Wi-Fi/Bluetooth, 10 m; resize behavior, iOS 27 requirement and unsupported iPhone 11/12/13 and SE 2/3 models; camera/mic and AirPlay/Continuity Camera restrictions.",
+      "accessed": "2026-12-01",
+      "scope": "iOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-iphone-mirroring-mac",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl444d53a6/27/mac/27",
+      "access": "INDEXED",
+      "notes": "macOS 27 iPhone Mirroring menu, window sizing and app-adaptive layout controls.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-continuity-camera",
+      "type": "support",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl77879b8a/27/mac/27",
+      "access": "INDEXED",
+      "notes": "iPhone as Mac webcam or microphone; wireless/USB setup, trust prompts, landscape/stationary requirements for some microphone cases, disconnect behavior.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-airplay",
+      "type": "support",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchld7e543a0/27/mac/27",
+      "access": "INDEXED",
+      "notes": "AirPlay Receiver toggle; same network; Current User / Anyone on Same Network / Everyone access policies; optional password; stream/mirror/audio modes.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-icloud-drive",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchle5a61431/mac",
+      "access": "DIRECT_TEXT",
+      "notes": "Sync this Mac, Desktop & Documents, Optimize Mac Storage, Finder sync status, storage-full behavior and third-party folder-sync conflict.",
+      "accessed": "2026-12-01",
+      "scope": "Rolling Apple Support guide; verify UI labels against 27.2.1."
+    },
+    {
+      "id": "g27-22.support-icloud-desktop-docs",
+      "type": "support",
+      "url": "https://support.apple.com/en-us/109344",
+      "access": "INDEXED",
+      "notes": "Desktop and Documents move to iCloud Drive; deletion propagates across signed-in devices; Recently Deleted 30 days; Remove Download preserves cloud item; disabling feature creates local folders.",
+      "accessed": "2026-12-01",
+      "scope": "Published July 27, 2026; macOS 26 or later guidance."
+    },
+    {
+      "id": "g27-22.support-icloud-share",
+      "type": "support",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl91854a7a/27/mac/27",
+      "access": "INDEXED",
+      "notes": "iCloud Drive file/folder collaboration, invited-only or anyone-with-link, view/edit privileges, participant invitation permissions and stop-sharing behavior.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-icloud-storage",
+      "type": "support",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/sysp4ee93ca4/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Storage recommendations and Store in iCloud / Optimize Mac Storage behavior.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide."
+    },
+    {
+      "id": "g27-22.support-autounlock",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/guide/watch/apd4200675b8/27/watchos/27",
+      "access": "INDEXED",
+      "notes": "Auto Unlock requires compatible Mac, same Apple Account, two-factor authentication, Wi-Fi/Bluetooth, Apple Watch passcode and unlocked/on-wrist state.",
+      "accessed": "2026-12-01",
+      "scope": "watchOS 27 user guide."
+    },
+    {
+      "id": "g27-22.apple-continuity-overview",
+      "type": "official",
+      "url": "https://www.apple.com/macos/continuity/",
+      "access": "DIRECT_TEXT",
+      "notes": "Apple's overview describes Handoff, Universal Clipboard, Continuity Camera, iPhone Mirroring and AirDrop; linked official marketing images are concept references, not point-build captures.",
+      "accessed": "2026-12-01",
+      "scope": "Current Apple marketing overview; version/build of imagery not declared."
+    },
+    {
+      "id": "g27-22.developer-nsuseractivity",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/foundation/nsuseractivity",
+      "access": "INDEXED",
+      "notes": "NSUserActivity exposes isEligibleForHandoff, isEligibleForSearch, expirationDate and handoff error states.",
+      "accessed": "2026-12-01",
+      "scope": "Rolling Foundation API documentation."
+    },
+    {
+      "id": "g27-22.review-macstories",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-the-macstories-review/10/",
+      "access": "INDEXED",
+      "notes": "Reviewer reports noticeably faster AirDrop multi-image transfers and faster network folder browsing; no reproducible numeric benchmark or exact 27.2.1 build capture.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 release-era review; qualitative only."
+    },
+    {
+      "id": "g27-22.review-ars-iphone-mirroring",
+      "type": "independent-review",
+      "url": "https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/",
+      "access": "INDEXED",
+      "notes": "Reports resizable iPhone Mirroring apps, remembered app sizes and landscape/adaptive layouts; reviewer observation, not API guarantee.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 release-era review."
+    },
+    {
+      "id": "g27-22.review-macrumors-sidecar",
+      "type": "independent-review",
+      "url": "https://www.macrumors.com/2026/06/09/macos-27-brings-direct-touch-control-to-sidecar/",
+      "access": "INDEXED",
+      "notes": "Release-era report and screenshot of direct finger interaction with Mac UI through Sidecar.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 WWDC-era report; exact point build unknown."
+    },
+    {
+      "id": "g27-22.review-macrumors-iphone-mirroring",
+      "type": "independent-review",
+      "url": "https://forums.macrumors.com/threads/three-ways-macos-27-improves-iphone-mirroring.2484166/",
+      "access": "INDEXED",
+      "notes": "Release-era screenshot reference for the resizable iPhone Mirroring window; not a calibrated capture.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 release-era forum image reference; exact point build unknown."
+    },
+    {
+      "id": "g27-22.developer-iphone-mirroring-tn3210",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/technotes/tn3210-optimizing-your-app-for-iphone-mirroring",
+      "access": "INDEXED",
+      "notes": "TN3210 indirect input, custom sheets/popovers, games, companion biometrics and drag/drop for iPhone Mirroring.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Developer TN3210; macOS 27/iOS 27 app-compatibility guidance"
+    },
+    {
+      "id": "g27-22.developer-ios27-release-notes",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes",
+      "access": "INDEXED",
+      "notes": "Release notes list resolved iPhone Mirroring resize and restart regressions; keep them as historical QA leads.",
+      "accessed": "2026-12-01",
+      "scope": "iOS/iPadOS 27 release notes; release-specific resolved iPhone Mirroring resize regressions"
+    },
+    {
+      "id": "g27-22.developer-wwdc26-uikit-adaptivity",
+      "type": "official",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/278/",
+      "access": "INDEXED",
+      "notes": "WWDC26 app-adaptivity guidance for resizable iPhone Mirroring windows and iOS 27 scene behavior.",
+      "accessed": "2026-12-01",
+      "scope": "WWDC26 UIKit app-adaptivity session; iPhone Mirroring resizable environment"
+    },
+    {
+      "id": "g27-22.support-universal-clipboard-overview",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/102430",
+      "access": "DIRECT_TEXT",
+      "notes": "Direct Apple support article: Universal Clipboard requirements and brief clipboard lifetime.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Support article; Universal Clipboard requirements, transient clipboard lifetime and payload types"
+    },
+    {
+      "id": "g27-22.support-universal-control-overview",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/102459",
+      "access": "DIRECT_TEXT",
+      "notes": "Direct Apple support article: up to two peers, independent screens, pointer transition, drag/drop and disconnect.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Support article; Universal Control topology, display independence, pointer transition, drag/drop and disconnect"
+    },
+    {
+      "id": "g27-22.support-iphone-notifications-live-activities",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/120684",
+      "access": "DIRECT_TEXT",
+      "notes": "Direct Apple support article: notifications can arrive when iPhone is powered on but not nearby; Live Activities in menu bar; choose one iPhone.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Support article published 2026-04-14; iPhone notification and Live Activity behavior on Mac"
     }
   ]
 }
