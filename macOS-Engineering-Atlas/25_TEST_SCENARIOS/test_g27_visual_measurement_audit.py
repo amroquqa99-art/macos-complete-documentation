@@ -18,7 +18,7 @@ def csv_rows(path):
 class VisualMeasurementAudit(unittest.TestCase):
     def test_exact_image_registry(self):
         registry = load("23_DESIGN_TOKENS/g27-18-visual-reference-registry.json")
-        sources = {x["id"] for x in load("SOURCES.json")["sources"]}
+        sources = {x["id"] for x in load("21_EVIDENCE_LIBRARY/g27-source-directory.json")["sources"]}
         self.assertEqual(len(registry["assets"]), 19)
         self.assertEqual(registry["stats"]["existing_editorial_direct_images"], 15)
         self.assertEqual(registry["stats"]["new_reference_image_links"], 4)
