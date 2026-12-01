@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 140,
+    "sources": 155,
     "direct_images": 15,
     "gallery_selectors": 156,
     "components": 390,
@@ -513,7 +513,10 @@
         "g27-18.apple-layout",
         "g27-18.pyguitest-readme",
         "g27-19.wwdc26-102",
-        "g27-19.hig-toolbars"
+        "g27-19.hig-toolbars",
+        "g27-20.hig-menu-bar",
+        "g27-20.nsstatusitem",
+        "g27-20.presentation-options"
       ],
       "visual_ids": [
         "menus",
@@ -558,7 +561,11 @@
         "defaults",
         "apple-product",
         "g27-17-source.menu-validation",
-        "g27-17-source.menu-state"
+        "g27-17-source.menu-state",
+        "g27-20.hig-menu-bar",
+        "g27-20.hig-menus",
+        "g27-20.nsmenuitem",
+        "g27-20.nsmenudelegate"
       ],
       "visual_ids": [
         "menus",
@@ -580,7 +587,10 @@
         "gallery",
         "macstories-design",
         "defaults",
-        "apple-product"
+        "apple-product",
+        "g27-20.hig-menu-bar",
+        "g27-20.nsstatusitem",
+        "g27-20.menubarextra"
       ],
       "visual_ids": [
         "gallery-039"
@@ -603,7 +613,8 @@
         "defaults",
         "apple-product",
         "macstories-other",
-        "g27-18.ars-review"
+        "g27-18.ars-review",
+        "g27-20.presentation-options"
       ],
       "visual_ids": [
         "dock-background",
@@ -820,7 +831,8 @@
         "gallery",
         "macstories-design",
         "defaults",
-        "apple-product"
+        "apple-product",
+        "g27-20.menubarextra"
       ],
       "visual_ids": [
         "gallery-019",
@@ -1436,7 +1448,8 @@
         "macstories-design",
         "sixcolors",
         "g27-18.apple-layout",
-        "g27-19.titlebar-direction"
+        "g27-19.titlebar-direction",
+        "g27-20.nsmenuitem"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1553,7 +1566,8 @@
         "g27-18.apple-design-news",
         "g27-19.wwdc26-102",
         "g27-19.hig-toolbars",
-        "g27-19.hig-sidebars"
+        "g27-19.hig-sidebars",
+        "g27-20.hig-menus"
       ],
       "visual_ids": [
         "menus",
@@ -1615,7 +1629,9 @@
         "g27-17-source.outline",
         "g27-18.apple-resources",
         "g27-19.wwdc26-102",
-        "g27-19.hig-toolbars"
+        "g27-19.hig-toolbars",
+        "g27-20.hig-menus",
+        "g27-20.nsmenuitem"
       ],
       "visual_ids": [
         "spotlight-results",
@@ -2143,7 +2159,8 @@
         "hs-spaces",
         "yabai",
         "spacekit",
-        "g27-19.nswindow"
+        "g27-19.nswindow",
+        "g27-20.presentation-options"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2278,7 +2295,8 @@
         "yabai",
         "spacekit",
         "g27-17-source.popover",
-        "g27-19.wwdc26-102"
+        "g27-19.wwdc26-102",
+        "g27-20.menubarextra"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2405,7 +2423,8 @@
         "macstories-performance",
         "hammerspoon",
         "g27-17-source.tracking",
-        "g27-18.apple-motion"
+        "g27-18.apple-motion",
+        "g27-20.nsstatusitem"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2684,7 +2703,8 @@
         "defaults",
         "macstories-performance",
         "hammerspoon",
-        "g27-18.apple-motion"
+        "g27-18.apple-motion",
+        "g27-20.nsmenudelegate"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2965,7 +2985,10 @@
         "g27-17-source.text-input",
         "g27-17-source.key-routing",
         "g27-18.pyguitest-readme",
-        "g27-18.naturo-readme"
+        "g27-18.naturo-readme",
+        "g27-20.hig-menu-bar",
+        "g27-20.nsmenuitem",
+        "g27-20.nsmenudelegate"
       ],
       "visual_ids": [
         "gallery-152"
@@ -3156,7 +3179,10 @@
         "guide",
         "defaults",
         "hs-eventtap",
-        "hammerspoon"
+        "hammerspoon",
+        "g27-20.hig-menu-bar",
+        "g27-20.nsmenuitem",
+        "g27-20.hig-menus"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3391,7 +3417,8 @@
         "g27-19.hig-toolbars",
         "g27-19.toolbar-style",
         "g27-19.hig-sidebars",
-        "g27-19.toolbar-item-group"
+        "g27-19.toolbar-item-group",
+        "g27-20.hig-menu-bar"
       ],
       "visual_ids": [
         "finder-windows",
@@ -8329,6 +8356,199 @@
       "value": null,
       "reference_measurement": null,
       "scope": "macOS 27 / 26B131 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.menu-bar-order",
+      "source_id": "g27-20.hig-menu-bar",
+      "locator": "The menu bar",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.menu-bar",
+        "shell.application-menus",
+        "shell.menu-extras"
+      ],
+      "statement": "macOS menu order is app name, File, Edit, Format, View, app-specific menus, Window and Help; Apple menu is first on the leading side and menu bar extras occupy the trailing side.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.menu-title-space",
+      "source_id": "g27-20.hig-menu-bar",
+      "locator": "Menu title and constrained space",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.menu-bar",
+        "shell.menu-extras"
+      ],
+      "statement": "Prefer short one-word menu titles. When space is constrained, the system prioritizes app menus and essential extras, then may reduce spacing or truncate titles and hide some extras.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.app-menu-structure",
+      "source_id": "g27-20.hig-menu-bar",
+      "locator": "App menu",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.application-menus",
+        "shell.menu-bar",
+        "app.finder"
+      ],
+      "statement": "The active app name is bold. The app menu begins with About, followed by a separator, Settings and app-level commands, then Services, Hide, Hide Others, Show All and Quit in the documented order.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.file-view-window-menus",
+      "source_id": "g27-20.hig-menu-bar",
+      "locator": "File, View and Window menu responsibilities",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.application-menus",
+        "app.finder",
+        "input.keyboard-shortcuts"
+      ],
+      "statement": "File manages documents and Close; View customizes window appearance; Window navigates/manages windows. Provide a Window menu even for a single-window app and include Minimize and Zoom for Full Keyboard Access.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.menu-command-visibility",
+      "source_id": "g27-20.hig-menu-bar",
+      "locator": "Menu command availability",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.application-menus",
+        "input.keyboard-shortcuts",
+        "input.keyboard"
+      ],
+      "statement": "Keep the same menu-item set visible; disable unavailable actions instead of hiding them. Preserve standard keyboard equivalents and expose app commands in the menu bar even when also available elsewhere.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.menu-icon-visibility",
+      "source_id": "g27-20.hig-menus",
+      "locator": "Menu item image visibility",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.application-menus",
+        "visual.iconography",
+        "visual.selection-styles"
+      ],
+      "statement": "NSMenuItem image visibility defaults to automatic, where AppKit considers system configuration; explicit hidden and visible modes exist. Do not hard-code all menu icons hidden or visible. Use familiar icons consistently within logical groups.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.menu-item-state",
+      "source_id": "g27-20.nsmenuitem",
+      "locator": "Menu item state and structure",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.application-menus",
+        "visual.selection-styles",
+        "input.keyboard"
+      ],
+      "statement": "Menu items have independent enabled, hidden, checked/mixed, highlighted, badge, section-header, submenu, alternate and key-equivalent state. Automatic key-equivalent localization and mirroring are available.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.menu-validation-lifecycle",
+      "source_id": "g27-20.nsmenudelegate",
+      "locator": "Menu lifecycle",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.application-menus",
+        "motion.menu-expansion",
+        "input.keyboard"
+      ],
+      "statement": "NSMenuDelegate receives menuNeedsUpdate before display; item validation follows. Menu open/close, highlight and key-equivalent events are separate; slow menus can update incrementally. Revalidate the command target before dispatch.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.menu-bar-extras",
+      "source_id": "g27-20.nsstatusitem",
+      "locator": "Menu bar extras and status items",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.menu-extras",
+        "shell.menu-bar",
+        "motion.pointer-enter"
+      ],
+      "statement": "NSStatusItem supports fixed, square and content-driven variable width. isVisible can remain true while temporarily hidden for lack of space; manual removal and autosave persist visibility. Retain the returned status item or it is removed.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.menubarextra-scenes",
+      "source_id": "g27-20.menubarextra",
+      "locator": "MenuBarExtra scene styles",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.menu-extras",
+        "window.popovers",
+        "shell.application-launcher"
+      ],
+      "statement": "SwiftUI MenuBarExtra is a persistent menu-bar scene with automatic, menu and popover-like window styles. A menu-only utility app can terminate when its extra is removed; LSUIElement hides it from Dock and app switcher.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.fullscreen-presentation",
+      "source_id": "g27-20.presentation-options",
+      "locator": "Full-screen presentation constraints",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.menu-bar",
+        "shell.dock",
+        "window.full-screen"
+      ],
+      "statement": "NSApplication.PresentationOptions are app presentation controls for full-screen/kiosk contexts, not a general user Dock setting. hideDock/autoHideDock and hideMenuBar/autoHideMenuBar are mutually exclusive; hideMenuBar requires hideDock, and autoHideMenuBar requires hideDock or autoHideDock.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.rtl-key-equivalents",
+      "source_id": "g27-20.nsmenuitem",
+      "locator": "RTL keyboard equivalents",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.application-menus",
+        "input.keyboard-shortcuts",
+        "visual.alignment"
+      ],
+      "statement": "NSMenuItem supports automatic key-equivalent localization and mirroring when interface direction changes. Test Arabic keyboard layouts and logical shortcut meaning instead of mirroring glyphs blindly.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
+    },
+    {
+      "id": "g27-20.dynamic-menu-alternates",
+      "source_id": "g27-20.hig-menus",
+      "locator": "Dynamic menu items",
+      "kind": "OFFICIAL_HIG_OR_API",
+      "components": [
+        "shell.application-menus",
+        "input.keyboard-shortcuts"
+      ],
+      "statement": "Modifier-key alternates are hidden by default and are best used for advanced shortcuts in menu-bar menus. They must never be the only way to perform an action; one modifier is preferred.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27 inherited; no native capture"
     }
   ]
 }
