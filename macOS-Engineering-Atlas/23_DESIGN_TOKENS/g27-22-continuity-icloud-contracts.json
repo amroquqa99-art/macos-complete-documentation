@@ -47,7 +47,7 @@
     {
       "feature": "Universal Control",
       "macOS_minimum": "macOS Monterey 12.4",
-      "device_scope": "iMac/iMac Pro 2017+; other Macs 2016+ except 13-inch MacBook Air 2017",
+      "device_scope": "iMac and iMac Pro 2017+ plus 27-inch Retina 5K iMac Late 2015; other Macs 2016+ except 13-inch MacBook Air 2017",
       "peer_minimum": "iPadOS 15.4+; iPad Pro all, iPad 6+, iPad Air 3+, iPad mini 5+",
       "requirements": [
         "same Apple Account",
@@ -111,7 +111,8 @@
         "feature/region eligibility"
       ],
       "macos27_delta": "Resizable app windows require iOS 27; iPhone 11/12/13 and SE 2/3 do not support adaptive app resizing",
-      "source_id": "g27-22.support-continuity-matrix"
+      "source_id": "g27-22.support-continuity-matrix",
+      "region_gate": "Apple's current user guide states unavailable in the European Union at publication time; revalidate region availability before deployment"
     },
     {
       "feature": "AirPlay to Mac",
@@ -128,7 +129,7 @@
     },
     {
       "feature": "Auto Unlock",
-      "macOS_minimum": "macOS High Sierra 10.13",
+      "macOS_minimum": "macOS High Sierra 10.13+; Apple Watch Series 2 and earlier can use macOS Sierra 10.12+",
       "device_scope": "MacBook Pro late 2013+; other Macs 2013+",
       "peer_minimum": "Apple Watch all models; watchOS 3+",
       "requirements": [
@@ -138,18 +139,20 @@
         "Watch passcode",
         "worn and unlocked"
       ],
-      "source_id": "g27-22.support-continuity-matrix"
+      "source_id": "g27-22.support-continuity-matrix",
+      "special_case": "Mac administrator-password approvals require watchOS 6+ and macOS Catalina 10.15+"
     },
     {
       "feature": "Instant Hotspot",
       "macOS_minimum": "OS X Yosemite 10.10",
       "device_scope": "MacBook 2015+; Mac Pro 2013+; other Macs 2012+",
-      "peer_minimum": "iOS 8.1+ provider device",
+      "peer_minimum": "iOS 8.1+ provider; iPhone 5+, iPad Pro all, iPad 4+, iPad Air all, iPad mini all",
       "requirements": [
         "provider has activated carrier plan with Personal Hotspot",
         "eligible nearby Apple devices"
       ],
-      "source_id": "g27-22.support-continuity-matrix"
+      "source_id": "g27-22.support-continuity-matrix",
+      "provider_gate": "activated carrier plan that includes Personal Hotspot"
     }
   ],
   "feature_contracts": {
@@ -162,7 +165,8 @@
         "iPad Dock"
       ],
       "semantics": "Resume app-published activity; not remote desktop",
-      "app_api": "NSUserActivity.isEligibleForHandoff; expirationDate; explicit handoff error states"
+      "app_api": "NSUserActivity.isEligibleForHandoff; expirationDate; explicit handoff error states",
+      "facetime_minimum": "FaceTime call handoff requires iOS/iPadOS 16+ and macOS Ventura 13+; generic Handoff has older minimums"
     },
     "universal_clipboard": {
       "payloads": [
@@ -192,7 +196,8 @@
       ],
       "unknown_sender": "AirDrop code on 26.2+; successful code approval remembers person for 30 days; Forget This Person revokes early",
       "destination": "depends on item type and receiving app; Finder-open flow surfaces request inside Finder",
-      "use_case": "small selections; use sync/iCloud for many files"
+      "use_case": "small selections; use sync/iCloud for many files",
+      "no_shared_wifi_network": "AirDrop does not require a shared Wi-Fi access point/network, but Wi-Fi and Bluetooth radios still need to be enabled"
     },
     "universal_control": {
       "topology": "one Mac plus up to two nearby Mac/iPad devices",
@@ -207,7 +212,8 @@
         "allow pointer/keyboard between devices",
         "push through display edge",
         "automatic reconnect"
-      ]
+      ],
+      "device_scope": "one Mac plus up to two other nearby Mac/iPad devices; model list includes 27-inch Retina 5K iMac Late 2015"
     },
     "sidecar": {
       "topology": "iPad extends or mirrors Mac desktop",
@@ -224,7 +230,7 @@
         "within 10 m"
       ],
       "wired": "USB; trust Mac on iPad",
-      "developer_input": "TN3212 recommends gesture recognizers for iPadOS 27 touch; legacy tracking loops and mouse event handling require review"
+      "developer_input": "Direct Sidecar touch is delivered only through gesture recognizers; no responder chain, local/global event monitors, NSApp or sendEvent delivery. AppKit gathers recognizers from the topmost hit-tested view to the window. Cancellation and terminal states are mandatory; recognizers can yield to scroll. Touch capability can report true for all displays while a touch Sidecar is connected. Non-touch-native third-party frameworks may receive mouse emulation; NSIsTouchNative disables it."
     },
     "iphone_mirroring": {
       "topology": "interactive Mac window connected to nearby locked iPhone",
@@ -245,7 +251,44 @@
         "iPhone 13",
         "iPhone SE (2nd generation)",
         "iPhone SE (3rd generation)"
-      ]
+      ],
+      "window_presets": [
+        "iPhone Size",
+        "Actual Size",
+        "Zoom In",
+        "Zoom Out"
+      ],
+      "window_controls": [
+        "View menu presets",
+        "Command-plus",
+        "Command-minus",
+        "Command-0",
+        "Command-9 returns to iPhone Size"
+      ],
+      "window_state": "Resizable apps can remember their last window size; Home Screen, App Switcher and non-resizable apps scale rather than reflow; orientation switches to landscape as the app requires.",
+      "notifications": "Mirrored notifications may continue when iPhone is not nearby if it remains powered on; Live Activities appear in the Mac menu bar and can open the relevant app.",
+      "device_multiplicity": "Multiple iPhones can be configured; only one active iPhone Mirroring session at a time.",
+      "setup_authentication": [
+        "Ask Every Time",
+        "Authenticate Automatically",
+        "iPhone passcode at setup",
+        "Trust This Computer / Allow accessory prompts where applicable",
+        "notification mirroring is a separate opt-in"
+      ],
+      "region_availability": "Region-limited; current Apple guide says unavailable in the European Union. Recheck at implementation time.",
+      "developer_compatibility": {
+        "indirect_input": "UIEvent.EventType.scroll and UIEvent.EventType.transform; trackpad/Magic Mouse continuous scroll, wheel mouse discrete",
+        "gesture_recognizers": [
+          "UIPinchGestureRecognizer",
+          "UIRotationGestureRecognizer",
+          "UIPanGestureRecognizer.allowedScrollTypesMask"
+        ],
+        "custom_sheets": "system sheets/popovers preferred; custom dismissal must handle continuous and/or discrete scroll",
+        "games": "Game Controller / GCMouse pointer path",
+        "biometrics": "Face ID/Touch ID sensors unavailable from Mac; companion authentication and Keychain flags supported",
+        "drag_drop": "supported apps can drag files/photos/videos between Mac and iPhone",
+        "adaptivity": "iOS 27 scene must adapt to resizable bounds; use scene/window geometry and traits rather than fixed orientation or UIScreen.main"
+      }
     },
     "continuity_camera": {
       "modes": [
@@ -275,7 +318,8 @@
         "receiver enabled",
         "sender authorized",
         "stream active"
-      ]
+      ],
+      "legacy_resolution": "Older devices may AirPlay at lower video resolutions when AirPlay Receiver is enabled and Allow AirPlay for is Everyone or Anyone on the Same Network"
     },
     "icloud_drive": {
       "setup": "same Apple Account; Sync this Mac",
@@ -298,11 +342,19 @@
         "Wi-Fi/Bluetooth",
         "Watch passcode",
         "worn and unlocked watch"
-      ]
+      ],
+      "legacy_compatibility": "Apple Watch Series 2 and earlier: macOS Sierra 10.12+; Mac administrator-password approvals require watchOS 6+ and macOS Catalina 10.15+"
     },
     "instant_hotspot": {
       "purpose": "connect to eligible iPhone/iPad Personal Hotspot without manually entering a password",
-      "provider_gate": "activated carrier plan including Personal Hotspot"
+      "provider_gate": "activated carrier plan including Personal Hotspot",
+      "provider_models": [
+        "iPhone 5 or later",
+        "iPad Pro all models",
+        "iPad 4th generation or later",
+        "iPad Air all models",
+        "iPad mini all models"
+      ]
     }
   },
   "macos27_deltas": [
@@ -338,6 +390,23 @@
       "summary": "unknown senders may need AirDrop code; successful pairing remembered for 30 days",
       "source_ids": [
         "g27-22.support-airdrop"
+      ]
+    },
+    {
+      "id": "iphone-mirroring-developer-input",
+      "status": "macOS 27 / iOS 27 developer contract",
+      "summary": "TN3210 documents indirect input mapping, sheets/popovers, game pointer, companion biometrics and drag/drop; WWDC26 details resizable scene adaptivity",
+      "source_ids": [
+        "g27-22.developer-iphone-mirroring-tn3210",
+        "g27-22.developer-wwdc26-uikit-adaptivity"
+      ]
+    },
+    {
+      "id": "iphone-mirroring-point-release-regressions",
+      "status": "release-note QA history",
+      "summary": "iOS 27 release notes record fixes for several Mirroring resize/restart edge cases; verify exact point build before treating early reports as current",
+      "source_ids": [
+        "g27-22.developer-ios27-release-notes"
       ]
     }
   ],
@@ -1263,6 +1332,222 @@
       "interaction_trace": null,
       "measurement": null,
       "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-notifications-with-phone-away",
+      "surface": "iPhone Mirroring notifications",
+      "precondition": "phone powered on but outside 10 m; interactive session ended",
+      "goal": "Verify mirrored notifications continue while interactive Mirroring is not available",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-multiple-phones-one-session",
+      "surface": "iPhone Mirroring device selection",
+      "precondition": "two or more eligible iPhones configured to one Mac",
+      "goal": "Verify only one active iPhone connection and correct switch behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-authentication-mode",
+      "surface": "iPhone Mirroring first-use authentication",
+      "precondition": "fresh pair; test Ask Every Time and Authenticate Automatically",
+      "goal": "Verify passcode, Trust This Computer and accessory permission prompts",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-eu-region-gate",
+      "surface": "iPhone Mirroring regional availability",
+      "precondition": "test region and account storefront/region using authorized accounts",
+      "goal": "Record service availability and exact current user-facing reason; do not infer from IP alone",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-trackpad-transform-scroll",
+      "surface": "iPhone Mirroring indirect input",
+      "precondition": "app supports pinch, rotate and scroll; use Mac trackpad",
+      "goal": "Verify transform and continuous scroll event behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-wheel-vs-trackpad",
+      "surface": "iPhone Mirroring scroll types",
+      "precondition": "same app with trackpad, Magic Mouse and physical scroll-wheel mouse",
+      "goal": "Verify continuous versus discrete scroll input and app response",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-custom-sheet-dismiss",
+      "surface": "iPhone Mirroring sheets/popovers",
+      "precondition": "test custom and system-provided sheets/popovers",
+      "goal": "Verify dismissal with trackpad scroll and physical wheel",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-game-pointer",
+      "surface": "iPhone Mirroring game input",
+      "precondition": "game app with external mouse/trackpad",
+      "goal": "Verify Game Controller/GCMouse pointer path, not only responder events",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-companion-biometric",
+      "surface": "iPhone Mirroring biometric fallback",
+      "precondition": "app gates action behind Face ID/Touch ID; Mirroring active",
+      "goal": "Verify companion authentication or explicit safe fallback",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-drag-drop",
+      "surface": "iPhone Mirroring drag and drop",
+      "precondition": "supported Mac/iPhone apps; benign test file/photo",
+      "goal": "Verify bidirectional app-supported drag/drop and failure feedback",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-live-activity-menu",
+      "surface": "iPhone Mirroring Live Activities",
+      "precondition": "iPhone 27 Live Activity active; Mac running 27.2.1",
+      "goal": "Verify menu-bar presentation, open-related-app action and dismiss behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-point-release-regression",
+      "surface": "iPhone Mirroring point-release QA",
+      "precondition": "repeat resize after Home, app restart and iPhone Mini cases on exact iOS build",
+      "goal": "Check release-note regression history without assuming early bugs remain",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-event-monitor-does-not-receive-touch",
+      "surface": "Sidecar touch event routing",
+      "precondition": "Sidecar touch connected; instrument responder and event monitors",
+      "goal": "Verify direct touch arrives through recognizers, not local/global monitors or sendEvent",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-transparent-overlay-hit-test",
+      "surface": "Sidecar recognizer hit-testing",
+      "precondition": "underlying recognizer view covered by transparent sibling",
+      "goal": "Verify topmost hit-test and overlay behavior; test hitTest override safely",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-recognizer-cancel-state",
+      "surface": "Sidecar recognizer lifecycle",
+      "precondition": "custom recognizer receives interrupted touch sequence",
+      "goal": "Verify cancellation and terminal ended/failed/cancelled state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-touch-scroll-arbitration",
+      "surface": "Sidecar gesture scroll arbitration",
+      "precondition": "touch recognizer competes with scroll view",
+      "goal": "Verify recognizer yields/cancels when scroll gesture takes over",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-multi-display-capability-scope",
+      "surface": "Sidecar touch capability",
+      "precondition": "touch-capable Sidecar connected beside multiple physical displays",
+      "goal": "Verify capability API scope is not misinterpreted as every display being touch hardware",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-third-party-emulation",
+      "surface": "Sidecar third-party UI framework",
+      "precondition": "embed non-touch-native UI toolkit then native touch mode",
+      "goal": "Verify tap/pan/long-press/pinch emulation and NSIsTouchNative behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
     }
   ],
   "known_unknowns": [
@@ -1271,7 +1556,9 @@
     "No reproducible AirDrop throughput, clipboard lifetime or Handoff activation-latency benchmark is published in the cited material.",
     "iPhone Mirroring and Continuity eligibility can vary by model, region, OS build, account state and app; verify each independently.",
     "iCloud sync conflict resolution, hydration thresholds and eviction timing require instrumented native testing.",
-    "Apple marketing/support images may be older than macOS 27; every image retains its release scope and is not treated as a 26B131 capture."
+    "Apple marketing/support images may be older than macOS 27; every image retains its release scope and is not treated as a 26B131 capture.",
+    "Current EU iPhone Mirroring restriction is source-snapshot specific and may change; region entitlement must be verified at runtime.",
+    "TN3210 describes app-side iOS indirect input and companion biometric contracts; not every app implements these paths identically."
   ],
   "implementation_boundaries": [
     "Model each Continuity feature as its own capability and state machine; do not expose one global ContinuityEnabled flag.",
@@ -1282,9 +1569,9 @@
     "Do not claim Linux can interoperate with Apple proprietary services without a tested, documented protocol and permission model."
   ],
   "stats": {
-    "sources_added": 23,
-    "claims_added": 25,
-    "fixtures": 66,
+    "sources_added": 26,
+    "claims_added": 51,
+    "fixtures": 84,
     "visual_references": 10,
     "reference_capture_executed": 0,
     "target_capture_executed": 0,
