@@ -38,3 +38,8 @@ Independent Linux candidate: Track anchor, focus, close policy and draft separat
 - `g27-20.menubarextra-scenes`: SwiftUI MenuBarExtra is a persistent menu-bar scene with automatic, menu and popover-like window styles. A menu-only utility app can terminate when its extra is removed; LSUIElement hides it from Dock and app switcher.
 
 [Menu bar and menu contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) · [Full behavior map](../G27_20_MENU_BAR_MENUS.md). Exact geometry and menu tracking timings remain unmeasured.
+### Developer-level input and platform edge cases
+
+- `g27-22.iphone-mirroring-custom-sheet-popover`: Custom sheets and popovers may not dismiss correctly with trackpad or mouse scrolling. Prefer system UISheetPresentationController or SwiftUI sheet; custom UIPanGestureRecognizer implementations should set allowedScrollTypesMask to .continuous or .all as appropriate.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
