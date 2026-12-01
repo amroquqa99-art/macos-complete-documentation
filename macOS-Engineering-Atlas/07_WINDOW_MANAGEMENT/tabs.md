@@ -12,3 +12,9 @@
 | Verification | `WIN-18`: ادمج نوافذ من نوعين، ثم افصل تبويبًا وراجع المستندات وهوياتها. / Use a mixed-type fixture and verify membership and document continuity. |
 
 **Evidence / الدليل:** `windows.tab-operations`, `app.feature.tabs-policy`, `apple.windows.tabs`. Focus restoration and animation are unmeasured / استعادة التركيز والحركة غير مقاستين.
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.toolbar-item-groups`: NSToolbarItemGroup subitems are attached and dragged as a single item; the system adapts presentation to available space/settings, and a subitem action takes precedence over the group action.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
