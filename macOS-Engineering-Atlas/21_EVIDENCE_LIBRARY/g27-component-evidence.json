@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 207,
+    "sources": 210,
     "direct_images": 15,
     "gallery_selectors": 156,
     "components": 390,
@@ -517,6 +517,7 @@
         "g27-20.presentation-options",
         "g27-21.support-control-center",
         "g27-22.support-iphone-mirroring-iphone",
+        "g27-22.support-iphone-notifications-live-activities",
         "gallery",
         "guide",
         "macstories-design"
@@ -6599,6 +6600,7 @@
         "apple-product",
         "g27-22.support-continuity-matrix",
         "g27-22.support-universal-clipboard",
+        "g27-22.support-universal-clipboard-overview",
         "guide",
         "macstories",
         "update"
@@ -6694,6 +6696,7 @@
         "g27-22.support-continuity-matrix",
         "g27-22.support-sidecar-mac",
         "g27-22.support-universal-control",
+        "g27-22.support-universal-control-overview",
         "guide",
         "macstories",
         "update"
@@ -6721,6 +6724,7 @@
         "g27-22.support-continuity-matrix",
         "g27-22.support-iphone-mirroring-iphone",
         "g27-22.support-iphone-mirroring-mac",
+        "g27-22.support-iphone-notifications-live-activities",
         "gallery",
         "guide",
         "macstories",
