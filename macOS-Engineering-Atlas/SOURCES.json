@@ -3523,6 +3523,54 @@
       "url": "https://www.freedesktop.org/projects/udisks/",
       "version_scope": "Freedesktop project overview; indexed excerpt; candidate backend only",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08aj-source.backup",
+      "url": "https://support.apple.com/en-us/104984",
+      "version_scope": "Apple support article dated 2026-10-16, direct text lines 49–99; not a reference-build measurement",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08aj-source.snapshots",
+      "url": "https://support.apple.com/en-gb/102154",
+      "version_scope": "Apple support indexed excerpt; direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08aj-source.snapshots27",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh35933/27/mac/27",
+      "version_scope": "macOS 27 guide, indexed excerpt; not directly opened",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08aj-source.exclude27",
+      "url": "https://support.apple.com/en-nz/guide/mac-help/mh15622/27/mac/27",
+      "version_scope": "macOS 27 guide, indexed excerpt; direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08aj-source.multiple27",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mh40739/27/mac/27",
+      "version_scope": "macOS 27 guide, indexed full body; not directly opened",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08aj-source.restore-items",
+      "url": "https://support.apple.com/en-au/guide/mac-help/mh11422/mac",
+      "version_scope": "rolling guide, indexed full body; not directly opened",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08aj-source.migration",
+      "url": "https://support.apple.com/en-us/102613",
+      "version_scope": "Apple support article dated 2026-02-10, directly read lines 28–89",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08aj-source.restic",
+      "url": "https://restic.readthedocs.io/en/v0.18.0/050_restore.html",
+      "version_scope": "restic 0.18.0, directly read; independent candidate backend only",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -12429,6 +12477,186 @@
       ],
       "locator": "Browse the log archive",
       "statement": "The macOS 27 indexed guide describes opening a .logarchive from an expanded diagnostic report."
+    },
+    {
+      "id": "time-machine.l08aj-setup",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.backup"
+      ],
+      "locator": "Lines 49–63",
+      "statement": "Setup since Ventura 13 may offer disk erasure or adoption of a prior backup set; an encrypted backup requires a password for subsequent recovery."
+    },
+    {
+      "id": "time-machine.l08aj-retention",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.backup"
+      ],
+      "locator": "Lines 78–85",
+      "statement": "Documented automatic retention uses hourly generations over one day, daily generations over one month and weekly generations thereafter, subject to deletion of older backups when capacity is exhausted."
+    },
+    {
+      "id": "time-machine.l08aj-incremental",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.backup"
+      ],
+      "locator": "Lines 82–85",
+      "statement": "After the first copy, subsequent backups capture changed files; reconnecting a destination resumes the scheduled backup workflow."
+    },
+    {
+      "id": "time-machine.l08aj-menu-state",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.backup"
+      ],
+      "locator": "Lines 64–77",
+      "statement": "The status menu exposes progress, last completed backup time and controls to initiate or stop a backup."
+    },
+    {
+      "id": "time-machine.l08aj-local-snapshot",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.snapshots"
+      ],
+      "locator": "Indexed excerpt",
+      "statement": "Local snapshots permit recovery even when the external backup device is absent; a snapshot of the last successful backup may be retained until its space is needed."
+    },
+    {
+      "id": "time-machine.l08aj-snapshot-gate27",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.snapshots27"
+      ],
+      "locator": "Indexed excerpt",
+      "statement": "The macOS 27 guide limits local snapshots to APFS with automatic backup enabled; local snapshot dates are not the displayed external backup dates."
+    },
+    {
+      "id": "time-machine.l08aj-exclusion27",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.exclude27"
+      ],
+      "locator": "Indexed excerpt",
+      "statement": "The macOS 27 exclusion interface permits omission of selected items from backup."
+    },
+    {
+      "id": "time-machine.l08aj-disk-rotation27",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.multiple27"
+      ],
+      "locator": "Indexed full body",
+      "statement": "The macOS 27 guide describes rotation across destinations, independent change history for each disk and a common exclusion list."
+    },
+    {
+      "id": "time-machine.l08aj-timeline27",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.multiple27"
+      ],
+      "locator": "Indexed full body",
+      "statement": "The macOS 27 timeline can combine destinations or browse one selected backup disk."
+    },
+    {
+      "id": "time-machine.l08aj-restore-path",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.restore-items"
+      ],
+      "locator": "Indexed full body",
+      "statement": "The restore browser uses a selected Finder context and timeline, with recovered items returned to their original path."
+    },
+    {
+      "id": "time-machine.l08aj-timeline-validation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.restore-items"
+      ],
+      "locator": "Indexed full body",
+      "statement": "The guide distinguishes the active timeline selection from a pulsing gray marker indicating loading or validation."
+    },
+    {
+      "id": "time-machine.l08aj-linux-restore",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "l08aj-source.restic"
+      ],
+      "locator": "Lines 7–37, 50–87",
+      "statement": "restic 0.18.0 supports scoped snapshot restoration and preview; interrupted in-place restoration may leave incomplete files. This is not Time Machine format compatibility."
+    },
+    {
+      "id": "migration-assistant.l08aj-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.migration"
+      ],
+      "locator": "Lines 28–35",
+      "statement": "Mac-to-Mac migration copies selected user information without erasing the source or replacing the receiving operating system; a Time Machine backup is also a supported source."
+    },
+    {
+      "id": "migration-assistant.l08aj-entry",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.migration"
+      ],
+      "locator": "Lines 42–50",
+      "statement": "Migration is available during first-run setup and as a standalone utility after setup, with administrative authorization when requested."
+    },
+    {
+      "id": "migration-assistant.l08aj-pairing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.migration"
+      ],
+      "locator": "Lines 59–66",
+      "statement": "After source selection, a displayed security code, if present, must agree on both machines."
+    },
+    {
+      "id": "migration-assistant.l08aj-selection",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.migration"
+      ],
+      "locator": "Lines 69–71",
+      "statement": "The utility calculates data size before presenting selectable categories and expandable item selection."
+    },
+    {
+      "id": "migration-assistant.l08aj-credential",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.migration"
+      ],
+      "locator": "Lines 73–76",
+      "statement": "Migrated administrator accounts require a chosen password; standard accounts receive a temporary password changed on first login."
+    },
+    {
+      "id": "migration-assistant.l08aj-collision",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.migration"
+      ],
+      "locator": "Lines 79–82",
+      "statement": "A same-name account collision offers replacement (sometimes with preservation of old data) or renaming the incoming account to retain both."
+    },
+    {
+      "id": "migration-assistant.l08aj-authorization",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.migration"
+      ],
+      "locator": "Lines 84–86",
+      "statement": "The destination may require authentication by an already authorized local user before the transfer completes."
+    },
+    {
+      "id": "migration-assistant.l08aj-mail",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08aj-source.migration"
+      ],
+      "locator": "Lines 87–89",
+      "statement": "Transferred mail may still require account setup before it can be accessed."
     }
   ]
 }
