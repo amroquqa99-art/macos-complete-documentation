@@ -1895,6 +1895,276 @@
       "notes": "Direct Apple support article: notifications can arrive when iPhone is powered on but not nearby; Live Activities in menu bar; choose one iPhone.",
       "accessed": "2026-12-01",
       "scope": "Apple Support article published 2026-04-14; iPhone notification and Live Activity behavior on Mac"
+    },
+    {
+      "id": "g27-23.apple-safari-tab-settings-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/safari/ibrw1045/27.0/mac/27",
+      "access": "INDEXED",
+      "notes": "Safari 27 tab organization, layout and automatic closure.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide; no native capture"
+    },
+    {
+      "id": "g27-23.apple-safari-notify-me-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/safari/ak35p2kk9h5r/27.0/mac/27",
+      "access": "INDEXED",
+      "notes": "Safari Notify Me conditions, schedule and notifications.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Intelligence eligibility applies"
+    },
+    {
+      "id": "g27-23.apple-intelligence-cross-app-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/dom122pp864g/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Apple Intelligence across Safari, Calendar, Reminders, Mail and Notes.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide; eligibility/limits apply"
+    },
+    {
+      "id": "g27-23.apple-macos27-whats-new",
+      "type": "official",
+      "url": "https://support.apple.com/en-lb/127257",
+      "access": "INDEXED",
+      "notes": "macOS 27 update overview, Photos and Safari features.",
+      "accessed": "2026-12-01",
+      "scope": "Release overview; not point-build capture"
+    },
+    {
+      "id": "g27-23.apple-mail-priority-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/mail/mlhlp1003/16.0/mac/27",
+      "access": "INDEXED",
+      "notes": "Mail Priority Messages and eligibility.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 Mail guide"
+    },
+    {
+      "id": "g27-23.apple-mail-read-respond-27",
+      "type": "official",
+      "url": "https://support.apple.com/guide/mail/read-and-respond-to-emails-mlhlp1010/16.0/mac/27",
+      "access": "INDEXED",
+      "notes": "Mail summaries and Smart Reply.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 Mail guide"
+    },
+    {
+      "id": "g27-23.apple-mail-guide-27",
+      "type": "official",
+      "url": "https://support.apple.com/guide/mail/welcome/mac",
+      "access": "INDEXED",
+      "notes": "Mail guide and inbox categories.",
+      "accessed": "2026-12-01",
+      "scope": "Search index identifies macOS 27"
+    },
+    {
+      "id": "g27-23.apple-calendar-events",
+      "type": "official",
+      "url": "https://support.apple.com/guide/calendar/add-modify-or-delete-events-icalwr13-events/mac",
+      "access": "DIRECT_TEXT",
+      "notes": "Calendar event creation and editing.",
+      "accessed": "2026-12-01",
+      "scope": "Direct snapshot exposes Tahoe 26 selector; general workflow only"
+    },
+    {
+      "id": "g27-23.apple-calendar-reminders",
+      "type": "official",
+      "url": "https://support.apple.com/guide/calendar/use-reminders-icl873b9a527/mac",
+      "access": "DIRECT_TEXT",
+      "notes": "Calendar scheduled reminders and recurrence.",
+      "accessed": "2026-12-01",
+      "scope": "Direct snapshot exposes Tahoe 26 selector; legacy visual"
+    },
+    {
+      "id": "g27-23.apple-notes-audio-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/notes/apdb5106e334/4.13/mac/27",
+      "access": "INDEXED",
+      "notes": "Notes audio recording, searchable transcript and summaries.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide; transcript/summary language differs"
+    },
+    {
+      "id": "g27-23.apple-notes-import-export",
+      "type": "official",
+      "url": "https://support.apple.com/guide/notes/import-export-and-print-notes-not201900c07/mac",
+      "access": "INDEXED",
+      "notes": "Notes Markdown/TXT/RTF/RTFD/HTML/ENEX import and Markdown/PDF export.",
+      "accessed": "2026-12-01",
+      "scope": "Current guide; version not captured"
+    },
+    {
+      "id": "g27-23.apple-notes-user-guide-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/notes/welcome/4.13/mac/27",
+      "access": "INDEXED",
+      "notes": "Notes audio, math, drawings and highlights.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-23.apple-photos-edit-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/photos/pht304c2ace6/12.0/mac/27",
+      "access": "INDEXED",
+      "notes": "Photos editing basics and Apple Intelligence tools.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-23.apple-photos-extend-reframe",
+      "type": "official",
+      "url": "https://support.apple.com/guide/photos/crop-extend-reframe-straighten-photos-videos-pht13f0918f0/mac",
+      "access": "INDEXED",
+      "notes": "Photos crop, Extend, Reframe and SynthID note.",
+      "accessed": "2026-12-01",
+      "scope": "Includes macOS 27.2+ note"
+    },
+    {
+      "id": "g27-23.apple-photos-clean-up",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/photos/pht5c38b77c5/mac",
+      "access": "INDEXED",
+      "notes": "Photos Clean Up and Retouch.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Intelligence restrictions apply"
+    },
+    {
+      "id": "g27-23.apple-shared-album-upgrade",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/108916",
+      "access": "INDEXED",
+      "notes": "Shared Albums upgrade, full resolution and web collaboration.",
+      "accessed": "2026-12-01",
+      "scope": "2026 feature scope; regional caveat"
+    },
+    {
+      "id": "g27-23.apple-preview-3d",
+      "type": "official",
+      "url": "https://support.apple.com/guide/preview/view-3d-files-prvw11474/mac",
+      "access": "INDEXED",
+      "notes": "Preview 3D navigation, renderers and animation.",
+      "accessed": "2026-12-01",
+      "scope": "Current guide; macOS 27 indexed result"
+    },
+    {
+      "id": "g27-23.apple-preview-3d-formats",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/preview/prvwenxw4tm2/11.0/mac/27",
+      "access": "INDEXED",
+      "notes": "Preview USD formats and edit/copy behavior.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-23.apple-preview-guide-27",
+      "type": "official",
+      "url": "https://support.apple.com/guide/preview/welcome/mac",
+      "access": "INDEXED",
+      "notes": "Preview AutoFill, signatures and background removal.",
+      "accessed": "2026-12-01",
+      "scope": "Search index identifies macOS 27"
+    },
+    {
+      "id": "g27-23.apple-activity-monitor-27",
+      "type": "official",
+      "url": "https://support.apple.com/guide/activity-monitor/welcome/10.14/mac/27",
+      "access": "INDEXED",
+      "notes": "Activity Monitor CPU/GPU, memory, energy, disk/network and diagnostics.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide; metrics unmeasured"
+    },
+    {
+      "id": "g27-23.sixcolors-public-beta",
+      "type": "independent-review",
+      "url": "https://sixcolors.com/post/2026/07/first-look-macos-golden-gate-public-beta/",
+      "access": "DIRECT_TEXT",
+      "notes": "Independent macOS 27 public-beta observations.",
+      "accessed": "2026-12-01",
+      "scope": "Qualitative, not final point-build benchmark"
+    },
+    {
+      "id": "g27-23.mactechnews-finder",
+      "type": "independent-review",
+      "url": "https://www.mactechnews.de/news/article/macOS-27-Golden-Gate-Bilder-aus-der-neuen-macOS-Generation-189522.html",
+      "access": "INDEXED",
+      "notes": "macOS 27 Finder screenshot.",
+      "accessed": "2026-12-01",
+      "scope": "German UI; point build unknown"
+    },
+    {
+      "id": "g27-23.macstories-finder",
+      "type": "independent-review",
+      "url": "https://www.macstories.net/stories/macos-27-golden-gate-the-macstories-public-beta-preview/",
+      "access": "INDEXED",
+      "notes": "macOS 27 public-beta Finder screenshot.",
+      "accessed": "2026-12-01",
+      "scope": "Point build unknown"
+    },
+    {
+      "id": "g27-23.digitaltrends-safari",
+      "type": "independent-review",
+      "url": "https://www.digitaltrends.com/phones/apple-could-deliver-automatic-tab-groups-in-safari-for-ios-27-and-macos/",
+      "access": "INDEXED",
+      "notes": "Cross-device Safari tab-topic screenshot.",
+      "accessed": "2026-12-01",
+      "scope": "Composite, not Mac-only geometry"
+    },
+    {
+      "id": "g27-23.notebookcheck-preview",
+      "type": "independent-review",
+      "url": "https://www.notebookcheck.org/El-MacBook-se-llena-de-inteligencia-artificial-Apple-presenta-macOS-27-Golden-Gate.1318115.0.html",
+      "access": "INDEXED",
+      "notes": "macOS 27 Preview screenshot.",
+      "accessed": "2026-12-01",
+      "scope": "PDF view, not 3D viewport"
+    },
+    {
+      "id": "g27-23.apple-macos27-overview",
+      "type": "official",
+      "url": "https://www.apple.com/uk/os/macos/",
+      "access": "INDEXED",
+      "notes": "Official macOS 27 overview and Photos marketing image.",
+      "accessed": "2026-12-01",
+      "scope": "Marketing, not calibrated"
+    },
+    {
+      "id": "g27-23.apple-macstudio-mail",
+      "type": "official",
+      "url": "https://www.apple.com/ee/mac-studio/",
+      "access": "INDEXED",
+      "notes": "Apple Mail Priority inbox marketing image.",
+      "accessed": "2026-12-01",
+      "scope": "Exact build unknown"
+    },
+    {
+      "id": "g27-23.apple-notes-audio-image",
+      "type": "official",
+      "url": "https://help.apple.com/assets/65D6A774A895C41FFF00E6B0/65D6A775B86F84A5280B6AFD/id_ID/15bf2cda4099136e234b1543b94ca468.png",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "notes": "Apple Notes audio/transcript screenshot.",
+      "accessed": "2026-12-01",
+      "scope": "Legacy 2024 image, not macOS 27"
+    },
+    {
+      "id": "g27-23.apple-wwdc26-intelligence",
+      "type": "official",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-unveils-next-generation-of-apple-intelligence-siri-ai-and-more/",
+      "access": "INDEXED",
+      "notes": "WWDC26 Safari Notify Me and Photos announcements.",
+      "accessed": "2026-12-01",
+      "scope": "Announcement/marketing scope"
+    },
+    {
+      "id": "g27-23.tinhte-reframe",
+      "type": "independent-review",
+      "url": "https://tinhte.vn/thread/thu-reframe-va-clean-up-len-macos-27-ngon-hon-truoc-nhieu-nha-anh-em.4150653/",
+      "access": "INDEXED",
+      "notes": "macOS 27 developer-beta Reframe screenshot.",
+      "accessed": "2026-12-01",
+      "scope": "Exact build unknown"
     }
   ]
 }
