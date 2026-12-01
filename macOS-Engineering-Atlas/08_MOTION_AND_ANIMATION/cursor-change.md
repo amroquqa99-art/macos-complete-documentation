@@ -7,3 +7,9 @@
 **القياس / Measurement.** حركة البناء `26B131` غير مرصودة؛ استخدم [بروتوكول الإطارات](../22_MEASUREMENTS/motion.md) وأعد الاختبار مع Reduce Motion. / Reference-build timing and trajectories are unobserved. Repeat with Reduce Motion.
 
 **الأدلة / Evidence:** `motion.tracking`, `shell.cursor-appearance`. [سجل الأدلة / Registry](../SOURCES.json).
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.tracking`: Tracking has independently selected event types and activation scopes; visible-rectangle tracking and drag tracking are optional. Independent Linux candidate: Track active scope, current target and geometry revision separately. On invalidation clear hover and cursor override.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.
