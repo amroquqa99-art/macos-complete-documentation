@@ -4819,6 +4819,144 @@
       "url": "https://developer.apple.com/documentation/widgetkit/developing-a-widgetkit-strategy",
       "accessed": "2026-12-01",
       "version_scope": "macOS 27.3+ only; outside inherited 27.2.1 baseline"
+    },
+    {
+      "id": "g27-22.lock-screen-settings",
+      "url": "https://support.apple.com/en-am/guide/mac-help/mh11784/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.startup-methods",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh26785/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.safe-mode",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh21245/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.filevault-overview",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/flvlt001/26/mac/26",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 26 guide; core FileVault behavior, version scope explicitly limited"
+    },
+    {
+      "id": "g27-22.filevault-securetoken",
+      "url": "https://support.apple.com/en-mide/guide/security-pdf/sec8447f5049/1/web/1",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Platform Security/Deployment guide"
+    },
+    {
+      "id": "g27-22.secure-boot-chain",
+      "url": "https://support.apple.com/en-is/guide/security/secac71d5623/web",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Platform Security guide"
+    },
+    {
+      "id": "g27-22.boot-modes",
+      "url": "https://support.apple.com/en-jo/guide/security/sec10869885b/web",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Platform Security guide"
+    },
+    {
+      "id": "g27-22.touch-id-support",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/mchl16fbf90a/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current Apple Mac User Guide"
+    },
+    {
+      "id": "g27-22.apple-watch-unlock",
+      "url": "https://support.apple.com/en-eg/102442",
+      "accessed": "2026-12-01",
+      "version_scope": "Apple Support; published May 2026"
+    },
+    {
+      "id": "g27-22.users-groups",
+      "url": "https://support.apple.com/en-bn/guide/mac-help/mtusr001/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current Apple Mac User Guide"
+    },
+    {
+      "id": "g27-22.login-items-support",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh15189/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.fast-user-switching",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp2439/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.login-window-accessibility",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/mchlaa57f797/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.platform-sso-deployment",
+      "url": "https://support.apple.com/en-by/guide/deployment/dep7bbb05313/1/web/1.0",
+      "accessed": "2026-12-01",
+      "version_scope": "Current Apple Platform Deployment guide"
+    },
+    {
+      "id": "g27-22.platform-sso-updates",
+      "url": "https://support.apple.com/en-euro/guide/deployment/dep956785e70/1/web/1.0",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 enterprise deployment updates"
+    },
+    {
+      "id": "g27-22.platform-sso-release-notes",
+      "url": "https://support.apple.com/en-eg/148830",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 enterprise release notes"
+    },
+    {
+      "id": "g27-22.wwdc26-platform-sso",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/206/",
+      "accessed": "2026-12-01",
+      "version_scope": "WWDC26; timestamps 15:31–18:38"
+    },
+    {
+      "id": "g27-22.platform-sso-configuration",
+      "url": "https://developer.apple.com/documentation/devicemanagement/configuring-platform-single-sign-on",
+      "accessed": "2026-12-01",
+      "version_scope": "current Device Management API docs"
+    },
+    {
+      "id": "g27-22.local-authentication",
+      "url": "https://developer.apple.com/documentation/localauthentication/lacontext",
+      "accessed": "2026-12-01",
+      "version_scope": "current LocalAuthentication docs"
+    },
+    {
+      "id": "g27-22.device-owner-authentication",
+      "url": "https://developer.apple.com/documentation/localauthentication/lapolicy/deviceownerauthentication",
+      "accessed": "2026-12-01",
+      "version_scope": "current LocalAuthentication docs"
+    },
+    {
+      "id": "g27-22.service-management",
+      "url": "https://developer.apple.com/documentation/servicemanagement/smappservice",
+      "accessed": "2026-12-01",
+      "version_scope": "current Service Management docs"
+    },
+    {
+      "id": "g27-22.service-management-status",
+      "url": "https://developer.apple.com/documentation/servicemanagement/smappservice/status-swift.enum",
+      "accessed": "2026-12-01",
+      "version_scope": "current Service Management docs"
+    },
+    {
+      "id": "g27-22.service-management-register",
+      "url": "https://developer.apple.com/documentation/servicemanagement/smappservice/register%28%29",
+      "accessed": "2026-12-01",
+      "version_scope": "current Service Management docs"
     }
   ],
   "claims": [
@@ -16041,6 +16179,250 @@
       ],
       "locator": "System-owned surface boundary",
       "statement": "Public APIs customize app integrations (Dock tile/menu, Control widgets, notification content/actions, Spotlight indexing), not the complete system Dock/Control Center/Notification Center/Spotlight UI. Exact shell geometry requires native reference captures."
+    },
+    {
+      "id": "g27-22.login-window-vs-lock-screen",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.lock-screen-settings",
+        "g27-22.platform-sso-deployment"
+      ],
+      "locator": "Lock Screen and login window",
+      "statement": "A Lock Screen resumes an existing user session after idle/sleep; the login window starts or switches user sessions; FileVault unlock is a separate pre-boot gate before the data volume is available. Platform SSO can render distinct flows at all three gates."
+    },
+    {
+      "id": "g27-22.lock-screen-preferences",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.lock-screen-settings"
+      ],
+      "locator": "Lock Screen settings",
+      "statement": "Separate battery and power-adapter inactivity timers, screen-saver start, password delay after display-off/screen-saver, password hints, locked message, and login-window controls. Do not collapse these into one timeout."
+    },
+    {
+      "id": "g27-22.login-window-options",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.lock-screen-settings",
+        "g27-22.users-groups"
+      ],
+      "locator": "Login window options",
+      "statement": "Login window can show a user list or name-and-password fields, password hints, locked message, Sleep/Restart/Shut Down buttons and accessibility options. These are settings, not a fixed universal screen layout."
+    },
+    {
+      "id": "g27-22.login-accessibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.login-window-accessibility"
+      ],
+      "locator": "Login-window accessibility",
+      "statement": "VoiceOver, Zoom, Accessibility Keyboard and Switch Control can be enabled for the login window and apply to all users; preserve focus, keyboard navigation and high-contrast states before a user session exists."
+    },
+    {
+      "id": "g27-22.filevault-encryption",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.filevault-overview"
+      ],
+      "locator": "FileVault on Apple silicon and T2",
+      "statement": "Apple silicon/T2 data is encrypted automatically; FileVault adds a password gate to data access. FileVault also requires password after wake/screen saver. Only enabled users can unlock the encrypted volume directly."
+    },
+    {
+      "id": "g27-22.secure-token-bootstrap-token",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.filevault-securetoken"
+      ],
+      "locator": "Secure Token and Bootstrap Token",
+      "statement": "APFS Secure Token is a password-wrapped key-encryption key. Bootstrap Token can grant Secure Token to users and authorize kernel extensions/software updates on Apple silicon; modern Apple silicon management should prefer PRK over IRK."
+    },
+    {
+      "id": "g27-22.secure-boot-chain",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.secure-boot-chain",
+        "g27-22.boot-modes"
+      ],
+      "locator": "Apple silicon boot chain",
+      "statement": "Boot ROM hands off to LLB; LLB verifies firmware and LocalPolicy signed by Secure Enclave; iBoot verifies paired firmware, AuxKC and Signed System Volume. Full, Reduced and Permissive policies change what can boot."
+    },
+    {
+      "id": "g27-22.apple-silicon-startup-options",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.startup-methods",
+        "g27-22.boot-modes"
+      ],
+      "locator": "Apple silicon startup options",
+      "statement": "From shutdown, press and release power for normal boot; hold power for startup options/paired Recovery; double-press-and-hold for fallback Recovery. The selected volume and Options tile are distinct states."
+    },
+    {
+      "id": "g27-22.safe-mode-platform-differences",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.safe-mode"
+      ],
+      "locator": "Safe Mode by architecture",
+      "statement": "Apple silicon: shut down, hold power to Loading Startup Options, select volume, hold Shift and choose Continue in Safe Mode. Intel: restart and hold Shift until login window. Do not share one key sequence across architectures."
+    },
+    {
+      "id": "g27-22.touch-id-session-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.touch-id-support",
+        "g27-22.device-owner-authentication"
+      ],
+      "locator": "Touch ID session policy",
+      "statement": "After startup/restart, first login requires password. Later, Touch ID can unlock and log in to password-protected accounts; guest and sharing-only accounts cannot use it. Fast user switching by Touch ID requires the target user to have logged in by password once."
+    },
+    {
+      "id": "g27-22.touch-id-biometric-privacy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.local-authentication"
+      ],
+      "locator": "LocalAuthentication and Secure Enclave",
+      "statement": "LAContext can evaluate Touch ID/Apple Watch/password policies and checks current availability. The Secure Enclave manages biometric data; apps receive only a success/failure result, never fingerprint images or templates."
+    },
+    {
+      "id": "g27-22.apple-watch-auto-unlock",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.apple-watch-unlock",
+        "g27-22.device-owner-authentication"
+      ],
+      "locator": "Apple Watch Auto Unlock",
+      "statement": "Requires Wi-Fi and Bluetooth, same Apple Account, two-factor authentication, watch passcode, unlocked/worn/near watch. First login after power-on, restart or logout still requires password; afterwards wake can auto-unlock. Double-click side button approves admin-password prompts."
+    },
+    {
+      "id": "g27-22.fast-user-switching",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.fast-user-switching",
+        "g27-22.touch-id-support"
+      ],
+      "locator": "Fast User Switching",
+      "statement": "User switching can be placed in menu bar or Control Center and preserves multiple logged-in sessions. Switching by Touch ID requires the destination account to have completed password login previously."
+    },
+    {
+      "id": "g27-22.automatic-login-filevault",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.users-groups"
+      ],
+      "locator": "Automatic login restriction",
+      "statement": "Automatic login is disabled when FileVault is enabled. When enabled without FileVault, startup bypasses the login window and is a security-sensitive user preference."
+    },
+    {
+      "id": "g27-22.login-items-and-background",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.login-items-support",
+        "g27-22.service-management"
+      ],
+      "locator": "Login Items and background activity",
+      "statement": "Login Items open apps/documents/folders/server connections at login; App Background Activity runs tasks when the app is closed. Login Items, LaunchAgents and LaunchDaemons have different user/root/session scopes."
+    },
+    {
+      "id": "g27-22.smappservice-approval",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.service-management",
+        "g27-22.service-management-status",
+        "g27-22.service-management-register"
+      ],
+      "locator": "SMAppService registration and approval",
+      "statement": "SMAppService statuses are notRegistered, enabled, requiresApproval and notFound. requiresApproval means user action in System Settings; LaunchDaemons require admin approval and may run before any user logs in."
+    },
+    {
+      "id": "g27-22.platform-sso-login-ui-gate",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.platform-sso-deployment",
+        "g27-22.platform-sso-configuration",
+        "g27-22.wwdc26-platform-sso"
+      ],
+      "locator": "Platform SSO login UI selection",
+      "statement": "In macOS 27.2, Platform SSO uses its own FileVault/Lock Screen/login UI when AuthenticationMethod is OpenID or login/unlock/FileVault policy requires Touch ID or TouchIDOrWatch. AlwaysUseLoginUI can force it for other auth methods."
+    },
+    {
+      "id": "g27-22.platform-sso-web-auth-qr",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.wwdc26-platform-sso",
+        "g27-22.platform-sso-deployment"
+      ],
+      "locator": "Platform SSO web authentication and QR",
+      "statement": "A secure web view can render at login, screen unlock and FileVault unlock, run modern multi-step authentication and scan QR codes. Camera capture runs in a separate secure system process; the web view receives decoded QR data only, never raw images/video."
+    },
+    {
+      "id": "g27-22.platform-sso-passkey-preboot",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.platform-sso-deployment"
+      ],
+      "locator": "Platform SSO passkeys and preboot",
+      "statement": "Passkeys are unavailable at FileVault unlock because the preboot environment lacks the required security/network protocols. Do not render a passkey option in the FileVault preboot state."
+    },
+    {
+      "id": "g27-22.platform-sso-network-captive",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.platform-sso-updates",
+        "g27-22.platform-sso-deployment"
+      ],
+      "locator": "Platform SSO network before FileVault unlock",
+      "statement": "IdP access before volume unlock must work without VPN, relay or 802.1X. macOS 27 can allow alternate Wi-Fi and captive portal authentication at FileVault unlock, Lock Screen and login window via ForceWifiConfigurationOnLockScreen and ForceCaptivePortalConnectionFromLockScreen (both default false)."
+    },
+    {
+      "id": "g27-22.platform-sso-touchid-second-factor",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.wwdc26-platform-sso",
+        "g27-22.platform-sso-updates",
+        "g27-22.platform-sso-configuration"
+      ],
+      "locator": "Platform SSO Touch ID second factor",
+      "statement": "macOS 27 lets administrators require Touch ID in addition to organizational password at login, Lock Screen and FileVault unlock; RequireTouchIDOrWatch allows the configured alternate. This is an enterprise policy, not a universal consumer login prompt."
+    },
+    {
+      "id": "g27-22.platform-sso-authenticated-guest",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.wwdc26-platform-sso",
+        "g27-22.platform-sso-release-notes"
+      ],
+      "locator": "Authenticated Guest Mode with FileVault",
+      "statement": "macOS 27 extends Platform SSO Authenticated Guest Mode to FileVault-protected Macs; configured shared-device users can authenticate to unlock FileVault and receive a temporary session."
+    },
+    {
+      "id": "g27-22.platform-sso-offline-auth",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.platform-sso-deployment"
+      ],
+      "locator": "Platform SSO offline authentication",
+      "statement": "If web authentication or IdP access is unavailable, a local account password can authenticate offline for a number of days defined by IT policy. Show a policy-bound offline state, not an indefinite cached login."
+    },
+    {
+      "id": "g27-22.login-items-startup-recovery",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-22.login-items-support",
+        "g27-22.startup-methods"
+      ],
+      "locator": "Suppressing Login Items for troubleshooting",
+      "statement": "Holding Shift at login or during the startup progress bar temporarily suppresses login items/Finder windows. Reintroduce items one by one to isolate startup failures; a login item can cause a blank blue startup screen."
+    },
+    {
+      "id": "g27-22.system-auth-ui-boundary",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-22.local-authentication",
+        "g27-22.platform-sso-deployment"
+      ],
+      "locator": "Application authentication versus system login",
+      "statement": "LocalAuthentication presents app-scoped authentication and returns a result; it is not a public API for drawing or replacing loginwindow, Lock Screen or FileVault preboot UI. Platform SSO is a separate managed system extension path."
     }
   ]
 }
