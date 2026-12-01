@@ -13,7 +13,7 @@
 - `g27-22.iphone-mirroring-eligibility`: The iPhone must be nearby and locked, both devices need Wi-Fi/Bluetooth and the same Apple Account, and the published proximity limit is 10 m. General feature support and the newer resizing capability have different OS/model requirements.
 - `g27-22.iphone-mirroring-exclusions`: The mirrored session does not expose iPhone camera or microphone. Some Continuity features, including Continuity Camera and AirPlay, are unavailable on the Mac while iPhone Mirroring is active; DRM providers may separately restrict video playback.
 
-[Full feature matrix, exact image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+[Full feature matrix, exact image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
 ### Developer-level input and platform edge cases
 
 - `g27-22.iphone-mirroring-window-presets`: The View menu offers iPhone Size, Actual Size, Zoom In and Zoom Out; keyboard shortcuts include Command-plus, Command-minus and Command-0 for size presets, with Command-9 returning to iPhone Size. Apps can reopen at their last resized size.
