@@ -73,3 +73,10 @@ Research 2026-11-30: indexed Apple guides for sharing, subscription, general set
 Independent Linux design: separate event time, travel estimate, alert schedule and actual notification delivery. Use a D-Bus capability probe, persistent app-owned alarm identity and a nonintrusive in-app fallback; server IDs are ephemeral. Recalculate estimated departure only with consent and available location/route data. Do not execute files or send email merely because an imported event contains an action. Model the three-hour limit as a candidate gate, not an assertion of measured scheduler behavior. See [fixtures](../25_TEST_SCENARIOS/calendar-l08o.md).
 
 Research 2026-11-30: searched Apple Calendar alerts, travel time, keyboard and failure diagnosis; freedesktop desktop notification specification. Read indexed 26 travel guide, indexed alert settings/notifications/Exchange excerpts, troubleshooting and keyboard table; four direct Apple requests returned HTTP 429 (notification guide, defaults, Exchange, search). Freedesktop 1.3 indexed sections support backend interface only. No Mac capture, independent Apple behavior source or reviewer. Unknown: exact dispatch timing, route estimation, Focus interactions, action UI, sleep/resume and accessibility.
+
+## G27-21 — Dock, system overlays and Spotlight
+
+- `g27-21.notification-permission`: Request notification authorization in context, before scheduling notifications. The first request prompts; later calls do not. Users can change authorization at any time in System Settings; query current settings before choosing behavior.
+- `g27-21.notification-grouping-summaries`: threadIdentifier groups related notifications; categoryIdentifier selects actions; relevanceScore helps choose summary feature; summaryArgument adds context. Apple Intelligence can summarize long/stacked notifications and Reduce Interruptions Focus prioritizes likely-urgent items.
+
+[System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
