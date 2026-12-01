@@ -3451,6 +3451,78 @@
       "url": "https://support.apple.com/en-ie/guide/security/sece3b202c4b/web",
       "version_scope": "Apple Platform Security indexed excerpt; macOS 26.4 and later; direct HTTP 429",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.process",
+      "url": "https://support.apple.com/en-ie/guide/activity-monitor/actmntr1001/mac",
+      "version_scope": "Rolling Apple guide; indexed body inspected; direct request HTTP 429; build unpinned",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.memory",
+      "url": "https://support.apple.com/en-mide/guide/activity-monitor/actmntr1004/mac",
+      "version_scope": "Rolling Apple guide; indexed body inspected; direct request HTTP 429; build unpinned",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.energy",
+      "url": "https://support.apple.com/en-ca/guide/activity-monitor/-actmntr43697/mac",
+      "version_scope": "Rolling Apple guide; indexed body inspected; direct request HTTP 429; build unpinned",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.quit",
+      "url": "https://support.apple.com/guide/activity-monitor/quit-a-process-actmntr1002/mac",
+      "version_scope": "Rolling Apple guide; indexed body inspected; direct request HTTP 429; build unpinned",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.views",
+      "url": "https://support.apple.com/guide/disk-utility/view-all-devices-or-only-volumes-dskud6b39edb/mac",
+      "version_scope": "Rolling Apple guide; indexed body inspected; direct request HTTP 429; build unpinned",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.apfs",
+      "url": "https://support.apple.com/en-ie/guide/disk-utility/dskua9e6a110/mac",
+      "version_scope": "Rolling Apple guide; indexed body inspected; direct request HTTP 429; build unpinned",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.repair",
+      "url": "https://support.apple.com/en-euro/102611",
+      "version_scope": "Directly read; published 2026-09-14, lines 15–47; not a build capture",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.shortcuts",
+      "url": "https://support.apple.com/en-tj/guide/disk-utility/dsku1b491744/22.7/mac/27",
+      "version_scope": "Explicit macOS 27 guide; indexed table; no direct request",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.search",
+      "url": "https://support.apple.com/guide/console/find-log-messages-and-activities-cnslbf30b61a/mac",
+      "version_scope": "Rolling Apple guide; indexed body inspected; direct request HTTP 429; build unpinned",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.archive",
+      "url": "https://support.apple.com/en-lb/guide/console/cnsl4f3fc2df/1.1/mac/27",
+      "version_scope": "Explicit macOS 27 guide; indexed excerpt; no direct request",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.psi",
+      "url": "https://kernel.org/doc/html/v6.5/accounting/psi.html",
+      "version_scope": "Linux v6.5 kernel documentation; indexed excerpt; candidate backend only",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ai-source.udisks",
+      "url": "https://www.freedesktop.org/projects/udisks/",
+      "version_scope": "Freedesktop project overview; indexed excerpt; candidate backend only",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -12177,6 +12249,186 @@
       ],
       "locator": "Indexed security guide",
       "statement": "Apple describes Terminal paste warnings and pasteboard command blocking introduced for macOS 26.4 and later; no implementation or reference-build equivalence is inferred."
+    },
+    {
+      "id": "activity-monitor.l08ai-process-views",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.process"
+      ],
+      "locator": "Group processes",
+      "statement": "Process views include hierarchy, ownership, activity, selected rows and GPU grouping."
+    },
+    {
+      "id": "activity-monitor.l08ai-columns",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.process"
+      ],
+      "locator": "Show more columns",
+      "statement": "The user can choose visible columns; the guide gives five seconds as the default refresh interval."
+    },
+    {
+      "id": "activity-monitor.l08ai-pressure",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.memory"
+      ],
+      "locator": "Memory Pressure",
+      "statement": "Memory pressure reflects multiple inputs, including free memory, swapping rate, wired memory and file cache; exact calculation is undisclosed."
+    },
+    {
+      "id": "activity-monitor.l08ai-memory-breakdown",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.memory"
+      ],
+      "locator": "Memory usage fields",
+      "statement": "The memory pane distinguishes app, wired and compressed allocations, cached files and disk-backed swap."
+    },
+    {
+      "id": "activity-monitor.l08ai-energy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.energy"
+      ],
+      "locator": "Energy pane",
+      "statement": "Energy Impact is a relative consumption indicator; the 12-hour power column is laptop-specific and averages over the shorter available uptime when needed."
+    },
+    {
+      "id": "activity-monitor.l08ai-sleep",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.energy"
+      ],
+      "locator": "Energy pane",
+      "statement": "App Nap, high-performance graphics requirements where supported, and preventing sleep are separate attributes."
+    },
+    {
+      "id": "activity-monitor.l08ai-quit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.quit"
+      ],
+      "locator": "Quit / Force Quit",
+      "statement": "Normal quitting may be refused to avoid data loss or disruption; forced termination is immediate and may cause data loss."
+    },
+    {
+      "id": "activity-monitor.l08ai-signal-auth",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.quit"
+      ],
+      "locator": "Send Signal to Process",
+      "statement": "A signal can be selected explicitly; acting on another owner's process may require administrator authentication."
+    },
+    {
+      "id": "activity-monitor.l08ai-linux-psi",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "l08ai-source.psi"
+      ],
+      "locator": "PSI interface",
+      "statement": "Linux PSI distinguishes some and full stall accounting; this is candidate input, not the Apple memory-pressure algorithm."
+    },
+    {
+      "id": "disk-utility.l08ai-hierarchy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.views"
+      ],
+      "locator": "Show all devices / only volumes",
+      "statement": "Full view exposes devices and their subordinate storage objects; volume-only view is the initial default and offers a narrower operation set."
+    },
+    {
+      "id": "disk-utility.l08ai-allocation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.apfs"
+      ],
+      "locator": "Add a volume",
+      "statement": "APFS allocates capacity on demand; optional reserve guarantees availability and quota limits allocation."
+    },
+    {
+      "id": "disk-utility.l08ai-delete",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.apfs"
+      ],
+      "locator": "Delete an APFS volume",
+      "statement": "Deleting a volume removes it from its container and destroys its contents."
+    },
+    {
+      "id": "disk-utility.l08ai-repair-order",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.repair"
+      ],
+      "locator": "First Aid, lines 27–42",
+      "statement": "Apple directs repair from the bottom of the displayed hierarchy toward the device, including volume groups and containers."
+    },
+    {
+      "id": "disk-utility.l08ai-recovery",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.repair"
+      ],
+      "locator": "Before you begin / Open Disk Utility",
+      "statement": "A current backup is recommended, and startup-disk repair is performed from macOS Recovery."
+    },
+    {
+      "id": "disk-utility.l08ai-shortcuts27",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.shortcuts"
+      ],
+      "locator": "Shortcut table",
+      "statement": "The macOS 27 guide lists Command-1 for volume-only and Command-2 for all devices; shortcuts may depend on keyboard layout."
+    },
+    {
+      "id": "disk-utility.l08ai-linux-udisks",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "l08ai-source.udisks"
+      ],
+      "locator": "Project overview",
+      "statement": "udisksd provides D-Bus interfaces to inspect and manipulate storage devices; this is a Linux backend candidate, not APFS equivalence."
+    },
+    {
+      "id": "console.l08ai-device-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.search"
+      ],
+      "locator": "Search preparation",
+      "statement": "Selecting a device before querying scopes the log search to it; non-admin users may need administrator credentials."
+    },
+    {
+      "id": "console.l08ai-filters",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.search"
+      ],
+      "locator": "Refine results",
+      "statement": "Queries can combine property-specific inclusion and exclusion filters, including process and message attributes."
+    },
+    {
+      "id": "console.l08ai-saved-search",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.search"
+      ],
+      "locator": "Introduction",
+      "statement": "A completed log search can be saved for reuse."
+    },
+    {
+      "id": "console.l08ai-archive27",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ai-source.archive"
+      ],
+      "locator": "Browse the log archive",
+      "statement": "The macOS 27 indexed guide describes opening a .logarchive from an expanded diagnostic report."
     }
   ]
 }
