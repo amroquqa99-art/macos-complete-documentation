@@ -172,3 +172,7 @@ PR39 merged at e334cdf094833fddeb0f14019dcdc547b0fac88f after CI 46521359644 suc
 ## L08ag — Freeform and Journal (partial)
 
 PR40 merged at c9707f54b9074f0e757d8637f13590feb7cfbab5 after CI 46608894200 succeeded. Rebased by creating a new branch from that merge and preserving the two research/test files from draft PR41, avoiding history rewrite. Integrated 8 source records and ten scoped claims, updated component records, relations and ledger. Reopened both independent review articles; three Apple direct retries returned HTTP 429; indexed excerpts and preceding audit remain explicitly scoped. No reference Mac or independent reviewer. CI pending. Next: other native apps, retain Freeform and Journal gaps; L08 and L09 remain open.
+
+## L08ah — Terminal session and profile contracts (partial)
+
+PR42 merged at 24f520a2e6c4152c9282a311b34f09897337969a after CI 46610152979 succeeded. Added eight source records, fourteen scoped claims and derived relations for Terminal. Three rolling Apple guides were directly inspected; five direct requests returned HTTP 429 and are restricted to indexed evidence. Included macOS 27 and 26.4+ scoped descriptions without inferring behavior on 26B131. Candidate policy tests and unexecuted fixtures; no reference runtime or independent reviewer. CI pending. Continue Terminal rendering and PTY/keyboard details, then remaining native apps and L09.
