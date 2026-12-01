@@ -13,3 +13,12 @@
 Independent implementation boundary: Use original or appropriately licensed layered icons. Measure mask, optical padding, silhouette, light/dark/tinted variants and label baseline separately.
 
 [Experience plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.
+
+## G27-07 — Typography, assets and scale (partial)
+
+- `g27-07.edge-light`: The current Icon Composer documents inside/outside/automatic highlight alignment and top-origin illumination; these are authoring controls, not measured Dock lighting.
+- `g27-07.variant-preview`: Icon Composer previews default, dark and mono appearances, with clear and tinted mono options, and explicitly compares macOS 26 and 27 effects.
+
+Independent Linux candidate: Keep app identity, layered source, mask, badge and render variant independent. Use original artwork and permitted assets; compare 26/27 previews separately from stock capture.
+
+[Typography and display handoff](../G27_07_TYPOGRAPHY_DISPLAY.md). No reference-build measurements.

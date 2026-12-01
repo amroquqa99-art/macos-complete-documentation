@@ -5,3 +5,11 @@
 **التحقق على البناء المرجعي / Reference fixture.** اختبر نصًا ثابتًا عند أوزان وأحجام مختلفة، مع تسجيل face وpoint size. / Use one string at different weights and sizes; log face and size.
 
 **الأدلة / Evidence:** `visual.macos-fonts`, `visual.variable-fonts`, `visual.sf-symbols-scaling`. [سجل المصادر / Claim registry](../SOURCES.json). القياسات على `26B131` معلّقة. / `26B131` measurements are pending.
+
+## G27-07 — Typography, assets and scale (partial)
+
+- `g27-07.emphasis`: Published emphasis weight depends on role; headline uses Bold normally and Heavy when emphasized, unlike regular body.
+
+Independent Linux candidate: Map semantic emphasis per role, use actual font axis capability, never assume equal numeric weights imply equal visual density.
+
+[Typography and display handoff](../G27_07_TYPOGRAPHY_DISPLAY.md). No reference-build measurements.

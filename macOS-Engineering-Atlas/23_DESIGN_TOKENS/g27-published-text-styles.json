@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "scope": "rolling Apple HIG macOS built-in text styles",
+  "status": "PUBLISHED_GUIDANCE",
+  "source_id": "apple.visual.typography",
+  "locator": "lines 336–349, retrieved 2026-12-01",
+  "unit": "pt",
+  "reference_build_measurement": null,
+  "styles": [
+    {
+      "id": "large-title",
+      "weight": "regular",
+      "size_pt": 26,
+      "line_height_pt": 32,
+      "emphasized_weight": "bold",
+      "runtime_value": null
+    },
+    {
+      "id": "title-1",
+      "weight": "regular",
+      "size_pt": 22,
+      "line_height_pt": 26,
+      "emphasized_weight": "bold",
+      "runtime_value": null
+    },
+    {
+      "id": "title-2",
+      "weight": "regular",
+      "size_pt": 17,
+      "line_height_pt": 22,
+      "emphasized_weight": "bold",
+      "runtime_value": null
+    },
+    {
+      "id": "title-3",
+      "weight": "regular",
+      "size_pt": 15,
+      "line_height_pt": 20,
+      "emphasized_weight": "semibold",
+      "runtime_value": null
+    },
+    {
+      "id": "headline",
+      "weight": "bold",
+      "size_pt": 13,
+      "line_height_pt": 16,
+      "emphasized_weight": "heavy",
+      "runtime_value": null
+    },
+    {
+      "id": "body",
+      "weight": "regular",
+      "size_pt": 13,
+      "line_height_pt": 16,
+      "emphasized_weight": "semibold",
+      "runtime_value": null
+    },
+    {
+      "id": "callout",
+      "weight": "regular",
+      "size_pt": 12,
+      "line_height_pt": 15,
+      "emphasized_weight": "semibold",
+      "runtime_value": null
+    },
+    {
+      "id": "subheadline",
+      "weight": "regular",
+      "size_pt": 11,
+      "line_height_pt": 14,
+      "emphasized_weight": "semibold",
+      "runtime_value": null
+    },
+    {
+      "id": "footnote",
+      "weight": "regular",
+      "size_pt": 10,
+      "line_height_pt": 13,
+      "emphasized_weight": "semibold",
+      "runtime_value": null
+    },
+    {
+      "id": "caption-1",
+      "weight": "regular",
+      "size_pt": 10,
+      "line_height_pt": 13,
+      "emphasized_weight": "medium",
+      "runtime_value": null
+    },
+    {
+      "id": "caption-2",
+      "weight": "medium",
+      "size_pt": 10,
+      "line_height_pt": 13,
+      "emphasized_weight": "semibold",
+      "runtime_value": null
+    }
+  ],
+  "candidate_assets": [
+    {
+      "name": "Inter",
+      "license": "OFL-1.1",
+      "source": "https://github.com/rsms/inter",
+      "version": null
+    },
+    {
+      "name": "Noto Sans Arabic",
+      "license": "OFL-1.1",
+      "source": "https://github.com/notofonts/arabic",
+      "version": null
+    },
+    {
+      "name": "Lucide",
+      "license": "ISC; applicable Feather MIT notices",
+      "source": "https://lucide.dev/license/",
+      "version": null
+    }
+  ],
+  "note": "Reference design values are not measured shell geometry. No font/icon binaries distributed. Candidate assets need exact version and license audit."
+}
