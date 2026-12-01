@@ -48,7 +48,7 @@ class ContinuityICloudContracts(unittest.TestCase):
     def test_visual_reference_provenance(self):
         contract = load("23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json")
         source_ids = {x["id"] for x in load("21_EVIDENCE_LIBRARY/g27-source-directory.json")["sources"]}
-        self.assertEqual(len(contract["visual_references"]), 8)
+        self.assertEqual(len(contract["visual_references"]), 10)
         for asset in contract["visual_references"]:
             self.assertTrue(asset["url"].startswith("https://"))
             self.assertIn(asset["source_id"], source_ids)
