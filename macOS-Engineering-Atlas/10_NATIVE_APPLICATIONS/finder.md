@@ -108,3 +108,11 @@ Independent Linux candidate: Keep location, per-location view settings, toolbar/
 - `g27-20.file-view-window-menus`: File manages documents and Close; View customizes window appearance; Window navigates/manages windows. Provide a Window menu even for a single-window app and include Minimize and Zoom for Full Keyboard Access.
 
 [Menu bar and menu contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) · [Full behavior map](../G27_20_MENU_BAR_MENUS.md). Exact geometry and menu tracking timings remain unmeasured.
+
+## G27-21 — Dock, system overlays and Spotlight
+
+- `g27-21.dock-menu`: Secondary-clicking an app icon opens system and custom Dock menu items. System items vary with app open state; custom actions should also be available in menu bar or app UI. applicationDockMenu supplies the app menu.
+- `g27-21.spotlight-browse-modes`: Spotlight exposes Applications, Files, Actions and Clipboard browse modes. Command-1..4 select them; Tab searches within an app; slash filters; Space opens Quick Look; Command reveals path; Return opens.
+- `g27-21.spotlight-private-index`: Core Spotlight stores app-specific search indexes on device. Use named indexes; create a protected index for sensitive data and delete indexed items when their source content is removed.
+
+[System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
