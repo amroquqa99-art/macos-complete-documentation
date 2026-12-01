@@ -26,3 +26,9 @@ Independent Linux candidate: Track anchor, focus, close policy and draft separat
 - `g27-17.popover`: Transient, semitransient and application-defined popovers have different dismissal policies; exact AppKit closing interactions are not guaranteed. Independent Linux candidate: Model explicit close cause and scope; preserve dirty draft unless explicit discard policy; restore focus to live anchor.
 
 [Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.window-radius`: macOS 27 gives every window the same tighter corner radius. Apple does not publish a numeric radius here; keep point/pixel radius null until native captures are measured.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
