@@ -67,3 +67,12 @@ Research 2026-11-30: web searches site:support.apple.com/guide/mail conversation
 - `g27-21.spotlight-private-index`: Core Spotlight stores app-specific search indexes on device. Use named indexes; create a protected index for sensitive data and delete indexed items when their source content is removed.
 
 [System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
+
+## G27-23 — Mail Priority Messages, summaries and categories
+
+- `g27-23.mail-priority-messages`: View > Show Priority Messages presents time-sensitive messages. It depends on Apple Intelligence and does not replace VIPs, rules, unread filters or user-defined urgency.
+- `g27-23.mail-summary-smart-reply`: AI message/thread summaries and Smart Reply remain suggestions. Preserve the source thread and require explicit user verification of recipient, facts and tone before sending.
+- `g27-23.mail-categories`: the current guide describes Primary, Transactions, Updates and Promotions. Category assignment must not hide or destructively move the underlying message.
+- `g27-23.apple-intelligence-eligibility`: availability is feature-specific by hardware, language and region; ordinary mail remains usable when AI features are unavailable.
+
+[Full G27-23 native-app workflows and exact image references](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts and fixtures](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).
