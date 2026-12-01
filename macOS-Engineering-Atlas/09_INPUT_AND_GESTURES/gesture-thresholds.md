@@ -11,7 +11,7 @@
 
 - `g27-22.sidecar-gesture-recognizers`: Apple's TN3212 identifies gesture recognizers as the supported path for iPadOS 27 Sidecar touch. Code relying on tracking loops or mouseDown/mouseDragged/mouseUp requires review; do not assume synthesized mouse events cover every touch gesture.
 
-[Full feature matrix, exact image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+[Full feature matrix, exact image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
 ### Developer-level input and platform edge cases
 
 - `g27-22.iphone-mirroring-indirect-input-event-types`: iPhone Mirroring maps Mac trackpad/mouse interaction to iPad-style indirect input: scroll uses UIEvent.EventType.scroll and pinch/rotate use UIEvent.EventType.transform. Trackpad/Magic Mouse scroll is continuous; a physical scroll-wheel mouse produces discrete scroll events.
