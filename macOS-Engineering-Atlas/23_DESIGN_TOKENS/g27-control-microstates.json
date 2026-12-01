@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "reference": "27.2.1 / 26B131 inherited baseline; not rechecked",
+  "claims": [
+    {
+      "id": "g27-17.tracking",
+      "source_id": "g27-17-source.tracking",
+      "url": "https://developer.apple.com/documentation/appkit/nstrackingarea?language=objc",
+      "locator": "Tracking options",
+      "components": [
+        "motion.hover",
+        "motion.pointer-enter",
+        "motion.cursor-change"
+      ],
+      "statement": "Tracking has independently selected event types and activation scopes; visible-rectangle tracking and drag tracking are optional.",
+      "candidate": "Track active scope, current target and geometry revision separately. On invalidation clear hover and cursor override.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.release",
+      "source_id": "g27-17-source.release",
+      "url": "https://developer.apple.com/documentation/appkit/nscontrol",
+      "locator": "Mouse tracking",
+      "components": [
+        "motion.button-feedback",
+        "motion.pressed-state"
+      ],
+      "statement": "The documented ordinary control release outside its bounds does not send an action; continuous controls have separate semantics.",
+      "candidate": "Arm one target on press, permit reversible highlight, cancel outside release; revalidate action before dispatch.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.continuous",
+      "source_id": "g27-17-source.continuous",
+      "url": "https://developer.apple.com/documentation/appkit/nscontrol/sendaction%28on%3A%29?changes=_11",
+      "locator": "sendAction(on:)",
+      "components": [
+        "shell.control-center",
+        "motion.button-feedback"
+      ],
+      "statement": "Action events can be configured for mouse down, up, drag or periodic tracking; continuous delivery is configurable.",
+      "candidate": "Do not use button exactly-once policy for sliders; separate preview, commit and service acknowledgement; coalesce expensive updates.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.menu-validation",
+      "source_id": "g27-17-source.menu-validation",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate/menuneedsupdate%28_%3A%29?changes=_1_5&language=objc",
+      "locator": "menuNeedsUpdate",
+      "components": [
+        "shell.application-menus",
+        "shell.context-menus"
+      ],
+      "statement": "AppKit validates menu items after the delegate update callback; incremental population is available for slow menus.",
+      "candidate": "Build snapshot then validate command state and target again before dispatch; reject stale results.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.menu-state",
+      "source_id": "g27-17-source.menu-state",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus",
+      "locator": "Menu types and selected state",
+      "components": [
+        "shell.application-menus",
+        "visual.selection-styles"
+      ],
+      "statement": "Menu-bar commands, context actions and pop-up choices have different scopes; checkmarks may convey current formatting choices.",
+      "candidate": "Keep checked, highlighted, enabled and focus independent; preserve actual command identity across locale changes.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.context",
+      "source_id": "g27-17-source.context",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/context-menus",
+      "locator": "Context menu commands",
+      "components": [
+        "shell.context-menus"
+      ],
+      "statement": "Context menus provide actions related to the current item; guidance places destructive commands at the end and identifies their role.",
+      "candidate": "Use stable item ID and context generation; no destructive default when dismissed.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.popover",
+      "source_id": "g27-17-source.popover",
+      "url": "https://developer.apple.com/documentation/appkit/nspopover?changes=_1",
+      "locator": "Popover behavior",
+      "components": [
+        "window.popovers"
+      ],
+      "statement": "Transient, semitransient and application-defined popovers have different dismissal policies; exact AppKit closing interactions are not guaranteed.",
+      "candidate": "Model explicit close cause and scope; preserve dirty draft unless explicit discard policy; restore focus to live anchor.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.text-input",
+      "source_id": "g27-17-source.text-input",
+      "url": "https://developer.apple.com/documentation/appkit/nstextinputclient?language=objc",
+      "locator": "Marked text and command binding",
+      "components": [
+        "input.text-selection",
+        "input.keyboard"
+      ],
+      "statement": "Custom text views can implement NSTextInputClient, including marked-text handling and command dispatch.",
+      "candidate": "Keep IME composition, committed text, selection and undo history separate; no global keyboard remap that consumes composing input.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.key-routing",
+      "source_id": "g27-17-source.key-routing",
+      "url": "https://developer.apple.com/documentation/appkit/nsresponder/interpretkeyevents%28_%3A%29?changes=_5_5&language=objc",
+      "locator": "interpretKeyEvents",
+      "components": [
+        "input.keyboard"
+      ],
+      "statement": "The input manager interprets keyboard input as inserted text or commands.",
+      "candidate": "Use native toolkit IME and action routing; test repeated keys and command collisions.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.tooltip",
+      "source_id": "g27-17-source.tooltip",
+      "url": "https://developer.apple.com/documentation/appkit/nsview/addtooltip%28_%3Aowner%3Auserdata%3A%29",
+      "locator": "Tooltip region and owner",
+      "components": [
+        "motion.hover"
+      ],
+      "statement": "A tooltip can be registered for a region and its text obtained dynamically from the owner.",
+      "candidate": "Invalidate pending tooltip if target, owner or geometry changes; no invented dwell delay.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.save-panel",
+      "source_id": "g27-17-source.save-panel",
+      "url": "https://developer.apple.com/documentation/appkit/nssavepanel/allowedcontenttypes?changes=_8",
+      "locator": "allowedContentTypes",
+      "components": [
+        "window.sheets",
+        "app.finder"
+      ],
+      "statement": "Save panels can constrain content types and prompt about other extensions when configured to allow them.",
+      "candidate": "Validate filename, type and actual backend permission separately; never treat a dialog response as successful write.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.outline",
+      "source_id": "g27-17-source.outline",
+      "url": "https://developer.apple.com/documentation/appkit/nsoutlineview",
+      "locator": "Expansion and selection notifications",
+      "components": [
+        "visual.selection-styles",
+        "app.finder"
+      ],
+      "statement": "Outline views expose expansion state and may notify selection changes during mouse tracking.",
+      "candidate": "Keep stable item IDs, expansion, focus and selection distinct; cancel stale selection after removal.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.disclosure",
+      "source_id": "g27-17-source.disclosure",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls",
+      "locator": "Disclosure button example",
+      "components": [
+        "window.sheets",
+        "window.toolbar"
+      ],
+      "statement": "Disclosure controls reveal related functionality; the save sheet is an example.",
+      "candidate": "Collapse preserves input and focus when possible; no unrequested action on reveal.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    },
+    {
+      "id": "g27-17.progress",
+      "source_id": "g27-17-source.progress",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators?changes=_6",
+      "locator": "Progress and activity indicators",
+      "components": [
+        "motion.progress"
+      ],
+      "statement": "Design guidance distinguishes spinners and progress bars and cautions against distracting shape changes.",
+      "candidate": "Represent unknown completion explicitly, distinguish cancel requested from cancelled, stop animation when hidden.",
+      "access": "INDEXED",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "reference_measurement": null
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "g27-17.button-inside",
+      "control_id": "push-button",
+      "stimulus": "press, release inside",
+      "expected_candidate": "one activation if current target enabled",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.button-outside",
+      "control_id": "push-button",
+      "stimulus": "press, leave, release outside",
+      "expected_candidate": "no activation",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.button-reenter",
+      "control_id": "push-button",
+      "stimulus": "press, leave, reenter, release",
+      "expected_candidate": "at most one valid activation",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.button-invalidated",
+      "control_id": "push-button",
+      "stimulus": "press, remove target, release",
+      "expected_candidate": "no activation",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.button-keyboard",
+      "control_id": "push-button",
+      "stimulus": "focus and keyboard activation",
+      "expected_candidate": "same semantic action, independent hover",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.button-busy",
+      "control_id": "push-button",
+      "stimulus": "activate while operation pending",
+      "expected_candidate": "reject unless explicitly repeatable",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.toggle-mixed",
+      "control_id": "checkbox",
+      "stimulus": "mixed selection, activate",
+      "expected_candidate": "explicit documented policy for new state; no inferred mac default",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.switch-fail",
+      "control_id": "switch",
+      "stimulus": "toggle, backend rejects",
+      "expected_candidate": "restore confirmed state, report error",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.slider-drag",
+      "control_id": "slider",
+      "stimulus": "press, continuous drag, release",
+      "expected_candidate": "preview and commit separated; no duplicate expensive operation",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.slider-external",
+      "control_id": "slider",
+      "stimulus": "drag, backend state changes",
+      "expected_candidate": "reconcile version, no stale overwrite",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.slider-keyboard",
+      "control_id": "slider",
+      "stimulus": "focus, step, end of range",
+      "expected_candidate": "bounded value with accessible units",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.tooltip-dwell",
+      "control_id": "tooltip",
+      "stimulus": "enter, dwell, leave",
+      "expected_candidate": "show only if owner and target remain valid",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.tooltip-reflow",
+      "control_id": "tooltip",
+      "stimulus": "enter, reflow or destroy target",
+      "expected_candidate": "cancel pending tooltip",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.tooltip-inactive",
+      "control_id": "tooltip",
+      "stimulus": "enter, deactivate window",
+      "expected_candidate": "respect tracking scope",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.menu-refresh",
+      "control_id": "menu",
+      "stimulus": "open, update provider, validation",
+      "expected_candidate": "snapshot then validate commands",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.menu-stale",
+      "control_id": "context-menu",
+      "stimulus": "open on item, delete item, activate",
+      "expected_candidate": "reject stale command",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.menu-check",
+      "control_id": "menu",
+      "stimulus": "checked item, hover another",
+      "expected_candidate": "check state independent of highlight",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.menu-nested",
+      "control_id": "menu",
+      "stimulus": "open submenu, escape",
+      "expected_candidate": "close active layer; restore focus per measured policy",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.menu-edge",
+      "control_id": "context-menu",
+      "stimulus": "open near output edge",
+      "expected_candidate": "visible actionable menu; exact placement unmeasured",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.popover-transient",
+      "control_id": "popover",
+      "stimulus": "outside interaction",
+      "expected_candidate": "policy-specific dismissal, not implicit save",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.popover-dirty",
+      "control_id": "popover",
+      "stimulus": "edit, dismiss",
+      "expected_candidate": "preserve draft or explicit confirmation",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.popover-owner",
+      "control_id": "popover",
+      "stimulus": "destroy anchor or switch display",
+      "expected_candidate": "cancel or re-anchor safely",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.text-preedit",
+      "control_id": "text-field",
+      "stimulus": "IME compose, cancel",
+      "expected_candidate": "committed text unchanged",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.text-bidi",
+      "control_id": "text-field",
+      "stimulus": "mixed Arabic/English select, move caret",
+      "expected_candidate": "logical selection and visual direction distinct",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.text-validation",
+      "control_id": "text-field",
+      "stimulus": "invalid value, submit",
+      "expected_candidate": "error and retained editable value",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.text-undo",
+      "control_id": "text-field",
+      "stimulus": "compose and commit, undo",
+      "expected_candidate": "undo completed edit rather than intermediate preedit",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.search-stale",
+      "control_id": "search-field",
+      "stimulus": "issue query A then B, complete A last",
+      "expected_candidate": "ignore stale A",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.outline-expand",
+      "control_id": "list-selection",
+      "stimulus": "expand, select, collapse",
+      "expected_candidate": "stable selection policy and focus recovery",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.outline-delete",
+      "control_id": "list-selection",
+      "stimulus": "select item, delete from provider",
+      "expected_candidate": "no invalid selected ID",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.disclosure-save",
+      "control_id": "sheet",
+      "stimulus": "enter filename, expand/collapse",
+      "expected_candidate": "filename preserved; no file write",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.save-extension",
+      "control_id": "sheet",
+      "stimulus": "unsupported extension, cancel prompt",
+      "expected_candidate": "no write",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.save-failure",
+      "control_id": "sheet",
+      "stimulus": "confirm, backend write fails",
+      "expected_candidate": "no false success; preserve data",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.progress-unknown",
+      "control_id": "progress",
+      "stimulus": "unknown total, later known",
+      "expected_candidate": "indeterminate distinct from zero",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.progress-cancel",
+      "control_id": "progress",
+      "stimulus": "cancel request, completion races",
+      "expected_candidate": "correlated terminal state; no false cancellation",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.progress-hidden",
+      "control_id": "progress",
+      "stimulus": "hide busy window",
+      "expected_candidate": "stop visual animation without cancelling work",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.segmented-focus",
+      "control_id": "segmented-control",
+      "stimulus": "focus, select, resize",
+      "expected_candidate": "focus independent of selected segment",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.combo-edit",
+      "control_id": "combo-box",
+      "stimulus": "type, navigate candidates, Escape",
+      "expected_candidate": "preserve committed value according to explicit policy",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-17.tab-overflow",
+      "control_id": "tab-strip",
+      "stimulus": "resize, hide and restore tab",
+      "expected_candidate": "stable active ID and accessible traversal",
+      "reference_observation": null,
+      "reference_geometry": null,
+      "reference_timing": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "measurement_fields": [
+    "reference_build",
+    "app_build",
+    "toolkit",
+    "hardware",
+    "scale",
+    "appearance",
+    "accessibility",
+    "locale",
+    "input_device",
+    "logical_hitbox",
+    "physical_pixel_bounds",
+    "pointer_trace",
+    "focus_trace",
+    "action_dispatch_trace",
+    "presentation_timestamps",
+    "uncertainty"
+  ],
+  "stats": {
+    "claims": 14,
+    "fixtures": 38,
+    "components": 16,
+    "controls": 16,
+    "executed_reference": 0
+  }
+}
