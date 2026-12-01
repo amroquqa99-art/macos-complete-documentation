@@ -30,3 +30,12 @@
 Independent Linux candidate: Separate pane navigation, local preference, requested backend value, confirmed value, hardware availability, writable state and permission. Automatic appearance waits for idle according to the guide; do not hardcode an unverified stock default. Icon/widget style, folder tint, sidebar text/icon scale and scrollbar behavior are separate settings. For GSettings connect observer before initial read, reread on notification, probe writability, avoid feedback loops and distinguish unapplied revert from compensating rollback after apply.
 
 [Settings and service handoff](../G27_09_SETTINGS_CONTRACTS.md). Reference-build geometry, defaults and behavior remain unmeasured.
+
+## G27-21 — Dock, system overlays and Spotlight
+
+- `g27-21.dock-preferences`: Dock size, magnification, edge position (left/bottom/right), minimize effect, titlebar double-click action, minimize-to-app-icon, auto-hide, launch bounce, running indicators and suggested/recent apps are independent user preferences.
+- `g27-21.control-center-customization`: Users can add, remove, reorder and resize supported Control Center modules; pin selected controls to the menu bar. Module inventory includes AirDrop, Wi-Fi, Focus, Sound, Now Playing, Battery, Accessibility and Fast User Switching.
+- `g27-21.notification-settings-privacy`: Previews have Always, When Unlocked and Never modes. Delivery can be paused/allowed during display sleep, lock screen and screen mirroring/sharing; per-app style can target Desktop, Notification Center or Lock Screen, Temporary or Persistent.
+- `g27-21.notification-summary-language-gate`: Notification summaries and Reduce Interruptions depend on Apple Intelligence being available for the device language and region; show an unavailable/disabled state when unsupported rather than rendering a functioning summary.
+
+[System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
