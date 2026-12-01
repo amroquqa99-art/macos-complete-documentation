@@ -31,3 +31,10 @@ Use stable process identities including start time rather than PID alone. Comput
 - `g27-12.memory`: Indexed rolling Activity Monitor guide. Memory pressure depends on multiple indicators including free memory, swap rate, wired and file-cached memory.
 
 [Lifecycle handoff](../G27_12_LIFECYCLE_POWER.md). Indexed evidence and independent candidate contract only; no host binding or measured reference behavior.
+
+## G27-23 — Activity Monitor coverage map
+
+- `g27-23.activity-monitor-coverage`: the macOS 27 guide spans CPU, GPU, memory, energy, disk, network, cache, system diagnostics, process termination and refresh interval.
+- Apple does not disclose the exact Energy Impact or memory-pressure formulas in this guide. Do not convert Energy Impact to watts or equate Linux PSI with Apple's composite memory metric.
+
+[Full G27-23 native-app workflows and fixtures](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).
