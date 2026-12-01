@@ -96,3 +96,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-16 — Native inventory reconciliation
 
 [Scoped inventory](21_EVIDENCE_LIBRARY/g27-native-inventory.json) adds 12 initial application records: five current-guide entries, five optional applications and two legacy profiles. Presence on 26B131 is unverified; optional and legacy profiles are not mandatory clean-install gates. The source directory now has 75 records, including scope-specific duplicate URLs, and 156 named gallery selectors. No new verified image binaries.
+
+## G27-17 — Control microstates
+
+[Microstate contracts](G27_17_CONTROL_MICROSTATES.md): 14 indexed official claims, 38 proposed fixtures across 16 controls, 16 updated component records. No measured reference timings or geometry; empirical gates remain OPEN.
