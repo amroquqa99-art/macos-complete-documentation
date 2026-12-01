@@ -14,3 +14,11 @@
 Independent Linux candidate: Preserve IME preedit and committed text; route keyboard shortcuts by owner, modal scope and focused widget. Use explicit mappings rather than global Super/Ctrl substitution. No duplicate dispatch across shell and application; respect reserved host bindings and accessibility.
 
 [Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.
+
+## G27-10 — Keyboard and accessibility contracts (partial)
+
+- `g27-10.repeat`: Keyboard settings expose separate repeat-rate and initial-delay controls.
+
+Independent Linux candidate: Probe per-device keymap and repeat settings; delay and rate independent. Distinguish accepted key repeat, held modifier, function row and hardware availability. Do not assume Fn can be intercepted by desktop software.
+
+[Keyboard and accessibility handoff](../G27_10_KEYBOARD_ACCESSIBILITY.md). Reference-build measurements and actual host integration remain open.

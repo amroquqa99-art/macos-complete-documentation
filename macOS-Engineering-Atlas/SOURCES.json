@@ -3931,6 +3931,60 @@
       "url": "https://networkmanager.dev/docs/api/latest/gdbus-org.freedesktop.NetworkManager.html",
       "version_scope": "rolling NetworkManager D-Bus manual directly inspected lines 215, 262–318, 387–400; installed version unverified",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.full",
+      "url": "https://support.apple.com/en-au/guide/mac-help/mchlc06d1059/27/mac/27",
+      "version_scope": "explicit 27 family; direct lines 261–335; documented defaults, not patch observation",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.intro",
+      "url": "https://support.apple.com/en-lamr/guide/mac-help/mchld6b9e240/27/mac/27",
+      "version_scope": "explicit 27 family; direct lines 252–303",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.shortcuts",
+      "url": "https://support.apple.com/en-asia/102650",
+      "version_scope": "rolling Apple support direct lines 54–102,278–306; no patch-specific defaults",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.accessibility",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mchlae61a6de/mac",
+      "version_scope": "rolling Apple guide directly read lines 263–284; explicit 27 UK counterpart indexed, direct 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.keyboard",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/kbdm162/27/mac/27",
+      "version_scope": "27 family indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.gtk",
+      "url": "https://docs.gtk.org/gtk4/enum.ShortcutScope.html",
+      "version_scope": "GTK 4.24.1 direct lines 24–47; not installed version",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.portal",
+      "url": "https://flatpak.github.io/xdg-desktop-portal/docs/doc-org.freedesktop.portal.GlobalShortcuts.html",
+      "version_scope": "direct interface v2 documentation lines 164–203,263–385; backend support untested",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.atspi",
+      "url": "https://gnome.pages.gitlab.gnome.org/at-spi2-core/libatspi/class.Accessible.html",
+      "version_scope": "direct lines 372–398,439–458; Linux API only",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-10-source.orca",
+      "url": "https://gnome.pages.gitlab.gnome.org/orca/help/nb/introduction.html",
+      "version_scope": "direct lines 4–15; Linux accessibility candidate only",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -13891,6 +13945,141 @@
       ],
       "locator": "215, 313–318, 387–400",
       "statement": "NetworkManager distinguishes allowed, authentication-required and denied permissions, signals authorization changes, and reports software versus hardware wireless enablement separately."
+    },
+    {
+      "id": "g27-10.group-traversal",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.full"
+      ],
+      "locator": "277–286",
+      "statement": "Documented keyboard access separates moving between interface elements, within a group, and moving between items."
+    },
+    {
+      "id": "g27-10.shell-commands",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.full"
+      ],
+      "locator": "288–304",
+      "statement": "Dedicated commands reach item search, application/window choosers, menu bar, Dock, Control Center and Notification Center; Commands Help lists the available commands."
+    },
+    {
+      "id": "g27-10.custom-reset",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.full"
+      ],
+      "locator": "312–326",
+      "statement": "Users may customize the focus highlight and default or advanced commands; restoring default bindings removes custom advanced bindings."
+    },
+    {
+      "id": "g27-10.pass-through",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.full"
+      ],
+      "locator": "329–335",
+      "statement": "Pass-Through temporarily suspends Full Keyboard Access; ordinary Keyboard navigation is a separate preference."
+    },
+    {
+      "id": "g27-10.slow-sticky",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.accessibility"
+      ],
+      "locator": "269–276",
+      "statement": "Sticky Keys supports sequential modifiers and optional sound/visual feedback; Slow Keys delays key acceptance with configurable feedback."
+    },
+    {
+      "id": "g27-10.osk-appearance",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.accessibility"
+      ],
+      "locator": "277–284",
+      "statement": "Accessibility Keyboard has its own appearance choice and configurable dwell options; system appearance need not match the keyboard."
+    },
+    {
+      "id": "g27-10.repeat",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.keyboard"
+      ],
+      "locator": "Indexed Key repeat rate, Delay until repeat",
+      "statement": "Keyboard settings expose separate repeat-rate and initial-delay controls."
+    },
+    {
+      "id": "g27-10.app-window",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.shortcuts"
+      ],
+      "locator": "92–93",
+      "statement": "Application switching follows recent app use, whereas the grave-key combination cycles windows within the active app; physical keyboard layout matters."
+    },
+    {
+      "id": "g27-10.hide-minimize",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.shortcuts"
+      ],
+      "locator": "69–82",
+      "statement": "Hide-app, hide-other-apps, minimize-window, minimize-app-windows, close-window and quit-app are distinct operations."
+    },
+    {
+      "id": "g27-10.editing-deletion",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-10-source.shortcuts"
+      ],
+      "locator": "299–306",
+      "statement": "The rolling shortcut guide distinguishes word deletion, backward and forward character deletion, and app-local kill/yank behavior; support varies by application."
+    },
+    {
+      "id": "g27-10.gtk-scope",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-10-source.gtk"
+      ],
+      "locator": "24–47",
+      "statement": "GTK shortcut scope distinguishes widget-local, nearest shortcut manager and root-widget routing; global in GTK does not imply desktop-global."
+    },
+    {
+      "id": "g27-10.portal-binding",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-10-source.portal"
+      ],
+      "locator": "164–203,263–280",
+      "statement": "Portal bindings are session-scoped, may be partially granted, and return effective trigger descriptions. Version 2 adds configuration UI."
+    },
+    {
+      "id": "g27-10.portal-events",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-10-source.portal"
+      ],
+      "locator": "294–385",
+      "statement": "Activation and deactivation carry session and shortcut IDs; activation token is optional and timestamp base is unspecified; shortcut changes have a separate signal."
+    },
+    {
+      "id": "g27-10.orca-boundary",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-10-source.orca"
+      ],
+      "locator": "4–15",
+      "statement": "Orca provides speech and refreshable braille through AT-SPI-compatible apps; this does not establish equivalence to VoiceOver."
+    },
+    {
+      "id": "g27-10.atspi-action-focus",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-10-source.atspi"
+      ],
+      "locator": "372–398,439–458",
+      "statement": "AT-SPI exposes action invocation and focus requests separately; geometry is meaningful only for visible and showing objects."
     }
   ]
 }
