@@ -11,7 +11,7 @@
 
 - `g27-22.instant-hotspot-carrier-gate`: Instant Hotspot connects an eligible Apple device to an iPhone/iPad Personal Hotspot without manually entering a password, but the provider device still needs an activated carrier plan that includes Personal Hotspot.
 
-[Full feature matrix, exact image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+[Full feature matrix, exact image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
 ### Developer-level input and platform edge cases
 
 - `g27-22.instant-hotspot-provider-models`: The hotspot provider may be iPhone 5+ or supported cellular iPad: iPad Pro all, iPad 4+, iPad Air all and iPad mini all. The provider must have an activated carrier plan with Personal Hotspot; the Mac connecting device has its own model floor.
