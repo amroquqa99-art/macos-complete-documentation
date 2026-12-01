@@ -61,3 +61,14 @@ Research 2026-11-30: queries site:support.apple.com/guide/notes smart folders ta
 Independent Linux design: separate logical item identity, checklist completion, ordering and nested structure. Keep quick-note session preference independent of stored note identity. A privacy-preserving result renderer must omit locked-note snippets even when unlocked; do not infer how Apple indexes encrypted text. Gate transcript features on actual backend and language capability; never promise Arabic parity based on the cited list. Export Markdown plus assets to a new location, report unsupported constructs and preserve source. Sanitize asset paths; no remote retrieval by default. See [reference fixtures](../25_TEST_SCENARIOS/notes-l08j.md).
 
 Research 2026-11-30: queries site:support.apple.com/guide/notes mac add checklist link to note quick note attachments search export; record audio transcribe; create Quick Note resume; Tahoe Markdown export review Ars Technica MacStories. Read direct list and search guides; indexed full Quick Note and audio guide sections; direct links, tables and versioned export pages returned HTTP 429. Independent published Tahoe review corroborates Markdown support; beta asset observation is scoped separately. Community reports of import failures and lost dates are candidate scenarios only, not established facts. Internal link navigation, nested table behavior, indexing, actual audio latency, asset fidelity and accessibility remain open. No Mac runtime or independent reviewer.
+
+## G27-23 — Notes audio, Markdown and inline math
+
+- `g27-23.notes-audio-transcription`: audio recordings can live inside a note and expose a live searchable transcript. Recording, transcript and note text are related but distinct objects.
+- `g27-23.notes-audio-summary`: Apple Intelligence transcript summaries have a different language-eligibility matrix from transcription; do not infer summary support from transcript support.
+- `g27-23.notes-markdown-interchange`: import Markdown, TXT, RTF, RTFD, HTML and Evernote ENEX; folder import can preserve structure. PDF/Markdown export and Copy as Markdown are documented.
+- `g27-23.notes-inline-math`: supported calculations can evaluate inline after equals; variables are documented. Test locale decimal separators and unsupported syntax.
+- `g27-23.apple-intelligence-eligibility`: audio summaries are feature-gated; Arabic transcription/summary parity must not be assumed.
+- The linked Apple Notes audio screenshot is a legacy 2024 support asset, not a macOS 27 visual reference.
+
+[Full G27-23 native-app workflows and exact image references](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts and fixtures](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).
