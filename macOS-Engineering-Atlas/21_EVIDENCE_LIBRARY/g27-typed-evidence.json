@@ -3027,7 +3027,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "iphone-live-activity-menu-tahoe26"
+      ],
       "visual_evidence_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
     },
     {
@@ -8763,7 +8765,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "universal-clipboard-transfer-ventura"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8845,6 +8849,7 @@
       "reference_assets": [
         "sidecar-macos15-hero",
         "sidecar-touch-g27",
+        "sidecar-window-move-sequoia",
         "universal-control-sidecar-marketing"
       ],
       "visual_evidence_status": "MISSING"
@@ -8869,6 +8874,8 @@
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
       "reference_assets": [
+        "universal-control-hero-ventura",
+        "universal-control-pointer-push-ventura",
         "universal-control-sidecar-marketing"
       ],
       "visual_evidence_status": "MISSING"
@@ -8910,7 +8917,9 @@
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
       "reference_assets": [
-        "iphone-mirroring-g27"
+        "iphone-live-activity-menu-tahoe26",
+        "iphone-mirroring-g27",
+        "iphone-notifications-tahoe26"
       ],
       "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
