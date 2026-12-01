@@ -17,7 +17,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 | component_reference_only | 6 |
 | verified_gallery_images | 0 |
 | G27-18 reference image links | 4 |
-| G27-22 reference image links | 10 |
+| G27-22 reference image links | 10 |\n| G27-22 sources | 26 |\n| G27-22 claims | 51 |\n| G27-22 relations | 119 |\n| G27-22 fixtures | 84 |
 | global source records | 830 |
 | global claims | 1288 |
 | evidence relations | 1733 |
@@ -142,5 +142,6 @@ Every row remains OPEN for measured acceptance. For each component, record state
 - [Continuity Camera](https://support.apple.com/en-euro/guide/mac-help/mchl77879b8a/27/mac/27) · [AirPlay Receiver](https://support.apple.com/en-ie/guide/mac-help/mchld7e543a0/27/mac/27).
 - [iCloud Drive](https://support.apple.com/en-gb/guide/mac-help/mchle5a61431/mac) · [Desktop and Documents](https://support.apple.com/en-us/109344) · [iCloud collaboration](https://support.apple.com/en-ie/guide/mac-help/mchl91854a7a/27/mac/27).
 - [Auto Unlock with Apple Watch](https://support.apple.com/en-gb/guide/watch/apd4200675b8/27/watchos/27) · [NSUserActivity Handoff API](https://developer.apple.com/documentation/foundation/nsuseractivity).
+- [TN3210: iPhone Mirroring app compatibility](https://developer.apple.com/documentation/technotes/tn3210-optimizing-your-app-for-iphone-mirroring) · [iOS 27 release notes](https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes) · [WWDC26 UIKit adaptivity](https://developer.apple.com/videos/play/wwdc2026/278/).
 - [MacStories macOS 27 review](https://www.macstories.net/stories/macos-27-the-macstories-review/10/) · [Ars Technica macOS 27 review](https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/) · [MacRumors Sidecar touch report](https://www.macrumors.com/2026/06/09/macos-27-brings-direct-touch-control-to-sidecar/).
-- [G27-22 specification, exact image URLs and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md).
+- [G27-22 specification, exact image URLs and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md).
