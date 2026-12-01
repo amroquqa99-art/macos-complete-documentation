@@ -17,3 +17,9 @@
 Independent Linux candidate: One compositor gesture owner. Track begin, update, end/cancel, device, finger count, generation and workspace target. Normalize continuous movement by configured travel distance, preserve progress during reversals, commit only after a valid uncancelled end. Do not use hold as tap recognition or treat unsupported fingers as a known action. Preserve keyboard fallback. Thresholds and animation physics are candidate parameters until measured.
 
 [Cross-component contracts and fixtures](../G27_03_WORKSPACE_CONTRACTS.md). No reference-build measurements; geometry, timings and default preferences remain unverified.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.capture-automation`: pyguitest is a beta desktop automation library with screenshot, accessibility, input and window providers across GNOME/KDE/Hyprland and macOS. Its validation describes one Mac 26 machine; it does not establish macOS 27 behavior.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
