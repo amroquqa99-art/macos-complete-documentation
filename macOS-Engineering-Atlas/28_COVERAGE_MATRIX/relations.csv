@@ -663,6 +663,10 @@ ax.arabic-support,ax.rtl-guidance,ax
 ax.arabic-support,input.input-source-switch,input
 ax.color-filters,ax.filters,ax
 ax.full-keyboard-access,ax.keyboard-access,ax
+ax.full-keyboard-access,g27-10.custom-reset,g27-10
+ax.full-keyboard-access,g27-10.group-traversal,g27-10
+ax.full-keyboard-access,g27-10.pass-through,g27-10
+ax.full-keyboard-access,g27-10.shell-commands,g27-10
 ax.increased-contrast,visual.color-adaptivity,visual
 ax.increased-contrast,visual.display-settings,visual
 ax.internationalization,ax.localization-tools,ax
@@ -683,6 +687,8 @@ ax.rtl-layout,g27-07.qt-mirror,g27-07
 ax.switch-control,ax.switch-scan,ax
 ax.voice-control,input.voice-mode,input
 ax.voiceover,ax.voiceover-navigation,ax
+ax.voiceover,g27-10.atspi-action-focus,g27-10
+ax.voiceover,g27-10.orca-boundary,g27-10
 ax.zoom,app.feature.accessibility-reader,app
 ax.zoom,ax.zoom-options,ax
 ecosystem.airdrop,ecosystem.airdrop,ecosystem
@@ -871,6 +877,8 @@ hw.true-tone,hw.displays,hw
 hw.wake,hw.wake-input,hw
 hw.wake,shell.lock-unlock,shell
 hw.wi-fi,service.wifi,service
+input.accessibility-input,g27-10.osk-appearance,g27-10
+input.accessibility-input,g27-10.slow-sticky,g27-10
 input.accessibility-input,input.voice-mode,input
 input.accessibility-input,shell.overlay-shortcut-branch,shell
 input.clipboard,input.pasteboard-api,input
@@ -888,10 +896,16 @@ input.haptic-feedback,input.trackpad-settings,input
 input.input-sources,input.input-source-switch,input
 input.keyboard,g27-06.gtk-ime,g27-06
 input.keyboard,g27-06.gtk-routing,g27-06
+input.keyboard,g27-10.repeat,g27-10
 input.keyboard,input.devices,input
 input.keyboard,input.key-routing,input
 input.keyboard-shortcuts,app.feature.shortcut-conflicts,app
 input.keyboard-shortcuts,app.feature.shortcuts-customization,app
+input.keyboard-shortcuts,g27-10.app-window,g27-10
+input.keyboard-shortcuts,g27-10.gtk-scope,g27-10
+input.keyboard-shortcuts,g27-10.hide-minimize,g27-10
+input.keyboard-shortcuts,g27-10.portal-binding,g27-10
+input.keyboard-shortcuts,g27-10.portal-events,g27-10
 input.keyboard-shortcuts,input.key-routing,input
 input.long-press,input.long-press-api,input
 input.modifier-keys,input.key-routing,input
@@ -907,6 +921,7 @@ input.scroll-direction,input.trackpad-settings,input
 input.secondary-click,input.mouse-settings,input
 input.secondary-click,input.trackpad-settings,input
 input.secondary-click,shell.context-menu-event,shell
+input.text-selection,g27-10.editing-deletion,g27-10
 input.text-selection,input.selection-api,input
 input.trackpad,g27-03.linux-cancel,g27-03
 input.trackpad,g27-03.linux-deltas,g27-03
