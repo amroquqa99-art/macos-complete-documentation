@@ -94,3 +94,13 @@ Research 2026-11-30: searches Apple Photos shared library removal and quota, mac
 - `g27-19.toolbar-item-groups`: NSToolbarItemGroup subitems are attached and dragged as a single item; the system adapts presentation to available space/settings, and a subitem action takes precedence over the group action.
 
 [Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
+
+## G27-23 — Photos AI editing and Shared Albums
+
+- `g27-23.photos-ai-editing-tools`: Clean Up removes distractions, Extend generates content beyond the original frame and Reframe changes perspective. These are AI-assisted operations with eligibility/usage gates, not deterministic filters.
+- `g27-23.photos-nondestructive-crop`: crop affects the photo wherever it is used. Duplicate first to preserve the original composition; test save/revert separately.
+- `g27-23.photos-synthid-27-2`: Apple's guide says **most** images created or edited with Apple Intelligence tools in macOS 27.2+ include a hidden SynthID watermark. Do not broaden “most” to “all”.
+- `g27-23.photos-shared-albums-27`: upgraded Shared Albums add full-resolution sharing, filters/sorting, emoji reactions and link invitations; web contributors may participate without an Apple Account or Apple device. Older albums require explicit upgrade.
+- `g27-23.apple-intelligence-eligibility` and `g27-23.review-app-ui-observations`: feature availability and reviewer imagery are not substitutes for exact point-build capture.
+
+[Full G27-23 native-app workflows and exact image references](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts and fixtures](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).
