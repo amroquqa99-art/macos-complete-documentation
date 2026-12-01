@@ -4573,6 +4573,96 @@
       "url": "https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass",
       "accessed": "2026-12-01",
       "version_scope": "rolling technical overview; platform-specific details must be separated"
+    },
+    {
+      "id": "g27-20.hig-menu-bar",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling HIG retrieved 2026-12-01"
+    },
+    {
+      "id": "g27-20.hig-menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling HIG; menu guidance updated 2026-06-08"
+    },
+    {
+      "id": "g27-20.nsmenu",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenu",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.nsmenuitem",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenuitem",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.menu-image-visibility",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenuitem/imagevisibility",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.nsmenudelegate",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.menu-needs-update",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate/menuneedsupdate%28_%3A%29",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.nsstatusitem",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusitem",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.statusitem-length",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusitem/length",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.statusitem-visible",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusitem/isvisible",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.statusbar-create",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusbar/statusitem%28withlength%3A%29",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.menubarextra",
+      "url": "https://developer.apple.com/documentation/swiftui/menubarextra",
+      "accessed": "2026-12-01",
+      "version_scope": "current SwiftUI docs retrieved 2026-12-01"
+    },
+    {
+      "id": "g27-20.menubarextra-style",
+      "url": "https://developer.apple.com/documentation/swiftui/menubarextrastyle",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling SwiftUI docs"
+    },
+    {
+      "id": "g27-20.presentation-options",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplication/presentationoptions-swift.struct",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.keyboard-shortcuts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/keyboard-shortcuts",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling HIG"
     }
   ],
   "claims": [
@@ -15448,6 +15538,133 @@
       ],
       "locator": "NSToolbarItemGroup",
       "statement": "NSToolbarItemGroup subitems are attached and dragged as a single item; the system adapts presentation to available space/settings, and a subitem action takes precedence over the group action."
+    },
+    {
+      "id": "g27-20.menu-bar-order",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.hig-menu-bar"
+      ],
+      "locator": "The menu bar",
+      "statement": "macOS menu order is app name, File, Edit, Format, View, app-specific menus, Window and Help; Apple menu is first on the leading side and menu bar extras occupy the trailing side."
+    },
+    {
+      "id": "g27-20.menu-title-space",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.hig-menu-bar"
+      ],
+      "locator": "Menu title and constrained space",
+      "statement": "Prefer short one-word menu titles. When space is constrained, the system prioritizes app menus and essential extras, then may reduce spacing or truncate titles and hide some extras."
+    },
+    {
+      "id": "g27-20.app-menu-structure",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.hig-menu-bar"
+      ],
+      "locator": "App menu",
+      "statement": "The active app name is bold. The app menu begins with About, followed by a separator, Settings and app-level commands, then Services, Hide, Hide Others, Show All and Quit in the documented order."
+    },
+    {
+      "id": "g27-20.file-view-window-menus",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.hig-menu-bar"
+      ],
+      "locator": "File, View and Window menu responsibilities",
+      "statement": "File manages documents and Close; View customizes window appearance; Window navigates/manages windows. Provide a Window menu even for a single-window app and include Minimize and Zoom for Full Keyboard Access."
+    },
+    {
+      "id": "g27-20.menu-command-visibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.hig-menu-bar",
+        "g27-20.hig-menus"
+      ],
+      "locator": "Menu command availability",
+      "statement": "Keep the same menu-item set visible; disable unavailable actions instead of hiding them. Preserve standard keyboard equivalents and expose app commands in the menu bar even when also available elsewhere."
+    },
+    {
+      "id": "g27-20.menu-icon-visibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.hig-menus",
+        "g27-20.nsmenuitem",
+        "g27-20.menu-image-visibility"
+      ],
+      "locator": "Menu item image visibility",
+      "statement": "NSMenuItem image visibility defaults to automatic, where AppKit considers system configuration; explicit hidden and visible modes exist. Do not hard-code all menu icons hidden or visible. Use familiar icons consistently within logical groups."
+    },
+    {
+      "id": "g27-20.menu-item-state",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.nsmenuitem"
+      ],
+      "locator": "Menu item state and structure",
+      "statement": "Menu items have independent enabled, hidden, checked/mixed, highlighted, badge, section-header, submenu, alternate and key-equivalent state. Automatic key-equivalent localization and mirroring are available."
+    },
+    {
+      "id": "g27-20.menu-validation-lifecycle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.nsmenudelegate",
+        "g27-20.menu-needs-update"
+      ],
+      "locator": "Menu lifecycle",
+      "statement": "NSMenuDelegate receives menuNeedsUpdate before display; item validation follows. Menu open/close, highlight and key-equivalent events are separate; slow menus can update incrementally. Revalidate the command target before dispatch."
+    },
+    {
+      "id": "g27-20.menu-bar-extras",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.nsstatusitem",
+        "g27-20.statusitem-length",
+        "g27-20.statusitem-visible",
+        "g27-20.statusbar-create"
+      ],
+      "locator": "Menu bar extras and status items",
+      "statement": "NSStatusItem supports fixed, square and content-driven variable width. isVisible can remain true while temporarily hidden for lack of space; manual removal and autosave persist visibility. Retain the returned status item or it is removed."
+    },
+    {
+      "id": "g27-20.menubarextra-scenes",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.menubarextra",
+        "g27-20.menubarextra-style"
+      ],
+      "locator": "MenuBarExtra scene styles",
+      "statement": "SwiftUI MenuBarExtra is a persistent menu-bar scene with automatic, menu and popover-like window styles. A menu-only utility app can terminate when its extra is removed; LSUIElement hides it from Dock and app switcher."
+    },
+    {
+      "id": "g27-20.fullscreen-presentation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.presentation-options"
+      ],
+      "locator": "Full-screen presentation constraints",
+      "statement": "NSApplication.PresentationOptions are app presentation controls for full-screen/kiosk contexts, not a general user Dock setting. hideDock/autoHideDock and hideMenuBar/autoHideMenuBar are mutually exclusive; hideMenuBar requires hideDock, and autoHideMenuBar requires hideDock or autoHideDock."
+    },
+    {
+      "id": "g27-20.rtl-key-equivalents",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.nsmenuitem",
+        "g27-20.keyboard-shortcuts"
+      ],
+      "locator": "RTL keyboard equivalents",
+      "statement": "NSMenuItem supports automatic key-equivalent localization and mirroring when interface direction changes. Test Arabic keyboard layouts and logical shortcut meaning instead of mirroring glyphs blindly."
+    },
+    {
+      "id": "g27-20.dynamic-menu-alternates",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-20.hig-menus",
+        "g27-20.nsmenuitem"
+      ],
+      "locator": "Dynamic menu items",
+      "statement": "Modifier-key alternates are hidden by default and are best used for advanced shortcuts in menu-bar menus. They must never be the only way to perform an action; one modifier is preferred."
     }
   ]
 }
