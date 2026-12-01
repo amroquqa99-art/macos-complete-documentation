@@ -15,3 +15,7 @@ The digest establishes byte identity against the manifest. Source placement supp
 ## G27-14 typed evidence
 
 [Typed evidence graph](g27-typed-evidence.json) · [Interaction and research integration](../G27_14_TYPED_EVIDENCE_AND_INTERACTION.md). Counts in G27-13 are a historical snapshot; current counts in g27-component-evidence.json and g27-typed-evidence.json. Provisional evidence classes overlap; nonvisual architecture does not require a screenshot.
+
+## G27-15 supplemental state evidence
+
+[Native app state delta](g27-native-app-state-delta.json) · [Conservative gallery resolver](resolve_g27_gallery.py) · [Research handoff](../G27_15_NATIVE_APP_STATES_AND_GALLERY.md). No new verified image binaries; candidates kept separate.

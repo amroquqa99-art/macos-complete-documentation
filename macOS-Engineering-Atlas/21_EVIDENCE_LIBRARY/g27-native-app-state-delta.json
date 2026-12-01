@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "baseline": "27.2.1 / 26B131 (prior atlas baseline, not newly release-checked)",
+  "stats": {
+    "source_records": 12,
+    "fixtures": 19,
+    "covered_components": 13,
+    "candidate_components": 1,
+    "unverified_publisher_urls": 2,
+    "executed_runtime_tests": 0
+  },
+  "sources": [
+    {
+      "id": "g27-15.settings-search",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl8d10839d/mac",
+      "access": "DIRECT_TEXT",
+      "scope": "Search and suggestions; indexed newer text mentions Recents, opened older page does not; separate scope.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.desktop-guide",
+      "url": "https://support.apple.com/guide/mac-help/desktop-menu-bar-and-dock-mchlws12345m2/27/mac/27",
+      "access": "INDEXED",
+      "scope": "27 guide; Stacks, widgets and menu bar.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.finder-settings",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp2803/27/mac/27",
+      "access": "INDEXED",
+      "scope": "27 Finder preferences, search scope and tags.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.preview",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchlgtd_prev01/27/mac/27",
+      "access": "INDEXED",
+      "scope": "27 Quick Look and Preview page rearrangement.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.notifications",
+      "url": "https://support.apple.com/en-lamr/guide/mac-help/mchl205da693/mac",
+      "access": "INDEXED",
+      "scope": "Display lock, sleep, sharing and mirrored notification settings.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.control-center",
+      "url": "https://support.apple.com/en-in/guide/mac-studio/apd7ae4404d0/2026/mac/27",
+      "access": "INDEXED",
+      "scope": "27 Control Center edit controls and customization.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.disk-first-aid",
+      "url": "https://support.apple.com/guide/disk-utility/repair-a-storage-device-dskutl1040/mac",
+      "access": "INDEXED_FULL_TEXT",
+      "scope": "Volume, container, physical disk order and recovery caveat.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.memory",
+      "url": "https://support.apple.com/en-euro/guide/activity-monitor/-actmntr1004/mac",
+      "access": "INDEXED_FULL_TEXT",
+      "scope": "Memory pressure and composition; not an idle benchmark.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.stickies",
+      "url": "https://support.apple.com/en-ie/guide/stickies/stk34871/mac",
+      "access": "INDEXED_FULL_TEXT",
+      "scope": "Guide version menu includes 27; point build not fixed.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.notes",
+      "url": "https://support.apple.com/en-euro/guide/notes/not9474646a9/mac",
+      "access": "INDEXED_FULL_TEXT",
+      "scope": "Autosave, duplicate restrictions, drawing and account differences.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "access": "INDEXED_DIRECT_FETCH_FAILED",
+      "scope": "Gallery labels corroborated by search; page open cache miss; sandbox DNS failed.",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "g27-15.apps",
+      "url": "https://support.apple.com/en-afri/guide/mac-help/mchl110b00b7/27/mac/27",
+      "access": "INDEXED_DIRECT_FETCH_FAILED",
+      "scope": "Native apps discovery; direct cache miss.",
+      "checked": "2026-12-01"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "g27-15.settings-query",
+      "component_id": "app.system-settings",
+      "source_id": "g27-15.settings-search",
+      "locator": "Search an option",
+      "precondition": "Settings open; search field available",
+      "action": "Enter matching phrase, select result",
+      "documented_outcome": "Matching settings are offered; select navigates to option",
+      "proposed_test": "Test empty/no match, keyboard navigation, translated synonyms and return path; never mutate setting on search alone.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.settings-suggestions",
+      "component_id": "app.system-settings",
+      "source_id": "g27-15.settings-search",
+      "locator": "Suggested settings",
+      "precondition": "Settings search idle",
+      "action": "Focus search field",
+      "documented_outcome": "Frequently accessed options suggested; recent list in newer indexed excerpt only",
+      "proposed_test": "Separate recents from suggestions, test fresh profile and privacy; exact recents behavior is version unresolved.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.stacks-peek",
+      "component_id": "shell.desktop-icons",
+      "source_id": "g27-15.desktop-guide",
+      "locator": "Browse collapsed stack",
+      "precondition": "Stacks enabled, multiple items",
+      "action": "Swipe horizontally on stack",
+      "documented_outcome": "Preview contents without expanding",
+      "proposed_test": "Trackpad and mouse variants; verify gesture ownership and cancel.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.stacks-expand",
+      "component_id": "shell.desktop-icons",
+      "source_id": "g27-15.desktop-guide",
+      "locator": "Expand stack",
+      "precondition": "Collapsed stack",
+      "action": "Click stack then item or collapse control",
+      "documented_outcome": "Items expand, item opens independently, stack collapses",
+      "proposed_test": "Verify selection and empty stack after deleting contents.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.stacks-group",
+      "component_id": "shell.desktop-icons",
+      "source_id": "g27-15.desktop-guide",
+      "locator": "Stack organization",
+      "precondition": "Desktop files present",
+      "action": "Context menu grouping and view options",
+      "documented_outcome": "Grouping by type/date/tag; icon size and label options",
+      "proposed_test": "Recompute without dropping files; test tag changes.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.widget-edit",
+      "component_id": "shell.widgets",
+      "source_id": "g27-15.desktop-guide",
+      "locator": "Widget editor",
+      "precondition": "Desktop shown",
+      "action": "Context menu edit, add/drag/remove, finish",
+      "documented_outcome": "Widget layout changes through editor",
+      "proposed_test": "Verify keyboard access and persistence after relaunch.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.menu-owner",
+      "component_id": "shell.menu-bar",
+      "source_id": "g27-15.desktop-guide",
+      "locator": "Application menu owner",
+      "precondition": "Two apps open",
+      "action": "Switch active app",
+      "documented_outcome": "Application menus follow active application",
+      "proposed_test": "Verify no-window apps, focus loss and modal state.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.cc-edit",
+      "component_id": "shell.control-center",
+      "source_id": "g27-15.control-center",
+      "locator": "Edit control layout",
+      "precondition": "Control Center open",
+      "action": "Enter editing, drag controls, remove",
+      "documented_outcome": "Controls can be added/repositioned or removed",
+      "proposed_test": "Test duplicates, failed provider, escape and keyboard equivalent.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.notification-privacy",
+      "component_id": "shell.notification-center",
+      "source_id": "g27-15.notifications",
+      "locator": "Sensitive notification suppression",
+      "precondition": "Lock/sleep/mirror/share toggles available",
+      "action": "Enable or disable display in these contexts",
+      "documented_outcome": "Policy controls notification visibility",
+      "proposed_test": "Test each context separately; backend suppresses content before render.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.finder-search-scope",
+      "component_id": "app.finder",
+      "source_id": "g27-15.finder-settings",
+      "locator": "Search scope",
+      "precondition": "Finder folder open",
+      "action": "Set default search scope and start search",
+      "documented_outcome": "Scope may be entire Mac, current folder or previous scope",
+      "proposed_test": "Test indexed and unavailable volumes; show scope accurately.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.finder-tags",
+      "component_id": "fs.tags",
+      "source_id": "g27-15.finder-settings",
+      "locator": "Sidebar tags",
+      "precondition": "Tagged files exist",
+      "action": "Customize visible tags",
+      "documented_outcome": "Sidebar shows selected tags",
+      "proposed_test": "Tag visibility independent of file metadata; test missing volume.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.quicklook-markup",
+      "component_id": "fs.quick-look",
+      "source_id": "g27-15.preview",
+      "locator": "Markup from Quick Look",
+      "precondition": "Supported file selected",
+      "action": "Space then Markup toolbar",
+      "documented_outcome": "Markup opens without full Preview window",
+      "proposed_test": "Test unsupported file, read-only document, cancel and commit.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.preview-reorder",
+      "component_id": "app.preview",
+      "source_id": "g27-15.preview",
+      "locator": "Reorder PDF pages",
+      "precondition": "Editable multi-page PDF",
+      "action": "Show thumbnail sidebar, drag page",
+      "documented_outcome": "Page order changes",
+      "proposed_test": "Validate undo, save/reopen, read-only source, no accidental overwrite.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.disk-first-aid",
+      "component_id": "app.disk-utility",
+      "source_id": "g27-15.disk-first-aid",
+      "locator": "First Aid hierarchy",
+      "precondition": "Disposable test disk with volumes/container",
+      "action": "Show all devices, run First Aid on volumes then containers then device",
+      "documented_outcome": "Per-object result, completion and optional details",
+      "proposed_test": "Use test images only; system disk recovery context; do not run repair on user disk.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.disk-failure",
+      "component_id": "app.disk-utility",
+      "source_id": "g27-15.disk-first-aid",
+      "locator": "Failed repair",
+      "precondition": "Synthetic failed/damaged disk fixture",
+      "action": "Inspect failure report",
+      "documented_outcome": "Distinguish irreparable and predicted device failure from success",
+      "proposed_test": "Recommend backup and explicit authorized recovery; no automatic erase.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.memory-view",
+      "component_id": "app.activity-monitor",
+      "source_id": "g27-15.memory",
+      "locator": "Memory pressure view",
+      "precondition": "Process sampler active",
+      "action": "Open memory tab",
+      "documented_outcome": "Pressure and physical, used, app, wired, compressed, cached and swap categories",
+      "proposed_test": "Linux PSI/PSS not identical to Apple's pressure score; label native semantics, avoid false equivalence.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.notes-create",
+      "component_id": "app.notes",
+      "source_id": "g27-15.notes",
+      "locator": "Create and autosave note",
+      "precondition": "Writable folder/account",
+      "action": "New note, enter title and body",
+      "documented_outcome": "First line title; edits autosave",
+      "proposed_test": "Test offline, restart, sync failure and account eligibility.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.notes-duplicate",
+      "component_id": "app.notes",
+      "source_id": "g27-15.notes",
+      "locator": "Duplicate note",
+      "precondition": "Shared or locked note",
+      "action": "Choose duplicate",
+      "documented_outcome": "Shared copy not shared; locked note cannot duplicate",
+      "proposed_test": "Test permission gate and absence of implicit sharing.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-15.notes-drawing",
+      "component_id": "app.notes",
+      "source_id": "g27-15.notes",
+      "locator": "Drawing editor",
+      "precondition": "Editable note",
+      "action": "Open markup, choose tools, select/edit/delete drawing",
+      "documented_outcome": "Drawing changes within note",
+      "proposed_test": "Test undo, touch/keyboard access, save and export.",
+      "source_scope": "guide; exact build not measured",
+      "measurement": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "discovery_candidates": [
+    {
+      "id": "app.stickies",
+      "status": "DISCOVERY_CANDIDATE_NOT_IN_CATALOG",
+      "source_ids": [
+        "g27-15.stickies",
+        "g27-15.gallery"
+      ],
+      "gallery_selector": "Stickies",
+      "states": [
+        "create and autosave",
+        "collapsed title derives from first line",
+        "drag image/PDF into note",
+        "color and font changes",
+        "translucency",
+        "float on top",
+        "default template",
+        "nested lists",
+        "find in one/all notes",
+        "collapse/expand via title double click",
+        "resize or toggle maximum size",
+        "hover title metadata",
+        "import/export text, RTF/RTFD",
+        "export copies to Notes",
+        "delete confirmation",
+        "notes hidden when app quits"
+      ],
+      "proposed_tests": [
+        "restart and autosave",
+        "float above normal windows without bypassing secure surfaces",
+        "collapsed title and hover metadata",
+        "cancel deletion",
+        "export preserves original notes",
+        "test mixed Arabic and English text"
+      ],
+      "acceptance": "OPEN"
+    }
+  ],
+  "media_candidates": [
+    {
+      "id": "settings-search-official",
+      "url": "https://help.apple.com/assets/68FBBA193607B5D7D10E93FA/68FBBA1F5B40BB61910BDFBB/en_GB/c4ef997c07a7f24fab059174f4ef6e94.png",
+      "locator": "Apple guide image link 227: search for screen saver",
+      "source_id": "g27-15.settings-search",
+      "component_id": "app.system-settings",
+      "status": "URL_FROM_PUBLISHER_FETCH_FAILED",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false
+    },
+    {
+      "id": "settings-suggestions-official",
+      "url": "https://help.apple.com/assets/68FBBA193607B5D7D10E93FA/68FBBA1F5B40BB61910BDFBB/en_GB/ef831740850f4e03e668d5f3955c1d67.png",
+      "locator": "Apple guide image link 230: suggestions",
+      "source_id": "g27-15.settings-search",
+      "component_id": "app.system-settings",
+      "status": "URL_FROM_PUBLISHER_FETCH_FAILED",
+      "native_dimensions": null,
+      "sha256": null,
+      "calibrated": false
+    }
+  ]
+}

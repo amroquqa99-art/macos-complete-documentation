@@ -49,3 +49,5 @@
 - [G27-13 display, release and benchmark evidence](G27_13_DISPLAY_AND_RELEASE_EVIDENCE.md)
 
 - [G27-14 typed evidence and interaction contracts](G27_14_TYPED_EVIDENCE_AND_INTERACTION.md) · [Machine-readable typed graph](21_EVIDENCE_LIBRARY/g27-typed-evidence.json)
+
+- [G27-15 Native app state contracts and gallery resolver](G27_15_NATIVE_APP_STATES_AND_GALLERY.md)
