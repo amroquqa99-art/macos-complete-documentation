@@ -39,8 +39,8 @@ class LifecyclePolicy(unittest.TestCase):
         self.assertEqual(len(names),30)
         self.assertTrue(all(x["atlas_component"] in ids and x["binding"] is None and x["reference_measurement"] is None and x["acceptance"]=="OPEN" for x in caps))
         fixtures=d["fixtures"]
-        self.assertEqual(len(fixtures),41)
-        self.assertEqual(len({x["id"] for x in fixtures}),41)
+        self.assertEqual(len(fixtures),42)
+        self.assertEqual(len({x["id"] for x in fixtures}),42)
         self.assertTrue(all(x["capability"] in names and x["executed"] is False for x in fixtures))
     def test_authentication(self):
         a=dict(authenticated=True,session_matches=True,generation_matches=True)
