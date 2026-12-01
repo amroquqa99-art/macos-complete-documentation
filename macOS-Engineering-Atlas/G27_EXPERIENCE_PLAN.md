@@ -80,3 +80,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-12 lifecycle and resource handoff
 
 [Lifecycle and power contracts](G27_12_LIFECYCLE_POWER.md) · [capability and fixture catalog](23_DESIGN_TOKENS/g27-lifecycle-capabilities.json). Separate firmware, disk unlock, greeter, lock, sleep, wake and session termination; never fake authorization or completion. Resource goals are Linux targets, not reference measurements. All 42 fixtures unexecuted; host and independent verification pending.
+
+## G27-13 source federation and displays
+
+[Source federation](21_EVIDENCE_LIBRARY/G27_SOURCE_FEDERATION.md) · [Display/release and benchmark evidence](G27_13_DISPLAY_AND_RELEASE_EVIDENCE.md). External discovery routes for all 378 components, 48 source records, 13 directly inspected editorial image URLs, 155 named gallery selectors. These are not measured reference coverage; no native 26B131 captures in this batch. All 378 acceptance states remain OPEN. Reconcile additional discoveries, including Stickies, with the catalog after evidence audit.
