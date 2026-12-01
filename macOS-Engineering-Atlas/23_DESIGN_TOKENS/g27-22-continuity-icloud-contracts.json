@@ -444,6 +444,31 @@
       "release_scope": "Apple AirDrop support illustration; exact macOS point release not declared",
       "calibrated": false,
       "sha256": null
+    },
+    {
+      "id": "universal-control-sidecar-marketing",
+      "source_id": "g27-22.apple-continuity-overview",
+      "url": "https://www.apple.com/v/macos/continuity/i/images/overview/universal_control_sidecar__bflco3png3de_large.jpg",
+      "components": [
+        "ecosystem.sidecar",
+        "ecosystem.universal-control"
+      ],
+      "evidence_class": "OFFICIAL_MARKETING_SCREENSHOT",
+      "release_scope": "Apple Continuity marketing image; release/build not declared; illustrates Sidecar plus Apple Pencil, not macOS 27 direct finger touch",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "airplay-marketing",
+      "source_id": "g27-22.apple-continuity-overview",
+      "url": "https://www.apple.com/v/macos/continuity/i/images/overview/airplay__q655q706p0iu_large.jpg",
+      "components": [
+        "ecosystem.airplay"
+      ],
+      "evidence_class": "OFFICIAL_MARKETING_SCREENSHOT",
+      "release_scope": "Apple Continuity marketing image; release/build not declared; AirPlay screen-sharing concept reference only",
+      "calibrated": false,
+      "sha256": null
     }
   ],
   "fixtures": [
@@ -1260,7 +1285,7 @@
     "sources_added": 23,
     "claims_added": 25,
     "fixtures": 66,
-    "visual_references": 8,
+    "visual_references": 10,
     "reference_capture_executed": 0,
     "target_capture_executed": 0,
     "accepted": 0
