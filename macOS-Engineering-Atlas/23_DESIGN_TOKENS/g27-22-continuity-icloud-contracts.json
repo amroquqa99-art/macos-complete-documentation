@@ -1,0 +1,1244 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "release": "macOS 27.2.1",
+    "build": "26B131",
+    "status": "inherited atlas baseline; no native capture in this round",
+    "checked": "2026-12-01"
+  },
+  "scope": "Continuity family, iCloud Drive, cross-device display/input, sharing, camera and streaming. This is not a claim that every Apple service is available in every region or on every device.",
+  "principles": [
+    "Continuity is a family of separate features, not a universal compatibility switch.",
+    "Keep local macOS login, Apple Account identity, service authorization, network reachability and app-level support as separate states.",
+    "AirDrop is an encrypted discrete transfer; Handoff resumes app-published activity; Universal Clipboard carries transient pasteboard content; iCloud Drive synchronizes persistent cloud files.",
+    "Universal Control shares input across independent screens; Sidecar turns iPad into a Mac display; iPhone Mirroring is an interactive remote iPhone session.",
+    "Continuity Camera streaming and Continuity Camera capture/scan are different workflows.",
+    "Do not reproduce Apple Account authentication or Apple-only Continuity protocols by inventing compatibility claims."
+  ],
+  "compatibility_matrix": [
+    {
+      "feature": "Handoff",
+      "macOS_minimum": "OS X Yosemite 10.10",
+      "device_scope": "MacBook 2015+; Mac Pro 2013+; other Mac models 2012+",
+      "peer_minimum": "iOS 8+/iPadOS; FaceTime call handoff requires newer OS versions",
+      "requirements": [
+        "same Apple Account",
+        "Wi-Fi and Bluetooth",
+        "nearby devices",
+        "app publishes eligible activity"
+      ],
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "Universal Clipboard",
+      "macOS_minimum": "macOS Sierra 10.12",
+      "device_scope": "Mac Pro 2013+; other Mac models 2012+",
+      "peer_minimum": "iOS 10+/iPadOS",
+      "requirements": [
+        "same Apple Account",
+        "Wi-Fi",
+        "Bluetooth",
+        "Handoff",
+        "nearby"
+      ],
+      "special_case": "Whole-file Mac-to-Mac copy requires macOS High Sierra 10.13 or later on both Macs",
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "Universal Control",
+      "macOS_minimum": "macOS Monterey 12.4",
+      "device_scope": "iMac/iMac Pro 2017+; other Macs 2016+ except 13-inch MacBook Air 2017",
+      "peer_minimum": "iPadOS 15.4+; iPad Pro all, iPad 6+, iPad Air 3+, iPad mini 5+",
+      "requirements": [
+        "same Apple Account",
+        "Wi-Fi",
+        "Bluetooth",
+        "Handoff",
+        "two-factor authentication",
+        "within 10 m",
+        "awake and unlocked"
+      ],
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "Sidecar",
+      "macOS_minimum": "macOS Catalina 10.15",
+      "device_scope": "MacBook Air 2018+; 27-inch 5K iMac Late 2015; other Macs 2016+",
+      "peer_minimum": "iPadOS 13+; iPad Pro all, iPad 6+, iPad mini 5+, iPad Air 3+",
+      "requirements": [
+        "same Apple Account",
+        "Wi-Fi/Bluetooth/Handoff for wireless",
+        "within 10 m for wireless",
+        "USB requires Trust this Computer"
+      ],
+      "macos27_delta": "Expanded direct touch with macOS 27 and iPadOS 27",
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "Continuity Camera — webcam",
+      "macOS_minimum": "macOS Ventura 13",
+      "device_scope": "All Mac models",
+      "peer_minimum": "iOS 16+; iPhone XR or later",
+      "requirements": [
+        "same Apple Account",
+        "Wi-Fi/Bluetooth",
+        "within 10 m",
+        "wireless or trusted USB"
+      ],
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "Continuity Camera — capture/scan",
+      "macOS_minimum": "macOS Mojave 10.14",
+      "device_scope": "MacBook 2015+; Mac Pro 2013+; other Macs 2012+",
+      "peer_minimum": "iOS 12+; iPhone all models; iPad all models",
+      "requirements": [
+        "compatible app supports capture/scan",
+        "nearby device"
+      ],
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "iPhone Mirroring",
+      "macOS_minimum": "macOS Sequoia 15",
+      "device_scope": "Apple silicon Mac or Mac with T2 Security Chip",
+      "peer_minimum": "iOS 18+",
+      "requirements": [
+        "same Apple Account",
+        "Wi-Fi/Bluetooth",
+        "within 10 m",
+        "iPhone nearby and locked",
+        "feature/region eligibility"
+      ],
+      "macos27_delta": "Resizable app windows require iOS 27; iPhone 11/12/13 and SE 2/3 do not support adaptive app resizing",
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "AirPlay to Mac",
+      "macOS_minimum": "macOS Monterey 12",
+      "device_scope": "iMac Pro; Mac mini 2020+; other Macs 2018+",
+      "peer_minimum": "iOS 14+/iPadOS 14+",
+      "requirements": [
+        "Wi-Fi and same network",
+        "AirPlay Receiver enabled",
+        "receiver access policy permits sender",
+        "optional password"
+      ],
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "Auto Unlock",
+      "macOS_minimum": "macOS High Sierra 10.13",
+      "device_scope": "MacBook Pro late 2013+; other Macs 2013+",
+      "peer_minimum": "Apple Watch all models; watchOS 3+",
+      "requirements": [
+        "same Apple Account",
+        "two-factor authentication",
+        "Wi-Fi/Bluetooth",
+        "Watch passcode",
+        "worn and unlocked"
+      ],
+      "source_id": "g27-22.support-continuity-matrix"
+    },
+    {
+      "feature": "Instant Hotspot",
+      "macOS_minimum": "OS X Yosemite 10.10",
+      "device_scope": "MacBook 2015+; Mac Pro 2013+; other Macs 2012+",
+      "peer_minimum": "iOS 8.1+ provider device",
+      "requirements": [
+        "provider has activated carrier plan with Personal Hotspot",
+        "eligible nearby Apple devices"
+      ],
+      "source_id": "g27-22.support-continuity-matrix"
+    }
+  ],
+  "feature_contracts": {
+    "handoff": {
+      "entry_points": [
+        "Dock right end when Dock is bottom",
+        "Dock bottom when Dock is vertical",
+        "Command-Tab",
+        "iPhone App Switcher",
+        "iPad Dock"
+      ],
+      "semantics": "Resume app-published activity; not remote desktop",
+      "app_api": "NSUserActivity.isEligibleForHandoff; expirationDate; explicit handoff error states"
+    },
+    "universal_clipboard": {
+      "payloads": [
+        "text",
+        "images",
+        "photos",
+        "video"
+      ],
+      "lifetime": "short-lived; exact duration not specified by Apple",
+      "requirements": [
+        "same Apple Account",
+        "Wi-Fi",
+        "Bluetooth",
+        "Handoff",
+        "nearby"
+      ],
+      "whole_file_mac_to_mac": "High Sierra 10.13 or later"
+    },
+    "airdrop": {
+      "transport": "encrypted discrete transfer",
+      "consent": "recipient accepts or declines unless same Apple Account auto-accept applies",
+      "range": "10 m published proximity; transfer may continue over internet after initiation if Bluetooth/Wi-Fi range is left",
+      "discovery": [
+        "No One",
+        "Contacts Only",
+        "Everyone"
+      ],
+      "unknown_sender": "AirDrop code on 26.2+; successful code approval remembers person for 30 days; Forget This Person revokes early",
+      "destination": "depends on item type and receiving app; Finder-open flow surfaces request inside Finder",
+      "use_case": "small selections; use sync/iCloud for many files"
+    },
+    "universal_control": {
+      "topology": "one Mac plus up to two nearby Mac/iPad devices",
+      "display_semantics": "each device retains its own screen and apps",
+      "inputs": [
+        "pointer",
+        "keyboard",
+        "drag and drop"
+      ],
+      "establishment": "devices awake and unlocked; same account, Wi-Fi, Bluetooth, Handoff, 2FA, within 10 m",
+      "advanced_controls": [
+        "allow pointer/keyboard between devices",
+        "push through display edge",
+        "automatic reconnect"
+      ]
+    },
+    "sidecar": {
+      "topology": "iPad extends or mirrors Mac desktop",
+      "input": [
+        "Mac keyboard/mouse/trackpad",
+        "Apple Pencil",
+        "expanded direct touch with macOS 27 and iPadOS 27"
+      ],
+      "wireless": [
+        "same account",
+        "Wi-Fi",
+        "Bluetooth",
+        "Handoff",
+        "within 10 m"
+      ],
+      "wired": "USB; trust Mac on iPad",
+      "developer_input": "TN3212 recommends gesture recognizers for iPadOS 27 touch; legacy tracking loops and mouse event handling require review"
+    },
+    "iphone_mirroring": {
+      "topology": "interactive Mac window connected to nearby locked iPhone",
+      "macos27": [
+        "resizable window for eligible iOS 27 apps",
+        "some apps reflow; others scale",
+        "per-app size can persist",
+        "View presets include iPhone Size / Actual / Zoom"
+      ],
+      "exclusions": [
+        "camera and microphone unavailable",
+        "Continuity Camera and AirPlay unavailable while session active",
+        "streaming provider DRM policy may restrict video"
+      ],
+      "resizing_exclusions": [
+        "iPhone 11",
+        "iPhone 12",
+        "iPhone 13",
+        "iPhone SE (2nd generation)",
+        "iPhone SE (3rd generation)"
+      ]
+    },
+    "continuity_camera": {
+      "modes": [
+        "webcam",
+        "microphone",
+        "take photo",
+        "scan document"
+      ],
+      "wireless": "Wi-Fi/Bluetooth, same account, within 10 m",
+      "wired": "USB; Trust This Computer / Allow accessory prompt may appear",
+      "special": "some microphone use cases require landscape, stationary iPhone and screen off; disconnect removes it from Mac camera/microphone lists"
+    },
+    "airplay": {
+      "receiver": "General > AirDrop & Continuity > AirPlay Receiver",
+      "allow_policy": [
+        "Current User",
+        "Anyone on the Same Network",
+        "Everyone"
+      ],
+      "password": "optional receiver password",
+      "modes": [
+        "video",
+        "audio",
+        "screen mirroring"
+      ],
+      "state_separation": [
+        "receiver enabled",
+        "sender authorized",
+        "stream active"
+      ]
+    },
+    "icloud_drive": {
+      "setup": "same Apple Account; Sync this Mac",
+      "desktop_documents": "moves Desktop/Documents into iCloud Drive; third-party sync of those folders can conflict",
+      "sync": "internet-dependent; Finder exposes status; a full quota can leave a new file local until space returns",
+      "storage": "Optimize Mac Storage can remove older local copies under space pressure; Remove Download is not Delete",
+      "deletion": "delete propagates across signed-in devices; Recently Deleted 30 days",
+      "sharing": [
+        "Only Invited People / Anyone with the Link",
+        "Can View Only / Can Make Changes",
+        "participant may or may not add people"
+      ],
+      "stop_sharing": "revokes shared source access; a participant's own copy may persist"
+    },
+    "auto_unlock": {
+      "purpose": "convenience unlock/approval; not replacement for local account or FileVault security",
+      "requirements": [
+        "same Apple Account",
+        "2FA",
+        "Wi-Fi/Bluetooth",
+        "Watch passcode",
+        "worn and unlocked watch"
+      ]
+    },
+    "instant_hotspot": {
+      "purpose": "connect to eligible iPhone/iPad Personal Hotspot without manually entering a password",
+      "provider_gate": "activated carrier plan including Personal Hotspot"
+    }
+  },
+  "macos27_deltas": [
+    {
+      "id": "sidecar-direct-touch",
+      "status": "stable macOS 27 / iPadOS 27",
+      "summary": "expanded finger interaction with Mac windows and menus on iPad Sidecar",
+      "source_ids": [
+        "g27-22.support-sidecar-ipad-27",
+        "g27-22.developer-sidecar-touch"
+      ]
+    },
+    {
+      "id": "iphone-mirroring-resize",
+      "status": "stable macOS 27 with iOS 27 peer",
+      "summary": "resizable app windows; compatible apps may adapt layout; size can persist per app",
+      "source_ids": [
+        "g27-22.support-iphone-mirroring-iphone",
+        "g27-22.review-ars-iphone-mirroring"
+      ]
+    },
+    {
+      "id": "airdrop-performance",
+      "status": "qualitative secondary report",
+      "summary": "reviewer reports faster multi-image transfers; no numeric throughput or controlled test published",
+      "source_ids": [
+        "g27-22.review-macstories"
+      ]
+    },
+    {
+      "id": "airdrop-code",
+      "status": "inherited macOS 26.2+ behavior",
+      "summary": "unknown senders may need AirDrop code; successful pairing remembered for 30 days",
+      "source_ids": [
+        "g27-22.support-airdrop"
+      ]
+    }
+  ],
+  "visual_references": [
+    {
+      "id": "handoff-marketing",
+      "source_id": "g27-22.apple-continuity-overview",
+      "url": "https://www.apple.com/v/macos/continuity/i/images/overview/handoff__c0k3tk2pdrcm_large.jpg",
+      "components": [
+        "ecosystem.handoff",
+        "ecosystem.continuity"
+      ],
+      "evidence_class": "OFFICIAL_MARKETING_SCREENSHOT",
+      "release_scope": "Apple Continuity marketing image; release/build not declared; conceptual workflow reference only",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "airdrop-marketing",
+      "source_id": "g27-22.apple-continuity-overview",
+      "url": "https://www.apple.com/v/macos/continuity/i/images/overview/airdrop__gjojbqtad0ia_large.jpg",
+      "components": [
+        "ecosystem.airdrop",
+        "ecosystem.continuity"
+      ],
+      "evidence_class": "OFFICIAL_MARKETING_SCREENSHOT",
+      "release_scope": "Apple Continuity marketing image; release/build not declared; conceptual workflow reference only",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "continuity-camera-marketing",
+      "source_id": "g27-22.apple-continuity-overview",
+      "url": "https://www.apple.com/v/macos/continuity/i/images/overview/continuity_camera_hw__fcfehzu72zmi_large.jpg",
+      "components": [
+        "ecosystem.continuity-camera"
+      ],
+      "evidence_class": "OFFICIAL_MARKETING_HARDWARE_IMAGE",
+      "release_scope": "Apple Continuity marketing image; release/build not declared; not a measured camera UI",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "sidecar-macos15-hero",
+      "source_id": "g27-22.support-sidecar-mac",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/macos/sequoia/macos-sequoia-macbook-air-13in-ipados-18-ipad-pro-11in-sidecar-display-hero.png",
+      "components": [
+        "ecosystem.sidecar",
+        "hw.external-displays"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "macOS Sequoia 15 / iPadOS 18; legacy interaction reference only, not macOS 27 touch",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "icloud-settings-tahoe26",
+      "source_id": "g27-22.support-icloud-desktop-docs",
+      "url": "https://cdsassets.apple.com/live/7WUAS350/images/icloud/macos-tahoe-26-system-settings-apple-account-icloud-see-all.png",
+      "components": [
+        "ecosystem.icloud",
+        "fs.icloud-drive",
+        "ecosystem.apple-account"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "macOS Tahoe 26 System Settings; navigation reference only, not a 27.2.1 capture",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "sidecar-touch-g27",
+      "source_id": "g27-22.review-macrumors-sidecar",
+      "url": "https://images.macrumors.com/article-new/2026/06/macos-sidecar.jpg",
+      "components": [
+        "ecosystem.sidecar",
+        "hw.external-displays"
+      ],
+      "evidence_class": "INDEPENDENT_RELEASE_ERA_SCREENSHOT",
+      "release_scope": "macOS 27 WWDC-era Sidecar touch illustration; exact point build and capture conditions unknown",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "iphone-mirroring-g27",
+      "source_id": "g27-22.review-macrumors-iphone-mirroring",
+      "url": "https://images.macrumors.com/article-new/2026/01/iphone-mirroring-blue.jpg",
+      "components": [
+        "ecosystem.iphone-mirroring"
+      ],
+      "evidence_class": "INDEPENDENT_RELEASE_ERA_SCREENSHOT",
+      "release_scope": "macOS 27 release-era iPhone Mirroring illustration; exact point build and capture conditions unknown",
+      "calibrated": false,
+      "sha256": null
+    },
+    {
+      "id": "airdrop-support-guide",
+      "source_id": "g27-22.support-airdrop",
+      "url": "https://help.apple.com/assets/693899389D19086B5004838C/69389944B6DF764AE804D048/en_US/135f5cc6115c8e76af0d2cb9aa96fd23.png",
+      "components": [
+        "ecosystem.airdrop",
+        "app.finder"
+      ],
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Apple AirDrop support illustration; exact macOS point release not declared",
+      "calibrated": false,
+      "sha256": null
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "g27-22.continuity-feature-matrix",
+      "surface": "Continuity",
+      "precondition": "same Mac/iPhone pair; feature list enumerated",
+      "goal": "Verify each feature's requirements independently; reject one global eligible flag",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.continuity-account-boundary",
+      "surface": "Apple Account",
+      "precondition": "local macOS user signed in; Apple Account service signed out",
+      "goal": "Verify local login and Apple services remain distinct",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.continuity-radio-prerequisites",
+      "surface": "Continuity",
+      "precondition": "Wi-Fi disabled, then Bluetooth disabled in separate runs",
+      "goal": "Observe per-feature disabled/discovery state without inferring shared protocol",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.handoff-dock-entry",
+      "surface": "Handoff",
+      "precondition": "supported Safari activity on iPhone; Mac nearby",
+      "goal": "Capture Dock handoff affordance and its location",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.handoff-command-tab",
+      "surface": "Handoff",
+      "precondition": "active Handoff activity published by another device",
+      "goal": "Verify Command-Tab can target the app carrying Handoff",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.handoff-unsupported-app",
+      "surface": "Handoff",
+      "precondition": "same devices; app does not publish eligible activity",
+      "goal": "Verify no fabricated continuation affordance",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.handoff-expired-activity",
+      "surface": "Handoff",
+      "precondition": "publish activity with explicit expiration then wait past expiry",
+      "goal": "Verify expired activity is not offered",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.clipboard-text-transfer",
+      "surface": "Universal Clipboard",
+      "precondition": "synthetic text copied on Mac",
+      "goal": "Paste on iPhone/iPad and record latency and success",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.clipboard-image-transfer",
+      "surface": "Universal Clipboard",
+      "precondition": "synthetic small image copied on iPhone",
+      "goal": "Paste on Mac and verify content integrity",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.clipboard-short-lifetime",
+      "surface": "Universal Clipboard",
+      "precondition": "copy test token then delay before remote paste",
+      "goal": "Measure actual lifetime; do not hard-code an assumed duration",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.clipboard-whole-file-boundary",
+      "surface": "Universal Clipboard",
+      "precondition": "two eligible Macs; small test file",
+      "goal": "Verify whole-file transfer path and separate OS requirements",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airdrop-discovery-policies",
+      "surface": "AirDrop",
+      "precondition": "receiver policies No One, Contacts Only, Everyone in turn",
+      "goal": "Record discovery list and visibility for authorized test identities",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airdrop-encrypted-consent",
+      "surface": "AirDrop",
+      "precondition": "two test devices; send benign file",
+      "goal": "Capture accept and decline flows; verify transfer state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airdrop-code-unknown-sender",
+      "surface": "AirDrop",
+      "precondition": "unknown sender; macOS 26.2+ receiver",
+      "goal": "Capture code issuance, sender entry and approval",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airdrop-30-day-known-person",
+      "surface": "AirDrop",
+      "precondition": "complete code-approved transfer",
+      "goal": "Verify remembered relationship expiry and explicit Forget This Person",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airdrop-out-of-range-continuation",
+      "surface": "AirDrop",
+      "precondition": "start transfer then move outside Bluetooth/Wi-Fi range under controlled internet",
+      "goal": "Observe whether transfer continues over internet; record network path and bytes",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airdrop-same-account-autoaccept",
+      "surface": "AirDrop",
+      "precondition": "two devices signed in to same test Apple Account",
+      "goal": "Verify automatic acceptance and destination without assuming every item opens in Downloads",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airdrop-finder-notification",
+      "surface": "AirDrop",
+      "precondition": "open AirDrop in Finder then receive a file",
+      "goal": "Verify accept/decline appears in Finder, not Notification Center",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airdrop-many-file-alternative",
+      "surface": "AirDrop and iCloud",
+      "precondition": "large test set; compare AirDrop and sync workflow",
+      "goal": "Measure time/retry/resume; do not generalize one transfer",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.universal-control-three-device-limit",
+      "surface": "Universal Control",
+      "precondition": "one Mac and two eligible nearby devices",
+      "goal": "Verify max topology and independent screen/app state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.universal-control-edge-crossing",
+      "surface": "Universal Control",
+      "precondition": "three display arrangements; pointer approaches adjacent edge",
+      "goal": "Record pause, border cue and pointer transfer",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.universal-control-drag-drop",
+      "surface": "Universal Control",
+      "precondition": "synthetic file and text payload across two devices",
+      "goal": "Verify drag/drop and target app behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.universal-control-sleep-disconnect",
+      "surface": "Universal Control",
+      "precondition": "one connected device sleeps",
+      "goal": "Record session teardown and reconnection affordance",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.universal-control-auto-reconnect",
+      "surface": "Universal Control",
+      "precondition": "Advanced automatic reconnect enabled then disabled",
+      "goal": "Verify persistence and exact setting semantics",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.universal-control-edge-toggle",
+      "surface": "Universal Control",
+      "precondition": "toggle Push Through Edge independently",
+      "goal": "Verify pointer boundary no longer initiates a connection",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-extend-vs-mirror",
+      "surface": "Sidecar",
+      "precondition": "same Mac/iPad pair; extend then mirror",
+      "goal": "Verify desktop topology and screen content",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-window-move",
+      "surface": "Sidecar",
+      "precondition": "move a normal app window to iPad and back",
+      "goal": "Record window placement, full-screen button actions and restoration",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-direct-touch-27",
+      "surface": "Sidecar",
+      "precondition": "macOS 27 + iPadOS 27; compatible app",
+      "goal": "Tap, scroll, drag and interact with Mac UI on iPad",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-apple-pencil",
+      "surface": "Sidecar",
+      "precondition": "supported app and Apple Pencil",
+      "goal": "Verify selection, drawing, pressure and double-tap separately",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-usb-wireless",
+      "surface": "Sidecar",
+      "precondition": "same pair; compare USB and wireless",
+      "goal": "Record trust prompt, radio state, charging and latency",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.sidecar-disconnect-recovery",
+      "surface": "Sidecar",
+      "precondition": "disconnect from Mac and iPad sides",
+      "goal": "Verify external display removal and app-window recovery",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-lock-gate",
+      "surface": "iPhone Mirroring",
+      "precondition": "iPhone awake/unlocked, then locked",
+      "goal": "Verify required locked-phone state and session start",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-account-radios",
+      "surface": "iPhone Mirroring",
+      "precondition": "same account; toggle Wi-Fi/Bluetooth individually",
+      "goal": "Record connection eligibility and user-facing error",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-resize-app",
+      "surface": "iPhone Mirroring",
+      "precondition": "iOS 27 supported model; resizable Mail/Calendar/Reminders app",
+      "goal": "Capture portrait, landscape and wide app-adaptive layouts",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-size-memory",
+      "surface": "iPhone Mirroring",
+      "precondition": "resize one app, close and reopen it; test another app",
+      "goal": "Verify per-app remembered window size and reset to iPhone Size",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-unsupported-model",
+      "surface": "iPhone Mirroring",
+      "precondition": "iPhone 11/12/13 and SE 2/3 test matrix",
+      "goal": "Verify resize cursor scales rather than changes app layout",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-control-center",
+      "surface": "iPhone Mirroring",
+      "precondition": "macOS 27 session active",
+      "goal": "Verify Control Center entry and Command-4 shortcut",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-camera-mic",
+      "surface": "iPhone Mirroring",
+      "precondition": "session active; attempt camera/microphone use",
+      "goal": "Verify unavailable inputs and no silent passthrough",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.iphone-mirroring-airplay-conflict",
+      "surface": "iPhone Mirroring and AirPlay",
+      "precondition": "attempt AirPlay and Continuity Camera while mirroring",
+      "goal": "Record mutual-exclusion behavior and recovery",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.continuity-camera-webcam",
+      "surface": "Continuity Camera",
+      "precondition": "iPhone mounted landscape, same account and radios enabled",
+      "goal": "Verify camera enumeration, Center Stage/effects eligibility and stream",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.continuity-camera-microphone",
+      "surface": "Continuity Camera",
+      "precondition": "Mac microphone unavailable; iPhone stationary landscape",
+      "goal": "Verify input source and screen-off requirement where applicable",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.continuity-camera-scan",
+      "surface": "Continuity Camera",
+      "precondition": "supported Mac app; synthetic printed page",
+      "goal": "Insert photo/scan and verify crop, orientation and destination",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.continuity-camera-usb-trust",
+      "surface": "Continuity Camera",
+      "precondition": "connect iPhone by USB",
+      "goal": "Record Trust This Computer and accessory-allow prompts",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.continuity-camera-disconnect",
+      "surface": "Continuity Camera",
+      "precondition": "disconnect during camera/mic use",
+      "goal": "Verify device disappears from input lists and app recovers",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airplay-receiver-disabled",
+      "surface": "AirPlay",
+      "precondition": "AirPlay Receiver disabled",
+      "goal": "Verify Mac absent as an available destination",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airplay-access-policies",
+      "surface": "AirPlay",
+      "precondition": "Current User, Same Network and Everyone tested separately",
+      "goal": "Record sender eligibility and discovery without conflating them",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airplay-password",
+      "surface": "AirPlay",
+      "precondition": "password requirement enabled",
+      "goal": "Verify password prompt, acceptance and rejection",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.airplay-stream-modes",
+      "surface": "AirPlay",
+      "precondition": "video, audio and screen mirroring test content",
+      "goal": "Verify each destination mode and stop-stream action",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-drive-sync-this-mac",
+      "surface": "iCloud Drive",
+      "precondition": "Sync this Mac on/off with synthetic file",
+      "goal": "Verify Finder cloud status and device-specific freshness",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-desktop-documents-migration",
+      "surface": "iCloud Drive",
+      "precondition": "new test account; enable Desktop & Documents",
+      "goal": "Record folder relocation and Finder/Files visibility",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-offline-reconnect",
+      "surface": "iCloud Drive",
+      "precondition": "create or modify test file offline then reconnect",
+      "goal": "Measure queueing, conflict and convergence; no assumed instant sync",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-remove-download-vs-delete",
+      "surface": "iCloud Drive",
+      "precondition": "cloud-synced synthetic file",
+      "goal": "Compare Remove Download with Delete and verify remote retention",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-delete-recently-deleted",
+      "surface": "iCloud Drive",
+      "precondition": "delete synthetic file on one device",
+      "goal": "Verify propagation and Recently Deleted recovery window",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-optimize-storage",
+      "surface": "iCloud Drive",
+      "precondition": "enable Optimize Mac Storage; create pressure with test data",
+      "goal": "Observe local eviction/download-on-demand without inventing threshold",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-storage-full",
+      "surface": "iCloud Drive",
+      "precondition": "fill test iCloud quota using synthetic content",
+      "goal": "Verify new file remains local and upload resumes after space returns",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-third-party-folder-sync",
+      "surface": "iCloud Drive",
+      "precondition": "third-party service also manages Desktop/Documents",
+      "goal": "Verify conflict warning and safe non-destructive migration behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-share-invited-only",
+      "surface": "iCloud Drive sharing",
+      "precondition": "test file; Only Invited People; view-only",
+      "goal": "Verify non-invited denial and no edit capability",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-share-anyone-link",
+      "surface": "iCloud Drive sharing",
+      "precondition": "test folder; Anyone with the Link; edit permission",
+      "goal": "Verify link access and participant capabilities",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-participant-add-people",
+      "surface": "iCloud Drive sharing",
+      "precondition": "participant add-people permission enabled then disabled",
+      "goal": "Verify invitation expansion follows owner policy",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.icloud-stop-sharing-copy",
+      "surface": "iCloud Drive sharing",
+      "precondition": "participant makes independent copy before owner stops sharing",
+      "goal": "Verify shared source access ends but independent copy remains",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.autounlock-prerequisites",
+      "surface": "Auto Unlock",
+      "precondition": "same Apple Account, 2FA, Wi-Fi/Bluetooth, Watch passcode",
+      "goal": "Verify all gates independently",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.autounlock-watch-state",
+      "surface": "Auto Unlock",
+      "precondition": "watch worn/unlocked then removed/locked",
+      "goal": "Verify unlock eligibility and safe fallback to password",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.instant-hotspot-carrier",
+      "surface": "Instant Hotspot",
+      "precondition": "provider with and without eligible carrier Personal Hotspot plan",
+      "goal": "Verify no-password connection gate and clear unavailable state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-22.continuity-vpn-local-network",
+      "surface": "Continuity",
+      "precondition": "VPN blocks local network then permits it",
+      "goal": "Compare feature discovery/connection; do not infer VPN always blocks Continuity",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "known_unknowns": [
+    "Exact 26B131 geometry and screenshot pixels for every Continuity surface are not available.",
+    "AirDrop protocol internals, negotiated transport, encryption suite details and precise performance thresholds are not inferred.",
+    "No reproducible AirDrop throughput, clipboard lifetime or Handoff activation-latency benchmark is published in the cited material.",
+    "iPhone Mirroring and Continuity eligibility can vary by model, region, OS build, account state and app; verify each independently.",
+    "iCloud sync conflict resolution, hydration thresholds and eviction timing require instrumented native testing.",
+    "Apple marketing/support images may be older than macOS 27; every image retains its release scope and is not treated as a 26B131 capture."
+  ],
+  "implementation_boundaries": [
+    "Model each Continuity feature as its own capability and state machine; do not expose one global ContinuityEnabled flag.",
+    "Do not equate account sign-in with permission to access every Apple service.",
+    "Do not equate Handoff with clipboard sync, AirDrop, cloud sync or remote control.",
+    "Do not equate Sidecar with Universal Control or iPhone Mirroring.",
+    "Preserve user consent, device trust, permission and revoke states.",
+    "Do not claim Linux can interoperate with Apple proprietary services without a tested, documented protocol and permission model."
+  ],
+  "stats": {
+    "sources_added": 23,
+    "claims_added": 25,
+    "fixtures": 64,
+    "visual_references": 8,
+    "reference_capture_executed": 0,
+    "target_capture_executed": 0,
+    "accepted": 0
+  }
+}
