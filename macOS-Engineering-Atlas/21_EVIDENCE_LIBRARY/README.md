@@ -11,3 +11,7 @@ The digest establishes byte identity against the manifest. Source placement supp
 ## Golden Gate external federation
 
 [Research overview](G27_SOURCE_FEDERATION.md) · [Source directory](g27-source-directory.json) · [Visual links](g27-visual-links.json) · [All component evidence routes](g27-component-evidence.json). External image references are links only, separate from vendored media; no claim of native calibration.
+
+## G27-14 typed evidence
+
+[Typed evidence graph](g27-typed-evidence.json) · [Interaction and research integration](../G27_14_TYPED_EVIDENCE_AND_INTERACTION.md). Counts in G27-13 are a historical snapshot; current counts in g27-component-evidence.json and g27-typed-evidence.json. Provisional evidence classes overlap; nonvisual architecture does not require a screenshot.
