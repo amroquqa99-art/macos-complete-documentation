@@ -11,3 +11,11 @@
 | Verification | `WIN-15`: اختبر وجود الأزرار والإجراءات بصورة منفصلة، واجمع لقطات idle/hover/pressed عند توفر Mac. / Verify presence separately from dispatch; capture interaction states on hardware. |
 
 **Evidence / الدليل:** `windows.optional-controls`, `windows.commands`, `windows.full-screen-controls`, `windows.tile-entry`. Pixel dimensions and hover timing remain unknown / الأبعاد وتوقيت التحويم غير مقاسين.
+
+## G27-02 — Current shell behavior (partial)
+
+- `g27-02.button-actions`: The red control closes, yellow minimizes, and green enters full screen; green-control hover exposes arrangement options.
+
+Candidate Linux contract: Keep hit regions and appearance distinct. Expose hover menu independently of click, preserve keyboard and accessible actions, and do not collapse close-window into quit-app.
+
+[Cross-component fixtures and handoff](../G27_02_SHELL_CONTRACTS.md). Reference geometry and timing remain unmeasured.

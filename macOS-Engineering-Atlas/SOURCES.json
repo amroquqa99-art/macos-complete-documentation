@@ -3607,6 +3607,42 @@
       "url": "https://developer.apple.com/news/releases/?id=11092026d",
       "version_scope": "Indexed Apple Developer release entry, 27.2.1 build 26B131, November 9 2026",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-02-source.background",
+      "url": "https://support.apple.com/en-gb/125671",
+      "version_scope": "27 family; indexed text, direct request HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-02-source.overflow",
+      "url": "https://support.apple.com/en-ge/148830",
+      "version_scope": "27 enterprise change article; indexed excerpt, direct request HTTP 429; precise point-release subsection not established",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-02-source.intro",
+      "url": "https://support.apple.com/en-euro/guide/mac-studio/apd7ae4404d0/2026/mac/27",
+      "version_scope": "explicit 27 Mac Studio guide; indexed excerpts across regional copies, direct request HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-02-source.ars",
+      "url": "https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/",
+      "version_scope": "independent September 2026 review; directly inspected lines 202–223 and 588–595; not patch-build capture",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-02-source.title",
+      "url": "https://howtosimply.com/guides/how-to-change-the-title-bar-double-click-action-on-a-mac/",
+      "version_scope": "secondary walkthrough, reported MacBook Neo 27.0.1; directly read lines 20–82",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-02-source.gnome",
+      "url": "https://gjs.guide/extensions/review-guidelines/review-guidelines.html",
+      "version_scope": "direct guide lines 89–95, 213–305, 364–373, 432–441; Linux implementation guidance only",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -12810,6 +12846,114 @@
       ],
       "locator": "39–51",
       "statement": "In 27.2, a shared exclusion setting controls access by Siri, Search and suggestions; personal context and language availability have eligibility restrictions."
+    },
+    {
+      "id": "g27-02.background-notice",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-02-source.background"
+      ],
+      "locator": "Intro",
+      "statement": "macOS 27 announces the first instance of an app continuing background execution after Quit and identifies that state on Dock hover."
+    },
+    {
+      "id": "g27-02.background-actions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-02-source.background"
+      ],
+      "locator": "What you can do",
+      "statement": "The Dock can reopen such an app or request that its background execution stop via a contextual action."
+    },
+    {
+      "id": "g27-02.pin-drag",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-02-source.intro"
+      ],
+      "locator": "Customize the Dock",
+      "statement": "Dragging an app onto the Dock adds it; dragging an item away until the removal cue is visible removes the shortcut."
+    },
+    {
+      "id": "g27-02.overflow",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-02-source.overflow"
+      ],
+      "locator": "Bug fixes and other improvements",
+      "statement": "When available width is insufficient, the 27 release article describes a compact indicator that exposes hidden menu-bar items on activation."
+    },
+    {
+      "id": "g27-02.battery-layout",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-02-source.ars"
+      ],
+      "locator": "Lines 588–595",
+      "statement": "The September review reports an optional percentage inside the battery icon and a revised rounded shape; patch-build geometry is not established."
+    },
+    {
+      "id": "g27-02.overflow-conflict",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-02-source.ars"
+      ],
+      "locator": "Lines 590–595",
+      "statement": "The September review reports notch-related hiding rather than an accessible overflow treatment. Preserve as a potential version/configuration conflict with the official overflow article."
+    },
+    {
+      "id": "g27-02.edit-layout",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-02-source.intro"
+      ],
+      "locator": "Customize Control Center",
+      "statement": "Edit Controls allows drag-and-drop addition and removal of controls; available controls include connectivity, display and audio settings."
+    },
+    {
+      "id": "g27-02.privacy-indicators",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-02-source.intro"
+      ],
+      "locator": "Camera and microphone status",
+      "statement": "A green camera or orange microphone indicator appears near Control Center when the corresponding sensor is in use; no simultaneous-sensor priority inferred."
+    },
+    {
+      "id": "g27-02.double-click",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-02-source.title"
+      ],
+      "locator": "Lines 25–28, 57–74",
+      "statement": "A reported 27.0.1 configuration offers Fill, Zoom, Minimize and No Action as distinct title-bar double-click choices."
+    },
+    {
+      "id": "g27-02.minimize-destination",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-02-source.title"
+      ],
+      "locator": "Lines 73–82",
+      "statement": "The same walkthrough reports a separate preference controlling whether minimized windows go to their application icon or a separate Dock area."
+    },
+    {
+      "id": "g27-02.button-actions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-02-source.intro"
+      ],
+      "locator": "View and manage windows",
+      "statement": "The red control closes, yellow minimizes, and green enters full screen; green-control hover exposes arrangement options."
+    },
+    {
+      "id": "g27-02.glyph-restraint",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-02-source.ars"
+      ],
+      "locator": "Lines 219–223",
+      "statement": "The September review reports fewer automatic menu glyphs than Tahoe, with explicitly added third-party glyphs potentially retained."
     }
   ]
 }

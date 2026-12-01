@@ -188,3 +188,7 @@ PR44 merged at b359788227a8ee945e7cadbe731f68595707b13b after CI 46612619664 suc
 ## G27-01 — Current-experience priority (2026-12-01)
 
 PR45 merged at edd5ad0d4f7fe3d5f62465a972f1502177caef82 after CI 46635712155 succeeded. User priority changed to complete the current macOS 27 experience before historical expansion. Added 6 source records, 13 scoped claims across seven existing component records, all-catalog priority queue, explicit parity gates and candidate policy tests. Direct WWDC26 State of the Union and AppKit transcripts plus Apple update article; indexed release/performance/protocol evidence. No empirical Mac measurements, independent review or D_AI execution. Do not treat priorities or candidate targets as Apple measurements. Historical and L08/L09 queues preserved; current-experience queue takes precedence. CI pending.
+
+## G27-02 — Shell interaction and current-release deltas (partial)
+
+G27-01 merged at c5d35b4df59abb1252d000d5c2d9cb74f2b90171 after successful CI 46637018534. Added 6 sources and twelve claims across six components. Apple background, overflow and introductory guide indexed; direct retries returned 429. Directly inspected Ars September review, reported 27.0.1 title-bar walkthrough and GNOME lifecycle guidance. Retained overflow/notch conflict instead of resolving it by assumption. Candidate state model, token gaps and Linux handoff separate from Apple claims. CI pending; no empirical Mac capture, Linux session change, or independent reviewer. Continue P0 notification/widgets, gestures, overview and material measurements.

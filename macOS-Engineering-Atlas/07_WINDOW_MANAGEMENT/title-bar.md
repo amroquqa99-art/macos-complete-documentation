@@ -11,3 +11,12 @@
 | Verification | `WIN-15`: بدّل الإجراءات الأربعة على نفس نافذة الاختبار وقارن إطارها وحالتها؛ اعرض Sheet بعنوان مضبوط. / Compare all four actions and verify a configured sheet title remains hidden. |
 
 **Evidence / الدليل:** `windows.title-visibility`, `windows.title-bar-actions`, `apple.windows.guide`.
+
+## G27-02 — Current shell behavior (partial)
+
+- `g27-02.double-click`: A reported 27.0.1 configuration offers Fill, Zoom, Minimize and No Action as distinct title-bar double-click choices.
+- `g27-02.minimize-destination`: The same walkthrough reports a separate preference controlling whether minimized windows go to their application icon or a separate Dock area.
+
+Candidate Linux contract: Dispatch one configured action only; Fill, Zoom and fullscreen are independent, minimize destination is separate. Defer actual frame calculation to the compositor and preserve previous geometry.
+
+[Cross-component fixtures and handoff](../G27_02_SHELL_CONTRACTS.md). Reference geometry and timing remain unmeasured.
