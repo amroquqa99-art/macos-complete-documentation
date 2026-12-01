@@ -23,3 +23,14 @@
 Independent implementation boundary: Cancel stale queries using generation IDs; honor per-provider access gates and exclusions before requesting personal context. Apple account-dependent behavior is not promised on Linux.
 
 [Experience plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.
+
+## G27-11 — Search, launcher and actions (partial)
+
+- `g27-11.action-arguments`: Selecting an action may expose required fields; Escape returns to search and Return runs the filled action.
+- `g27-11.actions-filter`: Command-3 or the Shortcuts control narrows the search to actions.
+- `g27-11.file-location`: Holding Command on a selected file exposes its location in the Finder workflow; exact presentation not measured.
+- `g27-11.inline-tools`: The 27 guide documents inline arithmetic, unit/currency conversion and word definitions.
+
+Independent Linux candidate: Separate text, scope, selected result, preview, action arguments and activation. Use cancellation tokens and generation IDs; asynchronous results may not steal focus. Treat quick-key text as a lookup, not shell code. Arithmetic uses restricted parser; currency data requires timestamp and availability.
+
+[Search and actions handoff](../G27_11_SPOTLIGHT_ACTIONS.md). No reference-build measurements or tested host integration.
