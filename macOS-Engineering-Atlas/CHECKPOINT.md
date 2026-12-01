@@ -236,3 +236,7 @@ G27-12 merged at b0f94807ea49b97177e971e9bdd7b53bef0b9044 after successful Verif
 ## G27-14 — Typed evidence (partial)
 
 PR #57 merged at beffb8fcfeb8c72e9072befc424c2bb714e13d84 after successful Verify Media run 46724264980. G27-14 reconstructs findings from Deep Research report (original delta files not available in this session). 15 new source entries, 2 direct editorial image URLs from report, 19 claims, 57 linked components, 378 provisionally typed rows. Apple AppKit transcript independently re-read, HIG indexed. Release notes cached beta title conflict, MacStories page 12 inaccessible, remaining direct gallery URL extraction unresolved. No native capture, runtime acceptance, independent reviewer, host changes, D_AI execution. CI pending.
+
+## G27-15 — Native apps and gallery resolver (partial)
+
+PR #58 merged at 8e0160ce2d6ba61672da7a9e8362759ac054678d after Verify Media 46727652695 success. Supplemental 12 source records, 19 state fixtures, 13 existing components, Stickies candidate, 2 exact Apple image URLs with failed retrieval, offline gallery parser and 7 synthetic tests. Publisher HTML unavailable (web cache miss, sandbox DNS failure), zero resolved gallery media. Catalog unchanged at 378; all acceptance OPEN. CI pending. Next integrate Stickies and resolve real gallery HTML.
