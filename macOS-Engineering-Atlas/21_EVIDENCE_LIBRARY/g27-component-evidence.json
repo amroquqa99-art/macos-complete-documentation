@@ -21,8 +21,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/darwin.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -38,8 +38,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/xnu.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -55,8 +55,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/mach.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -72,8 +72,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/bsd.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -89,8 +89,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/i-o-kit.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -106,8 +106,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/process-lifecycle.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -123,8 +123,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/virtual-memory.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -140,8 +140,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/cpu-scheduling.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -157,8 +157,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/gpu-scheduling.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -174,8 +174,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/ipc.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -191,8 +191,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/xpc.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -208,8 +208,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/appkit.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -225,8 +225,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/swiftui.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -242,8 +242,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/foundation.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -259,8 +259,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/core-foundation.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -276,8 +276,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/core-graphics.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -293,8 +293,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/core-animation.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -310,8 +310,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/core-image.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -327,8 +327,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/metal.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -344,8 +344,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/windowserver.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -361,8 +361,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/quartz.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -378,8 +378,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/core-text.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -395,8 +395,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/core-audio.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -412,8 +412,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/core-media.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -429,8 +429,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/driverkit.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -446,8 +446,8 @@
       "record": "04_SYSTEM_ARCHITECTURE/mach-o.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
-        "asahi"
+        "asahi",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -463,9 +463,9 @@
       "record": "04_SYSTEM_ARCHITECTURE/dyld.md",
       "discovery_sources": [
         "apple-oss",
-        "release-notes",
         "asahi",
-        "macstories-other"
+        "macstories-other",
+        "release-notes"
       ],
       "visual_ids": [
         "intel-warning"
@@ -482,12 +482,12 @@
       "component_id": "shell.desktop",
       "record": "05_DESKTOP_SHELL/desktop.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
-        "g27-21.support-notification-center"
+        "defaults",
+        "g27-21.support-notification-center",
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-001"
@@ -516,9 +516,6 @@
         "g27-20.nsstatusitem",
         "g27-20.presentation-options",
         "g27-21.support-control-center",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-iphone-mirroring-iphone",
         "gallery",
         "guide",
@@ -540,11 +537,11 @@
       "component_id": "shell.apple-menu",
       "record": "05_DESKTOP_SHELL/apple-menu.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-006"
@@ -561,18 +558,18 @@
       "component_id": "shell.application-menus",
       "record": "05_DESKTOP_SHELL/application-menus.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
-        "g27-17-source.menu-validation",
+        "defaults",
         "g27-17-source.menu-state",
+        "g27-17-source.menu-validation",
         "g27-20.hig-menu-bar",
         "g27-20.hig-menus",
-        "g27-20.nsmenuitem",
         "g27-20.nsmenudelegate",
-        "g27-21.hig-dock-menus"
+        "g27-20.nsmenuitem",
+        "g27-21.hig-dock-menus",
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "menus",
@@ -590,17 +587,17 @@
       "component_id": "shell.menu-extras",
       "record": "05_DESKTOP_SHELL/menu-extras.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
+        "defaults",
         "g27-20.hig-menu-bar",
-        "g27-20.nsstatusitem",
         "g27-20.menubarextra",
+        "g27-20.nsstatusitem",
         "g27-21.support-control-center",
         "g27-21.widgetkit-controls",
-        "g27-21.widgetkit-strategy"
+        "g27-21.widgetkit-strategy",
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-039"
@@ -647,14 +644,14 @@
       "component_id": "shell.dock-tiles",
       "record": "05_DESKTOP_SHELL/dock-tiles.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
-        "macstories-other",
+        "defaults",
+        "g27-21.nsdocktile",
         "g27-21.support-desktop-dock",
-        "g27-21.nsdocktile"
+        "gallery",
+        "guide",
+        "macstories-design",
+        "macstories-other"
       ],
       "visual_ids": [
         "dock-background"
@@ -671,13 +668,13 @@
       "component_id": "shell.dock-badges",
       "record": "05_DESKTOP_SHELL/dock-badges.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
+        "defaults",
         "g27-21.nsdocktile",
-        "g27-21.support-desktop-dock"
+        "g27-21.support-desktop-dock",
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -692,16 +689,16 @@
       "component_id": "shell.control-center",
       "record": "05_DESKTOP_SHELL/control-center.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
+        "defaults",
         "g27-17-source.continuous",
+        "g27-21.notification-interruption-level",
+        "g27-21.nsdocktile",
         "g27-21.support-control-center",
         "g27-21.widgetkit-controls",
-        "g27-21.notification-interruption-level",
-        "g27-21.nsdocktile"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-021",
@@ -719,20 +716,20 @@
       "component_id": "shell.notification-center",
       "record": "05_DESKTOP_SHELL/notification-center.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
+        "defaults",
+        "g27-21.notification-content",
+        "g27-21.notification-interruption-level",
+        "g27-21.notification-presentation-options",
+        "g27-21.nsdocktile",
         "g27-21.support-notification-center",
         "g27-21.support-notification-settings",
-        "g27-21.unusernotificationcenter",
-        "g27-21.notification-presentation-options",
-        "g27-21.notification-interruption-level",
-        "g27-21.notification-content",
         "g27-21.support-notification-summaries",
+        "g27-21.unusernotificationcenter",
         "g27-21.widgetkit-strategy",
-        "g27-21.nsdocktile"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-043",
@@ -750,13 +747,13 @@
       "component_id": "shell.widgets",
       "record": "05_DESKTOP_SHELL/widgets.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
+        "defaults",
+        "g27-21.support-notification-center",
         "g27-21.widgetkit-controls",
-        "g27-21.support-notification-center"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-005"
@@ -773,18 +770,18 @@
       "component_id": "shell.spotlight",
       "record": "05_DESKTOP_SHELL/spotlight.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
-        "macrumors",
-        "macstories-performance",
-        "g27-21.support-spotlight-shortcuts",
+        "defaults",
         "g27-21.core-spotlight-indexing",
+        "g27-21.nsdocktile",
         "g27-21.nsuseractivity",
         "g27-21.support-siri-ai",
-        "g27-21.nsdocktile"
+        "g27-21.support-spotlight-shortcuts",
+        "gallery",
+        "guide",
+        "macrumors",
+        "macstories-design",
+        "macstories-performance"
       ],
       "visual_ids": [
         "ask-siri",
@@ -805,11 +802,11 @@
       "component_id": "shell.mission-control",
       "record": "05_DESKTOP_SHELL/mission-control.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-036"
@@ -826,11 +823,11 @@
       "component_id": "shell.spaces",
       "record": "05_DESKTOP_SHELL/spaces.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -845,11 +842,11 @@
       "component_id": "shell.stage-manager",
       "record": "05_DESKTOP_SHELL/stage-manager.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-037"
@@ -866,16 +863,16 @@
       "component_id": "shell.application-launcher",
       "record": "05_DESKTOP_SHELL/application-launcher.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
+        "defaults",
         "g27-20.menubarextra",
-        "g27-21.support-desktop-dock",
-        "g27-21.support-spotlight-shortcuts",
         "g27-21.nsuseractivity",
-        "g27-21.support-siri-ai"
+        "g27-21.support-desktop-dock",
+        "g27-21.support-siri-ai",
+        "g27-21.support-spotlight-shortcuts",
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-019",
@@ -895,11 +892,11 @@
       "component_id": "shell.hot-corners",
       "record": "05_DESKTOP_SHELL/hot-corners.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -914,13 +911,13 @@
       "component_id": "shell.lock-screen",
       "record": "05_DESKTOP_SHELL/lock-screen.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
+        "defaults",
+        "g27-21.notification-interruption-level",
         "g27-21.support-notification-settings",
-        "g27-21.notification-interruption-level"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-144"
@@ -937,11 +934,11 @@
       "component_id": "shell.login-screen",
       "record": "05_DESKTOP_SHELL/login-screen.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-030",
@@ -959,11 +956,11 @@
       "component_id": "shell.screen-saver",
       "record": "05_DESKTOP_SHELL/screen-saver.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -978,11 +975,11 @@
       "component_id": "shell.wallpaper",
       "record": "05_DESKTOP_SHELL/wallpaper.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-139"
@@ -999,11 +996,11 @@
       "component_id": "shell.dynamic-wallpaper",
       "record": "05_DESKTOP_SHELL/dynamic-wallpaper.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1018,11 +1015,11 @@
       "component_id": "shell.cursor",
       "record": "05_DESKTOP_SHELL/cursor.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1037,11 +1034,11 @@
       "component_id": "shell.desktop-icons",
       "record": "05_DESKTOP_SHELL/desktop-icons.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
+        "apple-product",
         "defaults",
-        "apple-product"
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [
         "gallery-004"
@@ -1058,14 +1055,14 @@
       "component_id": "shell.context-menus",
       "record": "05_DESKTOP_SHELL/context-menus.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
-        "g27-17-source.menu-validation",
+        "defaults",
         "g27-17-source.context",
-        "g27-21.hig-dock-menus"
+        "g27-17-source.menu-validation",
+        "g27-21.hig-dock-menus",
+        "gallery",
+        "guide",
+        "macstories-design"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1080,21 +1077,21 @@
       "component_id": "shell.system-overlays",
       "record": "05_DESKTOP_SHELL/system-overlays.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories-design",
-        "defaults",
         "apple-product",
-        "macrumors",
+        "defaults",
+        "g27-21.notification-content",
+        "g27-21.notification-interruption-level",
+        "g27-21.notification-presentation-options",
+        "g27-21.nsdocktile",
         "g27-21.support-control-center",
         "g27-21.support-notification-settings",
-        "g27-21.notification-presentation-options",
-        "g27-21.notification-interruption-level",
-        "g27-21.notification-content",
-        "g27-21.support-siri-ai",
         "g27-21.support-notification-summaries",
+        "g27-21.support-siri-ai",
         "g27-21.widgetkit-strategy",
-        "g27-21.nsdocktile"
+        "gallery",
+        "guide",
+        "macrumors",
+        "macstories-design"
       ],
       "visual_ids": [
         "visual-intelligence"
@@ -1113,11 +1110,11 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-color",
+        "g27-18.apple-resources",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-resources",
-        "g27-18.apple-color"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1136,10 +1133,10 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-color",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-color"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1156,12 +1153,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-color",
+        "g27-19.wwdc26-102",
+        "gallery",
         "macstories-design",
         "sixcolors",
-        "gallery",
-        "g27-18.apple-color",
-        "g27-19.wwdc26-102"
+        "wwdc"
       ],
       "visual_ids": [
         "gallery-105",
@@ -1199,9 +1196,9 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [
         "glass"
@@ -1220,12 +1217,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-materials",
+        "g27-19.hig-sidebars",
+        "g27-19.wwdc26-102",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-materials",
-        "g27-19.wwdc26-102",
-        "g27-19.hig-sidebars"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1242,10 +1239,10 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-materials",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-materials"
+        "wwdc"
       ],
       "visual_ids": [
         "glass"
@@ -1264,12 +1261,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-materials",
+        "g27-19.hig-sidebars",
+        "g27-19.wwdc26-102",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-materials",
-        "g27-19.wwdc26-102",
-        "g27-19.hig-sidebars"
+        "wwdc"
       ],
       "visual_ids": [
         "glass"
@@ -1288,15 +1285,15 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-materials",
+        "g27-18.ars-review",
+        "g27-18.design-catalog-readme",
+        "g27-19.hig-sidebars",
+        "g27-19.wwdc26-102",
+        "macrumors",
         "macstories-design",
         "sixcolors",
-        "macrumors",
-        "g27-18.apple-materials",
-        "g27-18.design-catalog-readme",
-        "g27-18.ars-review",
-        "g27-19.wwdc26-102",
-        "g27-19.hig-sidebars"
+        "wwdc"
       ],
       "visual_ids": [
         "glass",
@@ -1316,9 +1313,9 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1335,9 +1332,9 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1354,9 +1351,9 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1373,9 +1370,9 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1392,10 +1389,10 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.ars-review",
         "macstories-design",
         "sixcolors",
-        "g27-18.ars-review"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1412,9 +1409,9 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1431,12 +1428,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.ars-review",
+        "g27-19.hig-toolbars",
+        "g27-19.wwdc26-102",
         "macstories-design",
         "sixcolors",
-        "g27-18.ars-review",
-        "g27-19.wwdc26-102",
-        "g27-19.hig-toolbars"
+        "wwdc"
       ],
       "visual_ids": [
         "finder-windows"
@@ -1455,12 +1452,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.appkit-window",
+        "g27-18.apple-layout",
+        "g27-19.hig-sidebars",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-layout",
-        "g27-18.appkit-window",
-        "g27-19.hig-sidebars"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1479,10 +1476,10 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-layout",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-layout"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1499,12 +1496,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
-        "macstories-design",
-        "sixcolors",
         "g27-18.apple-layout",
         "g27-19.titlebar-direction",
-        "g27-20.nsmenuitem"
+        "g27-20.nsmenuitem",
+        "macstories-design",
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1521,12 +1518,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.appkit-window",
+        "g27-18.apple-layout",
+        "g27-18.design-catalog-readme",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-layout",
-        "g27-18.appkit-window",
-        "g27-18.design-catalog-readme"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1545,14 +1542,14 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-typography",
+        "g27-18.design-catalog-license",
+        "g27-18.design-catalog-readme",
+        "g27-19.hig-sidebars",
+        "g27-21.support-siri-ai",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-typography",
-        "g27-18.design-catalog-readme",
-        "g27-18.design-catalog-license",
-        "g27-19.hig-sidebars",
-        "g27-21.support-siri-ai"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1571,10 +1568,10 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-typography",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-typography"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1591,10 +1588,10 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-typography",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-typography"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1611,21 +1608,21 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
-        "macstories-design",
-        "sixcolors",
-        "gallery",
-        "g27-18.apple-resources",
-        "g27-18.design-catalog-readme",
-        "g27-18.design-catalog-license",
-        "g27-18.icons-readme",
         "g27-18.apple-design-news",
-        "g27-19.wwdc26-102",
-        "g27-19.hig-toolbars",
+        "g27-18.apple-resources",
+        "g27-18.design-catalog-license",
+        "g27-18.design-catalog-readme",
+        "g27-18.icons-readme",
         "g27-19.hig-sidebars",
+        "g27-19.hig-toolbars",
+        "g27-19.wwdc26-102",
         "g27-20.hig-menus",
         "g27-21.nsdocktile",
-        "g27-21.support-control-center"
+        "g27-21.support-control-center",
+        "gallery",
+        "macstories-design",
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [
         "menus",
@@ -1656,12 +1653,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-design-news",
+        "g27-18.design-catalog-license",
+        "g27-18.design-catalog-readme",
         "macstories-design",
         "sixcolors",
-        "g27-18.design-catalog-readme",
-        "g27-18.design-catalog-license",
-        "g27-18.apple-design-news"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1678,18 +1675,18 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
-        "macstories-design",
-        "sixcolors",
-        "macstories-performance",
-        "macstories-sidebar",
         "g27-17-source.menu-state",
         "g27-17-source.outline",
         "g27-18.apple-resources",
-        "g27-19.wwdc26-102",
         "g27-19.hig-toolbars",
+        "g27-19.wwdc26-102",
         "g27-20.hig-menus",
-        "g27-20.nsmenuitem"
+        "g27-20.nsmenuitem",
+        "macstories-design",
+        "macstories-performance",
+        "macstories-sidebar",
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [
         "spotlight-results",
@@ -1711,9 +1708,9 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1730,11 +1727,11 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-color",
+        "gallery",
         "macstories-design",
         "sixcolors",
-        "gallery",
-        "g27-18.apple-color"
+        "wwdc"
       ],
       "visual_ids": [
         "gallery-133"
@@ -1753,12 +1750,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-color",
+        "g27-18.apple-resources",
+        "macrumors",
         "macstories-design",
         "sixcolors",
-        "macrumors",
-        "g27-18.apple-resources",
-        "g27-18.apple-color"
+        "wwdc"
       ],
       "visual_ids": [
         "appearance"
@@ -1777,10 +1774,10 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-color",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-color"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1797,9 +1794,9 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
         "macstories-design",
-        "sixcolors"
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1816,11 +1813,11 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-layout",
+        "g27-18.apple-resources",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-resources",
-        "g27-18.apple-layout"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1837,11 +1834,11 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
+        "g27-18.apple-layout",
+        "g27-18.visual-regression-scanner-readme",
         "macstories-design",
         "sixcolors",
-        "g27-18.apple-layout",
-        "g27-18.visual-regression-scanner-readme"
+        "wwdc"
       ],
       "visual_ids": [
         "photos-toolbar"
@@ -1860,12 +1857,12 @@
       "discovery_sources": [
         "design-kit",
         "design-news",
-        "wwdc",
-        "macstories-design",
-        "sixcolors",
-        "macstories-sidebar",
         "g27-18.apple-materials",
-        "g27-19.wwdc26-102"
+        "g27-19.wwdc26-102",
+        "macstories-design",
+        "macstories-sidebar",
+        "sixcolors",
+        "wwdc"
       ],
       "visual_ids": [
         "photos-windows",
@@ -1883,13 +1880,13 @@
       "component_id": "window.lifecycle",
       "record": "07_WINDOW_MANAGEMENT/lifecycle.md",
       "discovery_sources": [
+        "g27-19.nswindow",
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
+        "hs-window",
+        "macstories-design",
         "spacekit",
-        "g27-19.nswindow"
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1904,13 +1901,13 @@
       "component_id": "window.focus",
       "record": "07_WINDOW_MANAGEMENT/focus.md",
       "discovery_sources": [
+        "gallery",
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
+        "hs-window",
+        "macstories-design",
         "spacekit",
-        "gallery"
+        "yabai"
       ],
       "visual_ids": [
         "gallery-023"
@@ -1928,11 +1925,11 @@
       "record": "07_WINDOW_MANAGEMENT/z-order.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
-        "spacekit"
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1948,11 +1945,11 @@
       "record": "07_WINDOW_MANAGEMENT/stacking.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
-        "spacekit"
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1967,13 +1964,13 @@
       "component_id": "window.active-and-inactive-windows",
       "record": "07_WINDOW_MANAGEMENT/active-and-inactive-windows.md",
       "discovery_sources": [
+        "g27-19.wwdc26-102",
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
+        "hs-window",
+        "macstories-design",
         "spacekit",
-        "g27-19.wwdc26-102"
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1988,16 +1985,16 @@
       "component_id": "window.traffic-lights",
       "record": "07_WINDOW_MANAGEMENT/traffic-lights.md",
       "discovery_sources": [
-        "guide",
-        "macstories-design",
-        "hs-window",
-        "hs-spaces",
-        "yabai",
-        "spacekit",
         "g27-18.ars-review",
-        "g27-19.wwdc26-102",
         "g27-19.nswindow",
-        "g27-19.titlebar-direction"
+        "g27-19.titlebar-direction",
+        "g27-19.wwdc26-102",
+        "guide",
+        "hs-spaces",
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [
         "photos-toolbar"
@@ -2024,7 +2021,6 @@
         "g27-19.titlebar-separator",
         "g27-19.toolbar-style",
         "g27-19.wwdc26-102",
-        "g27-22.developer-ios27-release-notes",
         "g27-22.developer-iphone-mirroring-tn3210",
         "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.review-ars-iphone-mirroring",
@@ -2053,25 +2049,25 @@
       "component_id": "window.toolbar",
       "record": "07_WINDOW_MANAGEMENT/toolbar.md",
       "discovery_sources": [
-        "guide",
-        "macstories-design",
-        "hs-window",
-        "hs-spaces",
-        "yabai",
-        "spacekit",
-        "sixcolors",
-        "macstories-sidebar",
         "g27-17-source.disclosure",
-        "g27-18.apple-resources",
         "g27-18.apple-materials",
-        "g27-18.pyguitest-readme",
+        "g27-18.apple-resources",
         "g27-18.ars-review",
-        "g27-19.wwdc26-102",
+        "g27-18.pyguitest-readme",
         "g27-19.hig-toolbars",
-        "g27-19.toolbar-style",
-        "g27-19.titlebar-separator",
         "g27-19.titlebar-direction",
-        "g27-19.toolbar-item-group"
+        "g27-19.titlebar-separator",
+        "g27-19.toolbar-item-group",
+        "g27-19.toolbar-style",
+        "g27-19.wwdc26-102",
+        "guide",
+        "hs-spaces",
+        "hs-window",
+        "macstories-design",
+        "macstories-sidebar",
+        "sixcolors",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [
         "glass",
@@ -2092,13 +2088,13 @@
       "component_id": "window.shadow",
       "record": "07_WINDOW_MANAGEMENT/shadow.md",
       "discovery_sources": [
+        "g27-19.wwdc26-102",
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
+        "hs-window",
+        "macstories-design",
         "spacekit",
-        "g27-19.wwdc26-102"
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2144,11 +2140,11 @@
       "record": "07_WINDOW_MANAGEMENT/drag.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
-        "spacekit"
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2164,11 +2160,11 @@
       "record": "07_WINDOW_MANAGEMENT/minimize.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
-        "spacekit"
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2184,11 +2180,11 @@
       "record": "07_WINDOW_MANAGEMENT/fill.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
-        "spacekit"
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2204,11 +2200,11 @@
       "record": "07_WINDOW_MANAGEMENT/zoom.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
-        "spacekit"
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2223,14 +2219,14 @@
       "component_id": "window.full-screen",
       "record": "07_WINDOW_MANAGEMENT/full-screen.md",
       "discovery_sources": [
-        "guide",
-        "macstories-design",
-        "hs-window",
-        "hs-spaces",
-        "yabai",
-        "spacekit",
         "g27-19.nswindow",
-        "g27-20.presentation-options"
+        "g27-20.presentation-options",
+        "guide",
+        "hs-spaces",
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2245,15 +2241,15 @@
       "component_id": "window.split-view",
       "record": "07_WINDOW_MANAGEMENT/split-view.md",
       "discovery_sources": [
-        "guide",
-        "macstories-design",
-        "hs-window",
-        "hs-spaces",
-        "yabai",
-        "spacekit",
-        "g27-19.wwdc26-102",
         "g27-19.hig-sidebars",
-        "g27-19.titlebar-separator"
+        "g27-19.titlebar-separator",
+        "g27-19.wwdc26-102",
+        "guide",
+        "hs-spaces",
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2268,13 +2264,13 @@
       "component_id": "window.tiling",
       "record": "07_WINDOW_MANAGEMENT/tiling.md",
       "discovery_sources": [
+        "gallery",
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
+        "hs-window",
+        "macstories-design",
         "spacekit",
-        "gallery"
+        "yabai"
       ],
       "visual_ids": [
         "gallery-038"
@@ -2291,13 +2287,13 @@
       "component_id": "window.tabs",
       "record": "07_WINDOW_MANAGEMENT/tabs.md",
       "discovery_sources": [
+        "g27-19.toolbar-item-group",
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
+        "hs-window",
+        "macstories-design",
         "spacekit",
-        "g27-19.toolbar-item-group"
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2315,9 +2311,7 @@
         "g27-17-source.disclosure",
         "g27-17-source.save-panel",
         "g27-19.wwdc26-102",
-        "g27-22.developer-ios27-release-notes",
         "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "guide",
         "hs-spaces",
         "hs-window",
@@ -2339,12 +2333,12 @@
       "record": "07_WINDOW_MANAGEMENT/modal-windows.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
+        "hs-window",
+        "macstories-design",
+        "macstories-other",
         "spacekit",
-        "macstories-other"
+        "yabai"
       ],
       "visual_ids": [
         "intel-warning"
@@ -2364,9 +2358,7 @@
         "g27-17-source.popover",
         "g27-19.wwdc26-102",
         "g27-20.menubarextra",
-        "g27-22.developer-ios27-release-notes",
         "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "guide",
         "hs-spaces",
         "hs-window",
@@ -2388,11 +2380,11 @@
       "record": "07_WINDOW_MANAGEMENT/floating-panels.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
-        "spacekit"
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2407,13 +2399,13 @@
       "component_id": "window.utility-windows",
       "record": "07_WINDOW_MANAGEMENT/utility-windows.md",
       "discovery_sources": [
+        "g27-19.wwdc26-102",
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
+        "hs-window",
+        "macstories-design",
         "spacekit",
-        "g27-19.wwdc26-102"
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2428,16 +2420,16 @@
       "component_id": "window.multiple-displays",
       "record": "07_WINDOW_MANAGEMENT/multiple-displays.md",
       "discovery_sources": [
-        "guide",
-        "macstories-design",
-        "hs-window",
-        "hs-spaces",
-        "yabai",
-        "spacekit",
-        "macstories-other",
-        "g27-18.apple-layout",
         "g27-18.appkit-window",
-        "g27-19.nswindow"
+        "g27-18.apple-layout",
+        "g27-19.nswindow",
+        "guide",
+        "hs-spaces",
+        "hs-window",
+        "macstories-design",
+        "macstories-other",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [
         "displays"
@@ -2455,11 +2447,11 @@
       "record": "07_WINDOW_MANAGEMENT/restoration.md",
       "discovery_sources": [
         "guide",
-        "macstories-design",
-        "hs-window",
         "hs-spaces",
-        "yabai",
-        "spacekit"
+        "hs-window",
+        "macstories-design",
+        "spacekit",
+        "yabai"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2474,12 +2466,12 @@
       "component_id": "motion.hover",
       "record": "08_MOTION_AND_ANIMATION/hover.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
-        "hammerspoon",
+        "g27-17-source.tooltip",
         "g27-17-source.tracking",
-        "g27-17-source.tooltip"
+        "hammerspoon",
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2494,13 +2486,13 @@
       "component_id": "motion.pointer-enter",
       "record": "08_MOTION_AND_ANIMATION/pointer-enter.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
-        "hammerspoon",
         "g27-17-source.tracking",
         "g27-18.apple-motion",
-        "g27-20.nsstatusitem"
+        "g27-20.nsstatusitem",
+        "hammerspoon",
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2515,10 +2507,10 @@
       "component_id": "motion.pointer-leave",
       "record": "08_MOTION_AND_ANIMATION/pointer-leave.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2533,12 +2525,12 @@
       "component_id": "motion.pressed-state",
       "record": "08_MOTION_AND_ANIMATION/pressed-state.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
-        "hammerspoon",
         "g27-17-source.release",
-        "g27-18.apple-motion"
+        "g27-18.apple-motion",
+        "hammerspoon",
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2553,13 +2545,13 @@
       "component_id": "motion.button-feedback",
       "record": "08_MOTION_AND_ANIMATION/button-feedback.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
-        "hammerspoon",
-        "g27-17-source.release",
         "g27-17-source.continuous",
-        "g27-18.apple-motion"
+        "g27-17-source.release",
+        "g27-18.apple-motion",
+        "hammerspoon",
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2574,10 +2566,10 @@
       "component_id": "motion.focus-change",
       "record": "08_MOTION_AND_ANIMATION/focus-change.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2592,12 +2584,12 @@
       "component_id": "motion.dock-magnification",
       "record": "08_MOTION_AND_ANIMATION/dock-magnification.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
-        "hammerspoon",
         "g27-18.apple-motion",
-        "g27-21.support-desktop-dock"
+        "g27-21.support-desktop-dock",
+        "hammerspoon",
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2612,10 +2604,10 @@
       "component_id": "motion.app-launch-bounce",
       "record": "08_MOTION_AND_ANIMATION/app-launch-bounce.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2630,10 +2622,10 @@
       "component_id": "motion.minimize",
       "record": "08_MOTION_AND_ANIMATION/minimize.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2648,11 +2640,11 @@
       "component_id": "motion.window-opening",
       "record": "08_MOTION_AND_ANIMATION/window-opening.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
+        "g27-18.apple-motion",
         "hammerspoon",
-        "g27-18.apple-motion"
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2667,11 +2659,11 @@
       "component_id": "motion.window-closing",
       "record": "08_MOTION_AND_ANIMATION/window-closing.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
+        "g27-18.apple-motion",
         "hammerspoon",
-        "g27-18.apple-motion"
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2686,10 +2678,10 @@
       "component_id": "motion.genie-effect",
       "record": "08_MOTION_AND_ANIMATION/genie-effect.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2704,10 +2696,10 @@
       "component_id": "motion.scale-effect",
       "record": "08_MOTION_AND_ANIMATION/scale-effect.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2722,10 +2714,10 @@
       "component_id": "motion.full-screen",
       "record": "08_MOTION_AND_ANIMATION/full-screen.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2740,10 +2732,10 @@
       "component_id": "motion.space-switching",
       "record": "08_MOTION_AND_ANIMATION/space-switching.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2758,10 +2750,10 @@
       "component_id": "motion.mission-control",
       "record": "08_MOTION_AND_ANIMATION/mission-control.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2776,12 +2768,12 @@
       "component_id": "motion.menu-expansion",
       "record": "08_MOTION_AND_ANIMATION/menu-expansion.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
-        "hammerspoon",
         "g27-18.apple-motion",
-        "g27-20.nsmenudelegate"
+        "g27-20.nsmenudelegate",
+        "hammerspoon",
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2796,13 +2788,13 @@
       "component_id": "motion.notification-appearance",
       "record": "08_MOTION_AND_ANIMATION/notification-appearance.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
-        "hammerspoon",
-        "g27-21.support-notification-center",
         "g27-21.notification-presentation-options",
-        "g27-21.widgetkit-strategy"
+        "g27-21.support-notification-center",
+        "g27-21.widgetkit-strategy",
+        "hammerspoon",
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2817,10 +2809,10 @@
       "component_id": "motion.widget-transition",
       "record": "08_MOTION_AND_ANIMATION/widget-transition.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2835,10 +2827,10 @@
       "component_id": "motion.scroll-physics",
       "record": "08_MOTION_AND_ANIMATION/scroll-physics.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2853,10 +2845,10 @@
       "component_id": "motion.elastic-overscroll",
       "record": "08_MOTION_AND_ANIMATION/elastic-overscroll.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2871,10 +2863,10 @@
       "component_id": "motion.drag-and-drop",
       "record": "08_MOTION_AND_ANIMATION/drag-and-drop.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2889,10 +2881,10 @@
       "component_id": "motion.selection",
       "record": "08_MOTION_AND_ANIMATION/selection.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2907,10 +2899,10 @@
       "component_id": "motion.loading",
       "record": "08_MOTION_AND_ANIMATION/loading.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2925,11 +2917,11 @@
       "component_id": "motion.progress",
       "record": "08_MOTION_AND_ANIMATION/progress.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
+        "g27-17-source.progress",
         "hammerspoon",
-        "g27-17-source.progress"
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2944,12 +2936,12 @@
       "component_id": "motion.cursor-change",
       "record": "08_MOTION_AND_ANIMATION/cursor-change.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
-        "hammerspoon",
         "g27-17-source.tracking",
-        "g27-18.apple-motion"
+        "g27-18.apple-motion",
+        "hammerspoon",
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2964,10 +2956,10 @@
       "component_id": "motion.wallpaper-transition",
       "record": "08_MOTION_AND_ANIMATION/wallpaper-transition.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2982,10 +2974,10 @@
       "component_id": "motion.idle",
       "record": "08_MOTION_AND_ANIMATION/idle.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
+        "hammerspoon",
         "macstories-performance",
-        "hammerspoon"
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3000,11 +2992,11 @@
       "component_id": "motion.interruption",
       "record": "08_MOTION_AND_ANIMATION/interruption.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
+        "g27-18.apple-motion",
         "hammerspoon",
-        "g27-18.apple-motion"
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3019,11 +3011,11 @@
       "component_id": "motion.gesture-driven-animation",
       "record": "08_MOTION_AND_ANIMATION/gesture-driven-animation.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
+        "g27-18.apple-motion",
         "hammerspoon",
-        "g27-18.apple-motion"
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3038,11 +3030,11 @@
       "component_id": "motion.reduced-motion",
       "record": "08_MOTION_AND_ANIMATION/reduced-motion.md",
       "discovery_sources": [
-        "wwdc",
         "defaults",
-        "macstories-performance",
+        "g27-18.apple-motion",
         "hammerspoon",
-        "g27-18.apple-motion"
+        "macstories-performance",
+        "wwdc"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3057,19 +3049,19 @@
       "component_id": "input.keyboard",
       "record": "09_INPUT_AND_GESTURES/keyboard.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon",
-        "gallery",
-        "g27-17-source.text-input",
         "g27-17-source.key-routing",
-        "g27-18.pyguitest-readme",
+        "g27-17-source.text-input",
         "g27-18.naturo-readme",
+        "g27-18.pyguitest-readme",
         "g27-20.hig-menu-bar",
-        "g27-20.nsmenuitem",
         "g27-20.nsmenudelegate",
-        "g27-21.support-siri-ai"
+        "g27-20.nsmenuitem",
+        "g27-21.support-siri-ai",
+        "gallery",
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [
         "gallery-152"
@@ -3086,14 +3078,14 @@
       "component_id": "input.mouse",
       "record": "09_INPUT_AND_GESTURES/mouse.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon",
-        "gallery",
-        "g27-18.pyguitest-readme",
         "g27-18.naturo-readme",
-        "g27-21.support-notification-center"
+        "g27-18.pyguitest-readme",
+        "g27-21.support-notification-center",
+        "gallery",
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [
         "gallery-153"
@@ -3110,12 +3102,12 @@
       "component_id": "input.trackpad",
       "record": "09_INPUT_AND_GESTURES/trackpad.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon",
+        "g27-18.pyguitest-readme",
         "gallery",
-        "g27-18.pyguitest-readme"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [
         "gallery-154"
@@ -3132,10 +3124,10 @@
       "component_id": "input.multi-touch",
       "record": "09_INPUT_AND_GESTURES/multi-touch.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3150,10 +3142,10 @@
       "component_id": "input.force-touch",
       "record": "09_INPUT_AND_GESTURES/force-touch.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3168,10 +3160,10 @@
       "component_id": "input.haptic-feedback",
       "record": "09_INPUT_AND_GESTURES/haptic-feedback.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3186,10 +3178,10 @@
       "component_id": "input.pointer-acceleration",
       "record": "09_INPUT_AND_GESTURES/pointer-acceleration.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3204,10 +3196,10 @@
       "component_id": "input.scroll-direction",
       "record": "09_INPUT_AND_GESTURES/scroll-direction.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3222,10 +3214,10 @@
       "component_id": "input.momentum-scrolling",
       "record": "09_INPUT_AND_GESTURES/momentum-scrolling.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3241,10 +3233,8 @@
       "record": "09_INPUT_AND_GESTURES/gesture-thresholds.md",
       "discovery_sources": [
         "defaults",
-        "g27-22.developer-ios27-release-notes",
         "g27-22.developer-iphone-mirroring-tn3210",
         "g27-22.developer-sidecar-touch",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "guide",
         "hammerspoon",
         "hs-eventtap"
@@ -3262,15 +3252,15 @@
       "component_id": "input.keyboard-shortcuts",
       "record": "09_INPUT_AND_GESTURES/keyboard-shortcuts.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon",
         "g27-20.hig-menu-bar",
-        "g27-20.nsmenuitem",
         "g27-20.hig-menus",
+        "g27-20.nsmenuitem",
+        "g27-21.nsuseractivity",
         "g27-21.support-spotlight-shortcuts",
-        "g27-21.nsuseractivity"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3285,10 +3275,10 @@
       "component_id": "input.modifier-keys",
       "record": "09_INPUT_AND_GESTURES/modifier-keys.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3303,10 +3293,10 @@
       "component_id": "input.drag-and-drop",
       "record": "09_INPUT_AND_GESTURES/drag-and-drop.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3321,11 +3311,11 @@
       "component_id": "input.text-selection",
       "record": "09_INPUT_AND_GESTURES/text-selection.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
+        "g27-17-source.text-input",
+        "guide",
         "hammerspoon",
-        "g27-17-source.text-input"
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3340,10 +3330,10 @@
       "component_id": "input.clipboard",
       "record": "09_INPUT_AND_GESTURES/clipboard.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3358,10 +3348,10 @@
       "component_id": "input.double-click",
       "record": "09_INPUT_AND_GESTURES/double-click.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3376,10 +3366,10 @@
       "component_id": "input.long-press",
       "record": "09_INPUT_AND_GESTURES/long-press.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3394,10 +3384,10 @@
       "component_id": "input.secondary-click",
       "record": "09_INPUT_AND_GESTURES/secondary-click.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3412,10 +3402,10 @@
       "component_id": "input.voice-control",
       "record": "09_INPUT_AND_GESTURES/voice-control.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3430,11 +3420,11 @@
       "component_id": "input.dictation",
       "record": "09_INPUT_AND_GESTURES/dictation.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
+        "gallery",
+        "guide",
         "hammerspoon",
-        "gallery"
+        "hs-eventtap"
       ],
       "visual_ids": [
         "gallery-044"
@@ -3451,10 +3441,10 @@
       "component_id": "input.input-sources",
       "record": "09_INPUT_AND_GESTURES/input-sources.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3469,10 +3459,10 @@
       "component_id": "input.accessibility-input",
       "record": "09_INPUT_AND_GESTURES/accessibility-input.md",
       "discovery_sources": [
-        "guide",
         "defaults",
-        "hs-eventtap",
-        "hammerspoon"
+        "guide",
+        "hammerspoon",
+        "hs-eventtap"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -3502,9 +3492,7 @@
         "g27-21.core-spotlight-indexing",
         "g27-21.hig-dock-menus",
         "g27-21.support-spotlight-shortcuts",
-        "g27-22.developer-ios27-release-notes",
         "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-airdrop",
         "g27-22.support-icloud-drive",
         "g27-22.support-icloud-share",
@@ -3542,10 +3530,10 @@
       "component_id": "app.safari",
       "record": "10_NATIVE_APPLICATIONS/safari.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3569,12 +3557,12 @@
       "component_id": "app.preview",
       "record": "10_NATIVE_APPLICATIONS/preview.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
-        "update",
-        "macstories-design"
+        "macstories",
+        "macstories-design",
+        "update"
       ],
       "visual_ids": [
         "menus",
@@ -3593,10 +3581,10 @@
       "component_id": "app.notes",
       "record": "10_NATIVE_APPLICATIONS/notes.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3614,10 +3602,10 @@
       "component_id": "app.reminders",
       "record": "10_NATIVE_APPLICATIONS/reminders.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3635,13 +3623,13 @@
       "component_id": "app.calendar",
       "record": "10_NATIVE_APPLICATIONS/calendar.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories",
-        "macrumors",
-        "update",
+        "g27-21.notification-content",
         "g27-21.unusernotificationcenter",
-        "g27-21.notification-content"
+        "gallery",
+        "guide",
+        "macrumors",
+        "macstories",
+        "update"
       ],
       "visual_ids": [
         "gallery-053",
@@ -3659,15 +3647,15 @@
       "component_id": "app.mail",
       "record": "10_NATIVE_APPLICATIONS/mail.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories",
-        "macrumors",
-        "update",
+        "g27-21.core-spotlight-indexing",
+        "g27-21.notification-content",
         "g27-21.nsdocktile",
         "g27-21.unusernotificationcenter",
-        "g27-21.notification-content",
-        "g27-21.core-spotlight-indexing"
+        "gallery",
+        "guide",
+        "macrumors",
+        "macstories",
+        "update"
       ],
       "visual_ids": [
         "gallery-066",
@@ -3686,15 +3674,15 @@
       "component_id": "app.messages",
       "record": "10_NATIVE_APPLICATIONS/messages.md",
       "discovery_sources": [
-        "guide",
-        "gallery",
-        "macstories",
-        "macrumors",
-        "update",
+        "g27-21.core-spotlight-indexing",
+        "g27-21.notification-content",
         "g27-21.nsdocktile",
         "g27-21.unusernotificationcenter",
-        "g27-21.notification-content",
-        "g27-21.core-spotlight-indexing"
+        "gallery",
+        "guide",
+        "macrumors",
+        "macstories",
+        "update"
       ],
       "visual_ids": [
         "gallery-070"
@@ -3711,10 +3699,10 @@
       "component_id": "app.facetime",
       "record": "10_NATIVE_APPLICATIONS/facetime.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3732,18 +3720,18 @@
       "component_id": "app.photos",
       "record": "10_NATIVE_APPLICATIONS/photos.md",
       "discovery_sources": [
-        "guide",
+        "g27-18.ars-review",
+        "g27-19.hig-toolbars",
+        "g27-19.toolbar-item-group",
+        "g27-19.toolbar-style",
+        "g27-19.wwdc26-102",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
-        "update",
+        "macstories",
         "macstories-design",
         "sixcolors",
-        "g27-18.ars-review",
-        "g27-19.wwdc26-102",
-        "g27-19.hig-toolbars",
-        "g27-19.toolbar-style",
-        "g27-19.toolbar-item-group"
+        "update"
       ],
       "visual_ids": [
         "photos-toolbar",
@@ -3762,10 +3750,10 @@
       "component_id": "app.music",
       "record": "10_NATIVE_APPLICATIONS/music.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3784,10 +3772,10 @@
       "component_id": "app.tv",
       "record": "10_NATIVE_APPLICATIONS/tv.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3806,10 +3794,10 @@
       "component_id": "app.podcasts",
       "record": "10_NATIVE_APPLICATIONS/podcasts.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3828,10 +3816,10 @@
       "component_id": "app.books",
       "record": "10_NATIVE_APPLICATIONS/books.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3849,12 +3837,12 @@
       "component_id": "app.maps",
       "record": "10_NATIVE_APPLICATIONS/maps.md",
       "discovery_sources": [
-        "guide",
+        "g27-18.icons-readme",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
-        "update",
-        "g27-18.icons-readme"
+        "macstories",
+        "update"
       ],
       "visual_ids": [
         "gallery-069"
@@ -3873,10 +3861,10 @@
       "component_id": "app.contacts",
       "record": "10_NATIVE_APPLICATIONS/contacts.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3894,10 +3882,10 @@
       "component_id": "app.calculator",
       "record": "10_NATIVE_APPLICATIONS/calculator.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3915,10 +3903,10 @@
       "component_id": "app.clock",
       "record": "10_NATIVE_APPLICATIONS/clock.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3936,10 +3924,10 @@
       "component_id": "app.weather",
       "record": "10_NATIVE_APPLICATIONS/weather.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -3957,10 +3945,10 @@
       "component_id": "app.freeform",
       "record": "10_NATIVE_APPLICATIONS/freeform.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -3976,10 +3964,10 @@
       "component_id": "app.journal",
       "record": "10_NATIVE_APPLICATIONS/journal.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -3995,10 +3983,10 @@
       "component_id": "app.terminal",
       "record": "10_NATIVE_APPLICATIONS/terminal.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4014,10 +4002,10 @@
       "component_id": "app.activity-monitor",
       "record": "10_NATIVE_APPLICATIONS/activity-monitor.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4035,10 +4023,10 @@
       "component_id": "app.disk-utility",
       "record": "10_NATIVE_APPLICATIONS/disk-utility.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4056,10 +4044,10 @@
       "component_id": "app.console",
       "record": "10_NATIVE_APPLICATIONS/console.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4077,10 +4065,10 @@
       "component_id": "app.migration-assistant",
       "record": "10_NATIVE_APPLICATIONS/migration-assistant.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4096,10 +4084,10 @@
       "component_id": "app.time-machine",
       "record": "10_NATIVE_APPLICATIONS/time-machine.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4117,10 +4105,10 @@
       "component_id": "app.screenshot",
       "record": "10_NATIVE_APPLICATIONS/screenshot.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4136,10 +4124,10 @@
       "component_id": "app.quicktime-player",
       "record": "10_NATIVE_APPLICATIONS/quicktime-player.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4157,10 +4145,10 @@
       "component_id": "app.textedit",
       "record": "10_NATIVE_APPLICATIONS/textedit.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4179,10 +4167,10 @@
       "component_id": "app.automator",
       "record": "10_NATIVE_APPLICATIONS/automator.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4200,10 +4188,10 @@
       "component_id": "app.shortcuts",
       "record": "10_NATIVE_APPLICATIONS/shortcuts.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4221,10 +4209,10 @@
       "component_id": "app.voice-memos",
       "record": "10_NATIVE_APPLICATIONS/voice-memos.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4242,10 +4230,10 @@
       "component_id": "app.passwords",
       "record": "10_NATIVE_APPLICATIONS/passwords.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4263,12 +4251,12 @@
       "component_id": "app.app-store",
       "record": "10_NATIVE_APPLICATIONS/app-store.md",
       "discovery_sources": [
-        "guide",
+        "g27-18.icons-readme",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
-        "update",
-        "g27-18.icons-readme"
+        "macstories",
+        "update"
       ],
       "visual_ids": [
         "gallery-049"
@@ -4291,9 +4279,6 @@
         "g27-21.support-desktop-dock",
         "g27-21.support-notification-settings",
         "g27-21.support-notification-summaries",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-airplay",
         "g27-22.support-continuity-camera",
         "g27-22.support-continuity-matrix",
@@ -4341,10 +4326,10 @@
       "component_id": "app.font-book",
       "record": "10_NATIVE_APPLICATIONS/font-book.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4362,10 +4347,10 @@
       "component_id": "app.keychain-access",
       "record": "10_NATIVE_APPLICATIONS/keychain-access.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4381,10 +4366,10 @@
       "component_id": "app.digital-color-meter",
       "record": "10_NATIVE_APPLICATIONS/digital-color-meter.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4400,10 +4385,10 @@
       "component_id": "app.audio-midi-setup",
       "record": "10_NATIVE_APPLICATIONS/audio-midi-setup.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4419,10 +4404,10 @@
       "component_id": "app.chess",
       "record": "10_NATIVE_APPLICATIONS/chess.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4440,10 +4425,10 @@
       "component_id": "app.dictionary",
       "record": "10_NATIVE_APPLICATIONS/dictionary.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4461,10 +4446,10 @@
       "component_id": "app.home",
       "record": "10_NATIVE_APPLICATIONS/home.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4480,10 +4465,10 @@
       "component_id": "app.image-capture",
       "record": "10_NATIVE_APPLICATIONS/image-capture.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4499,10 +4484,10 @@
       "component_id": "app.photo-booth",
       "record": "10_NATIVE_APPLICATIONS/photo-booth.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4520,10 +4505,10 @@
       "component_id": "app.stocks",
       "record": "10_NATIVE_APPLICATIONS/stocks.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4541,10 +4526,10 @@
       "component_id": "app.news",
       "record": "10_NATIVE_APPLICATIONS/news.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4562,10 +4547,10 @@
       "component_id": "app.games",
       "record": "10_NATIVE_APPLICATIONS/games.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4581,10 +4566,10 @@
       "component_id": "app.find-my",
       "record": "10_NATIVE_APPLICATIONS/find-my.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4602,10 +4587,10 @@
       "component_id": "app.tips",
       "record": "10_NATIVE_APPLICATIONS/tips.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4623,13 +4608,13 @@
       "component_id": "app.siri",
       "record": "10_NATIVE_APPLICATIONS/siri.md",
       "discovery_sources": [
-        "guide",
+        "g27-18.icons-readme",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
-        "update",
+        "macstories",
         "macstories-voice",
-        "g27-18.icons-readme"
+        "update"
       ],
       "visual_ids": [
         "ask-siri",
@@ -4651,10 +4636,10 @@
       "component_id": "app.image-playground",
       "record": "10_NATIVE_APPLICATIONS/image-playground.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4670,10 +4655,10 @@
       "component_id": "app.colorsync-utility",
       "record": "10_NATIVE_APPLICATIONS/colorsync-utility.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4689,10 +4674,10 @@
       "component_id": "app.grapher",
       "record": "10_NATIVE_APPLICATIONS/grapher.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4708,10 +4693,10 @@
       "component_id": "app.script-editor",
       "record": "10_NATIVE_APPLICATIONS/script-editor.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4729,10 +4714,10 @@
       "component_id": "app.system-information",
       "record": "10_NATIVE_APPLICATIONS/system-information.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [
@@ -4750,10 +4735,10 @@
       "component_id": "app.wireless-diagnostics",
       "record": "10_NATIVE_APPLICATIONS/wireless-diagnostics.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4769,10 +4754,10 @@
       "component_id": "app.screen-sharing",
       "record": "10_NATIVE_APPLICATIONS/screen-sharing.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4788,10 +4773,10 @@
       "component_id": "app.bluetooth-file-exchange",
       "record": "10_NATIVE_APPLICATIONS/bluetooth-file-exchange.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4807,10 +4792,10 @@
       "component_id": "app.voiceover-utility",
       "record": "10_NATIVE_APPLICATIONS/voiceover-utility.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4826,10 +4811,10 @@
       "component_id": "app.feedback-assistant",
       "record": "10_NATIVE_APPLICATIONS/feedback-assistant.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4845,10 +4830,10 @@
       "component_id": "app.print-center",
       "record": "10_NATIVE_APPLICATIONS/print-center.md",
       "discovery_sources": [
-        "guide",
         "gallery",
-        "macstories",
+        "guide",
         "macrumors",
+        "macstories",
         "update"
       ],
       "visual_ids": [],
@@ -4864,9 +4849,9 @@
       "component_id": "fs.apfs",
       "record": "11_FILE_SYSTEM/apfs.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -4882,9 +4867,9 @@
       "component_id": "fs.hierarchy",
       "record": "11_FILE_SYSTEM/hierarchy.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [
@@ -4902,9 +4887,9 @@
       "component_id": "fs.permissions",
       "record": "11_FILE_SYSTEM/permissions.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -4920,11 +4905,11 @@
       "component_id": "fs.metadata",
       "record": "11_FILE_SYSTEM/metadata.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
-        "macstories-performance",
-        "gallery"
+        "eclectic-boot",
+        "gallery",
+        "guide",
+        "macstories-performance"
       ],
       "visual_ids": [
         "gallery-017"
@@ -4941,9 +4926,9 @@
       "component_id": "fs.extended-attributes",
       "record": "11_FILE_SYSTEM/extended-attributes.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -4959,9 +4944,9 @@
       "component_id": "fs.tags",
       "record": "11_FILE_SYSTEM/tags.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -4977,11 +4962,11 @@
       "component_id": "fs.finder-search",
       "record": "11_FILE_SYSTEM/finder-search.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
-        "macstories-performance",
-        "gallery"
+        "eclectic-boot",
+        "gallery",
+        "guide",
+        "macstories-performance"
       ],
       "visual_ids": [
         "gallery-018"
@@ -4998,9 +4983,9 @@
       "component_id": "fs.spotlight-indexing",
       "record": "11_FILE_SYSTEM/spotlight-indexing.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [
@@ -5018,11 +5003,11 @@
       "component_id": "fs.quick-look",
       "record": "11_FILE_SYSTEM/quick-look.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
-        "macstories-performance",
-        "gallery"
+        "eclectic-boot",
+        "gallery",
+        "guide",
+        "macstories-performance"
       ],
       "visual_ids": [
         "gallery-015"
@@ -5039,11 +5024,11 @@
       "component_id": "fs.file-previews",
       "record": "11_FILE_SYSTEM/file-previews.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
-        "macstories-performance",
-        "gallery"
+        "eclectic-boot",
+        "gallery",
+        "guide",
+        "macstories-performance"
       ],
       "visual_ids": [
         "gallery-016"
@@ -5060,9 +5045,9 @@
       "component_id": "fs.file-associations",
       "record": "11_FILE_SYSTEM/file-associations.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5101,9 +5086,9 @@
       "component_id": "fs.aliases",
       "record": "11_FILE_SYSTEM/aliases.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5119,9 +5104,9 @@
       "component_id": "fs.symbolic-links",
       "record": "11_FILE_SYSTEM/symbolic-links.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5137,11 +5122,11 @@
       "component_id": "fs.copy",
       "record": "11_FILE_SYSTEM/copy.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
-        "macstories-performance",
-        "gallery"
+        "eclectic-boot",
+        "gallery",
+        "guide",
+        "macstories-performance"
       ],
       "visual_ids": [
         "gallery-025"
@@ -5158,9 +5143,9 @@
       "component_id": "fs.move",
       "record": "11_FILE_SYSTEM/move.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5176,11 +5161,11 @@
       "component_id": "fs.conflicts",
       "record": "11_FILE_SYSTEM/conflicts.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
-        "macstories-performance",
-        "gallery"
+        "eclectic-boot",
+        "gallery",
+        "guide",
+        "macstories-performance"
       ],
       "visual_ids": [
         "gallery-026"
@@ -5197,9 +5182,9 @@
       "component_id": "fs.packages",
       "record": "11_FILE_SYSTEM/packages.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5215,9 +5200,9 @@
       "component_id": "fs.bundles",
       "record": "11_FILE_SYSTEM/bundles.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5233,9 +5218,9 @@
       "component_id": "fs.dmg",
       "record": "11_FILE_SYSTEM/dmg.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5251,9 +5236,9 @@
       "component_id": "fs.pkg",
       "record": "11_FILE_SYSTEM/pkg.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5269,9 +5254,9 @@
       "component_id": "fs.snapshots",
       "record": "11_FILE_SYSTEM/snapshots.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5287,9 +5272,9 @@
       "component_id": "fs.backup",
       "record": "11_FILE_SYSTEM/backup.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5305,9 +5290,9 @@
       "component_id": "fs.recovery",
       "record": "11_FILE_SYSTEM/recovery.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5323,9 +5308,9 @@
       "component_id": "fs.external-storage",
       "record": "11_FILE_SYSTEM/external-storage.md",
       "discovery_sources": [
-        "guide",
-        "eclectic-boot",
         "defaults",
+        "eclectic-boot",
+        "guide",
         "macstories-performance"
       ],
       "visual_ids": [],
@@ -5366,11 +5351,11 @@
       "component_id": "service.launchd",
       "record": "12_SYSTEM_SERVICES/launchd.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5385,11 +5370,11 @@
       "component_id": "service.daemons",
       "record": "12_SYSTEM_SERVICES/daemons.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5404,11 +5389,11 @@
       "component_id": "service.agents",
       "record": "12_SYSTEM_SERVICES/agents.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5423,11 +5408,11 @@
       "component_id": "service.launch-services",
       "record": "12_SYSTEM_SERVICES/launch-services.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5442,11 +5427,11 @@
       "component_id": "service.user-notifications",
       "record": "12_SYSTEM_SERVICES/user-notifications.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5461,12 +5446,12 @@
       "component_id": "service.background-tasks",
       "record": "12_SYSTEM_SERVICES/background-tasks.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss",
-        "macstories-other"
+        "guide",
+        "macstories-other",
+        "release-notes"
       ],
       "visual_ids": [
         "dock-background"
@@ -5483,11 +5468,11 @@
       "component_id": "service.login-items",
       "record": "12_SYSTEM_SERVICES/login-items.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5502,12 +5487,12 @@
       "component_id": "service.printing",
       "record": "12_SYSTEM_SERVICES/printing.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss",
-        "gallery"
+        "gallery",
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [
         "gallery-047",
@@ -5525,11 +5510,11 @@
       "component_id": "service.screen-sharing",
       "record": "12_SYSTEM_SERVICES/screen-sharing.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5544,11 +5529,11 @@
       "component_id": "service.software-update",
       "record": "12_SYSTEM_SERVICES/software-update.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5563,11 +5548,11 @@
       "component_id": "service.network-configuration",
       "record": "12_SYSTEM_SERVICES/network-configuration.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5582,11 +5567,11 @@
       "component_id": "service.time-synchronization",
       "record": "12_SYSTEM_SERVICES/time-synchronization.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5601,11 +5586,11 @@
       "component_id": "service.power-management",
       "record": "12_SYSTEM_SERVICES/power-management.md",
       "discovery_sources": [
-        "release-notes",
-        "guide",
+        "apple-oss",
         "eclectic-mints",
         "enterprise",
-        "apple-oss"
+        "guide",
+        "release-notes"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5620,13 +5605,13 @@
       "component_id": "hw.boot",
       "record": "13_HARDWARE_INTEGRATION/boot.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5641,13 +5626,13 @@
       "component_id": "hw.sleep",
       "record": "13_HARDWARE_INTEGRATION/sleep.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5662,13 +5647,13 @@
       "component_id": "hw.wake",
       "record": "13_HARDWARE_INTEGRATION/wake.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5683,13 +5668,13 @@
       "component_id": "hw.shutdown",
       "record": "13_HARDWARE_INTEGRATION/shutdown.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5704,13 +5689,13 @@
       "component_id": "hw.restart",
       "record": "13_HARDWARE_INTEGRATION/restart.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5725,14 +5710,14 @@
       "component_id": "hw.battery-management",
       "record": "13_HARDWARE_INTEGRATION/battery-management.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
-        "nbc-air",
-        "nbc-pro",
+        "compat",
         "computerbase",
-        "gallery"
+        "display-guide",
+        "gallery",
+        "nbc-air",
+        "nbc-pro"
       ],
       "visual_ids": [
         "gallery-130"
@@ -5749,13 +5734,13 @@
       "component_id": "hw.thermal-management",
       "record": "13_HARDWARE_INTEGRATION/thermal-management.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5770,13 +5755,13 @@
       "component_id": "hw.fan-behavior",
       "record": "13_HARDWARE_INTEGRATION/fan-behavior.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5791,13 +5776,13 @@
       "component_id": "hw.power-modes",
       "record": "13_HARDWARE_INTEGRATION/power-modes.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5812,15 +5797,15 @@
       "component_id": "hw.display-scaling",
       "record": "13_HARDWARE_INTEGRATION/display-scaling.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
-        "nbc-air",
-        "nbc-pro",
+        "compat",
         "computerbase",
+        "display-guide",
+        "g27-18.appkit-window",
         "macstories-other",
-        "g27-18.appkit-window"
+        "nbc-air",
+        "nbc-pro"
       ],
       "visual_ids": [
         "displays"
@@ -5837,14 +5822,14 @@
       "component_id": "hw.retina-rendering",
       "record": "13_HARDWARE_INTEGRATION/retina-rendering.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
-        "nbc-air",
-        "nbc-pro",
+        "compat",
         "computerbase",
-        "g27-18.appkit-window"
+        "display-guide",
+        "g27-18.appkit-window",
+        "nbc-air",
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5859,13 +5844,13 @@
       "component_id": "hw.hdr",
       "record": "13_HARDWARE_INTEGRATION/hdr.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5880,13 +5865,13 @@
       "component_id": "hw.true-tone",
       "record": "13_HARDWARE_INTEGRATION/true-tone.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5901,13 +5886,13 @@
       "component_id": "hw.night-shift",
       "record": "13_HARDWARE_INTEGRATION/night-shift.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -5922,14 +5907,14 @@
       "component_id": "hw.adaptive-refresh-rate",
       "record": "13_HARDWARE_INTEGRATION/adaptive-refresh-rate.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
-        "nbc-air",
-        "nbc-pro",
+        "compat",
         "computerbase",
-        "macstories-other"
+        "display-guide",
+        "macstories-other",
+        "nbc-air",
+        "nbc-pro"
       ],
       "visual_ids": [
         "displays"
@@ -5951,10 +5936,7 @@
         "compat",
         "computerbase",
         "display-guide",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
         "g27-22.developer-sidecar-touch",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.review-macrumors-sidecar",
         "g27-22.support-continuity-matrix",
         "g27-22.support-sidecar-ipad-27",
@@ -5981,14 +5963,14 @@
       "component_id": "hw.bluetooth",
       "record": "13_HARDWARE_INTEGRATION/bluetooth.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
-        "nbc-air",
-        "nbc-pro",
+        "compat",
         "computerbase",
-        "gallery"
+        "display-guide",
+        "gallery",
+        "nbc-air",
+        "nbc-pro"
       ],
       "visual_ids": [
         "gallery-127"
@@ -6005,15 +5987,15 @@
       "component_id": "hw.wi-fi",
       "record": "13_HARDWARE_INTEGRATION/wi-fi.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
-        "nbc-air",
-        "nbc-pro",
+        "compat",
         "computerbase",
+        "display-guide",
+        "gallery",
         "macstories-performance",
-        "gallery"
+        "nbc-air",
+        "nbc-pro"
       ],
       "visual_ids": [
         "network-finder",
@@ -6031,13 +6013,13 @@
       "component_id": "hw.audio-devices",
       "record": "13_HARDWARE_INTEGRATION/audio-devices.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6052,13 +6034,13 @@
       "component_id": "hw.microphone",
       "record": "13_HARDWARE_INTEGRATION/microphone.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6097,14 +6079,14 @@
       "component_id": "hw.touch-id",
       "record": "13_HARDWARE_INTEGRATION/touch-id.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
-        "nbc-air",
-        "nbc-pro",
+        "compat",
         "computerbase",
-        "gallery"
+        "display-guide",
+        "gallery",
+        "nbc-air",
+        "nbc-pro"
       ],
       "visual_ids": [
         "gallery-146"
@@ -6121,13 +6103,13 @@
       "component_id": "hw.notch-aware-layout",
       "record": "13_HARDWARE_INTEGRATION/notch-aware-layout.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6142,13 +6124,13 @@
       "component_id": "hw.keyboard-backlight",
       "record": "13_HARDWARE_INTEGRATION/keyboard-backlight.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6163,13 +6145,13 @@
       "component_id": "hw.charging",
       "record": "13_HARDWARE_INTEGRATION/charging.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6184,13 +6166,13 @@
       "component_id": "hw.lid",
       "record": "13_HARDWARE_INTEGRATION/lid.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6205,13 +6187,13 @@
       "component_id": "hw.device-connection",
       "record": "13_HARDWARE_INTEGRATION/device-connection.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
+        "compat",
+        "computerbase",
+        "display-guide",
         "nbc-air",
-        "nbc-pro",
-        "computerbase"
+        "nbc-pro"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6226,14 +6208,14 @@
       "component_id": "hw.device-disconnection",
       "record": "13_HARDWARE_INTEGRATION/device-disconnection.md",
       "discovery_sources": [
-        "display-guide",
-        "compat",
         "asahi",
         "betterdisplay",
-        "nbc-air",
-        "nbc-pro",
+        "compat",
         "computerbase",
-        "gallery"
+        "display-guide",
+        "gallery",
+        "nbc-air",
+        "nbc-pro"
       ],
       "visual_ids": [
         "gallery-029"
@@ -6250,10 +6232,10 @@
       "component_id": "security.secure-boot",
       "record": "14_SECURITY_AND_PRIVACY/secure-boot.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6268,10 +6250,10 @@
       "component_id": "security.filevault",
       "record": "14_SECURITY_AND_PRIVACY/filevault.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6286,10 +6268,10 @@
       "component_id": "security.gatekeeper",
       "record": "14_SECURITY_AND_PRIVACY/gatekeeper.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6304,10 +6286,10 @@
       "component_id": "security.xprotect",
       "record": "14_SECURITY_AND_PRIVACY/xprotect.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6322,10 +6304,10 @@
       "component_id": "security.sip",
       "record": "14_SECURITY_AND_PRIVACY/sip.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6340,10 +6322,10 @@
       "component_id": "security.app-sandbox",
       "record": "14_SECURITY_AND_PRIVACY/app-sandbox.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6358,10 +6340,10 @@
       "component_id": "security.tcc",
       "record": "14_SECURITY_AND_PRIVACY/tcc.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6376,10 +6358,10 @@
       "component_id": "security.keychain",
       "record": "14_SECURITY_AND_PRIVACY/keychain.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6394,10 +6376,10 @@
       "component_id": "security.code-signing",
       "record": "14_SECURITY_AND_PRIVACY/code-signing.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6412,10 +6394,10 @@
       "component_id": "security.notarization",
       "record": "14_SECURITY_AND_PRIVACY/notarization.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6430,10 +6412,10 @@
       "component_id": "security.secure-enclave",
       "record": "14_SECURITY_AND_PRIVACY/secure-enclave.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6448,11 +6430,11 @@
       "component_id": "security.app-permissions",
       "record": "14_SECURITY_AND_PRIVACY/app-permissions.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
+        "gallery",
+        "mscp",
         "release-notes",
-        "gallery"
+        "security"
       ],
       "visual_ids": [
         "gallery-028",
@@ -6470,10 +6452,10 @@
       "component_id": "security.privacy-indicators",
       "record": "14_SECURITY_AND_PRIVACY/privacy-indicators.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6489,9 +6471,7 @@
       "record": "14_SECURITY_AND_PRIVACY/authentication-dialogs.md",
       "discovery_sources": [
         "enterprise",
-        "g27-22.developer-ios27-release-notes",
         "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-autounlock",
         "g27-22.support-continuity-matrix",
         "mscp",
@@ -6511,10 +6491,10 @@
       "component_id": "security.system-updates",
       "record": "14_SECURITY_AND_PRIVACY/system-updates.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6529,10 +6509,10 @@
       "component_id": "security.recovery-environment",
       "record": "14_SECURITY_AND_PRIVACY/recovery-environment.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6547,10 +6527,10 @@
       "component_id": "security.signed-system-volume",
       "record": "14_SECURITY_AND_PRIVACY/signed-system-volume.md",
       "discovery_sources": [
-        "security",
-        "mscp",
         "enterprise",
-        "release-notes"
+        "mscp",
+        "release-notes",
+        "security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6567,10 +6547,7 @@
       "discovery_sources": [
         "apple-product",
         "g27-22.apple-continuity-overview",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
         "g27-22.developer-nsuseractivity",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-airdrop",
         "g27-22.support-autounlock",
         "g27-22.support-continuity-matrix",
@@ -6597,10 +6574,7 @@
       "discovery_sources": [
         "apple-product",
         "g27-22.apple-continuity-overview",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
         "g27-22.developer-nsuseractivity",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-continuity-matrix",
         "g27-22.support-handoff",
         "guide",
@@ -6644,9 +6618,6 @@
       "discovery_sources": [
         "apple-product",
         "g27-22.apple-continuity-overview",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.review-macstories",
         "g27-22.support-airdrop",
         "guide",
@@ -6670,9 +6641,6 @@
       "record": "15_APPLE_ECOSYSTEM/airplay.md",
       "discovery_sources": [
         "apple-product",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-airplay",
         "g27-22.support-continuity-matrix",
         "g27-22.support-iphone-mirroring-iphone",
@@ -6696,10 +6664,7 @@
       "record": "15_APPLE_ECOSYSTEM/sidecar.md",
       "discovery_sources": [
         "apple-product",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
         "g27-22.developer-sidecar-touch",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.review-macrumors-sidecar",
         "g27-22.support-sidecar-ipad-27",
         "g27-22.support-sidecar-mac",
@@ -6726,9 +6691,6 @@
       "record": "15_APPLE_ECOSYSTEM/universal-control.md",
       "discovery_sources": [
         "apple-product",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-continuity-matrix",
         "g27-22.support-sidecar-mac",
         "g27-22.support-universal-control",
@@ -6806,9 +6768,6 @@
       "record": "15_APPLE_ECOSYSTEM/instant-hotspot.md",
       "discovery_sources": [
         "apple-product",
-        "g27-22.developer-ios27-release-notes",
-        "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-continuity-matrix",
         "guide",
         "macstories",
@@ -6857,9 +6816,7 @@
       "discovery_sources": [
         "apple-product",
         "g27-22.apple-continuity-overview",
-        "g27-22.developer-ios27-release-notes",
         "g27-22.developer-iphone-mirroring-tn3210",
-        "g27-22.developer-wwdc26-uikit-adaptivity",
         "g27-22.support-airdrop",
         "g27-22.support-autounlock",
         "g27-22.support-continuity-matrix",
@@ -6885,10 +6842,10 @@
       "component_id": "ecosystem.find-my",
       "record": "15_APPLE_ECOSYSTEM/find-my.md",
       "discovery_sources": [
-        "guide",
-        "update",
         "apple-product",
-        "macstories"
+        "guide",
+        "macstories",
+        "update"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6903,12 +6860,12 @@
       "component_id": "ecosystem.siri",
       "record": "15_APPLE_ECOSYSTEM/siri.md",
       "discovery_sources": [
-        "guide",
-        "update",
         "apple-product",
-        "macstories",
+        "guide",
         "macrumors",
-        "macstories-voice"
+        "macstories",
+        "macstories-voice",
+        "update"
       ],
       "visual_ids": [
         "ask-siri",
@@ -6926,10 +6883,10 @@
       "component_id": "ecosystem.apple-intelligence",
       "record": "15_APPLE_ECOSYSTEM/apple-intelligence.md",
       "discovery_sources": [
-        "guide",
-        "update",
         "apple-product",
-        "macstories"
+        "guide",
+        "macstories",
+        "update"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6944,11 +6901,11 @@
       "component_id": "ecosystem.writing-tools",
       "record": "15_APPLE_ECOSYSTEM/writing-tools.md",
       "discovery_sources": [
-        "guide",
-        "update",
         "apple-product",
+        "gallery",
+        "guide",
         "macstories",
-        "gallery"
+        "update"
       ],
       "visual_ids": [
         "gallery-035"
@@ -6965,10 +6922,10 @@
       "component_id": "ecosystem.notification-intelligence",
       "record": "15_APPLE_ECOSYSTEM/notification-intelligence.md",
       "discovery_sources": [
-        "guide",
-        "update",
         "apple-product",
-        "macstories"
+        "guide",
+        "macstories",
+        "update"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6983,11 +6940,11 @@
       "component_id": "ecosystem.visual-intelligence",
       "record": "15_APPLE_ECOSYSTEM/visual-intelligence.md",
       "discovery_sources": [
-        "guide",
-        "update",
         "apple-product",
+        "guide",
+        "macrumors",
         "macstories",
-        "macrumors"
+        "update"
       ],
       "visual_ids": [
         "visual-intelligence"
@@ -7004,10 +6961,10 @@
       "component_id": "ecosystem.private-cloud-compute",
       "record": "15_APPLE_ECOSYSTEM/private-cloud-compute.md",
       "discovery_sources": [
-        "guide",
-        "update",
         "apple-product",
-        "macstories"
+        "guide",
+        "macstories",
+        "update"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7090,10 +7047,10 @@
       "component_id": "ax.full-keyboard-access",
       "record": "16_ACCESSIBILITY/full-keyboard-access.md",
       "discovery_sources": [
+        "gallery",
         "guide",
         "macstories-other",
-        "whats-new",
-        "gallery"
+        "whats-new"
       ],
       "visual_ids": [
         "gallery-132"
@@ -7280,9 +7237,9 @@
       "component_id": "sound.startup-chime",
       "record": "17_SOUND_DESIGN/startup-chime.md",
       "discovery_sources": [
+        "asahi",
         "guide",
-        "hammerspoon",
-        "asahi"
+        "hammerspoon"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7297,10 +7254,10 @@
       "component_id": "sound.alert-sounds",
       "record": "17_SOUND_DESIGN/alert-sounds.md",
       "discovery_sources": [
-        "guide",
-        "hammerspoon",
         "asahi",
-        "gallery"
+        "gallery",
+        "guide",
+        "hammerspoon"
       ],
       "visual_ids": [
         "gallery-141"
@@ -7317,9 +7274,9 @@
       "component_id": "sound.volume-feedback",
       "record": "17_SOUND_DESIGN/volume-feedback.md",
       "discovery_sources": [
+        "asahi",
         "guide",
-        "hammerspoon",
-        "asahi"
+        "hammerspoon"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7334,9 +7291,9 @@
       "component_id": "sound.trash-sound",
       "record": "17_SOUND_DESIGN/trash-sound.md",
       "discovery_sources": [
+        "asahi",
         "guide",
-        "hammerspoon",
-        "asahi"
+        "hammerspoon"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7351,9 +7308,9 @@
       "component_id": "sound.notifications",
       "record": "17_SOUND_DESIGN/notifications.md",
       "discovery_sources": [
+        "asahi",
         "guide",
-        "hammerspoon",
-        "asahi"
+        "hammerspoon"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7368,9 +7325,9 @@
       "component_id": "sound.device-audio-routing",
       "record": "17_SOUND_DESIGN/device-audio-routing.md",
       "discovery_sources": [
+        "asahi",
         "guide",
-        "hammerspoon",
-        "asahi"
+        "hammerspoon"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7385,9 +7342,9 @@
       "component_id": "sound.accessibility-audio",
       "record": "17_SOUND_DESIGN/accessibility-audio.md",
       "discovery_sources": [
+        "asahi",
         "guide",
-        "hammerspoon",
-        "asahi"
+        "hammerspoon"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7403,8 +7360,8 @@
       "record": "18_EDGE_CASES/no-windows.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7421,8 +7378,8 @@
       "record": "18_EDGE_CASES/active-application-menu.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7439,8 +7396,8 @@
       "record": "18_EDGE_CASES/close-vs-quit.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [
@@ -7459,8 +7416,8 @@
       "record": "18_EDGE_CASES/contextual-cursor.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7476,11 +7433,11 @@
       "component_id": "edge.unresponsive-window",
       "record": "18_EDGE_CASES/unresponsive-window.md",
       "discovery_sources": [
+        "gallery",
         "guide",
-        "macstories-other",
         "hammerspoon",
-        "release-notes",
-        "gallery"
+        "macstories-other",
+        "release-notes"
       ],
       "visual_ids": [
         "gallery-024"
@@ -7498,8 +7455,8 @@
       "record": "18_EDGE_CASES/menu-at-screen-edge.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7516,8 +7473,8 @@
       "record": "18_EDGE_CASES/restore-window-position.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7534,8 +7491,8 @@
       "record": "18_EDGE_CASES/backdrop-appearance.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7552,8 +7509,8 @@
       "record": "18_EDGE_CASES/display-disconnect.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7570,8 +7527,8 @@
       "record": "18_EDGE_CASES/gesture-conflict.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7588,8 +7545,8 @@
       "record": "18_EDGE_CASES/concurrent-animations.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7606,8 +7563,8 @@
       "record": "18_EDGE_CASES/invalid-drop.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7624,8 +7581,8 @@
       "record": "18_EDGE_CASES/error-recovery.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7642,8 +7599,8 @@
       "record": "18_EDGE_CASES/empty-state.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7660,8 +7617,8 @@
       "record": "18_EDGE_CASES/weak-connectivity.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7678,8 +7635,8 @@
       "record": "18_EDGE_CASES/low-battery.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7696,8 +7653,8 @@
       "record": "18_EDGE_CASES/user-privileges.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7714,8 +7671,8 @@
       "record": "18_EDGE_CASES/screen-size-and-accessibility.md",
       "discovery_sources": [
         "guide",
-        "macstories-other",
         "hammerspoon",
+        "macstories-other",
         "release-notes"
       ],
       "visual_ids": [],
@@ -7731,9 +7688,9 @@
       "component_id": "history.system-1-0",
       "record": "20_HISTORICAL_EVOLUTION/system-1-0.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7748,9 +7705,9 @@
       "component_id": "history.classic-mac-os",
       "record": "20_HISTORICAL_EVOLUTION/classic-mac-os.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7765,9 +7722,9 @@
       "component_id": "history.nextstep",
       "record": "20_HISTORICAL_EVOLUTION/nextstep.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7782,9 +7739,9 @@
       "component_id": "history.mac-os-x",
       "record": "20_HISTORICAL_EVOLUTION/mac-os-x.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7799,9 +7756,9 @@
       "component_id": "history.os-x",
       "record": "20_HISTORICAL_EVOLUTION/os-x.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7816,9 +7773,9 @@
       "component_id": "history.macos",
       "record": "20_HISTORICAL_EVOLUTION/macos.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7833,9 +7790,9 @@
       "component_id": "history.powerpc-to-intel",
       "record": "20_HISTORICAL_EVOLUTION/powerpc-to-intel.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7850,9 +7807,9 @@
       "component_id": "history.intel-to-apple-silicon",
       "record": "20_HISTORICAL_EVOLUTION/intel-to-apple-silicon.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -7867,9 +7824,9 @@
       "component_id": "history.golden-gate",
       "record": "20_HISTORICAL_EVOLUTION/golden-gate.md",
       "discovery_sources": [
+        "apple-oss",
         "gallery-compare",
-        "release",
-        "apple-oss"
+        "release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
