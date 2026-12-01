@@ -7202,7 +7202,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "icloud-settings-tahoe26"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8343,7 +8345,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "handoff-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8386,7 +8390,10 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "airdrop-marketing",
+        "airdrop-support-guide"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8428,7 +8435,10 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "sidecar-macos15-hero",
+        "sidecar-touch-g27"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8474,7 +8484,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "iphone-mirroring-g27"
+      ],
       "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
@@ -8494,7 +8506,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "continuity-camera-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8539,7 +8553,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "icloud-settings-tahoe26"
+      ],
       "visual_evidence_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
     },
     {
