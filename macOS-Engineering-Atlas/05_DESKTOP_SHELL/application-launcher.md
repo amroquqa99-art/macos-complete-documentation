@@ -14,3 +14,9 @@
 Independent Linux candidate: Use stable desktop IDs and visibility rules; preserve app selection through index refresh, separate grid from search results. Probe Fn mapping; do not assume app launch implies focus or readiness.
 
 [Search and actions handoff](../G27_11_SPOTLIGHT_ACTIONS.md). No reference-build measurements or tested host integration.
+
+## G27-20 — Menu bar, app menus and status extras
+
+- `g27-20.menubarextra-scenes`: SwiftUI MenuBarExtra is a persistent menu-bar scene with automatic, menu and popover-like window styles. A menu-only utility app can terminate when its extra is removed; LSUIElement hides it from Dock and app switcher.
+
+[Menu bar and menu contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) · [Full behavior map](../G27_20_MENU_BAR_MENUS.md). Exact geometry and menu tracking timings remain unmeasured.
