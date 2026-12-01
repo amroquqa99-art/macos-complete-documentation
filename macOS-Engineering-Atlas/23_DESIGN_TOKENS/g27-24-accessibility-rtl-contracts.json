@@ -1,0 +1,2706 @@
+{
+  "schema_version": "1.0",
+  "baseline": {
+    "os": "macOS 27.2.1 Golden Gate",
+    "build": "26B131",
+    "as_of": "2026-12-01"
+  },
+  "scope": "Accessibility, accessibility APIs/testing, RTL, Arabic localization, assistive input, login-window accessibility and cross-platform tooling. Evidence documentation only; no native Mac test run.",
+  "source_ids": [
+    "g27-24.apple-hig-accessibility",
+    "g27-24.apple-hig-rtl",
+    "g27-24.apple-hig-motion",
+    "g27-24.apple-hig-color",
+    "g27-24.apple-accessibility-settings-27",
+    "g27-24.apple-display-accessibility-27",
+    "g27-24.apple-motion-accessibility-27",
+    "g27-24.apple-full-keyboard-access-27",
+    "g27-24.apple-voice-control-commands-27",
+    "g27-24.apple-voice-control-customize-27",
+    "g27-24.apple-switch-control",
+    "g27-24.apple-voiceover-user-guide-27",
+    "g27-24.apple-braille-access-27",
+    "g27-24.apple-braille-access-settings-27",
+    "g27-24.apple-braille-displays-27",
+    "g27-24.apple-login-window-accessibility-27",
+    "g27-24.apple-accessibility-shortcuts",
+    "g27-24.apple-live-captions-27",
+    "g27-24.apple-live-captions-settings-27",
+    "g27-24.apple-voice-control-languages",
+    "g27-24.apple-rtl-wwdc22",
+    "g27-24.apple-nsaccessibility-protocol",
+    "g27-24.apple-axuielement",
+    "g27-24.apple-nsworkspace-accessibility",
+    "g27-24.apple-accessibility-inspector",
+    "g27-24.apple-accessibility-audits",
+    "g27-24.apple-xcuiapplication-accessibility-audit",
+    "g27-24.apple-testing-system-accessibility",
+    "g27-24.apple-swiftui-layoutdirection",
+    "g27-24.apple-foundation-locale",
+    "g27-24.xa11y-readme",
+    "g27-24.xa11y-agent-guide",
+    "g27-24.xa11y-macos-screenshot",
+    "g27-24.pytest-xa11y-readme",
+    "g27-24.strands-xa11y-readme",
+    "g27-24.xa11y-accessibility-quirks",
+    "g27-24.axswift-readme",
+    "g27-24.axswift-package"
+  ],
+  "source_registry_entries": [
+    {
+      "id": "g27-24.apple-hig-accessibility",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility",
+      "accessed": "2026-12-01",
+      "version_scope": "Current HIG; not a 26B131 capture"
+    },
+    {
+      "id": "g27-24.apple-hig-rtl",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/right-to-left",
+      "accessed": "2026-12-01",
+      "version_scope": "Current HIG; foundational across OS versions"
+    },
+    {
+      "id": "g27-24.apple-hig-motion",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/motion",
+      "accessed": "2026-12-01",
+      "version_scope": "Current HIG"
+    },
+    {
+      "id": "g27-24.apple-hig-color",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+      "accessed": "2026-12-01",
+      "version_scope": "Current HIG"
+    },
+    {
+      "id": "g27-24.apple-accessibility-settings-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp1400/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-display-accessibility-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl11ddd4b3/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-motion-accessibility-27",
+      "url": "https://support.apple.com/en-nz/guide/mac-help/mchla3c4f1da/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide; some options Apple-silicon-only"
+    },
+    {
+      "id": "g27-24.apple-full-keyboard-access-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlc06d1059/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-voice-control-commands-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh40719/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-voice-control-customize-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl9899c8a5/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-switch-control",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh43607/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current guide; page not pinned to 27"
+    },
+    {
+      "id": "g27-24.apple-voiceover-user-guide-27",
+      "url": "https://support.apple.com/en-gb/guide/voiceover/welcome/10/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 VoiceOver guide"
+    },
+    {
+      "id": "g27-24.apple-braille-access-27",
+      "url": "https://support.apple.com/en-ie/guide/voiceover/vo16f725f5bc/10/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 VoiceOver guide; Live Captions language/region gated"
+    },
+    {
+      "id": "g27-24.apple-braille-access-settings-27",
+      "url": "https://support.apple.com/guide/voiceover/braille-access-tab-vo7ab76e5410/10/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 VoiceOver guide"
+    },
+    {
+      "id": "g27-24.apple-braille-displays-27",
+      "url": "https://support.apple.com/en-euro/guide/voiceover/vo15607/10/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 VoiceOver guide"
+    },
+    {
+      "id": "g27-24.apple-login-window-accessibility-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlaa57f797/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-accessibility-shortcuts",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp2975/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current guide; generic URL"
+    },
+    {
+      "id": "g27-24.apple-live-captions-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchldd11f4fd/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide; Apple silicon and language/region restrictions"
+    },
+    {
+      "id": "g27-24.apple-live-captions-settings-27",
+      "url": "https://support.apple.com/en-by/guide/mac-help/mchla0b36db8/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 guide; Apple silicon only"
+    },
+    {
+      "id": "g27-24.apple-voice-control-languages",
+      "url": "https://support.apple.com/en-za/121825",
+      "accessed": "2026-12-01",
+      "version_scope": "Platform-wide feature availability; not a Palestinian Arabic guarantee"
+    },
+    {
+      "id": "g27-24.apple-rtl-wwdc22",
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10107/",
+      "accessed": "2026-12-01",
+      "version_scope": "2022 foundational design session"
+    },
+    {
+      "id": "g27-24.apple-nsaccessibility-protocol",
+      "url": "https://developer.apple.com/documentation/appkit/nsaccessibilityprotocol",
+      "accessed": "2026-12-01",
+      "version_scope": "Current developer API"
+    },
+    {
+      "id": "g27-24.apple-axuielement",
+      "url": "https://developer.apple.com/documentation/applicationservices/axuielement",
+      "accessed": "2026-12-01",
+      "version_scope": "Current developer API; permission required"
+    },
+    {
+      "id": "g27-24.apple-nsworkspace-accessibility",
+      "url": "https://developer.apple.com/documentation/appkit/nsworkspace/accessibilitydisplayshouldreducemotion",
+      "accessed": "2026-12-01",
+      "version_scope": "Current AppKit API"
+    },
+    {
+      "id": "g27-24.apple-accessibility-inspector",
+      "url": "https://developer.apple.com/documentation/accessibility/accessibility-inspector",
+      "accessed": "2026-12-01",
+      "version_scope": "Xcode tool; Mac required"
+    },
+    {
+      "id": "g27-24.apple-accessibility-audits",
+      "url": "https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app",
+      "accessed": "2026-12-01",
+      "version_scope": "Current developer docs"
+    },
+    {
+      "id": "g27-24.apple-xcuiapplication-accessibility-audit",
+      "url": "https://developer.apple.com/documentation/xcuiautomation/xcuiapplication/performaccessibilityaudit(for:_:)",
+      "accessed": "2026-12-01",
+      "version_scope": "Current XCTest API; current screen per audit"
+    },
+    {
+      "id": "g27-24.apple-testing-system-accessibility",
+      "url": "https://developer.apple.com/documentation/accessibility/testing-system-accessibility-features-in-your-app",
+      "accessed": "2026-12-01",
+      "version_scope": "Current developer docs"
+    },
+    {
+      "id": "g27-24.apple-swiftui-layoutdirection",
+      "url": "https://developer.apple.com/documentation/swiftui/environmentvalues/layoutdirection",
+      "accessed": "2026-12-01",
+      "version_scope": "Current SwiftUI API"
+    },
+    {
+      "id": "g27-24.apple-foundation-locale",
+      "url": "https://developer.apple.com/documentation/foundation/locale",
+      "accessed": "2026-12-01",
+      "version_scope": "Current Foundation API"
+    },
+    {
+      "id": "g27-24.xa11y-readme",
+      "url": "https://github.com/xa11y/xa11y/blob/main/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "Repository README inspected 2026-12-01; version 0.16.2"
+    },
+    {
+      "id": "g27-24.xa11y-agent-guide",
+      "url": "https://github.com/xa11y/xa11y/blob/main/xa11y/AGENT_GUIDE.md",
+      "accessed": "2026-12-01",
+      "version_scope": "Repository guide inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.xa11y-macos-screenshot",
+      "url": "https://github.com/xa11y/xa11y/blob/main/xa11y-macos/src/screenshot.rs",
+      "accessed": "2026-12-01",
+      "version_scope": "Source code inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.pytest-xa11y-readme",
+      "url": "https://github.com/xa11y/xa11y/blob/main/pytest-xa11y/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "Repository README inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.strands-xa11y-readme",
+      "url": "https://github.com/xa11y/xa11y/blob/main/strands-xa11y/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "Repository README inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.xa11y-accessibility-quirks",
+      "url": "https://github.com/xa11y/xa11y/blob/main/docs/site/src/content/docs/explanation/accessibility-quirks.mdx",
+      "accessed": "2026-12-01",
+      "version_scope": "Repository docs inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.axswift-readme",
+      "url": "https://github.com/tmandry/AXSwift/blob/master/README.md",
+      "accessed": "2026-12-01",
+      "version_scope": "Historical repository; legacy codebase"
+    },
+    {
+      "id": "g27-24.axswift-package",
+      "url": "https://github.com/tmandry/AXSwift/blob/master/Package.swift",
+      "accessed": "2026-12-01",
+      "version_scope": "Manifest inspected; Swift tools 4.0"
+    }
+  ],
+  "source_directory_entries": [
+    {
+      "id": "g27-24.apple-hig-accessibility",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility",
+      "access": "INDEXED",
+      "notes": "Apple HIG principles for accessible labels, controls, interaction and inclusive design.",
+      "accessed": "2026-12-01",
+      "scope": "Current HIG; not a 26B131 capture"
+    },
+    {
+      "id": "g27-24.apple-hig-rtl",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/right-to-left",
+      "access": "INDEXED",
+      "notes": "Apple HIG rules for RTL mirroring, directional symbols, text and controls.",
+      "accessed": "2026-12-01",
+      "scope": "Current HIG; foundational across OS versions"
+    },
+    {
+      "id": "g27-24.apple-hig-motion",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/motion",
+      "access": "INDEXED",
+      "notes": "Apple motion guidance and accessibility-sensitive animation.",
+      "accessed": "2026-12-01",
+      "scope": "Current HIG"
+    },
+    {
+      "id": "g27-24.apple-hig-color",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+      "access": "INDEXED",
+      "notes": "Apple color guidance, contrast and non-color communication.",
+      "accessed": "2026-12-01",
+      "scope": "Current HIG"
+    },
+    {
+      "id": "g27-24.apple-accessibility-settings-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp1400/27/mac/27",
+      "access": "INDEXED",
+      "notes": "macOS 27 Accessibility settings map for vision, hearing, mobility and speech.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-display-accessibility-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl11ddd4b3/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Display accessibility options: contrast, transparency, color filters, pointer and text.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-motion-accessibility-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-nz/guide/mac-help/mchla3c4f1da/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Reduce Motion, Dim Flashing Lights and Vehicle Motion Cues.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide; some options Apple-silicon-only"
+    },
+    {
+      "id": "g27-24.apple-full-keyboard-access-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlc06d1059/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Full Keyboard Access commands, focus highlight and pass-through mode.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-voice-control-commands-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh40719/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Voice Control commands, item names/numbers, grids and text modes.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-voice-control-customize-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl9899c8a5/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Voice Control language, microphone, overlays and custom commands.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-switch-control",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh43607/mac",
+      "access": "INDEXED",
+      "notes": "Switch Control Home Panel, switches, scanning and pointer control.",
+      "accessed": "2026-12-01",
+      "scope": "Current guide; page not pinned to 27"
+    },
+    {
+      "id": "g27-24.apple-voiceover-user-guide-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/voiceover/welcome/10/mac/27",
+      "access": "INDEXED",
+      "notes": "VoiceOver navigation, rotor, login window, braille, trackpad and macOS 27 coding announcements.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 VoiceOver guide"
+    },
+    {
+      "id": "g27-24.apple-braille-access-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/voiceover/vo16f725f5bc/10/mac/27",
+      "access": "INDEXED",
+      "notes": "Braille Access menu, notes, BRF files, calculator, app launcher and Live Captions.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 VoiceOver guide; Live Captions language/region gated"
+    },
+    {
+      "id": "g27-24.apple-braille-access-settings-27",
+      "type": "official",
+      "url": "https://support.apple.com/guide/voiceover/braille-access-tab-vo7ab76e5410/10/mac/27",
+      "access": "INDEXED",
+      "notes": "Braille Access menu customization and spoken feedback.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 VoiceOver guide"
+    },
+    {
+      "id": "g27-24.apple-braille-displays-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/voiceover/vo15607/10/mac/27",
+      "access": "INDEXED",
+      "notes": "USB/Bluetooth refreshable braille display support and routing.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 VoiceOver guide"
+    },
+    {
+      "id": "g27-24.apple-login-window-accessibility-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlaa57f797/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Accessibility options at login window, all-user scope and post-login behavior.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide"
+    },
+    {
+      "id": "g27-24.apple-accessibility-shortcuts",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp2975/mac",
+      "access": "INDEXED",
+      "notes": "Accessibility Shortcuts panel, Option-Command-F5, Touch ID triple press and menu bar/Control Center.",
+      "accessed": "2026-12-01",
+      "scope": "Current guide; generic URL"
+    },
+    {
+      "id": "g27-24.apple-live-captions-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchldd11f4fd/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Live Captions on-device transcription, source selection, pause, keep onscreen and Type to Speak.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide; Apple silicon and language/region restrictions"
+    },
+    {
+      "id": "g27-24.apple-live-captions-settings-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-by/guide/mac-help/mchla0b36db8/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Live Captions typography, colors, language and FaceTime-only option.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 guide; Apple silicon only"
+    },
+    {
+      "id": "g27-24.apple-voice-control-languages",
+      "type": "official",
+      "url": "https://support.apple.com/en-za/121825",
+      "access": "INDEXED",
+      "notes": "Apple accessibility language availability; Voice Control includes Arabic (Saudi Arabia).",
+      "accessed": "2026-12-01",
+      "scope": "Platform-wide feature availability; not a Palestinian Arabic guarantee"
+    },
+    {
+      "id": "g27-24.apple-rtl-wwdc22",
+      "type": "official",
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10107/",
+      "access": "INDEXED",
+      "notes": "WWDC session on right-to-left interface design, Mac menu bar/Dock and semantic icon mirroring.",
+      "accessed": "2026-12-01",
+      "scope": "2022 foundational design session"
+    },
+    {
+      "id": "g27-24.apple-nsaccessibility-protocol",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsaccessibilityprotocol",
+      "access": "INDEXED",
+      "notes": "AppKit NSAccessibility roles, attributes, actions and element hierarchy.",
+      "accessed": "2026-12-01",
+      "scope": "Current developer API"
+    },
+    {
+      "id": "g27-24.apple-axuielement",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/applicationservices/axuielement",
+      "access": "INDEXED",
+      "notes": "External macOS Accessibility API element references and queries.",
+      "accessed": "2026-12-01",
+      "scope": "Current developer API; permission required"
+    },
+    {
+      "id": "g27-24.apple-nsworkspace-accessibility",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsworkspace/accessibilitydisplayshouldreducemotion",
+      "access": "INDEXED",
+      "notes": "NSWorkspace accessibility flags and accessibilityDisplayOptionsDidChangeNotification.",
+      "accessed": "2026-12-01",
+      "scope": "Current AppKit API"
+    },
+    {
+      "id": "g27-24.apple-accessibility-inspector",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/accessibility/accessibility-inspector",
+      "access": "INDEXED",
+      "notes": "Accessibility Inspector element tree, audit and inspection workflow.",
+      "accessed": "2026-12-01",
+      "scope": "Xcode tool; Mac required"
+    },
+    {
+      "id": "g27-24.apple-accessibility-audits",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app",
+      "access": "INDEXED",
+      "notes": "Audit types, macOS parent/child and action checks, audit limitations.",
+      "accessed": "2026-12-01",
+      "scope": "Current developer docs"
+    },
+    {
+      "id": "g27-24.apple-xcuiapplication-accessibility-audit",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/xcuiautomation/xcuiapplication/performaccessibilityaudit(for:_:)",
+      "access": "INDEXED",
+      "notes": "XCUIApplication performAccessibilityAudit API for automated UI tests.",
+      "accessed": "2026-12-01",
+      "scope": "Current XCTest API; current screen per audit"
+    },
+    {
+      "id": "g27-24.apple-testing-system-accessibility",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/accessibility/testing-system-accessibility-features-in-your-app",
+      "access": "INDEXED",
+      "notes": "Testing with system accessibility settings and assistive technologies.",
+      "accessed": "2026-12-01",
+      "scope": "Current developer docs"
+    },
+    {
+      "id": "g27-24.apple-swiftui-layoutdirection",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/swiftui/environmentvalues/layoutdirection",
+      "access": "INDEXED",
+      "notes": "SwiftUI layoutDirection environment and automatic layout mirroring.",
+      "accessed": "2026-12-01",
+      "scope": "Current SwiftUI API"
+    },
+    {
+      "id": "g27-24.apple-foundation-locale",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/foundation/locale",
+      "access": "INDEXED",
+      "notes": "Locale-aware number, date, currency and regional formatting.",
+      "accessed": "2026-12-01",
+      "scope": "Current Foundation API"
+    },
+    {
+      "id": "g27-24.xa11y-readme",
+      "type": "open-source-project",
+      "url": "https://github.com/xa11y/xa11y/blob/main/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Cross-platform desktop accessibility tree, actions, shell surfaces and screenshots.",
+      "accessed": "2026-12-01",
+      "scope": "Repository README inspected 2026-12-01; version 0.16.2"
+    },
+    {
+      "id": "g27-24.xa11y-agent-guide",
+      "type": "open-source-project",
+      "url": "https://github.com/xa11y/xa11y/blob/main/xa11y/AGENT_GUIDE.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Agent workflow, safety, permissions and macOS 27 TCC changes.",
+      "accessed": "2026-12-01",
+      "scope": "Repository guide inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.xa11y-macos-screenshot",
+      "type": "open-source-project",
+      "url": "https://github.com/xa11y/xa11y/blob/main/xa11y-macos/src/screenshot.rs",
+      "access": "DIRECT_TEXT",
+      "notes": "macOS screenshot backend and ScreenCaptureKit implementation.",
+      "accessed": "2026-12-01",
+      "scope": "Source code inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.pytest-xa11y-readme",
+      "type": "open-source-project",
+      "url": "https://github.com/xa11y/xa11y/blob/main/pytest-xa11y/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "pytest fixtures, capability markers and screenshot-on-failure integration.",
+      "accessed": "2026-12-01",
+      "scope": "Repository README inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.strands-xa11y-readme",
+      "type": "open-source-project",
+      "url": "https://github.com/xa11y/xa11y/blob/main/strands-xa11y/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Agent tools, read-only defaults, screenshot withholding and action confirmation.",
+      "accessed": "2026-12-01",
+      "scope": "Repository README inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.xa11y-accessibility-quirks",
+      "type": "open-source-project",
+      "url": "https://github.com/xa11y/xa11y/blob/main/docs/site/src/content/docs/explanation/accessibility-quirks.mdx",
+      "access": "DIRECT_TEXT",
+      "notes": "Cross-platform accessibility-tree quirks and backend limitations.",
+      "accessed": "2026-12-01",
+      "scope": "Repository docs inspected 2026-12-01"
+    },
+    {
+      "id": "g27-24.axswift-readme",
+      "type": "open-source-project",
+      "url": "https://github.com/tmandry/AXSwift/blob/master/README.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Swift wrapper for macOS Accessibility API.",
+      "accessed": "2026-12-01",
+      "scope": "Historical repository; legacy codebase"
+    },
+    {
+      "id": "g27-24.axswift-package",
+      "type": "open-source-project",
+      "url": "https://github.com/tmandry/AXSwift/blob/master/Package.swift",
+      "access": "DIRECT_TEXT",
+      "notes": "AXSwift package manifest and Swift tools compatibility.",
+      "accessed": "2026-12-01",
+      "scope": "Manifest inspected; Swift tools 4.0"
+    }
+  ],
+  "source_claim_records": [
+    {
+      "id": "g27-24.accessibility-inspector-audit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-accessibility-audits",
+        "g27-24.apple-accessibility-inspector"
+      ],
+      "locator": "Xcode > Open Developer Tool > Accessibility Inspector > Audits",
+      "statement": "Audits test element descriptions, hit regions, contrast and element detection; macOS-specific checks include parent/child hierarchy integrity and valid accessibility actions."
+    },
+    {
+      "id": "g27-24.xctest-audit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-xcuiapplication-accessibility-audit",
+        "g27-24.apple-accessibility-audits"
+      ],
+      "locator": "XCUIApplication.performAccessibilityAudit(for:_:)",
+      "statement": "UI tests can audit the currently visible screen and fail on detected issues; call per meaningful screen/state rather than treating one audit as whole-app coverage."
+    },
+    {
+      "id": "g27-24.audit-not-sufficient",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-accessibility-audits",
+        "g27-24.apple-testing-system-accessibility"
+      ],
+      "locator": "Accessibility Inspector audit limitations",
+      "statement": "A clean automated audit does not guarantee full accessibility; manually exercise VoiceOver and other assistive technologies and workflows."
+    },
+    {
+      "id": "g27-24.nsaccessibility-tree",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-nsaccessibility-protocol",
+        "g27-24.apple-axuielement"
+      ],
+      "locator": "NSAccessibility protocol and AXUIElement",
+      "statement": "Expose semantic roles, labels, values, actions and stable parent/child relationships; the accessibility tree is a functional interface, not a pixel map."
+    },
+    {
+      "id": "g27-24.xa11y-cross-platform",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-24.xa11y-readme",
+        "g27-24.xa11y-accessibility-quirks"
+      ],
+      "locator": "xa11y project capability matrix",
+      "statement": "xa11y offers cross-platform desktop accessibility trees and actions using macOS AXUIElement, Linux AT-SPI2 and Windows UI Automation; MIT project, current README reports v0.16.2 and Rust/Python/Node toolchain requirements."
+    },
+    {
+      "id": "g27-24.xa11y-macos-permissions",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-24.xa11y-agent-guide",
+        "g27-24.xa11y-macos-screenshot"
+      ],
+      "locator": "xa11y macOS 27+ permission guide",
+      "statement": "On macOS 27, Accessibility permission management is documented under Device Control and Data Access; reading window contents/screenshots also needs Screen & System Audio Recording. Grants apply to the host process."
+    },
+    {
+      "id": "g27-24.xa11y-pytest",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-24.pytest-xa11y-readme",
+        "g27-24.xa11y-readme"
+      ],
+      "locator": "pytest-xa11y plugin README",
+      "statement": "pytest-xa11y supplies test fixtures, capability-based skips and screenshot-on-failure; it complements rather than replaces native XCTest and manual assistive-tech testing."
+    },
+    {
+      "id": "g27-24.xa11y-agent-safety",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-24.strands-xa11y-readme",
+        "g27-24.xa11y-agent-guide"
+      ],
+      "locator": "strands-xa11y tool policy",
+      "statement": "The agent wrapper defaults to read-only interaction and withholds screenshots unless requested; keep write actions behind explicit confirmation and audit trail."
+    },
+    {
+      "id": "g27-24.axswift-legacy",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-24.axswift-readme",
+        "g27-24.axswift-package"
+      ],
+      "locator": "AXSwift package manifest",
+      "statement": "AXSwift is a historical Swift wrapper with Swift tools 4.0-era packaging; treat as a reference, not the primary current automation framework without a maintenance and compatibility audit."
+    },
+    {
+      "id": "g27-24.voiceover-core",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-voiceover-user-guide-27"
+      ],
+      "locator": "System Settings > Accessibility > VoiceOver; Command-F5",
+      "statement": "VoiceOver is the built-in screen reader; macOS 27 guide covers login, desktop/Dock, menu bar, windows, rotor, Quick Nav, web navigation, text, braille and custom labels."
+    },
+    {
+      "id": "g27-24.voiceover-27-code",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-voiceover-user-guide-27"
+      ],
+      "locator": "VoiceOver Utility > Coding category",
+      "statement": "macOS 27 adds more control over code/debug announcements and tones or spoken feedback for errors, warnings and breakpoints."
+    },
+    {
+      "id": "g27-24.braille-access",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-braille-access-27",
+        "g27-24.apple-braille-access-settings-27",
+        "g27-24.apple-braille-displays-27"
+      ],
+      "locator": "VoiceOver > Braille Access menu; dots 7+8",
+      "statement": "Braille Access can launch apps, choose UI items, create iCloud-synced Braille Notes, manage BRF files/bookmarks, use Nemeth/UEB calculators, expose Live Captions and show time."
+    },
+    {
+      "id": "g27-24.full-keyboard-access",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-full-keyboard-access-27"
+      ],
+      "locator": "System Settings > Accessibility > Motor > Keyboard",
+      "statement": "Full Keyboard Access uses Tab/Shift-Tab, Space, arrows, Control-Tab, Tab-F search, Tab-W Window Chooser, Tab-A Application Chooser, Fn-Control-F2 menu bar, Fn-A Dock, Fn-C Control Center, Fn-N Notification Center, Tab-C pointer-to-focus and Control-Option-Command-P pass-through."
+    },
+    {
+      "id": "g27-24.voice-control-overlay",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-voice-control-commands-27",
+        "g27-24.apple-voice-control-customize-27"
+      ],
+      "locator": "System Settings > Accessibility > Voice Control",
+      "statement": "Voice Control supports spoken commands, names/numbers, screen grids with drill-down, drag targets, microphone choice, command lists, custom commands and overlay fade."
+    },
+    {
+      "id": "g27-24.voice-control-dictation-separation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-voice-control-commands-27"
+      ],
+      "locator": "Voice Control Dictation/Spelling/Command modes",
+      "statement": "When Voice Control is on, it handles dictation; standard macOS Dictation is unavailable. Separate Dictation, Spelling and Command modes prevent accidental text/command mixing."
+    },
+    {
+      "id": "g27-24.voice-control-arabic-sa",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-voice-control-languages",
+        "g27-24.apple-voice-control-customize-27"
+      ],
+      "locator": "Voice Control language availability",
+      "statement": "Apple's published language list includes Arabic (Saudi Arabia), not every Arabic locale. Do not infer Palestinian dialect or ar-PS support from ar-SA; verify the installed Mac language pack."
+    },
+    {
+      "id": "g27-24.switch-control-scanning",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-switch-control"
+      ],
+      "locator": "System Settings > Accessibility > Switch Control > Home Panel",
+      "statement": "Switch Control supports adaptive switches, auto/manual scanning, keyboard, pointer, Dock, menu bar, system controls, custom panels and pointer glide/rotate targeting."
+    },
+    {
+      "id": "g27-24.accessibility-shortcuts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-accessibility-shortcuts"
+      ],
+      "locator": "Option-Command-F5; triple-press Touch ID",
+      "statement": "Accessibility Shortcuts opens a selectable feature panel; can also be surfaced in menu bar/Control Center or invoked with Siri. If only one feature is selected, shortcut toggles it directly without showing the panel."
+    },
+    {
+      "id": "g27-24.login-window-accessibility",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-login-window-accessibility-27"
+      ],
+      "locator": "System Settings > Lock Screen > Accessibility Options",
+      "statement": "Administrators can enable VoiceOver, Zoom, Accessibility Keyboard or Switch Control at the login window for all users; users must enable the feature again after login to continue using it in their session."
+    },
+    {
+      "id": "g27-24.reduce-motion",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-motion-accessibility-27",
+        "g27-24.apple-hig-motion"
+      ],
+      "locator": "System Settings > Accessibility > Display/Motion",
+      "statement": "Reduce Motion changes animations such as app open/close, desktop switching and Notification Center; preserve state feedback while removing large nonessential motion and parallax."
+    },
+    {
+      "id": "g27-24.dim-flashing-lights",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-motion-accessibility-27"
+      ],
+      "locator": "System Settings > Accessibility > Motion > Dim Flashing Lights",
+      "statement": "Compatible media can automatically dim flashing/strobing content; Apple documents this option as Apple-silicon-only."
+    },
+    {
+      "id": "g27-24.reduce-transparency",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-display-accessibility-27",
+        "g27-24.apple-nsworkspace-accessibility"
+      ],
+      "locator": "System Settings > Accessibility > Display > Reduce Transparency",
+      "statement": "When enabled, apps should avoid semitransparent backgrounds and use opaque windows/surfaces; this is a real material-system mode, not a global blur-strength slider."
+    },
+    {
+      "id": "g27-24.increase-contrast",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-display-accessibility-27",
+        "g27-24.apple-nsworkspace-accessibility"
+      ],
+      "locator": "System Settings > Accessibility > Display > Increase Contrast",
+      "statement": "When enabled, use a less subtle palette and stronger boundaries/lines; preserve clear hierarchy and visible focus."
+    },
+    {
+      "id": "g27-24.differentiate-without-color",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-hig-color",
+        "g27-24.apple-nsworkspace-accessibility"
+      ],
+      "locator": "System Settings > Accessibility > Display > Differentiate Without Color",
+      "statement": "Do not communicate state or status by color alone; add shapes, glyphs, labels or patterns when enabled."
+    },
+    {
+      "id": "g27-24.nsworkspace-accessibility-flags",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-nsworkspace-accessibility"
+      ],
+      "locator": "NSWorkspace accessibilityDisplayShouldReduceMotion/IncreaseContrast/ReduceTransparency/DifferentiateWithoutColor",
+      "statement": "AppKit exposes accessibility preference flags and an accessibilityDisplayOptionsDidChangeNotification; respond to changes instead of polling or assuming defaults."
+    },
+    {
+      "id": "g27-24.live-captions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-live-captions-27",
+        "g27-24.apple-live-captions-settings-27"
+      ],
+      "locator": "System Settings > Accessibility > Live Captions",
+      "statement": "Live Captions transcribes computer audio or microphone input on-device, downloads language data on first use, supports pause/keep-onscreen/Type to Speak and styling; Apple silicon and language/region eligibility apply."
+    },
+    {
+      "id": "g27-24.rtl-auto-mirroring",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-hig-rtl",
+        "g27-24.apple-rtl-wwdc22",
+        "g27-24.apple-swiftui-layoutdirection"
+      ],
+      "locator": "Layout direction environment; semantic leading/trailing",
+      "statement": "Standard interface layout mirrors for RTL languages. Use leading/trailing semantics and platform layout direction instead of hard-coded left/right coordinates."
+    },
+    {
+      "id": "g27-24.rtl-directional-symbols",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-hig-rtl",
+        "g27-24.apple-rtl-wwdc22"
+      ],
+      "locator": "Directional versus absolute iconography",
+      "statement": "Navigation/back/forward symbols can mirror with reading direction; absolute physical directions, media play/pause, logos and universal marks should not be blindly flipped."
+    },
+    {
+      "id": "g27-24.rtl-text-numerals",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-hig-rtl",
+        "g27-24.apple-foundation-locale"
+      ],
+      "locator": "Mixed Arabic/Latin paragraphs, digits, punctuation and identifiers",
+      "statement": "Keep stored text and numeric values in logical order; bidi rendering, paragraph direction and locale-aware numeral/date formatting are separate concerns. Never reverse strings manually."
+    },
+    {
+      "id": "g27-24.rtl-progress-controls",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-hig-rtl",
+        "g27-24.apple-swiftui-layoutdirection"
+      ],
+      "locator": "RTL sliders, progress indicators and directional controls",
+      "statement": "Mirror direction-dependent navigation and progress semantics while preserving physical orientation for non-directional controls; verify minimum/maximum and keyboard increment behavior."
+    },
+    {
+      "id": "g27-24.locale-separation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-foundation-locale",
+        "g27-24.apple-hig-rtl"
+      ],
+      "locator": "Language, locale, region and input source settings",
+      "statement": "UI language, locale/region formats, calendar, numbering system and keyboard input source are distinct settings. Test Arabic UI with Arabic and Latin input, mixed scripts and regional date/number formats."
+    },
+    {
+      "id": "g27-24.focus-vs-selection",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-full-keyboard-access-27",
+        "g27-24.apple-hig-accessibility"
+      ],
+      "locator": "Full Keyboard Access focus highlight",
+      "statement": "Keyboard focus is not selection. Focus highlight color, contrast and size are configurable; preserve a visible, non-color-only focus indication across dark/light and high-contrast modes."
+    },
+    {
+      "id": "g27-24.accessibility-settings-category-map",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-accessibility-settings-27",
+        "g27-24.apple-accessibility-shortcuts"
+      ],
+      "locator": "System Settings > Accessibility",
+      "statement": "Accessibility is grouped by vision, hearing, mobility and speech; shortcuts surface selected features in a compact panel/menu bar/Control Center."
+    },
+    {
+      "id": "g27-24.login-accessibility-global-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.apple-login-window-accessibility-27",
+        "g27-24.apple-voiceover-user-guide-27"
+      ],
+      "locator": "Lock Screen > Accessibility Options",
+      "statement": "Login-window accessibility toggles apply to all users at the login screen; post-login persistence requires enabling the option in the user's own Accessibility settings."
+    }
+  ],
+  "feature_contracts": [
+    {
+      "id": "g27-24.accessibility-inspector-audit",
+      "source_id": "g27-24.apple-accessibility-audits",
+      "locator": "Xcode > Open Developer Tool > Accessibility Inspector > Audits",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.accessibility-inspector"
+      ],
+      "statement": "Audits test element descriptions, hit regions, contrast and element detection; macOS-specific checks include parent/child hierarchy integrity and valid accessibility actions.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.xctest-audit",
+      "source_id": "g27-24.apple-xcuiapplication-accessibility-audit",
+      "locator": "XCUIApplication.performAccessibilityAudit(for:_:)",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.accessibility-inspector"
+      ],
+      "statement": "UI tests can audit the currently visible screen and fail on detected issues; call per meaningful screen/state rather than treating one audit as whole-app coverage.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.audit-not-sufficient",
+      "source_id": "g27-24.apple-accessibility-audits",
+      "locator": "Accessibility Inspector audit limitations",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.accessibility-inspector",
+        "ax.voiceover",
+        "ax.full-keyboard-access"
+      ],
+      "statement": "A clean automated audit does not guarantee full accessibility; manually exercise VoiceOver and other assistive technologies and workflows.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.nsaccessibility-tree",
+      "source_id": "g27-24.apple-nsaccessibility-protocol",
+      "locator": "NSAccessibility protocol and AXUIElement",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.accessibility-inspector",
+        "ax.voiceover"
+      ],
+      "statement": "Expose semantic roles, labels, values, actions and stable parent/child relationships; the accessibility tree is a functional interface, not a pixel map.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.xa11y-cross-platform",
+      "source_id": "g27-24.xa11y-readme",
+      "locator": "xa11y project capability matrix",
+      "kind": "SECONDARY_PROJECT_REVIEW",
+      "components": [
+        "ax.accessibility-inspector",
+        "edge.screen-size-and-accessibility"
+      ],
+      "statement": "xa11y offers cross-platform desktop accessibility trees and actions using macOS AXUIElement, Linux AT-SPI2 and Windows UI Automation; MIT project, current README reports v0.16.2 and Rust/Python/Node toolchain requirements.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.xa11y-macos-permissions",
+      "source_id": "g27-24.xa11y-agent-guide",
+      "locator": "xa11y macOS 27+ permission guide",
+      "kind": "SECONDARY_PROJECT_REVIEW",
+      "components": [
+        "ax.accessibility-inspector",
+        "ax.login-window-accessibility"
+      ],
+      "statement": "On macOS 27, Accessibility permission management is documented under Device Control and Data Access; reading window contents/screenshots also needs Screen & System Audio Recording. Grants apply to the host process.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.xa11y-pytest",
+      "source_id": "g27-24.pytest-xa11y-readme",
+      "locator": "pytest-xa11y plugin README",
+      "kind": "SECONDARY_PROJECT_REVIEW",
+      "components": [
+        "ax.accessibility-inspector"
+      ],
+      "statement": "pytest-xa11y supplies test fixtures, capability-based skips and screenshot-on-failure; it complements rather than replaces native XCTest and manual assistive-tech testing.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.xa11y-agent-safety",
+      "source_id": "g27-24.strands-xa11y-readme",
+      "locator": "strands-xa11y tool policy",
+      "kind": "SECONDARY_PROJECT_REVIEW",
+      "components": [
+        "ax.accessibility-inspector",
+        "ax.accessibility-shortcuts"
+      ],
+      "statement": "The agent wrapper defaults to read-only interaction and withholds screenshots unless requested; keep write actions behind explicit confirmation and audit trail.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.axswift-legacy",
+      "source_id": "g27-24.axswift-readme",
+      "locator": "AXSwift package manifest",
+      "kind": "SECONDARY_PROJECT_REVIEW",
+      "components": [
+        "ax.accessibility-inspector"
+      ],
+      "statement": "AXSwift is a historical Swift wrapper with Swift tools 4.0-era packaging; treat as a reference, not the primary current automation framework without a maintenance and compatibility audit.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.voiceover-core",
+      "source_id": "g27-24.apple-voiceover-user-guide-27",
+      "locator": "System Settings > Accessibility > VoiceOver; Command-F5",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.voiceover",
+        "app.voiceover-utility"
+      ],
+      "statement": "VoiceOver is the built-in screen reader; macOS 27 guide covers login, desktop/Dock, menu bar, windows, rotor, Quick Nav, web navigation, text, braille and custom labels.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.voiceover-27-code",
+      "source_id": "g27-24.apple-voiceover-user-guide-27",
+      "locator": "VoiceOver Utility > Coding category",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.voiceover",
+        "app.voiceover-utility"
+      ],
+      "statement": "macOS 27 adds more control over code/debug announcements and tones or spoken feedback for errors, warnings and breakpoints.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.braille-access",
+      "source_id": "g27-24.apple-braille-access-27",
+      "locator": "VoiceOver > Braille Access menu; dots 7+8",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.braille-access",
+        "ax.voiceover",
+        "app.voiceover-utility"
+      ],
+      "statement": "Braille Access can launch apps, choose UI items, create iCloud-synced Braille Notes, manage BRF files/bookmarks, use Nemeth/UEB calculators, expose Live Captions and show time.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.full-keyboard-access",
+      "source_id": "g27-24.apple-full-keyboard-access-27",
+      "locator": "System Settings > Accessibility > Motor > Keyboard",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.full-keyboard-access",
+        "input.keyboard",
+        "visual.focus-indicator"
+      ],
+      "statement": "Full Keyboard Access uses Tab/Shift-Tab, Space, arrows, Control-Tab, Tab-F search, Tab-W Window Chooser, Tab-A Application Chooser, Fn-Control-F2 menu bar, Fn-A Dock, Fn-C Control Center, Fn-N Notification Center, Tab-C pointer-to-focus and Control-Option-Command-P pass-through.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.voice-control-overlay",
+      "source_id": "g27-24.apple-voice-control-commands-27",
+      "locator": "System Settings > Accessibility > Voice Control",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.voice-control",
+        "input.voice-control"
+      ],
+      "statement": "Voice Control supports spoken commands, names/numbers, screen grids with drill-down, drag targets, microphone choice, command lists, custom commands and overlay fade.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.voice-control-dictation-separation",
+      "source_id": "g27-24.apple-voice-control-commands-27",
+      "locator": "Voice Control Dictation/Spelling/Command modes",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.voice-control",
+        "input.voice-control",
+        "input.dictation"
+      ],
+      "statement": "When Voice Control is on, it handles dictation; standard macOS Dictation is unavailable. Separate Dictation, Spelling and Command modes prevent accidental text/command mixing.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.voice-control-arabic-sa",
+      "source_id": "g27-24.apple-voice-control-languages",
+      "locator": "Voice Control language availability",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.voice-control",
+        "input.voice-control",
+        "ax.arabic-support"
+      ],
+      "statement": "Apple's published language list includes Arabic (Saudi Arabia), not every Arabic locale. Do not infer Palestinian dialect or ar-PS support from ar-SA; verify the installed Mac language pack.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.switch-control-scanning",
+      "source_id": "g27-24.apple-switch-control",
+      "locator": "System Settings > Accessibility > Switch Control > Home Panel",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.switch-control",
+        "input.accessibility-input"
+      ],
+      "statement": "Switch Control supports adaptive switches, auto/manual scanning, keyboard, pointer, Dock, menu bar, system controls, custom panels and pointer glide/rotate targeting.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.accessibility-shortcuts",
+      "source_id": "g27-24.apple-accessibility-shortcuts",
+      "locator": "Option-Command-F5; triple-press Touch ID",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.accessibility-shortcuts",
+        "input.accessibility-input"
+      ],
+      "statement": "Accessibility Shortcuts opens a selectable feature panel; can also be surfaced in menu bar/Control Center or invoked with Siri. If only one feature is selected, shortcut toggles it directly without showing the panel.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.login-window-accessibility",
+      "source_id": "g27-24.apple-login-window-accessibility-27",
+      "locator": "System Settings > Lock Screen > Accessibility Options",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.login-window-accessibility",
+        "shell.login-screen"
+      ],
+      "statement": "Administrators can enable VoiceOver, Zoom, Accessibility Keyboard or Switch Control at the login window for all users; users must enable the feature again after login to continue using it in their session.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.reduce-motion",
+      "source_id": "g27-24.apple-motion-accessibility-27",
+      "locator": "System Settings > Accessibility > Display/Motion",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.reduced-motion",
+        "motion.reduced-motion"
+      ],
+      "statement": "Reduce Motion changes animations such as app open/close, desktop switching and Notification Center; preserve state feedback while removing large nonessential motion and parallax.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.dim-flashing-lights",
+      "source_id": "g27-24.apple-motion-accessibility-27",
+      "locator": "System Settings > Accessibility > Motion > Dim Flashing Lights",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.reduced-motion",
+        "motion.reduced-motion"
+      ],
+      "statement": "Compatible media can automatically dim flashing/strobing content; Apple documents this option as Apple-silicon-only.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.reduce-transparency",
+      "source_id": "g27-24.apple-display-accessibility-27",
+      "locator": "System Settings > Accessibility > Display > Reduce Transparency",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.reduced-transparency",
+        "visual.liquid-glass"
+      ],
+      "statement": "When enabled, apps should avoid semitransparent backgrounds and use opaque windows/surfaces; this is a real material-system mode, not a global blur-strength slider.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.increase-contrast",
+      "source_id": "g27-24.apple-display-accessibility-27",
+      "locator": "System Settings > Accessibility > Display > Increase Contrast",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.increased-contrast",
+        "visual.focus-indicator"
+      ],
+      "statement": "When enabled, use a less subtle palette and stronger boundaries/lines; preserve clear hierarchy and visible focus.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.differentiate-without-color",
+      "source_id": "g27-24.apple-hig-color",
+      "locator": "System Settings > Accessibility > Display > Differentiate Without Color",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.increased-contrast",
+        "ax.color-filters"
+      ],
+      "statement": "Do not communicate state or status by color alone; add shapes, glyphs, labels or patterns when enabled.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.nsworkspace-accessibility-flags",
+      "source_id": "g27-24.apple-nsworkspace-accessibility",
+      "locator": "NSWorkspace accessibilityDisplayShouldReduceMotion/IncreaseContrast/ReduceTransparency/DifferentiateWithoutColor",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.reduced-motion",
+        "ax.reduced-transparency",
+        "ax.increased-contrast",
+        "ax.voiceover",
+        "ax.switch-control"
+      ],
+      "statement": "AppKit exposes accessibility preference flags and an accessibilityDisplayOptionsDidChangeNotification; respond to changes instead of polling or assuming defaults.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.live-captions",
+      "source_id": "g27-24.apple-live-captions-27",
+      "locator": "System Settings > Accessibility > Live Captions",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.live-captions",
+        "ax.braille-access",
+        "sound.accessibility-audio"
+      ],
+      "statement": "Live Captions transcribes computer audio or microphone input on-device, downloads language data on first use, supports pause/keep-onscreen/Type to Speak and styling; Apple silicon and language/region eligibility apply.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.rtl-auto-mirroring",
+      "source_id": "g27-24.apple-hig-rtl",
+      "locator": "Layout direction environment; semantic leading/trailing",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.rtl-layout",
+        "ax.arabic-support",
+        "shell.menu-bar",
+        "shell.dock",
+        "app.finder"
+      ],
+      "statement": "Standard interface layout mirrors for RTL languages. Use leading/trailing semantics and platform layout direction instead of hard-coded left/right coordinates.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.rtl-directional-symbols",
+      "source_id": "g27-24.apple-hig-rtl",
+      "locator": "Directional versus absolute iconography",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.rtl-layout",
+        "ax.arabic-support",
+        "visual.iconography"
+      ],
+      "statement": "Navigation/back/forward symbols can mirror with reading direction; absolute physical directions, media play/pause, logos and universal marks should not be blindly flipped.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.rtl-text-numerals",
+      "source_id": "g27-24.apple-hig-rtl",
+      "locator": "Mixed Arabic/Latin paragraphs, digits, punctuation and identifiers",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.rtl-layout",
+        "ax.arabic-support",
+        "ax.internationalization",
+        "input.input-sources"
+      ],
+      "statement": "Keep stored text and numeric values in logical order; bidi rendering, paragraph direction and locale-aware numeral/date formatting are separate concerns. Never reverse strings manually.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.rtl-progress-controls",
+      "source_id": "g27-24.apple-hig-rtl",
+      "locator": "RTL sliders, progress indicators and directional controls",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.rtl-layout",
+        "ax.arabic-support",
+        "input.keyboard",
+        "visual.focus-indicator"
+      ],
+      "statement": "Mirror direction-dependent navigation and progress semantics while preserving physical orientation for non-directional controls; verify minimum/maximum and keyboard increment behavior.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.locale-separation",
+      "source_id": "g27-24.apple-foundation-locale",
+      "locator": "Language, locale, region and input source settings",
+      "kind": "OFFICIAL_DEVELOPER_API",
+      "components": [
+        "ax.internationalization",
+        "ax.language-switching",
+        "ax.regional-formatting",
+        "input.input-sources"
+      ],
+      "statement": "UI language, locale/region formats, calendar, numbering system and keyboard input source are distinct settings. Test Arabic UI with Arabic and Latin input, mixed scripts and regional date/number formats.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.focus-vs-selection",
+      "source_id": "g27-24.apple-full-keyboard-access-27",
+      "locator": "Full Keyboard Access focus highlight",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.full-keyboard-access",
+        "visual.focus-indicator",
+        "input.keyboard"
+      ],
+      "statement": "Keyboard focus is not selection. Focus highlight color, contrast and size are configurable; preserve a visible, non-color-only focus indication across dark/light and high-contrast modes.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.accessibility-settings-category-map",
+      "source_id": "g27-24.apple-accessibility-settings-27",
+      "locator": "System Settings > Accessibility",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.accessibility-shortcuts",
+        "ax.login-window-accessibility"
+      ],
+      "statement": "Accessibility is grouped by vision, hearing, mobility and speech; shortcuts surface selected features in a compact panel/menu bar/Control Center.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.login-accessibility-global-scope",
+      "source_id": "g27-24.apple-login-window-accessibility-27",
+      "locator": "Lock Screen > Accessibility Options",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "ax.login-window-accessibility",
+        "shell.login-screen",
+        "ax.voiceover",
+        "ax.full-keyboard-access"
+      ],
+      "statement": "Login-window accessibility toggles apply to all users at the login screen; post-login persistence requires enabling the option in the user's own Accessibility settings.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    }
+  ],
+  "visual_references": [
+    {
+      "id": "full-keyboard-access-focus",
+      "source_id": "g27-24.apple-full-keyboard-access-27",
+      "url": "https://help.apple.com/assets/642601949698396B0B0C2097/6426019B9698396B0B0C20AF/en_GB/7a848189708b895fcf49bba8437308a2.png",
+      "components": [
+        "ax.full-keyboard-access",
+        "visual.focus-indicator"
+      ],
+      "observation": "Full Keyboard Access focus ring around a Notes Markup toolbar item.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Apple Support macOS 27 guide; exact capture build not shown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "full-keyboard-access-notes",
+      "source_id": "g27-24.apple-full-keyboard-access-27",
+      "url": "https://help.apple.com/assets/69DD569682238CF8EC0621E2/69DD569982238CF8EC0621E9/en_GB/e4907d016970b5693aeddf65da9be648.png",
+      "components": [
+        "ax.full-keyboard-access",
+        "input.keyboard"
+      ],
+      "observation": "Full Keyboard Access focus and keyboard navigation example.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Apple Support guide; exact point build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "switch-control-home-panel",
+      "source_id": "g27-24.apple-switch-control",
+      "url": "https://help.apple.com/assets/68FBBA193607B5D7D10E93FA/68FBBA1F5B40BB61910BDFBB/en_AU/95535340ca1b0f92f2147740ae180320.png",
+      "components": [
+        "ax.switch-control",
+        "input.accessibility-input"
+      ],
+      "observation": "Switch Control Home Panel and scanning overlay.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Current Apple guide; exact point build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "voice-control-number-grid",
+      "source_id": "g27-24.apple-voice-control-commands-27",
+      "url": "https://help.apple.com/assets/642601949698396B0B0C2097/6426019B9698396B0B0C20AF/en_US/9c0fff31ee97de7008be66592839f074.png",
+      "components": [
+        "ax.voice-control",
+        "input.voice-control"
+      ],
+      "observation": "Voice Control numbered grid overlay for precise targeting.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Apple Support macOS 27 guide",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "voice-control-command-window",
+      "source_id": "g27-24.apple-voice-control-commands-27",
+      "url": "https://help.apple.com/assets/68FBBA193607B5D7D10E93FA/68FBBA1F5B40BB61910BDFBB/en_GB/8529aafa2c7ea8a66f58a922767a8468.png",
+      "components": [
+        "ax.voice-control",
+        "input.voice-control"
+      ],
+      "observation": "Voice Control command window and desktop menu extra.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Current Apple Support guide; exact build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "accessibility-inspector-audit",
+      "source_id": "g27-24.apple-accessibility-audits",
+      "url": "https://docs-assets.developer.apple.com/published/785b2782f464521f77d27fb2b40c9af1/accessibility-inspector-audit-result%402x.png",
+      "components": [
+        "ax.accessibility-inspector"
+      ],
+      "observation": "Accessibility Inspector audit results panel.",
+      "evidence_class": "OFFICIAL_DEVELOPER_SCREENSHOT",
+      "release_scope": "Inspector UI shown; sample target is iOS, not macOS",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "accessibility-shortcuts-panel",
+      "source_id": "g27-24.apple-accessibility-shortcuts",
+      "url": "https://help.apple.com/assets/65A8106E7C69B635140E606E/65A81072C0272B1FFA02DE51/zh_CN/8357444b7af696862df2e7a01a3cbeb5.png",
+      "components": [
+        "ax.accessibility-shortcuts"
+      ],
+      "observation": "Accessibility Shortcuts panel grouped by feature families.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Chinese-localized Apple Support image; exact point build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "braille-access-menu",
+      "source_id": "g27-24.apple-braille-access-27",
+      "url": "https://help.apple.com/assets/6902941380BEC2FCB40E95E8/6902941680BEC2FCB40E95EE/en_US/780be8c264000b94c3d40f2d0e1f28c2.png",
+      "components": [
+        "ax.braille-access",
+        "ax.voiceover",
+        "app.voiceover-utility"
+      ],
+      "observation": "Braille Access menu and braille panel over Mail.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Apple VoiceOver macOS 27 guide",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "voiceover-braille-panel",
+      "source_id": "g27-24.apple-voiceover-user-guide-27",
+      "url": "https://help.apple.com/assets/61527666E5C53F5D700422B7/61527667E5C53F5D700422BE/en_US/12731dad3590fa7f1bb7c8fba8bc8517.png",
+      "components": [
+        "ax.voiceover",
+        "app.voiceover-utility"
+      ],
+      "observation": "VoiceOver braille panel and cursor feedback.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Apple VoiceOver guide; exact point build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "rtl-desktop-arabic",
+      "source_id": "g27-24.apple-hig-rtl",
+      "url": "https://help.apple.com/assets/68AF4A4B86D71687240E66F4/68AF4A59E7E8EB927003A889/ar_EG/ac5809a73744e432286550307fb3753d.png",
+      "components": [
+        "ax.rtl-layout",
+        "ax.arabic-support",
+        "shell.menu-bar",
+        "shell.dock"
+      ],
+      "observation": "Arabic Mac desktop with RTL menu bar, Dock and Finder surfaces.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Arabic localized Apple Support image; exact point build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "rtl-finder-gallery-arabic",
+      "source_id": "g27-24.apple-hig-rtl",
+      "url": "https://help.apple.com/assets/68AF4A4B86D71687240E66F4/68AF4A59E7E8EB927003A889/ar_EG/4778fdc1fcaa4abf54282449dced5e09.png",
+      "components": [
+        "ax.rtl-layout",
+        "ax.arabic-support",
+        "app.finder"
+      ],
+      "observation": "Finder Gallery view and preview pane in Arabic RTL layout.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Arabic localized Apple Support image; exact point build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "rtl-appearance-settings-arabic",
+      "source_id": "g27-24.apple-hig-rtl",
+      "url": "https://help.apple.com/assets/67D1B1065D0706C4AD080C54/67D1B10E5D0706C4AD080C79/ar_EG/567c5926efc6c9d9e3c57fc21cafa06c.png",
+      "components": [
+        "ax.rtl-layout",
+        "ax.arabic-support",
+        "ax.internationalization"
+      ],
+      "observation": "System Settings Appearance pane with Arabic-localized labels.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Arabic localized Apple Support image; exact point build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "rtl-directional-control-hig",
+      "source_id": "g27-24.apple-hig-rtl",
+      "url": "https://docs-assets.developer.apple.com/published/c8bad17d14095c47722c33142ef32090/flipped-directional-control-ltr%402x.png",
+      "components": [
+        "ax.rtl-layout",
+        "visual.iconography"
+      ],
+      "observation": "HIG illustration of direction-aware control mirroring.",
+      "evidence_class": "OFFICIAL_HIG_ILLUSTRATION",
+      "release_scope": "Illustrative control example, not a live macOS screenshot",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "live-captions-window",
+      "source_id": "g27-24.apple-live-captions-27",
+      "url": "https://help.apple.com/assets/6716D93AEF41EE42B10D2617/6716D93E49B75650FD0A13E4/en_US/a4412442faf76173668ac107661d4b8f.png",
+      "components": [
+        "ax.live-captions",
+        "sound.accessibility-audio",
+        "ax.braille-access"
+      ],
+      "observation": "Live Captions window with audio detection and low-confidence underline.",
+      "evidence_class": "OFFICIAL_SUPPORT_SCREENSHOT",
+      "release_scope": "Apple Support macOS 27 guide",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "live-captions-settings",
+      "source_id": "g27-24.apple-live-captions-settings-27",
+      "url": "https://cdn.mos.cms.futurecdn.net/QBuTFzxBGUeEa2S7NpyggG.png",
+      "components": [
+        "ax.live-captions"
+      ],
+      "observation": "Live Captions settings typography and FaceTime option.",
+      "evidence_class": "INDEPENDENT_REVIEW_SCREENSHOT",
+      "release_scope": "Tom's Guide screenshot; macOS release/build not confirmed",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "accessibility-display-settings",
+      "source_id": "g27-24.apple-display-accessibility-27",
+      "url": "https://www.jeremiahlee.com/posts/plausible-accessibility-tracking/macos-accessibility-settings.webp",
+      "components": [
+        "ax.reduced-motion",
+        "ax.reduced-transparency",
+        "ax.increased-contrast",
+        "ax.color-filters"
+      ],
+      "observation": "Accessibility Display settings with motion, contrast, transparency and color options.",
+      "evidence_class": "INDEPENDENT_REVIEW_SCREENSHOT",
+      "release_scope": "Current-looking macOS settings capture; exact version/build unknown",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "reduced-motion-settings",
+      "source_id": "g27-24.apple-motion-accessibility-27",
+      "url": "https://cdn3.macpaw.com/cdn-cgi/image/format%3Dauto%2Cquality%3D60%2Cwidth%3D608%2Cdpr%3D2/images/content/image_1758024849.png",
+      "components": [
+        "ax.reduced-motion",
+        "motion.reduced-motion"
+      ],
+      "observation": "Motion and Reduce Motion settings example.",
+      "evidence_class": "INDEPENDENT_REVIEW_SCREENSHOT",
+      "release_scope": "MacPaw screenshot from macOS Tahoe-era; not 27.2.1",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    },
+    {
+      "id": "login-window-accessibility-macos15",
+      "source_id": "g27-24.apple-login-window-accessibility-27",
+      "url": "https://mcmw.abilitynet.org.uk/media/public/2024/09/mcmw_accessibility_lock_screen_macos_15_fig_3.png",
+      "components": [
+        "ax.login-window-accessibility",
+        "shell.login-screen"
+      ],
+      "observation": "Lock Screen Accessibility Options dialog with VoiceOver, Zoom, Accessibility Keyboard and Switch Control.",
+      "evidence_class": "INDEPENDENT_HISTORICAL_SCREENSHOT",
+      "release_scope": "macOS 15 Sequoia; interaction reference only",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "publisher copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Image result visually inspected 2026-12-01"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "g27-24.accessibility-inspector.finder-window",
+      "surface": "accessibility-inspector",
+      "precondition": "Finder window with sidebar and toolbar",
+      "goal": "Audit labels, hit targets, contrast, tree and actions.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.accessibility-inspector.system-settings",
+      "surface": "accessibility-inspector",
+      "precondition": "System Settings > Accessibility",
+      "goal": "Audit nested settings controls.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.accessibility-inspector.login-window",
+      "surface": "accessibility-inspector",
+      "precondition": "Login window with accessibility toggles",
+      "goal": "Audit login-specific tree and focus.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.accessibility-inspector.menu-bar",
+      "surface": "accessibility-inspector",
+      "precondition": "Menu bar and status extras",
+      "goal": "Audit role/name/action.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.accessibility-inspector.dock",
+      "surface": "accessibility-inspector",
+      "precondition": "Dock with running and pinned apps",
+      "goal": "Audit item identity and state.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.accessibility-inspector.modal-sheet",
+      "surface": "accessibility-inspector",
+      "precondition": "Modal dialog and sheet",
+      "goal": "Audit focus containment and escape path.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.accessibility-inspector.context-menu",
+      "surface": "accessibility-inspector",
+      "precondition": "Nested context menu",
+      "goal": "Audit labels and action semantics.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.accessibility-inspector.notification",
+      "surface": "accessibility-inspector",
+      "precondition": "Notification banner/action",
+      "goal": "Audit announcement and action.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.startup",
+      "surface": "voiceover",
+      "precondition": "VoiceOver enabled at login",
+      "goal": "Verify initial announcement and login traversal.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.rotor",
+      "surface": "voiceover",
+      "precondition": "Finder and Safari rotor",
+      "goal": "Verify headings, links, controls and tables.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.focus-order",
+      "surface": "voiceover",
+      "precondition": "Settings and native app forms",
+      "goal": "Verify visual order and spoken order.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.custom-labels",
+      "surface": "voiceover",
+      "precondition": "Icon-only toolbar",
+      "goal": "Verify useful custom labels.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.web-navigation",
+      "surface": "voiceover",
+      "precondition": "Complex web page",
+      "goal": "Verify DOM/group navigation and landmarks.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.menu-bar",
+      "surface": "voiceover",
+      "precondition": "Menu bar and Control Center",
+      "goal": "Verify navigation and announcements.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.notifications",
+      "surface": "voiceover",
+      "precondition": "Notification Centre",
+      "goal": "Verify new and dismissed notifications.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.code-debug",
+      "surface": "voiceover",
+      "precondition": "Code editor with error/warning/breakpoint",
+      "goal": "Verify macOS 27 tones and spoken announcements.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.braille-panel",
+      "surface": "voiceover",
+      "precondition": "Braille panel enabled",
+      "goal": "Verify braille cursor, panning and text.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voiceover.arabic-content",
+      "surface": "voiceover",
+      "precondition": "Arabic, mixed Latin and numerals",
+      "goal": "Verify pronunciation and bidi reading order.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.braille-access.menu-open",
+      "surface": "braille-access",
+      "precondition": "Supported braille display connected",
+      "goal": "Toggle dots 7+8 and navigate menu.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.braille-access.notes-sync",
+      "surface": "braille-access",
+      "precondition": "Create Braille Note",
+      "goal": "Verify iCloud sync and sort.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.braille-access.brf-files",
+      "surface": "braille-access",
+      "precondition": "Open BRF and bookmark",
+      "goal": "Verify fit, page markers and search.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.braille-access.calculator",
+      "surface": "braille-access",
+      "precondition": "Nemeth and UEB calculator",
+      "goal": "Verify math mode and output.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.braille-access.live-captions",
+      "surface": "braille-access",
+      "precondition": "Live Captions enabled",
+      "goal": "Verify captions reachable via System Dialogues.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-keyboard-access.tab-order",
+      "surface": "full-keyboard-access",
+      "precondition": "Finder and System Settings",
+      "goal": "Verify Tab/Shift-Tab and group traversal.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-keyboard-access.control-tab",
+      "surface": "full-keyboard-access",
+      "precondition": "Grouped controls",
+      "goal": "Verify Control-Tab/Control-Shift-Tab.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-keyboard-access.window-chooser",
+      "surface": "full-keyboard-access",
+      "precondition": "Several open windows",
+      "goal": "Verify Tab-W chooser.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-keyboard-access.app-chooser",
+      "surface": "full-keyboard-access",
+      "precondition": "Several running apps",
+      "goal": "Verify Tab-A chooser.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-keyboard-access.system-surfaces",
+      "surface": "full-keyboard-access",
+      "precondition": "Menu bar/Dock/Control Centre/Notification Centre",
+      "goal": "Verify Fn-Control-F2, Fn-A, Fn-C, Fn-N.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-keyboard-access.focus-pointer",
+      "surface": "full-keyboard-access",
+      "precondition": "Focused control",
+      "goal": "Verify Tab-C pointer placement.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-keyboard-access.pass-through",
+      "surface": "full-keyboard-access",
+      "precondition": "Text editor/game",
+      "goal": "Verify Control-Option-Command-P.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-keyboard-access.custom-highlight",
+      "surface": "full-keyboard-access",
+      "precondition": "High contrast and dark appearance",
+      "goal": "Verify focus color/size remains visible.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voice-control.labels",
+      "surface": "voice-control",
+      "precondition": "Buttons and menus",
+      "goal": "Verify names/numbers overlay.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voice-control.grid-drill",
+      "surface": "voice-control",
+      "precondition": "Dense window",
+      "goal": "Verify grid subdivision and click.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voice-control.drag-drop",
+      "surface": "voice-control",
+      "precondition": "File and destination",
+      "goal": "Verify spoken drag target.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voice-control.dictation-mode",
+      "surface": "voice-control",
+      "precondition": "Text field",
+      "goal": "Verify dictation enters text.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voice-control.command-mode",
+      "surface": "voice-control",
+      "precondition": "Text field",
+      "goal": "Verify non-command words ignored.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voice-control.spelling-mode",
+      "surface": "voice-control",
+      "precondition": "Password/URL field",
+      "goal": "Verify character entry and locale limitation.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voice-control.custom-command",
+      "surface": "voice-control",
+      "precondition": "User command",
+      "goal": "Verify create/import/export.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.voice-control.arabic-sa",
+      "surface": "voice-control",
+      "precondition": "Voice Control language Arabic (Saudi Arabia)",
+      "goal": "Verify installed model and command recognition; do not assume Palestinian dialect.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.switch-control.auto-scan",
+      "surface": "switch-control",
+      "precondition": "Home Panel and grouped controls",
+      "goal": "Verify scan timing and pause/resume.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.switch-control.manual-scan",
+      "surface": "switch-control",
+      "precondition": "Auto scanning disabled",
+      "goal": "Verify next/select switch.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.switch-control.pointer-glide",
+      "surface": "switch-control",
+      "precondition": "Pointer panel",
+      "goal": "Verify vertical/horizontal glide.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.switch-control.custom-panel",
+      "surface": "switch-control",
+      "precondition": "Panel Editor",
+      "goal": "Verify custom panel and actions.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.switch-control.dock-menu",
+      "surface": "switch-control",
+      "precondition": "Dock and menu bar",
+      "goal": "Verify navigation and extras group.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.switch-control.platform-switch",
+      "surface": "switch-control",
+      "precondition": "Linked Apple devices",
+      "goal": "Verify same-account/network requirements.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.shortcuts-login.shortcut-panel",
+      "surface": "shortcuts-login",
+      "precondition": "Multiple features selected",
+      "goal": "Verify Option-Command-F5 panel.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.shortcuts-login.single-feature",
+      "surface": "shortcuts-login",
+      "precondition": "Only one feature selected",
+      "goal": "Verify direct toggle without panel.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.shortcuts-login.touch-id",
+      "surface": "shortcuts-login",
+      "precondition": "Mac/Magic Keyboard with Touch ID",
+      "goal": "Verify triple press.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.shortcuts-login.control-centre",
+      "surface": "shortcuts-login",
+      "precondition": "Accessibility module added",
+      "goal": "Verify toggle and menu parity.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.shortcuts-login.login-global",
+      "surface": "shortcuts-login",
+      "precondition": "Admin enables at login",
+      "goal": "Verify all-user scope.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.shortcuts-login.login-session",
+      "surface": "shortcuts-login",
+      "precondition": "User signs in",
+      "goal": "Verify post-login feature needs separate activation.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.display-motion.reduce-motion",
+      "surface": "display-motion",
+      "precondition": "Reduce Motion on/off",
+      "goal": "Verify app/window/desktop transitions.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.display-motion.flashing-lights",
+      "surface": "display-motion",
+      "precondition": "Compatible flashing media on Apple silicon",
+      "goal": "Verify dimming and unsupported Intel fallback.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.display-motion.reduce-transparency",
+      "surface": "display-motion",
+      "precondition": "Reduce Transparency enabled",
+      "goal": "Replace translucent material with opaque surface.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.display-motion.increase-contrast",
+      "surface": "display-motion",
+      "precondition": "Increase Contrast enabled",
+      "goal": "Strengthen boundaries and text contrast.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.display-motion.differentiate-color",
+      "surface": "display-motion",
+      "precondition": "Differentiate Without Color enabled",
+      "goal": "Add glyph/shape/status labels.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.display-motion.color-filters",
+      "surface": "display-motion",
+      "precondition": "Grayscale/color filters",
+      "goal": "Verify semantic status remains clear.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.display-motion.focus-contrast",
+      "surface": "display-motion",
+      "precondition": "Keyboard focus on dark/light",
+      "goal": "Verify visible focus ring.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.display-motion.vehicle-motion",
+      "surface": "display-motion",
+      "precondition": "Vehicle Motion Cues",
+      "goal": "Verify no unsafe driving prompt or distracting motion.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.system-shell",
+      "surface": "rtl",
+      "precondition": "Arabic UI locale",
+      "goal": "Verify menu bar, Dock and sidebars mirror.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.finder-gallery",
+      "surface": "rtl",
+      "precondition": "Arabic Finder Gallery",
+      "goal": "Verify sidebar, preview and toolbar direction.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.mixed-bidi",
+      "surface": "rtl",
+      "precondition": "Arabic with URLs, Latin IDs and punctuation",
+      "goal": "Verify logical string order and visual bidi.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.arabic-numerals",
+      "surface": "rtl",
+      "precondition": "ar-SA/ar-EG/ar-PS locale combinations",
+      "goal": "Verify numeral shaping and date format independently.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.keyboard-switch",
+      "surface": "rtl",
+      "precondition": "Arabic/English input sources",
+      "goal": "Verify layout switch, shortcut and caret.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.directional-symbols",
+      "surface": "rtl",
+      "precondition": "Back/forward and absolute arrows",
+      "goal": "Mirror semantic navigation only.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.sliders",
+      "surface": "rtl",
+      "precondition": "RTL slider and progress bar",
+      "goal": "Verify min/max and keyboard increment.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.voiceover-order",
+      "surface": "rtl",
+      "precondition": "RTL layout with VoiceOver",
+      "goal": "Verify reading and focus order.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.text-expansion",
+      "surface": "rtl",
+      "precondition": "Long Arabic labels",
+      "goal": "Verify wrapping, clipping and truncation.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.punctuation",
+      "surface": "rtl",
+      "precondition": "Arabic brackets/quotes/numbers",
+      "goal": "Verify bidi punctuation pairing.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.menu-extras",
+      "surface": "rtl",
+      "precondition": "Arabic menu bar status items",
+      "goal": "Verify order and hit targets.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.rtl.mixed-window",
+      "surface": "rtl",
+      "precondition": "Arabic UI and English app content",
+      "goal": "Verify per-paragraph direction.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.live-captions.computer-audio",
+      "surface": "live-captions",
+      "precondition": "Apple silicon and supported language",
+      "goal": "Verify computer-audio source.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.live-captions.microphone-audio",
+      "surface": "live-captions",
+      "precondition": "Microphone input",
+      "goal": "Verify source switch.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.live-captions.first-run",
+      "surface": "live-captions",
+      "precondition": "No language data cached",
+      "goal": "Verify download and offline state.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.live-captions.keep-onscreen",
+      "surface": "live-captions",
+      "precondition": "No speech detected",
+      "goal": "Verify keep-onscreen and auto-hide.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.live-captions.braille",
+      "surface": "live-captions",
+      "precondition": "VoiceOver plus braille display",
+      "goal": "Verify System Dialogues menu access.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.xa11y.linux-atspi",
+      "surface": "xa11y",
+      "precondition": "Fedora GNOME/Hyprland session",
+      "goal": "Inspect accessibility tree and shell surfaces; record provider gaps.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.xa11y.macos-ax",
+      "surface": "xa11y",
+      "precondition": "Mac with AX permissions",
+      "goal": "Inspect roles/actions and TCC prompts.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.xa11y.screenshot-permission",
+      "surface": "xa11y",
+      "precondition": "macOS 27 screenshot capture",
+      "goal": "Verify Screen & System Audio Recording permission.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.xa11y.readonly-agent",
+      "surface": "xa11y",
+      "precondition": "Agent read-only profile",
+      "goal": "Verify no click/type without explicit approval.",
+      "reference_capture": null,
+      "target_capture": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "project_assessments": [
+    {
+      "id": "xa11y",
+      "fit": "HIGH_FIT_CROSS_PLATFORM_DESKTOP_ACCESSIBILITY_HARNESS",
+      "license": "MIT",
+      "reported_version": "0.16.2",
+      "requirements": [
+        "Rust 1.88",
+        "Python 3.9",
+        "Node 18"
+      ],
+      "capabilities": [
+        "macOS AXUIElement",
+        "Linux AT-SPI2",
+        "Windows UI Automation",
+        "desktop shell surfaces",
+        "screenshots",
+        "actions",
+        "pytest integration"
+      ],
+      "limitations": [
+        "Does not create pixel-perfect parity or replace screenshot comparison.",
+        "macOS UI access requires TCC authorization; macOS 27 permission categories differ.",
+        "Linux tests exercise AT-SPI2, not Apple's AXUIElement or VoiceOver."
+      ],
+      "recommendation": "Use as a candidate for Linux-side accessibility-tree and native input tests; use on a real Mac only for macOS reference automation."
+    },
+    {
+      "id": "pytest-xa11y",
+      "fit": "HIGH_FIT_TEST_INTEGRATION",
+      "capabilities": [
+        "pytest fixtures",
+        "capability-based skips",
+        "screenshots on failure"
+      ],
+      "limitations": [
+        "Requires working provider and OS permissions; not a replacement for XCTest/VoiceOver manual runs."
+      ],
+      "recommendation": "Add as a cross-platform fixture layer after a small Fedora prototype."
+    },
+    {
+      "id": "strands-xa11y",
+      "fit": "CONDITIONAL_AGENT_INTEGRATION",
+      "capabilities": [
+        "agent tools",
+        "read-only default",
+        "screenshot withheld unless requested"
+      ],
+      "limitations": [
+        "Agent actions still need policy/approval and TCC grants."
+      ],
+      "recommendation": "Use read-only by default; gate click/type and destructive operations behind approval."
+    },
+    {
+      "id": "AXSwift",
+      "fit": "LEGACY_REFERENCE_ONLY",
+      "limitations": [
+        "Package manifest is Swift tools 4.0-era; maintenance and modern macOS compatibility unverified."
+      ],
+      "recommendation": "Do not choose as primary integration without a maintenance audit."
+    },
+    {
+      "id": "Apple Accessibility Inspector and XCTest",
+      "fit": "BEST_OFFICIAL_MAC_REFERENCE",
+      "capabilities": [
+        "manual accessibility tree/audit",
+        "automated performAccessibilityAudit in UI tests"
+      ],
+      "limitations": [
+        "Mac/Xcode required; passing audit does not guarantee full assistive-tech accessibility."
+      ],
+      "recommendation": "Use as the authoritative native Mac audit when a real Mac reference becomes available."
+    }
+  ],
+  "known_unknowns": [
+    "No Mac running 26B131 is available for native VoiceOver, Switch Control, TCC or screenshot validation.",
+    "Voice Control language availability lists Arabic (Saudi Arabia); Palestinian Arabic/ar-PS and local dialect recognition are not established by that list.",
+    "Live Captions requires Apple silicon and is unavailable in some languages/regions; the user's Intel hardware cannot reproduce Apple's on-device capability.",
+    "Some support screenshots are older or exact point-build unknown; do not use them as 26B131 geometry.",
+    "RTL HIG is semantic guidance; exact menu-bar/Dock behavior needs a native Arabic macOS capture.",
+    "Automated Accessibility Inspector audits do not guarantee full accessibility."
+  ],
+  "implementation_boundaries": [
+    "Do not mirror every icon; distinguish semantic directional glyphs from absolute physical directions, logos and universal marks.",
+    "Never reverse stored Arabic/Latin strings or numeric values to fake RTL; use bidi rendering and locale-aware formatters.",
+    "Keep focus distinct from selection; expose semantic accessibility roles/labels/actions.",
+    "Reduce Motion removes nonessential motion but preserves state/causal feedback.",
+    "Reduce Transparency means opaque surfaces; do not merely reduce blur.",
+    "Never label Linux AT-SPI2 results as Apple's AXUIElement or VoiceOver behavior.",
+    "Do not promise Live Captions on Intel hardware or Arabic support without a supported language/region."
+  ],
+  "stats": {
+    "source_routes_added": 38,
+    "claims_added": 35,
+    "visual_references_added": 18,
+    "fixtures": 80,
+    "new_components": 4,
+    "reference_capture_executed": 0,
+    "target_capture_executed": 0,
+    "accepted": 0
+  }
+}
