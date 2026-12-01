@@ -1265,6 +1265,141 @@
       "notes": "Apple technical overview describes navigation as a functional layer, sidebars/inspectors above content, background extension, split views and safe-area compatibility.",
       "accessed": "2026-12-01",
       "scope": "rolling technical overview; platform-specific details must be separated"
+    },
+    {
+      "id": "g27-20.hig-menu-bar",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar",
+      "access": "DIRECT_TEXT",
+      "notes": "Current HIG: menu order, Apple menu, app menu, File/Edit/Format/View/app-specific/Window/Help, menu bar extras, space pressure, full-screen behavior and keyboard expectations.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG retrieved 2026-12-01"
+    },
+    {
+      "id": "g27-20.hig-menus",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus",
+      "access": "INDEXED",
+      "notes": "Menu grouping, icons, keyboard equivalents, dynamic modifier-key alternates and menu organization; page changelog updated June 8, 2026.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG; menu guidance updated 2026-06-08"
+    },
+    {
+      "id": "g27-20.nsmenu",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenu",
+      "access": "INDEXED",
+      "notes": "AppKit menu object, menu-bar and contextual menu presentation.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.nsmenuitem",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenuitem",
+      "access": "INDEXED",
+      "notes": "Menu item title, enabled/hidden state, target/action, state, image, badge, section header, submenu, key equivalents, alternate, indentation and RTL shortcut behavior.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.menu-image-visibility",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenuitem/imagevisibility",
+      "access": "INDEXED",
+      "notes": "ImageVisibility cases automatic/hidden/visible; default automatic and system-configuration-dependent.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.nsmenudelegate",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate",
+      "access": "INDEXED",
+      "notes": "Menu open/close, highlight, key-equivalent, tracking and layout callbacks.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.menu-needs-update",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate/menuneedsupdate%28_%3A%29",
+      "access": "INDEXED",
+      "notes": "menuNeedsUpdate runs before menu display; menu-item validation occurs after it; slow menus can use incremental update methods.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.nsstatusitem",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusitem",
+      "access": "INDEXED",
+      "notes": "Menu-bar status item, button, menu, visibility, saved state and width.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.statusitem-length",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusitem/length",
+      "access": "INDEXED",
+      "notes": "Fixed, square and variable status-item lengths; variable length follows content width.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.statusitem-visible",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusitem/isvisible",
+      "access": "INDEXED",
+      "notes": "isVisible can remain true while the system temporarily hides an item for lack of menu-bar space; manual removal and autosave affect persisted visibility.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.statusbar-create",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsstatusbar/statusitem%28withlength%3A%29",
+      "access": "INDEXED",
+      "notes": "Creates status item with specified width; NSStatusBar does not retain it, so app must retain reference.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.menubarextra",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/swiftui/menubarextra",
+      "access": "DIRECT_TEXT",
+      "notes": "MenuBarExtra creates persistent menu-bar scene; supports menu/window style, insertion binding, utility-only app lifecycle and LSUIElement guidance.",
+      "accessed": "2026-12-01",
+      "scope": "current SwiftUI docs retrieved 2026-12-01"
+    },
+    {
+      "id": "g27-20.menubarextra-style",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/swiftui/menubarextrastyle",
+      "access": "INDEXED",
+      "notes": "MenuBarExtraStyle automatic, menu and window; window is popover-like with standard controls.",
+      "accessed": "2026-12-01",
+      "scope": "rolling SwiftUI docs"
+    },
+    {
+      "id": "g27-20.presentation-options",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplication/presentationoptions-swift.struct",
+      "access": "INDEXED",
+      "notes": "Application presentation options control Dock/menu-bar visibility for full-screen/kiosk contexts; combinations have strict mutual-exclusion and dependency rules.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-20.keyboard-shortcuts",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/keyboard-shortcuts",
+      "access": "INDEXED",
+      "notes": "Standard macOS keyboard equivalents, familiar shortcuts, localization and discoverability guidance.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG"
     }
   ]
 }
