@@ -572,6 +572,114 @@
       "notes": "Historical framework guidance, physical direction controls stay fixed; not proof of 27 behavior.",
       "accessed": "2026-12-01",
       "scope": "see notes; not necessarily 26B131"
+    },
+    {
+      "id": "g27-16-source.stickies",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/stickies/stk34871/mac",
+      "access": "INDEXED",
+      "notes": "Sticky notes are independent desktop notes; collapsed title reflects the first line; notes can be exported to Notes.",
+      "accessed": "2026-12-01",
+      "scope": "CURRENT_GUIDE_LISTED; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.magnifier",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl65554f31/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Magnifier uses a camera to enlarge surroundings, can capture an image, and has conditional AI assistance.",
+      "accessed": "2026-12-01",
+      "scope": "CURRENT_GUIDE_LISTED; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.directory-utility",
+      "type": "official",
+      "url": "https://support.apple.com/guide/directory-utility/intro-to-directory-utility-xsvroddu001/7.0/mac/27",
+      "access": "INDEXED",
+      "notes": "Directory service configuration changes the related authentication and contacts entries; Active Directory connectivity is supported.",
+      "accessed": "2026-12-01",
+      "scope": "CURRENT_GUIDE_LISTED; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.dvd-player",
+      "type": "official",
+      "url": "https://support.apple.com/guide/dvd-player/play-a-dvd-or-dvd-movie-file-dvdp1fe13dc6/mac",
+      "access": "INDEXED",
+      "notes": "DVD Player handles optical DVD media and DVD movie files.",
+      "accessed": "2026-12-01",
+      "scope": "CURRENT_GUIDE_LISTED; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.phone",
+      "type": "official",
+      "url": "https://support.apple.com/guide/phoneapp/make-or-receive-calls-phn28c9d643a/mac",
+      "access": "INDEXED",
+      "notes": "Phone allows dialing using keypad, favorites, recent calls or contacts.",
+      "accessed": "2026-12-01",
+      "scope": "CURRENT_GUIDE_LISTED; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.imovie",
+      "type": "official",
+      "url": "https://support.apple.com/en-au/guide/mac-help/mchl110b00b7/27/mac/27",
+      "access": "INDEXED",
+      "notes": "iMovie is a movie-editing application; Apple lists an App Store installation route if absent.",
+      "accessed": "2026-12-01",
+      "scope": "OPTIONAL_APP; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.garageband",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl110b00b7/27/mac/27",
+      "access": "INDEXED",
+      "notes": "GarageBand is a music-creation application with an App Store installation route if absent.",
+      "accessed": "2026-12-01",
+      "scope": "OPTIONAL_APP; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.pages",
+      "type": "official",
+      "url": "https://support.apple.com/en-lb/guide/mac-help/mchl110b00b7/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Pages supports word-processing and page layout; Apple lists installation via the App Store if absent.",
+      "accessed": "2026-12-01",
+      "scope": "OPTIONAL_APP; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.numbers",
+      "type": "official",
+      "url": "https://support.apple.com/en-lb/guide/mac-help/mchl110b00b7/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Numbers supports spreadsheets, formulas and interactive charts; it can be installed if absent.",
+      "accessed": "2026-12-01",
+      "scope": "OPTIONAL_APP; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.keynote",
+      "type": "official",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/mchl110b00b7/mac",
+      "access": "INDEXED",
+      "notes": "Keynote supports presentations and is available through the App Store if absent.",
+      "accessed": "2026-12-01",
+      "scope": "OPTIONAL_APP; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.airport-utility",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/124173",
+      "access": "INDEXED",
+      "notes": "Apple discontinued AirPort Utility; macOS 26 is the last officially supported Mac release, but upgrading to 27 does not remove the app.",
+      "accessed": "2026-12-01",
+      "scope": "LEGACY_UPGRADE_RETAINED; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-16-source.boot-camp-assistant",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl110b00b7/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Apple describes Boot Camp Assistant as a tool for using Windows on an Intel-based Mac.",
+      "accessed": "2026-12-01",
+      "scope": "LEGACY_INTEL_ONLY; indexed text; installation not verified"
     }
   ]
 }
