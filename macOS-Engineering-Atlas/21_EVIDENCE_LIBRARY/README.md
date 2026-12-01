@@ -7,3 +7,7 @@
 فحص بصمة ملف يثبت هويته قياساً إلى البيان. التحقق من موضعه في مصدر Apple يدعم نسبته؛ لا يثبت ظروف الالتقاط أو صحة كل تعليق تاريخي. مثال: ملف Mac OS 9 يشير اسمه إلى 9.0.4، والتعليق يشير إلى 9.2.2، لذلك النسخة الفرعية `CONFLICTING`.
 
 The digest establishes byte identity against the manifest. Source placement supports attribution. Capture conditions and historical captions require separate evidence. For Mac OS 9, the filename indicates 9.0.4 and the caption 9.2.2; the point release is `CONFLICTING`.
+
+## Golden Gate external federation
+
+[Research overview](G27_SOURCE_FEDERATION.md) · [Source directory](g27-source-directory.json) · [Visual links](g27-visual-links.json) · [All component evidence routes](g27-component-evidence.json). External image references are links only, separate from vendored media; no claim of native calibration.
