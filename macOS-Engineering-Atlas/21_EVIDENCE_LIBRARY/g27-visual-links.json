@@ -1616,6 +1616,810 @@
       "release_scope": "27; point build unknown",
       "license": "link only",
       "calibrated": false
+    },
+    {
+      "id": "gallery-099",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Style: Light",
+      "components": [
+        "visual.iconography"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-100",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Style: Dark",
+      "components": [
+        "visual.iconography"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-101",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Style: Clear Light",
+      "components": [
+        "visual.iconography"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-102",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Style: Clear Dark",
+      "components": [
+        "visual.iconography"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-103",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Style: Tinted Light",
+      "components": [
+        "visual.iconography"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-104",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Style: Tinted Dark",
+      "components": [
+        "visual.iconography"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-105",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Multicolor",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-106",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Blue",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-107",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Purple",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-108",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Pink",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-109",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Red",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-110",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Orange",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-111",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Yellow",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-112",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Green",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-113",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: Graphite",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-114",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Light: This Mac",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-115",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Multicolor",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-116",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Blue",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-117",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Purple",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-118",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Pink",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-119",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Red",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-120",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Orange",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-121",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Yellow",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-122",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Green",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-123",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: Graphite",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-124",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Dark: This Mac",
+      "components": [
+        "visual.accent-colors"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-125",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Apple Account",
+      "components": [
+        "ecosystem.apple-account"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-126",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Wi-Fi",
+      "components": [
+        "hw.wi-fi"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-127",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Bluetooth",
+      "components": [
+        "hw.bluetooth"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-128",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Network",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-129",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: VPN",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-130",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Battery",
+      "components": [
+        "hw.battery-management"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-131",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: General",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-132",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Accessibility",
+      "components": [
+        "ax.full-keyboard-access"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-133",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Appearance",
+      "components": [
+        "visual.light-appearance"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-134",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Desktop & Dock",
+      "components": [
+        "shell.dock"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-135",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Displays",
+      "components": [
+        "hw.external-displays"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-136",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Menu Bar",
+      "components": [
+        "shell.menu-bar"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-137",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Siri",
+      "components": [
+        "app.siri"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-138",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Spotlight",
+      "components": [
+        "shell.spotlight"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-139",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Wallpaper",
+      "components": [
+        "shell.wallpaper"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-140",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Notifications",
+      "components": [
+        "shell.notification-center"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-141",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Sound",
+      "components": [
+        "sound.alert-sounds"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-142",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Focus",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-143",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Screen Time",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-144",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Lock Screen",
+      "components": [
+        "shell.lock-screen"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-145",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Privacy & Security",
+      "components": [
+        "security.app-permissions"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-146",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Touch ID & Password",
+      "components": [
+        "hw.touch-id"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-147",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Users & Groups",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-148",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Game Center",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-149",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: iCloud",
+      "components": [
+        "ecosystem.icloud"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-150",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Internet Access",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-151",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Wallet & Apple Pay",
+      "components": [
+        "app.system-settings"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-152",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Keyboard",
+      "components": [
+        "input.keyboard"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-153",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Mouse",
+      "components": [
+        "input.mouse"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-154",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Trackpad",
+      "components": [
+        "input.trackpad"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    },
+    {
+      "id": "gallery-155",
+      "source_id": "gallery",
+      "url": "https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/",
+      "selector": "Settings: Printers & Scanners",
+      "components": [
+        "service.printing"
+      ],
+      "access": "GALLERY_LABEL_ONLY",
+      "direct_media_url": null,
+      "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
+      "license": "link only",
+      "calibrated": false
+    }
+  ],
+  "unmapped_gallery_labels": [
+    {
+      "selector": "Stickies",
+      "reason": "No component ID in current inventory; discovery candidate for next catalog audit."
     }
   ]
 }
