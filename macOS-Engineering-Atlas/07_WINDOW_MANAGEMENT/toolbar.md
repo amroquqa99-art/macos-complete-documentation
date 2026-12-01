@@ -61,3 +61,7 @@ Independent Linux candidate: Search scope, text, tokens, query generation, focus
 - `g27-19.toolbar-item-groups`: NSToolbarItemGroup subitems are attached and dragged as a single item; the system adapts presentation to available space/settings, and a subitem action takes precedence over the group action.
 
 [Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
+
+## G27-23 secondary review evidence
+
+- `g27-23.review-app-ui-observations`: independent macOS 27 reviews report toolbar-legibility and app chrome refinements. These are qualitative observations, not measured toolbar heights, spacing or scroll-edge timing. See [G27-23 visual references](../G27_23_NATIVE_APP_WORKFLOWS.md).
