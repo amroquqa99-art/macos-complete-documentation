@@ -28,14 +28,14 @@ The following is Apple's published minimum compatibility matrix, not a claim tha
 |---|---|---|---|
 | Handoff | OS X Yosemite 10.10; MacBook 2015+, Mac Pro 2013+, other Macs 2012+ | iOS 8+ / iPadOS | Same account, Wi-Fi/Bluetooth, nearby, app supports activity |
 | Universal Clipboard | macOS Sierra 10.12; Mac Pro 2013+, other Macs 2012+ | iOS 10+ / iPadOS | Same account, Wi-Fi, Bluetooth, Handoff; whole-file Mac-to-Mac copy needs High Sierra 10.13+ |
-| Universal Control | macOS Monterey 12.4; iMac 2017+, other Macs 2016+ except 13-inch MacBook Air 2017 | iPadOS 15.4+; iPad Pro all, iPad 6+, Air 3+, mini 5+ | Same account, Wi-Fi/Bluetooth/Handoff, 2FA, within 10 m, awake/unlocked |
+| Universal Control | macOS Monterey 12.4; iMac/iMac Pro 2017+, 27-inch Retina 5K iMac Late 2015, other Macs 2016+ except 13-inch MacBook Air 2017 | iPadOS 15.4+; iPad Pro all, iPad 6+, Air 3+, mini 5+ | Same account, Wi-Fi/Bluetooth/Handoff, 2FA, within 10 m, awake/unlocked |
 | Sidecar | macOS Catalina 10.15; MacBook Air 2018+, 27-inch 5K iMac Late 2015, other Macs 2016+ | iPadOS 13+; iPad Pro all, iPad 6+, Air 3+, mini 5+ | Same account; wireless needs Wi-Fi/Bluetooth/Handoff; USB needs trust |
 | Continuity Camera — webcam | macOS Ventura 13+; all Mac models | iOS 16+; iPhone XR+ | Same account, Wi-Fi/Bluetooth, proximity; wireless or trusted USB |
 | Continuity Camera — photo/scan | macOS Mojave 10.14+; MacBook 2015+, Mac Pro 2013+, other Macs 2012+ | iOS 12+; iPhone/iPad all models | Compatible app supports capture/scan |
 | iPhone Mirroring | macOS Sequoia 15+; Apple silicon or T2 Mac | iOS 18+ | Same account, Wi-Fi/Bluetooth, proximity, locked phone and feature eligibility |
 | AirPlay to Mac | macOS Monterey 12+; iMac Pro, Mac mini 2020+, other Macs 2018+ | iOS 14+ / iPadOS 14+ | Same network; AirPlay Receiver enabled; access policy and optional password |
-| Auto Unlock | macOS High Sierra 10.13+; MacBook Pro late 2013+, other Macs 2013+ | Apple Watch all models; watchOS 3+ | Same account, 2FA, Wi-Fi/Bluetooth, Watch passcode, worn/unlocked |
-| Instant Hotspot | OS X Yosemite 10.10+; MacBook 2015+, Mac Pro 2013+, other Macs 2012+ | iOS 8.1+ provider device | Provider needs activated carrier plan with Personal Hotspot |
+| Auto Unlock | macOS High Sierra 10.13+; Apple Watch Series 2 and earlier can use macOS Sierra 10.12+; MacBook Pro late 2013+, other Macs 2013+ | Apple Watch all models; watchOS 3+ | Same account, 2FA, Wi-Fi/Bluetooth, Watch passcode, worn/unlocked; administrator-password approval requires watchOS 6+ and macOS Catalina 10.15+ |
+| Instant Hotspot | OS X Yosemite 10.10+; MacBook 2015+, Mac Pro 2013+, other Macs 2012+ | iOS 8.1+ provider; iPhone 5+, iPad Pro all, iPad 4+, iPad Air all, iPad mini all | Provider needs activated carrier plan with Personal Hotspot |
 
 ## Feature contracts and edge behavior
 
@@ -43,6 +43,7 @@ The following is Apple's published minimum compatibility matrix, not a claim tha
 - The affordance appears at the Dock's right end when horizontal, or bottom when vertical. iPhone uses the App Switcher; iPad uses the Dock. `Command-Tab` can switch to the app carrying the activity.
 - Handoff is an app-published activity contract. `NSUserActivity.isEligibleForHandoff`, expiration and explicit handoff errors matter; a shared account alone does not make an unsupported app handoff-capable.
 - Measure publication, discovery, selection, continuation, expiry and failure separately.
+- FaceTime call handoff has a higher floor than generic Handoff: iOS/iPadOS 16+ and macOS Ventura 13+.
 
 ### Universal Clipboard
 - It behaves like ordinary copy/paste; it is not a dedicated persistent UI. Apple says copied content is available for a short time but does not publish a fixed duration.
@@ -50,27 +51,36 @@ The following is Apple's published minimum compatibility matrix, not a claim tha
 
 ### AirDrop
 - Transfers are encrypted. The recipient can accept or decline. Both Wi-Fi and Bluetooth must be enabled; normal published proximity is 10 m.
-- A transfer may continue over the internet after initiation if devices leave Bluetooth/Wi-Fi range. Do not model loss of proximity as unconditional cancellation.
+- A shared Wi-Fi access point is not required, but the Wi-Fi and Bluetooth radios must remain enabled. A transfer may continue over the internet after initiation if devices leave Bluetooth/Wi-Fi range. Do not model loss of proximity as unconditional cancellation.
 - Since macOS 26.2, a sender who is not in the receiver's contacts may need an AirDrop code. Successful approval remembers the person for 30 days; the receiver can revoke early with **Forget This Person** in Contacts > Other Known.
 - Devices using the same Apple Account automatically accept and save. For other senders, item type and receiving app determine the destination; when AirDrop is open in Finder, its accept/decline prompt appears in Finder rather than Notification Center.
 - Apple positions AirDrop for small selections. Use sync/iCloud for large or recurring collections. A macOS 27 review reports faster multi-image transfers, but publishes no controlled throughput figures.
 
 ### Universal Control
 - Topology: one Mac plus up to two other nearby Mac/iPad devices. Every device keeps its own screen and apps; the pointer and keyboard move across boundaries and drag/drop can cross devices.
-- Establishment requires eligible devices to be awake and unlocked. Published requirements include the same Apple Account, Wi-Fi, Bluetooth, Handoff, two-factor authentication and proximity.
+- Establishment requires eligible devices to be awake and unlocked. Published requirements include the same Apple Account, Wi-Fi, Bluetooth, Handoff, two-factor authentication and proximity. The supported Mac list includes the 27-inch Retina 5K iMac (Late 2015), a specific exception worth preserving.
 - Keep three Advanced settings distinct: allow pointer/keyboard sharing, push through the display edge, and automatic reconnect. Sleep and explicit disconnect are lifecycle transitions, not cosmetic state.
 
 ### Sidecar
 - Sidecar uses the iPad as an extended or mirrored Mac display. Universal Control leaves native iPad apps running on the iPad while sharing Mac input.
 - macOS 27 with iPadOS 27 adds expanded direct finger interaction with Mac windows and menus on the iPad. This is a versioned input change; older Sidecar screenshots do not demonstrate it.
-- Apple's TN3212 says gesture recognizers are the supported way to receive Sidecar touch. Code based on tracking loops or `mouseDown` / `mouseDragged` / `mouseUp` must be reviewed; do not assume touch is always a synthesized mouse click.
+- Apple's TN3212 says gesture recognizers are the only way to receive direct Sidecar touch. AppKit does not send those touches through the responder chain, local/global event monitors, `NSApp` or `sendEvent`; keyboard and scroll-wheel paths remain separate.
+- AppKit gathers candidate recognizers from the topmost hit-tested sibling up to the window at touch-began. A transparent overlay can block an underlying recognizer. Custom recognizers must handle cancellation and reach `ended`, `failed` or `cancelled`; a recognizer left active can block later activation. Recognizers that should yield to scrolling must opt into scroll cancellation.
+- When a touch-capable Sidecar is connected, the macOS 27 touch-capability query may report true for all displays, not just the Sidecar display. For non-touch-native third-party frameworks, AppKit can emulate mouse input from tap/pan/long-press/pinch/rotation; `NSIsTouchNative` disables that emulation.
 - Wireless and USB have different requirements. USB trust prompts, charging, wireless radio state, Pencil, touch and mirroring must be tested as separate axes.
 
 ### iPhone Mirroring
 - The iPhone must be nearby and locked; both devices need Wi-Fi/Bluetooth and the same Apple Account. Published proximity is 10 m. General Mirroring eligibility and resizing have different OS/model requirements.
 - macOS 27 supports resizing the Mirroring window for eligible iOS 27 devices/apps. Some apps reflow into wider layouts; others scale. Per-app sizes can persist. Test **iPhone Size**, **Actual Size**, and zoom/reset actions separately.
 - Apple's current guide says resizing is not supported on iPhone 11, 12, 13 (any model) or iPhone SE (2nd/3rd generation); on those models the resize cursor scales the window rather than reflowing the app.
+- **Developer contract (TN3210):** trackpad/mouse input maps to iPad-style indirect events (`UIEvent.EventType.scroll` and `.transform`). Trackpad/Magic Mouse scroll is continuous; a physical scroll-wheel mouse is discrete. UIKit apps should support indirect input and use the built-in pinch, rotation and pan recognizers with `allowedScrollTypesMask` as needed.
+- Custom sheets/popovers must dismiss with trackpad and wheel scrolling; prefer system `UISheetPresentationController` / SwiftUI `sheet`. Games should use Game Controller / `GCMouse` for pointer input rather than assuming responder delivery.
+- Face ID/Touch ID sensors on the iPhone are not accessible from the Mac Mirroring session. Apps that require biometric-gated actions should support companion authentication or an explicit fallback. Supported apps can drag/drop files, photos and videos between Mac and iPhone.
+- iOS 27 scenes must adapt to resizable bounds. Avoid fixed orientation assumptions and `UIScreen.main` as a proxy for the active scene display; use scene/window geometry and traits.
 - Camera and microphone are not exposed through Mirroring. Continuity Camera and AirPlay are unavailable on the Mac while Mirroring is active. Streaming-provider DRM policy can separately affect playback.
+- Multiple iPhones can be configured for one Mac, but only one can be connected at a time. Initial setup includes **Ask Every Time** or **Authenticate Automatically**; Trust This Computer/Allow accessory prompts and notification opt-in are separate decisions.
+- Mirrored notifications can continue to appear when the iPhone is no longer nearby if it remains powered on. Interactive Mirroring itself still needs the nearby, locked phone. Live Activities appear in the Mac menu bar and can open the related mirrored app.
+- Region availability is a separate gate: Apple's current guide says Mirroring is unavailable in the European Union at publication time. A VPN that blocks local networking can also interfere; recheck regional policy at implementation time.
 
 ### Continuity Camera and AirPlay
 - Continuity Camera includes at least two workflows: live webcam/microphone selection and app-initiated photo/scan insertion. Keep their permission, UI, lifecycle and compatibility gates distinct.
@@ -85,7 +95,7 @@ The following is Apple's published minimum compatibility matrix, not a claim tha
 - Collaboration permissions are separate: **Only Invited People** vs **Anyone with the Link**, **Can View Only** vs **Can Make Changes**, and whether participants can invite others. Stopping sharing revokes access to the shared source; an independently copied file can remain.
 
 ### Auto Unlock and Instant Hotspot
-- Auto Unlock is a convenience path requiring a compatible Mac, the same Apple Account with 2FA, Wi-Fi/Bluetooth, a Watch passcode and a Watch that is worn and unlocked. It is not a substitute for local account security or FileVault.
+- Auto Unlock is a convenience path requiring a compatible Mac, the same Apple Account with 2FA, Wi-Fi/Bluetooth, a Watch passcode and a Watch that is worn and unlocked. Apple Watch Series 2 and earlier can use macOS Sierra 10.12+; administrator-password approval additionally requires watchOS 6+ and macOS Catalina 10.15+. It is not a substitute for local account security or FileVault.
 - Instant Hotspot removes manual password entry only for an eligible provider device. It does not bypass the cellular carrier-plan requirement for Personal Hotspot.
 
 ## macOS 27 deltas versus inherited behavior
@@ -116,7 +126,7 @@ These are **reference links**, not calibrated 26B131 screenshots. Release scope 
 
 Do not quote AirDrop speed from a review as a number. For a reproducible benchmark, fix both device models, OS builds, radio/network topology, distance, battery state, file count, aggregate bytes and payload types. Run repeated trials for local-range and internet-continuation cases; report median, p95, throughput, failures and retries. For Sidecar and Mirroring, capture window geometry, scale, input traces, frame pacing, reconnection and app layout at each supported orientation.
 
-**Current execution:** 66 proposed fixtures; 0 reference captures, 0 target captures, 0 measured values and 0 accepted. The fixture set is a test contract, not evidence that behaviors were run on a Mac.
+**Current execution:** 84 proposed fixtures; 0 reference captures, 0 target captures, 0 measured values and 0 accepted. The fixture set is a test contract, not evidence that behaviors were run on a Mac.
 
 ## Linux translation boundary
 
@@ -124,7 +134,8 @@ Reproduce user-visible concepts only where a local Linux mechanism supports them
 
 ## Evidence and limitations
 
-- Apple Support and Developer documentation are primary for published requirements and APIs. Search-indexed pages are labeled `INDEXED` in the source directory where full text was not opened.
+- Apple Support and Developer documentation are primary for published requirements and APIs, including [TN3210 for iPhone Mirroring](https://developer.apple.com/documentation/technotes/tn3210-optimizing-your-app-for-iphone-mirroring), [TN3212 for Sidecar touch](https://developer.apple.com/documentation/technotes/tn3212-adopting-gesture-recognizers-for-sidecar-touch-support), and [iOS 27 release notes](https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27-release-notes). Search-indexed pages are labeled `INDEXED` in the source directory where full text was not opened.
 - Independent reviews are used only for qualitative release-era observations; they do not establish exact 27.2.1 geometry, protocol internals or reproducible benchmark values.
 - The image registry distinguishes official marketing/support images from macOS 27 release-era editorial screenshots. None is calibrated to build `26B131`.
+- Three new developer sources were added for TN3210, iOS 27 release notes and WWDC26 app adaptivity. Early iOS 27 resize regressions are retained as point-release QA history, not asserted as current 27.2.1 bugs.
 - No native Mac, independent reviewer or connected D_AI mission runtime was available for this batch. All empirical acceptance remains `OPEN`.
