@@ -20,3 +20,12 @@ Scope: WWDC25 design intent, current public API and HIG, not a capture of 26B131
 | Budget | Group rendering where possible and limit effect count; no universal numerical resource budget is published. `visual.l07b-group-budget` |
 
 Keep content and functional navigation separate, preserve independent input targets when material shapes merge, and use a legible non-glass fallback when a host cannot supply the backdrop. These are independent implementation decisions. See [measurement fixtures](../22_MEASUREMENTS/visual-system.md#l07b--material-fixtures-not-run).
+
+## G27-01 — Golden Gate experience contracts
+
+- `g27.diffusion`: The 27-family design increases diffusion for visually complex backgrounds and adds edge darkening and stronger specular highlights.
+- `g27.preference`: The 27-family material preference spans clearer to tinted appearances; accessibility preferences can change material rendering. Exact slider transfer and per-surface scope remain unmeasured.
+
+Independent implementation boundary: Do not reduce glass to one opacity/blur CSS rule. Candidate pipeline: bounded backdrop sample → diffusion → tint → edge/specular treatment → legible foreground; preserve focus and hit targets separately. Earlier appearance guidance about icon-specific settings is not a universal custom-view API contract. Measure each actual surface and preference combination before assigning values.
+
+[Experience work plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.
