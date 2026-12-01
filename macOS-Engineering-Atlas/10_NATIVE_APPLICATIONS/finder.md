@@ -60,3 +60,14 @@ Separate local availability, synchronization, retention preference and error sta
 - `finder.l08c-status-ready`: Downloaded indicates synchronized local availability; cloud-only items require connectivity or a download.
 
 Independent Linux proposal: never infer successful remote upload from local availability; distinguish local eviction from synchronized removal. Require explicit confirmation for a move out of a synchronized namespace. Preserve pending local changes when offline or quota-blocked; actual provider conflict resolution remains unspecified. Expose status text to assistive technology rather than relying on icon color. See [cloud fixtures](../25_TEST_SCENARIOS/finder-l08.md#l08c--cloud-fixtures-not-run).
+
+## G27-08 — Finder workflow contracts (partial)
+
+- `g27-08.path-navigation`: Path bar folder controls expose subfolders and a contextual pathname-copy command.
+- `g27-08.sidebar-bookmarks`: Folder or disk favorites can be dragged in; files and applications use Command-drag. Removing a favorite removes the reference, not the original object.
+- `g27-08.sidebar-layout`: Sidebar width, order, visibility and section expansion can be changed independently; the Show Sidebar command may require enabling the toolbar first.
+- `g27-08.toolbar-coupling`: Hiding the toolbar hides the sidebar as well and relocates the status bar to the window top.
+
+Independent Linux candidate: Keep location, per-location view settings, toolbar/sidebar visibility, section collapse and favorites distinct. Adding or removing shortcuts does not mutate the target file. A path-bar command operates on its own ancestor, not the selection. Capture precise geometry, transition timing and focus on Mac.
+
+[Cross-component workflows and fixtures](../G27_08_FINDER_WORKFLOWS.md). No reference-build capture.

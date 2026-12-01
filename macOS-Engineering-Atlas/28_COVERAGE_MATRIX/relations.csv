@@ -189,6 +189,10 @@ app.finder,finder.l08c-status-ready,finder
 app.finder,finder.smart-folders,finder
 app.finder,finder.views,finder
 app.finder,fs.tags,fs
+app.finder,g27-08.path-navigation,g27-08
+app.finder,g27-08.sidebar-bookmarks,g27-08
+app.finder,g27-08.sidebar-layout,g27-08
+app.finder,g27-08.toolbar-coupling,g27-08
 app.finder,lineage.finder-favorites,lineage
 app.finder,lineage.finder-tabs-tags,lineage
 app.font-book,app.feature.font-book,app
@@ -743,6 +747,8 @@ fs.bundles,fs.bundle,fs
 fs.bundles,fs.filemanager,fs
 fs.conflicts,fs.filemanager,fs
 fs.conflicts,fs.tags,fs
+fs.conflicts,g27-08.gio-backup,g27-08
+fs.conflicts,g27-08.gio-etag,g27-08
 fs.copy,fs.filemanager,fs
 fs.copy,fs.trash,fs
 fs.dmg,fs.apfs,fs
@@ -757,6 +763,7 @@ fs.file-previews,fs.previewpane,fs
 fs.file-previews,fs.quickactions,fs
 fs.finder-search,finder.views,finder
 fs.finder-search,fs.metadataquery,fs
+fs.finder-search,g27-08.scope-preference,g27-08
 fs.finder-search,spotlight.actions,spotlight
 fs.hierarchy,fs.filemanager,fs
 fs.hierarchy,fs.hierarchy,fs
@@ -766,6 +773,7 @@ fs.metadata,finder.views,finder
 fs.metadata,fs.previewpane,fs
 fs.move,fs.filemanager,fs
 fs.move,fs.hierarchy,fs
+fs.move,g27-08.gio-fallback,g27-08
 fs.packages,fs.bundle,fs
 fs.packages,fs.hierarchy,fs
 fs.permissions,fs.hierarchy,fs
@@ -774,6 +782,8 @@ fs.pkg,fs.bundle,fs
 fs.pkg,fs.storage,fs
 fs.quick-look,fs.quickactions,fs
 fs.quick-look,fs.quicklook,fs
+fs.quick-look,g27-08.dismiss,g27-08
+fs.quick-look,g27-08.multi-selection-order,g27-08
 fs.recovery,fs.external,fs
 fs.recovery,fs.timemachine,fs
 fs.snapshots,fs.apfs,fs
@@ -783,6 +793,8 @@ fs.spotlight-indexing,spotlight.actions,spotlight
 fs.symbolic-links,fs.filemanager,fs
 fs.tags,finder.views,finder
 fs.tags,fs.tags,fs
+fs.tags,g27-08.folder-tint,g27-08
+fs.tags,g27-08.list-tag-edit,g27-08
 fs.trash,fs.findersettings,fs
 fs.trash,fs.storage,fs
 fs.trash,fs.trash,fs

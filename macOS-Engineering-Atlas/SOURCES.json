@@ -3841,6 +3841,60 @@
       "url": "https://lucide.dev/license/",
       "version_scope": "Direct lines 75–92; ISC and listed Feather MIT notices",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.sidebar",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl83c9e8b8/27/mac/27",
+      "version_scope": "27 family; direct lines 219–251",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.toolbar",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp3011/27/mac/27",
+      "version_scope": "27 family; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.settings",
+      "url": "https://support.apple.com/en-by/guide/mac-help/mchlp2803/27/mac/27",
+      "version_scope": "27 family; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.quicklook",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh14119/27/mac/27",
+      "version_scope": "27 family; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.path",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp1774/27/mac/27",
+      "version_scope": "27 family; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.tags",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchlp15236/27/mac/27",
+      "version_scope": "27 family; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.move",
+      "url": "https://docs.gtk.org/gio/method.File.move.html",
+      "version_scope": "GIO 2.91.0 direct lines 35–47,100–104; Linux API only",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.replace",
+      "url": "https://docs.gtk.org/gio/method.File.replace.html",
+      "version_scope": "GIO direct lines 34–44; Linux API only",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-08-source.trash",
+      "url": "https://docs.gtk.org/gio/method.File.trash.html",
+      "version_scope": "GIO direct; mount support conditional; Linux API only",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -13585,6 +13639,114 @@
       ],
       "locator": "75–92",
       "statement": "Lucide license page specifies ISC and identifies Feather-derived icons subject to MIT notices; it is a candidate independent glyph source, not SF Symbols equivalence."
+    },
+    {
+      "id": "g27-08.sidebar-layout",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.sidebar"
+      ],
+      "locator": "224–236",
+      "statement": "Sidebar width, order, visibility and section expansion can be changed independently; the Show Sidebar command may require enabling the toolbar first."
+    },
+    {
+      "id": "g27-08.sidebar-bookmarks",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.sidebar"
+      ],
+      "locator": "237–251",
+      "statement": "Folder or disk favorites can be dragged in; files and applications use Command-drag. Removing a favorite removes the reference, not the original object."
+    },
+    {
+      "id": "g27-08.toolbar-coupling",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.toolbar"
+      ],
+      "locator": "Indexed Customize toolbar",
+      "statement": "Hiding the toolbar hides the sidebar as well and relocates the status bar to the window top."
+    },
+    {
+      "id": "g27-08.path-navigation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.path"
+      ],
+      "locator": "Indexed path bar instructions",
+      "statement": "Path bar folder controls expose subfolders and a contextual pathname-copy command."
+    },
+    {
+      "id": "g27-08.scope-preference",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.settings"
+      ],
+      "locator": "Indexed When performing a search",
+      "statement": "The default search scope can be the Mac, current folder or the most recently used scope."
+    },
+    {
+      "id": "g27-08.folder-tint",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.settings"
+      ],
+      "locator": "Indexed Tint folders based on tags",
+      "statement": "Finder documents an optional tag-based folder tint."
+    },
+    {
+      "id": "g27-08.list-tag-edit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.tags"
+      ],
+      "locator": "Indexed list view instructions",
+      "statement": "Tags can be edited through a displayed Tags column in list view; files and folders can have multiple tags."
+    },
+    {
+      "id": "g27-08.multi-selection-order",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.quicklook"
+      ],
+      "locator": "Indexed multi-item instructions",
+      "statement": "For multiple selected items the last selected item is shown first; Command-Return opens an index grid."
+    },
+    {
+      "id": "g27-08.dismiss",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-08-source.quicklook"
+      ],
+      "locator": "Indexed closing instructions",
+      "statement": "Space or the window close control dismisses Quick Look."
+    },
+    {
+      "id": "g27-08.gio-fallback",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-08-source.move"
+      ],
+      "locator": "37–47",
+      "statement": "GIO move uses native operations when supported, otherwise may copy and delete; its fallback does not handle directory moves. Cancellation, destination-exists and directory-merge errors are distinct."
+    },
+    {
+      "id": "g27-08.gio-etag",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-08-source.replace"
+      ],
+      "locator": "38–44",
+      "statement": "GIO replace supports an expected ETag and may reject stale content; local safe replacement may use a temporary file and rename, but atomicity is not universal."
+    },
+    {
+      "id": "g27-08.gio-backup",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-08-source.replace"
+      ],
+      "locator": "43–44",
+      "statement": "A requested backup can fail separately; invalid names and non-regular targets have distinct errors. The candidate must not silently retry without backup."
     }
   ]
 }

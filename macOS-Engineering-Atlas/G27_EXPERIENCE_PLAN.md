@@ -60,3 +60,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-07 typography, assets and display handoff
 
 [Typography and display contracts](G27_07_TYPOGRAPHY_DISPLAY.md) · [published text styles](23_DESIGN_TOKENS/g27-published-text-styles.json). Apple HIG values are authoring guidance, not measured shell-specific typography. Select and pin licensed independent assets after visual and shaping tests; preserve text scaling, display scale and locale as independent settings. Runtime metrics still require paired capture.
+
+## G27-08 Finder handoff
+
+[File workflows and implementation contracts](G27_08_FINDER_WORKFLOWS.md). Preserve prior L08a–c Finder evidence. Separate navigation, projection, preview, index and file mutation. Test GIO/GVfs capability per mount, not by OS name. No Apple file-provider or private Finder compatibility implied.
