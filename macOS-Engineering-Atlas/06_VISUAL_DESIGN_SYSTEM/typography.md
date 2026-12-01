@@ -13,3 +13,12 @@
 | 30–32 | confidence, unknowns, limitations | `VERIFIED_OFFICIAL` لأحجام Apple الموصى بها وأسماء واجهات الأدوار. قيم التشغيل الفعلية على `26B131` غير مقيسة. / Recommended sizes and role APIs are sourced; runtime values are unmeasured. |
 
 **الأدلة / Evidence:** `visual.macos-fonts`, `visual.macos-text-size`, `visual.font-variants`, `visual.font-metrics`, `visual.variable-fonts`, `visual.dynamic-type-scope`. [سجل الأدلة / Registry](../SOURCES.json).
+## G27-07 — Typography, assets and scale (partial)
+
+- `g27-07.inter-license`: Inter is distributed under OFL 1.1 with a reserved font name; exact release notices must accompany redistribution.
+- `g27-07.noto-license`: Noto Arabic project declares OFL 1.1; verify exact selected font artifact and notices.
+- `g27-07.style-table`: Apple publishes 11 macOS text styles with size, weight, leading and emphasis; these are design specifications, not sampled stock-shell metrics.
+
+Independent Linux candidate: Map roles to measured metrics rather than copying names. Inter and Noto Sans Arabic are candidate licensed substitutes, not identical to SF. Separate text-size preference from display scale; macOS HIG does not identify Dynamic Type as a Mac system feature.
+
+[Typography and display handoff](../G27_07_TYPOGRAPHY_DISPLAY.md). No reference-build measurements.
