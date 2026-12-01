@@ -244,3 +244,7 @@ PR #58 merged at 8e0160ce2d6ba61672da7a9e8362759ac054678d after Verify Media 467
 ## G27-16 — Scoped native inventory (partial)
 
 PR #59 merged at a81c44a1ca1250958f46b7a793361a8a53a879bd after Verify Media 46735339238 success. 12 application records added to canonical catalog (390 total), 12 scoped claims and source records, Stickies gallery selector mapped, queues and typed evidence migrated. Five current-guide entries, five optional apps and two legacy profiles; AirPort discontinued after macOS 26, Intel Boot Camp not mandatory. Direct Apple page fetch failures; indexed official snippets only. All acceptance OPEN; no new resolved gallery images, native capture or independent review. CI pending.
+
+## G27-17 — Control microstates (partial)
+
+PR #60 merged at 13515df756841f047e32db72b2dff6b535cf6246 after Verify Media 46751484409 success. 14 new scoped claims and sources, 24 relations, 16 component records, 38 proposed fixtures for 16 existing controls, six synthetic tests. Registry 712 sources / 1171 claims / 1325 relations; federated source directory 89. Apple indexed API/HIG excerpts checked; not direct native observation. No new image binary, host tests, independent review or D_AI runtime. CI pending.
