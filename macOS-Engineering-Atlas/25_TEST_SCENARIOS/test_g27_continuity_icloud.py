@@ -16,14 +16,14 @@ class ContinuityICloudContracts(unittest.TestCase):
         directory_ids = {x["id"] for x in directory["sources"]}
         new_sources = [x for x in sources["sources"] if x["id"].startswith("g27-22.")]
         new_claims = [x for x in sources["claims"] if x["id"].startswith("g27-22.")]
-        self.assertEqual(len(new_sources), 23)
-        self.assertEqual(len(new_claims), 25)
+        self.assertEqual(len(new_sources), 26)
+        self.assertEqual(len(new_claims), 51)
         self.assertTrue({x["id"] for x in new_sources} <= directory_ids)
         for claim in new_claims:
             self.assertTrue(claim["sources"])
             self.assertTrue(set(claim["sources"]) <= source_ids)
             self.assertIn(claim["status"], {"VERIFIED_OFFICIAL", "SUPPORTED_SECONDARY"})
-        self.assertEqual(len(directory["sources"]), 204)
+        self.assertEqual(len(directory["sources"]), 207)
 
     def test_typed_claims_and_component_relations(self):
         typed = load("21_EVIDENCE_LIBRARY/g27-typed-evidence.json")
@@ -33,7 +33,7 @@ class ContinuityICloudContracts(unittest.TestCase):
         with (ROOT / "28_COVERAGE_MATRIX/relations.csv").open(encoding="utf-8") as f:
             relations = {(r["source_component"], r["target_claim"], r["target_family"]) for r in __import__("csv").DictReader(f)}
         new_claims = [x for x in typed["claims"] if x["id"].startswith("g27-22.")]
-        self.assertEqual(len(new_claims), 25)
+        self.assertEqual(len(new_claims), 51)
         source_ids = {x["id"] for x in load("21_EVIDENCE_LIBRARY/g27-source-directory.json")["sources"]}
         for claim in new_claims:
             self.assertIn(claim["source_id"], source_ids)
@@ -43,7 +43,7 @@ class ContinuityICloudContracts(unittest.TestCase):
                 self.assertIn((component, claim["id"], "g27-22"), relations)
                 text = (ROOT / catalog[component]).read_text(encoding="utf-8")
                 self.assertIn(claim["id"], text)
-        self.assertEqual(graph["stats"]["sources"], 204)
+        self.assertEqual(graph["stats"]["sources"], 207)
 
     def test_visual_reference_provenance(self):
         contract = load("23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json")
@@ -63,8 +63,8 @@ class ContinuityICloudContracts(unittest.TestCase):
 
     def test_fixture_count_and_no_fabricated_measurements(self):
         contract = load("23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json")
-        self.assertEqual(len(contract["fixtures"]), 66)
-        self.assertEqual(contract["stats"]["fixtures"], 66)
+        self.assertEqual(len(contract["fixtures"]), 84)
+        self.assertEqual(contract["stats"]["fixtures"], 84)
         self.assertEqual(contract["stats"]["reference_capture_executed"], 0)
         self.assertEqual(contract["stats"]["target_capture_executed"], 0)
         self.assertEqual(contract["stats"]["accepted"], 0)
