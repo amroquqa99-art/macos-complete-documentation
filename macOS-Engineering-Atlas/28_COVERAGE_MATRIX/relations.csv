@@ -858,6 +858,8 @@ input.gesture-thresholds,motion.drag-gesture,motion
 input.haptic-feedback,input.haptics-api,input
 input.haptic-feedback,input.trackpad-settings,input
 input.input-sources,input.input-source-switch,input
+input.keyboard,g27-06.gtk-ime,g27-06
+input.keyboard,g27-06.gtk-routing,g27-06
 input.keyboard,input.devices,input
 input.keyboard,input.key-routing,input
 input.keyboard-shortcuts,app.feature.shortcut-conflicts,app
@@ -886,6 +888,7 @@ input.trackpad,g27-03.space-swipe,g27-03
 input.trackpad,input.trackpad-settings,input
 input.voice-control,input.voice-mode,input
 motion.app-launch-bounce,dock.presentation,dock
+motion.button-feedback,g27-06.button-role,g27-06
 motion.button-feedback,g27.interactive-glass,g27
 motion.button-feedback,motion.guidance,motion
 motion.button-feedback,motion.highlight,motion
@@ -999,6 +1002,7 @@ shell.application-launcher,windows.spaces-routing,windows
 shell.application-menus,g27-02.glyph-restraint,g27-02
 shell.application-menus,shell.app-main-menu,shell
 shell.application-menus,windows.app-and-window-identity,windows
+shell.context-menus,g27-06.context-role,g27-06
 shell.context-menus,shell.context-menu-event,shell
 shell.control-center,g27-02.edit-layout,g27-02
 shell.control-center,g27-02.privacy-indicators,g27-02
@@ -1150,10 +1154,14 @@ window.lifecycle,windows.commands,windows
 window.lifecycle,windows.last-close-policy,windows
 window.minimize,dock.presentation,dock
 window.minimize,windows.commands,windows
+window.modal-windows,g27-06.adw-close,g27-06
+window.modal-windows,g27-06.alert-accessory,g27-06
 window.modal-windows,windows.modal-loop,windows
 window.multiple-displays,dock.display-availability,dock
 window.multiple-displays,windows.display-work-area,windows
 window.multiple-displays,windows.split-setup,windows
+window.popovers,g27-06.popover-draft,g27-06
+window.popovers,g27-06.qt-popup,g27-06
 window.popovers,windows.popover-anchor,windows
 window.resize,windows.l06-content-increments,windows
 window.resize,windows.l06-content-ratio,windows
@@ -1168,6 +1176,7 @@ window.restoration,g27.restore-error,g27
 window.restoration,g27.restore-state,g27
 window.restoration,windows.restore-identity,windows
 window.shadow,windows.shadow-toggle,windows
+window.sheets,g27-06.sheet-card,g27-06
 window.sheets,windows.sheet-queue,windows
 window.split-view,windows.split-detach,windows
 window.split-view,windows.split-setup,windows
@@ -1179,6 +1188,9 @@ window.title-bar,g27-02.double-click,g27-02
 window.title-bar,g27-02.minimize-destination,g27-02
 window.title-bar,windows.title-bar-actions,windows
 window.title-bar,windows.title-visibility,windows
+window.toolbar,g27-06.search-history,g27-06
+window.toolbar,g27-06.search-overflow,g27-06
+window.toolbar,g27-06.search-placement,g27-06
 window.toolbar,g27.hard-edge,g27
 window.toolbar,g27.scroll-edge,g27
 window.toolbar,g27.sidebar,g27
