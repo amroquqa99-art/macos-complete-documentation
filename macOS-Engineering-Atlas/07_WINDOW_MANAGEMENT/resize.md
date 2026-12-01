@@ -27,3 +27,12 @@ Public API contracts, not a measured 26B131 implementation. / عقود واجه�
 **Unknown:** mixed content-ratio/frame-increments or content-increments/frame-ratio precedence, step origin and rounding, pixel snapping across mixed-DPI outputs, edge magnetism thresholds, callback count/order relative to compositor commits, cancellation and accessibility deltas. Do not extrapolate a total priority order from the two documented pairwise rules.
 
 [Executable independent policy model](../26_INTERACTIVE_EXAMPLES/resize_policy.py) · [Contract tests](../25_TEST_SCENARIOS/test_resize_policy.py) · [Reference fixtures](../25_TEST_SCENARIOS/window-management.md#l06--resize-policy-fixtures).
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.toolbar-overflow`: macOS automatically moves toolbar items that no longer fit into system overflow. Do not add a manual overflow menu; preserve essential leading/trailing items and test resize thresholds and customization.
+- `g27-19.window-titlebar-api`: AppKit exposes standard close/minimize/zoom/full-screen buttons, title visibility, titlebar accessories and window frame coordinates. The frame includes the titlebar; standardWindowButton may return nil for unsupported button types.
+- `g27-19.sidebar-sizing-behavior`: macOS sidebars have small, medium and large sizes affecting row height, text and glyph size; users can change sidebar icon size in General settings. Sidebars may collapse as windows shrink; do not place critical actions at the bottom.
+- `g27-19.toolbar-item-groups`: NSToolbarItemGroup subitems are attached and dragged as a single item; the system adapts presentation to available space/settings, and a subitem action takes precedence over the group action.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.

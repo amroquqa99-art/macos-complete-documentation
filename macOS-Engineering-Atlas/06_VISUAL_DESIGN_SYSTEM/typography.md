@@ -30,3 +30,9 @@ Independent Linux candidate: Map roles to measured metrics rather than copying n
 - `g27-18.catalog-license`: The catalog README badges claim MIT code and CC BY 4.0 docs, while LICENSE names ORA 2.3 and NOTICE names ORA 1.0. Do not ingest, train on, mirror or reuse the repository until its maintainer resolves the conflicting terms.
 
 [Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.sidebar-sizing-behavior`: macOS sidebars have small, medium and large sizes affecting row height, text and glyph size; users can change sidebar icon size in General settings. Sidebars may collapse as windows shrink; do not place critical actions at the bottom.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.

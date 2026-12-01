@@ -1121,6 +1121,150 @@
       "notes": "Editorial review with dedicated design, icons, transparency, toolbars, sidebars and corner-radius sections.",
       "accessed": "2026-12-01",
       "scope": "indexed review; exact point build not established"
+    },
+    {
+      "id": "g27-19.wwdc26-102",
+      "type": "official",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/102/",
+      "access": "INDEXED",
+      "notes": "Platforms State of the Union transcript at 22:43–24:18: Liquid Glass diffusion, darkened edge, brighter specular highlights, user slider, accessibility, Show Borders, edge-to-edge sidebars, accent-colored icons, tighter window corners and automatic scroll-edge toolbar effect.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27; WWDC26; transcript indexed; no local capture"
+    },
+    {
+      "id": "g27-19.hig-toolbars",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/toolbars.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Full HIG Markdown retrieved: toolbar anatomy, item groupings, automatic overflow, customization, menu-bar parity, no bezel, title length and scroll-edge guidance.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG; current 2026-12-01"
+    },
+    {
+      "id": "g27-19.hig-sidebars",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sidebars.md",
+      "access": "DIRECT_TEXT",
+      "notes": "Full HIG Markdown retrieved: sidebar hierarchy, accent color, size variants, hide/show, resize behavior, background extension and macOS-specific guidance.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG; current 2026-12-01"
+    },
+    {
+      "id": "g27-19.hig-scroll-views",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/scroll-views",
+      "access": "INDEXED",
+      "notes": "HIG describes automatic, hard and soft scroll-edge effects; automatic preferred; only for floating UI above scroll content; one per view.",
+      "accessed": "2026-12-01",
+      "scope": "rolling HIG; exact visual values unmeasured"
+    },
+    {
+      "id": "g27-19.nswindow",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow",
+      "access": "INDEXED",
+      "notes": "NSWindow frame is in screen coordinates and includes titlebar; title, title visibility, toolbar style, titlebar separator, accessory controllers and window button APIs.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs; not runtime verified"
+    },
+    {
+      "id": "g27-19.toolbar-style",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/toolbarstyle-swift.enum/unified",
+      "access": "INDEXED",
+      "notes": "ToolbarStyle cases include automatic, unified, expanded, preference and unifiedCompact; unified places toolbar next to title; expanded below title; unifiedCompact reduces margins.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs; no measured dimensions"
+    },
+    {
+      "id": "g27-19.titlebar-separator",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/titlebarseparatorstyle",
+      "access": "INDEXED",
+      "notes": "titlebarSeparatorStyle defaults to automatic; setting it overrides any preference from NSSplitViewItem.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-19.standard-window-button",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/standardwindowbutton%28_%3Afor%3A%29",
+      "access": "INDEXED",
+      "notes": "Returns standard window button sized for a style mask; returns nil if unsupported; caller adds it to view hierarchy and sets target when creating one.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs; avoid fabricated traffic-light geometry"
+    },
+    {
+      "id": "g27-19.titlebar-direction",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nswindow/windowtitlebarlayoutdirection",
+      "access": "INDEXED",
+      "notes": "Window titlebar layout direction includes standard buttons and title; generally RTL when primary system language is RTL, even if app is not localized.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs; important RTL fixture"
+    },
+    {
+      "id": "g27-19.splitview-fullheight",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nssplitviewitem/allowsfullheightlayout",
+      "access": "INDEXED",
+      "notes": "allowsFullHeightLayout defaults true and applies only to sidebar and inspector split-view items.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-19.nstoolbar",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nstoolbar/",
+      "access": "INDEXED",
+      "notes": "Toolbar API exposes customization, item ordering, visible items, centered item identifiers and display mode.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-19.toolbar-item-group",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nstoolbaritemgroup",
+      "access": "INDEXED",
+      "notes": "Toolbar item group subitems are attached and dragged together; system presentation responds to available space and settings; subitem action takes precedence over group action.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-19.background-extension",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsbackgroundextensionview",
+      "access": "INDEXED",
+      "notes": "NSBackgroundExtensionView extends content under titlebar/sidebar/inspector beyond safe area, modifying edge content to fill the container.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-19.scroll-edge-style",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsscrolledgeeffectstyle",
+      "access": "INDEXED",
+      "notes": "NSScrollEdgeEffectStyle exposes automatic, hard and soft edge styles.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-19.titlebar-accessory",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nstitlebaraccessoryviewcontroller",
+      "access": "INDEXED",
+      "notes": "Titlebar accessories expose layout attribute, full-screen minimum height, appearance callbacks and preferred scroll-edge effect style.",
+      "accessed": "2026-12-01",
+      "scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-19.adopting-liquid-glass",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass",
+      "access": "INDEXED",
+      "notes": "Apple technical overview describes navigation as a functional layer, sidebars/inspectors above content, background extension, split views and safe-area compatibility.",
+      "accessed": "2026-12-01",
+      "scope": "rolling technical overview; platform-specific details must be separated"
     }
   ]
 }

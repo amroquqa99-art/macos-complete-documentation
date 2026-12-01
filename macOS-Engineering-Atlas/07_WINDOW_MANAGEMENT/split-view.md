@@ -11,3 +11,12 @@
 | 24–25: implementation | نمذج الزوج وهوية كل نافذة ودور كل جهة. تَحقق من الطرفين قبل إنشاء workspace، وانتظر تأكيد نتيجة الفك. / Track pair and window IDs separately; validate both candidates and confirm detach outcomes. |
 | 26–29: evidence, tests, acceptance, sources | `windows.split-setup`, `windows.split-detach`، [نموذج الفك](../24_STATE_MACHINES/split-view.json)، [اختبار عملي](../25_TEST_SCENARIOS/window-management.md). / Check each side can detach with the other remaining full screen. |
 | 30–32: confidence, unknowns, limits | النتائج من الدليل الرسمي؛ النموذج Endpoint abstraction `INFERRED`. هوية Space بعد الفك وتوقيت نقل التركيز غير مثبتين. / Endpoint model is inferred; Space identity and focus timing are unverified. |
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.sidebar-edge-accent`: macOS 27 sidebars expand to window edges while refracting app content and wallpaper; sidebar icons regain the app accent color to clarify the key window, with per-item tint support in List and Label APIs.
+- `g27-19.sidebar-sizing-behavior`: macOS sidebars have small, medium and large sizes affecting row height, text and glyph size; users can change sidebar icon size in General settings. Sidebars may collapse as windows shrink; do not place critical actions at the bottom.
+- `g27-19.sidebar-background-extension`: Sidebars can float in the Liquid Glass layer while visually rich content extends underneath. NSBackgroundExtensionView can extend content beyond safe areas under titlebar/sidebar/inspector and modifies edge content to fill the container.
+- `g27-19.splitview-separator`: titlebarSeparatorStyle defaults to automatic and overrides NSSplitViewItem preferences when explicitly set. allowsFullHeightLayout defaults true and applies only to sidebar/inspector split-view items.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.

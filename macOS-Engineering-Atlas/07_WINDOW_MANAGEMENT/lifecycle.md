@@ -11,3 +11,9 @@
 | 24–25: implementation | تتبع معرّف النافذة ومعرّف التطبيق مستقلين. لا تحذف النافذة عند إرسال الطلب؛ انتظر تأكيدًا أو إزالة من المضيف. / Track window and app IDs independently; wait for successful close rather than assuming a close request destroys a window. |
 | 26–29: evidence, tests, acceptance, sources | `windows.commands`, `windows.close-veto`, `windows.last-close-policy`. fixture AppKit بسياسة رفض ثم قبول؛ تحقّق من ثبات معرّف النافذة بعد الرفض وزوالها بعد التأكيد. / Use a fixture app that denies and then accepts close; assert the window survives denial. |
 | 30–32: confidence, unknowns, limits | API ودليل مستخدم موثقان؛ توقيت `26B131` وترتيب التركيز بعد الإغلاق لم يُقاسا. / Documented API and guide; build-specific timings and post-close focus are unmeasured. |
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.window-titlebar-api`: AppKit exposes standard close/minimize/zoom/full-screen buttons, title visibility, titlebar accessories and window frame coordinates. The frame includes the titlebar; standardWindowButton may return nil for unsupported button types.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.

@@ -26,3 +26,9 @@ Independent Linux candidate: Queue per stable owner; only its front sheet takes 
 - `g27-17.disclosure`: Disclosure controls reveal related functionality; the save sheet is an example. Independent Linux candidate: Collapse preserves input and focus when possible; no unrequested action on reveal.
 
 [Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.window-radius`: macOS 27 gives every window the same tighter corner radius. Apple does not publish a numeric radius here; keep point/pixel radius null until native captures are measured.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.

@@ -88,9 +88,9 @@ class VisualMeasurementAudit(unittest.TestCase):
             for component in claim["components"]:
                 self.assertIn((component, claim["id"], "g27-18"), relations)
                 self.assertIn(claim["id"], (ROOT / catalog[component]).read_text(encoding="utf-8"))
-        self.assertEqual(len(source_registry["sources"]), 747)
-        self.assertEqual(len(source_registry["claims"]), 1186)
-        self.assertEqual(len(relations), 1409)
+        self.assertEqual(len(source_registry["sources"]), 763)
+        self.assertEqual(len(source_registry["claims"]), 1201)
+        self.assertEqual(len(relations), 1489)
 
     def test_visual_status_override_and_counts(self):
         graph = load("21_EVIDENCE_LIBRARY/g27-component-evidence.json")
@@ -101,7 +101,7 @@ class VisualMeasurementAudit(unittest.TestCase):
         self.assertEqual(counts["OFFICIAL_UI_KIT_PREVIEW_ONLY"], 4)
         self.assertEqual(counts["EXTRACTED_ICON_PREVIEW_LINK_ONLY"], 2)
         self.assertEqual(counts["MISSING"], 270)
-        self.assertEqual(graph["stats"]["sources"], 124)
+        self.assertEqual(graph["stats"]["sources"], 140)
         self.assertEqual(graph["stats"]["gallery_selectors_verified"], 0)
         self.assertEqual(graph["stats"]["gallery_selectors_unverified"], 156)
         self.assertEqual(graph["stats"]["component_reference_only"], 6)

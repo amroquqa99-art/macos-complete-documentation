@@ -11,3 +11,9 @@
 | Verification | `WIN-16`: غيّر قيمة المفتاح دون تحريك الإطار وسجّل الفرق المرئي. / Toggle while leaving the frame unchanged and capture the visual delta. |
 
 **Evidence / الدليل:** `windows.shadow-toggle`; kernel, extent and timing are `UNKNOWN` / معاملات الظل ومدته مجهولة.
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.window-radius`: macOS 27 gives every window the same tighter corner radius. Apple does not publish a numeric radius here; keep point/pixel radius null until native captures are measured.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.

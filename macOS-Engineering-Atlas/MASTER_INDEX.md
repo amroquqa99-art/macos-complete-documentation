@@ -55,3 +55,4 @@
 
 - [G27-17 control microstates](G27_17_CONTROL_MICROSTATES.md) · [Machine-readable fixture register](23_DESIGN_TOKENS/g27-control-microstates.json)
 - [G27-18 visual measurement and image source audit](G27_18_VISUAL_MEASUREMENT.md) · [Visual reference registry](23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol (45 fixtures)](23_DESIGN_TOKENS/g27-18-measurement-protocol.json)
+- [G27-19 window chrome, toolbars, sidebars and Liquid Glass](G27_19_WINDOW_GLASS_CHROME.md) · [Window chrome contracts and 44 fixtures](23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json)

@@ -27,3 +27,7 @@ The digest establishes byte identity against the manifest. Source placement supp
 ## G27-18 visual source audit
 
 [Visual source audit and exact image links](../G27_18_VISUAL_MEASUREMENT.md) · [reference asset registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). The old 156 gallery selectors now carry `route_verification=UNVERIFIED`; they are not images. Current parent archive index shows macOS 26 as newest. Use the typed graph's `visual_evidence_status` as the current override; the older `visual_requirement` field is provisional.
+
+## G27-19 window chrome
+
+[Window chrome and Liquid Glass specification](../G27_19_WINDOW_GLASS_CHROME.md) · [machine-readable contract](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json). Fifteen official claims link 28 component records. Forty-four fixtures remain unexecuted. No pixel dimensions or timing values are inferred from API semantics.
