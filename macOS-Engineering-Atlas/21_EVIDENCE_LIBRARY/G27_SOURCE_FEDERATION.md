@@ -17,7 +17,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 | component_reference_only | 6 |
 | verified_gallery_images | 0 |
 | G27-18 reference image links | 4 |
-| G27-22 reference image links | 8 |
+| G27-22 reference image links | 10 |
 | global source records | 827 |
 | global claims | 1262 |
 | evidence relations | 1677 |
