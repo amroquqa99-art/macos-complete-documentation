@@ -41,3 +41,6 @@
 - [حزمة الالتقاط المرجعي / Reference capture kit](30_REFERENCE_CAPTURE/README.md)
 - [حالة التنفيذ / Checkpoint](CHECKPOINT.md)
 - [المهام المتبقية / Remaining tasks](TASKS.md)
+
+- [Golden Gate 27 experience parity — current priority](G27_EXPERIENCE_PLAN.md)
+- [Golden Gate component queue (CSV)](G27_EXPERIENCE_QUEUE.csv)
