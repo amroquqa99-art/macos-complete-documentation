@@ -101,7 +101,7 @@ The Apple HIG pages above also embed official toolbar anatomy, standard/compact 
 7. Show Borders on/off and Reduce Transparency/Increase Contrast.
 8. Full-screen entry/exit, titlebar accessories and multi-display movement.
 
-[Machine-readable window chrome contracts](23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) contains 43 fixtures. All captures, geometry, measurements and acceptance values remain null/OPEN.
+[Machine-readable window chrome contracts](23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) contains 44 fixtures. All captures, geometry, measurements and acceptance values remain null/OPEN.
 
 ## Implementation constraints
 
