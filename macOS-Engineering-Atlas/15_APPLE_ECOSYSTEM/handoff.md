@@ -13,3 +13,8 @@
 - `g27-22.handoff-app-eligibility`: Handoff is app-activity-driven, not a generic remote desktop. Apps must publish eligible NSUserActivity; eligibility, expiration and handoff failure are explicit API states. Unsupported apps do not gain continuation merely because devices share an account.
 
 [Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+### Developer-level input and platform edge cases
+
+- `g27-22.handoff-facetime-version-floor`: Generic Handoff is listed from iOS 8 and OS X Yosemite, but handing off a FaceTime call requires iOS/iPadOS 16+ and macOS Ventura 13+.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
