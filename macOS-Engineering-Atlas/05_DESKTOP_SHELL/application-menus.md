@@ -13,3 +13,10 @@
 Candidate Linux contract: Keep active-app command identity independent of icons and use a restrained candidate glyph policy. No global menu extraction promise for apps lacking an export protocol.
 
 [Cross-component fixtures and handoff](../G27_02_SHELL_CONTRACTS.md). Reference geometry and timing remain unmeasured.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.menu-validation`: AppKit validates menu items after the delegate update callback; incremental population is available for slow menus. Independent Linux candidate: Build snapshot then validate command state and target again before dispatch; reject stale results.
+- `g27-17.menu-state`: Menu-bar commands, context actions and pop-up choices have different scopes; checkmarks may convey current formatting choices. Independent Linux candidate: Keep checked, highlighted, enabled and focus independent; preserve actual command identity across locale changes.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.

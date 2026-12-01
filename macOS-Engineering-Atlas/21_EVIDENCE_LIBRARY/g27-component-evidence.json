@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 75,
+    "sources": 89,
     "direct_images": 15,
     "gallery_selectors": 156,
     "components": 390,
@@ -484,7 +484,9 @@
         "gallery",
         "macstories-design",
         "defaults",
-        "apple-product"
+        "apple-product",
+        "g27-17-source.menu-validation",
+        "g27-17-source.menu-state"
       ],
       "visual_ids": [
         "menus",
@@ -581,7 +583,8 @@
         "gallery",
         "macstories-design",
         "defaults",
-        "apple-product"
+        "apple-product",
+        "g27-17-source.continuous"
       ],
       "visual_ids": [
         "gallery-021",
@@ -887,7 +890,9 @@
         "gallery",
         "macstories-design",
         "defaults",
-        "apple-product"
+        "apple-product",
+        "g27-17-source.menu-validation",
+        "g27-17-source.context"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1378,7 +1383,9 @@
         "macstories-design",
         "sixcolors",
         "macstories-performance",
-        "macstories-sidebar"
+        "macstories-sidebar",
+        "g27-17-source.menu-state",
+        "g27-17-source.outline"
       ],
       "visual_ids": [
         "spotlight-results",
@@ -1683,7 +1690,8 @@
         "yabai",
         "spacekit",
         "sixcolors",
-        "macstories-sidebar"
+        "macstories-sidebar",
+        "g27-17-source.disclosure"
       ],
       "visual_ids": [
         "glass",
@@ -1890,7 +1898,9 @@
         "hs-window",
         "hs-spaces",
         "yabai",
-        "spacekit"
+        "spacekit",
+        "g27-17-source.save-panel",
+        "g27-17-source.disclosure"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -1929,7 +1939,8 @@
         "hs-window",
         "hs-spaces",
         "yabai",
-        "spacekit"
+        "spacekit",
+        "g27-17-source.popover"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2020,7 +2031,9 @@
         "wwdc",
         "defaults",
         "macstories-performance",
-        "hammerspoon"
+        "hammerspoon",
+        "g27-17-source.tracking",
+        "g27-17-source.tooltip"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2036,7 +2049,8 @@
         "wwdc",
         "defaults",
         "macstories-performance",
-        "hammerspoon"
+        "hammerspoon",
+        "g27-17-source.tracking"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2068,7 +2082,8 @@
         "wwdc",
         "defaults",
         "macstories-performance",
-        "hammerspoon"
+        "hammerspoon",
+        "g27-17-source.release"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2084,7 +2099,9 @@
         "wwdc",
         "defaults",
         "macstories-performance",
-        "hammerspoon"
+        "hammerspoon",
+        "g27-17-source.release",
+        "g27-17-source.continuous"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2404,7 +2421,8 @@
         "wwdc",
         "defaults",
         "macstories-performance",
-        "hammerspoon"
+        "hammerspoon",
+        "g27-17-source.progress"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2420,7 +2438,8 @@
         "wwdc",
         "defaults",
         "macstories-performance",
-        "hammerspoon"
+        "hammerspoon",
+        "g27-17-source.tracking"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2517,7 +2536,9 @@
         "defaults",
         "hs-eventtap",
         "hammerspoon",
-        "gallery"
+        "gallery",
+        "g27-17-source.text-input",
+        "g27-17-source.key-routing"
       ],
       "visual_ids": [
         "gallery-152"
@@ -2733,7 +2754,8 @@
         "guide",
         "defaults",
         "hs-eventtap",
-        "hammerspoon"
+        "hammerspoon",
+        "g27-17-source.text-input"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -2884,7 +2906,9 @@
         "update",
         "sixcolors",
         "macstories-performance",
-        "macstories-sidebar"
+        "macstories-sidebar",
+        "g27-17-source.save-panel",
+        "g27-17-source.outline"
       ],
       "visual_ids": [
         "finder-windows",

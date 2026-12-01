@@ -198,6 +198,8 @@ app.finder,g27-08.path-navigation,g27-08
 app.finder,g27-08.sidebar-bookmarks,g27-08
 app.finder,g27-08.sidebar-layout,g27-08
 app.finder,g27-08.toolbar-coupling,g27-08
+app.finder,g27-17.outline,g27-17
+app.finder,g27-17.save-panel,g27-17
 app.finder,lineage.finder-favorites,lineage
 app.finder,lineage.finder-tabs-tags,lineage
 app.font-book,app.feature.font-book,app
@@ -925,6 +927,8 @@ input.input-sources,input.input-source-switch,input
 input.keyboard,g27-06.gtk-ime,g27-06
 input.keyboard,g27-06.gtk-routing,g27-06
 input.keyboard,g27-10.repeat,g27-10
+input.keyboard,g27-17.key-routing,g27-17
+input.keyboard,g27-17.text-input,g27-17
 input.keyboard,input.devices,input
 input.keyboard,input.key-routing,input
 input.keyboard-shortcuts,app.feature.shortcut-conflicts,app
@@ -950,6 +954,7 @@ input.secondary-click,input.mouse-settings,input
 input.secondary-click,input.trackpad-settings,input
 input.secondary-click,shell.context-menu-event,shell
 input.text-selection,g27-10.editing-deletion,g27-10
+input.text-selection,g27-17.text-input,g27-17
 input.text-selection,input.selection-api,input
 input.trackpad,g27-03.linux-cancel,g27-03
 input.trackpad,g27-03.linux-deltas,g27-03
@@ -960,9 +965,12 @@ input.trackpad,input.trackpad-settings,input
 input.voice-control,input.voice-mode,input
 motion.app-launch-bounce,dock.presentation,dock
 motion.button-feedback,g27-06.button-role,g27-06
+motion.button-feedback,g27-17.continuous,g27-17
+motion.button-feedback,g27-17.release,g27-17
 motion.button-feedback,g27.interactive-glass,g27
 motion.button-feedback,motion.guidance,motion
 motion.button-feedback,motion.highlight,motion
+motion.cursor-change,g27-17.tracking,g27-17
 motion.cursor-change,motion.tracking,motion
 motion.cursor-change,shell.cursor-appearance,shell
 motion.dock-magnification,dock.geometry-controls,dock
@@ -976,6 +984,8 @@ motion.genie-effect,dock.presentation,dock
 motion.genie-effect,motion.dock-effect-names,motion
 motion.gesture-driven-animation,motion.drag-gesture,motion
 motion.gesture-driven-animation,motion.gesture-phase,motion
+motion.hover,g27-17.tooltip,g27-17
+motion.hover,g27-17.tracking,g27-17
 motion.hover,motion.tracking,motion
 motion.idle,shell.saver-lifecycle,shell
 motion.interruption,motion.l07-completion,motion
@@ -993,9 +1003,12 @@ motion.minimize,windows.commands,windows
 motion.mission-control,shell.mission-control-entry-scope,shell
 motion.notification-appearance,motion.reduced,motion
 motion.notification-appearance,shell.notification-actions,shell
+motion.pointer-enter,g27-17.tracking,g27-17
 motion.pointer-enter,motion.tracking,motion
 motion.pointer-leave,motion.tracking,motion
+motion.pressed-state,g27-17.release,g27-17
 motion.pressed-state,motion.highlight,motion
+motion.progress,g27-17.progress,g27-17
 motion.progress,motion.progress-kind,motion
 motion.reduced-motion,motion.guidance,motion
 motion.reduced-motion,motion.l07-reduce,motion
@@ -1079,12 +1092,17 @@ shell.application-launcher,g27-11.visible-apps,g27-11
 shell.application-launcher,shell.app-entry-points,shell
 shell.application-launcher,windows.spaces-routing,windows
 shell.application-menus,g27-02.glyph-restraint,g27-02
+shell.application-menus,g27-17.menu-state,g27-17
+shell.application-menus,g27-17.menu-validation,g27-17
 shell.application-menus,shell.app-main-menu,shell
 shell.application-menus,windows.app-and-window-identity,windows
 shell.context-menus,g27-06.context-role,g27-06
+shell.context-menus,g27-17.context,g27-17
+shell.context-menus,g27-17.menu-validation,g27-17
 shell.context-menus,shell.context-menu-event,shell
 shell.control-center,g27-02.edit-layout,g27-02
 shell.control-center,g27-02.privacy-indicators,g27-02
+shell.control-center,g27-17.continuous,g27-17
 shell.control-center,shell.control-interaction,shell
 shell.control-center,shell.control-privacy,shell
 shell.cursor,shell.cursor-appearance,shell
@@ -1212,6 +1230,8 @@ visual.reflection,visual.app-icon-layers,visual
 visual.refraction,visual.app-icon-layers,visual
 visual.refraction,visual.l07b-lensing,visual
 visual.responsive-layout,visual.layout-adaptivity,visual
+visual.selection-styles,g27-17.menu-state,g27-17
+visual.selection-styles,g27-17.outline,g27-17
 visual.selection-styles,visual.appearance-modes,visual
 visual.semantic-colors,visual.semantic-label,visual
 visual.sf-symbols,g27-07.lucide-license,g27-07
@@ -1256,6 +1276,7 @@ window.multiple-displays,windows.display-work-area,windows
 window.multiple-displays,windows.split-setup,windows
 window.popovers,g27-06.popover-draft,g27-06
 window.popovers,g27-06.qt-popup,g27-06
+window.popovers,g27-17.popover,g27-17
 window.popovers,windows.popover-anchor,windows
 window.resize,windows.l06-content-increments,windows
 window.resize,windows.l06-content-ratio,windows
@@ -1271,6 +1292,8 @@ window.restoration,g27.restore-state,g27
 window.restoration,windows.restore-identity,windows
 window.shadow,windows.shadow-toggle,windows
 window.sheets,g27-06.sheet-card,g27-06
+window.sheets,g27-17.disclosure,g27-17
+window.sheets,g27-17.save-panel,g27-17
 window.sheets,windows.sheet-queue,windows
 window.split-view,windows.split-detach,windows
 window.split-view,windows.split-setup,windows
@@ -1285,6 +1308,7 @@ window.title-bar,windows.title-visibility,windows
 window.toolbar,g27-06.search-history,g27-06
 window.toolbar,g27-06.search-overflow,g27-06
 window.toolbar,g27-06.search-placement,g27-06
+window.toolbar,g27-17.disclosure,g27-17
 window.toolbar,g27.hard-edge,g27
 window.toolbar,g27.scroll-edge,g27
 window.toolbar,g27.sidebar,g27

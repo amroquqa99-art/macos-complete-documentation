@@ -13,3 +13,9 @@
 Independent Linux candidate: Use native text editing and IME semantics; distinguish logical ranges, grapheme clusters and visual bidi order. Do not remap terminal Control sequences globally. App-local editing clipboard behavior is not the system clipboard.
 
 [Keyboard and accessibility handoff](../G27_10_KEYBOARD_ACCESSIBILITY.md). Reference-build measurements and actual host integration remain open.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.text-input`: Custom text views can implement NSTextInputClient, including marked-text handling and command dispatch. Independent Linux candidate: Keep IME composition, committed text, selection and undo history separate; no global keyboard remap that consumes composing input.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.

@@ -22,3 +22,10 @@ Independent Linux candidate: Preserve IME preedit and committed text; route keyb
 Independent Linux candidate: Probe per-device keymap and repeat settings; delay and rate independent. Distinguish accepted key repeat, held modifier, function row and hardware availability. Do not assume Fn can be intercepted by desktop software.
 
 [Keyboard and accessibility handoff](../G27_10_KEYBOARD_ACCESSIBILITY.md). Reference-build measurements and actual host integration remain open.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.text-input`: Custom text views can implement NSTextInputClient, including marked-text handling and command dispatch. Independent Linux candidate: Keep IME composition, committed text, selection and undo history separate; no global keyboard remap that consumes composing input.
+- `g27-17.key-routing`: The input manager interprets keyboard input as inserted text or commands. Independent Linux candidate: Use native toolkit IME and action routing; test repeated keys and command collisions.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.

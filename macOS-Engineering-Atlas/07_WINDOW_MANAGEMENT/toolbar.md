@@ -31,3 +31,9 @@ Independent implementation boundary: Maintain action IDs, keyboard focus and ove
 Independent Linux candidate: Search scope, text, tokens, query generation, focus, expansion and action overflow are independent. Do not lose typed text, cursor position or command IDs when width changes. Cancel stale results and show scope, pending, empty and failure separately.
 
 [Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.disclosure`: Disclosure controls reveal related functionality; the save sheet is an example. Independent Linux candidate: Collapse preserves input and focus when possible; no unrequested action on reveal.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.

@@ -13,3 +13,10 @@
 Independent Linux candidate: Resolve action IDs against a snapshot of the selected target, revalidate when triggered. Submenus and labels are projections; a disabled or removed command must not execute. Close menu on cancellation, never trigger a default action simply on dismissal.
 
 [Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.menu-validation`: AppKit validates menu items after the delegate update callback; incremental population is available for slow menus. Independent Linux candidate: Build snapshot then validate command state and target again before dispatch; reject stale results.
+- `g27-17.context`: Context menus provide actions related to the current item; guidance places destructive commands at the end and identifies their role. Independent Linux candidate: Use stable item ID and context generation; no destructive default when dismissed.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.

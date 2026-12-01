@@ -23,3 +23,10 @@ Independent implementation boundary: Optional glass response cannot change hit t
 Independent Linux candidate: Semantic role, enablement, pointer press, keyboard focus and asynchronous action state remain separate. Cancel drag-away; dispatch once on valid activation; expose accessible name and disabled reason. Never assign destructive work to an implicit Return action.
 
 [Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.release`: The documented ordinary control release outside its bounds does not send an action; continuous controls have separate semantics. Independent Linux candidate: Arm one target on press, permit reversible highlight, cancel outside release; revalidate action before dispatch.
+- `g27-17.continuous`: Action events can be configured for mouse down, up, drag or periodic tracking; continuous delivery is configurable. Independent Linux candidate: Do not use button exactly-once policy for sliders; separate preview, commit and service acknowledgement; coalesce expensive updates.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.

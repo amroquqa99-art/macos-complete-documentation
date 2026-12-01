@@ -4,8 +4,8 @@
   "classification_note": "Provisional, nonexclusive evidence requirements assigned by family plus explicit overrides; requires record-by-record review. NOT_PRIMARY_EVIDENCE is not an assertion that visual material cannot exist.",
   "stats": {
     "component_count": 390,
-    "claims": 31,
-    "components_with_new_claims": 69,
+    "claims": 45,
+    "components_with_new_claims": 75,
     "required_evidence_counts": {
       "visual": 260,
       "behavior": 321,
@@ -494,6 +494,198 @@
       "value": null,
       "reference_measurement": null,
       "scope": "LEGACY_INTEL_ONLY; no runtime verification"
+    },
+    {
+      "id": "g27-17.tracking",
+      "source_id": "g27-17-source.tracking",
+      "locator": "Tracking options",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "motion.hover",
+        "motion.pointer-enter",
+        "motion.cursor-change"
+      ],
+      "statement": "Tracking has independently selected event types and activation scopes; visible-rectangle tracking and drag tracking are optional.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.release",
+      "source_id": "g27-17-source.release",
+      "locator": "Mouse tracking",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "motion.button-feedback",
+        "motion.pressed-state"
+      ],
+      "statement": "The documented ordinary control release outside its bounds does not send an action; continuous controls have separate semantics.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.continuous",
+      "source_id": "g27-17-source.continuous",
+      "locator": "sendAction(on:)",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "shell.control-center",
+        "motion.button-feedback"
+      ],
+      "statement": "Action events can be configured for mouse down, up, drag or periodic tracking; continuous delivery is configurable.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.menu-validation",
+      "source_id": "g27-17-source.menu-validation",
+      "locator": "menuNeedsUpdate",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "shell.application-menus",
+        "shell.context-menus"
+      ],
+      "statement": "AppKit validates menu items after the delegate update callback; incremental population is available for slow menus.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.menu-state",
+      "source_id": "g27-17-source.menu-state",
+      "locator": "Menu types and selected state",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "shell.application-menus",
+        "visual.selection-styles"
+      ],
+      "statement": "Menu-bar commands, context actions and pop-up choices have different scopes; checkmarks may convey current formatting choices.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.context",
+      "source_id": "g27-17-source.context",
+      "locator": "Context menu commands",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "shell.context-menus"
+      ],
+      "statement": "Context menus provide actions related to the current item; guidance places destructive commands at the end and identifies their role.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.popover",
+      "source_id": "g27-17-source.popover",
+      "locator": "Popover behavior",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "window.popovers"
+      ],
+      "statement": "Transient, semitransient and application-defined popovers have different dismissal policies; exact AppKit closing interactions are not guaranteed.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.text-input",
+      "source_id": "g27-17-source.text-input",
+      "locator": "Marked text and command binding",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "input.text-selection",
+        "input.keyboard"
+      ],
+      "statement": "Custom text views can implement NSTextInputClient, including marked-text handling and command dispatch.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.key-routing",
+      "source_id": "g27-17-source.key-routing",
+      "locator": "interpretKeyEvents",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "input.keyboard"
+      ],
+      "statement": "The input manager interprets keyboard input as inserted text or commands.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.tooltip",
+      "source_id": "g27-17-source.tooltip",
+      "locator": "Tooltip region and owner",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "motion.hover"
+      ],
+      "statement": "A tooltip can be registered for a region and its text obtained dynamically from the owner.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.save-panel",
+      "source_id": "g27-17-source.save-panel",
+      "locator": "allowedContentTypes",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "window.sheets",
+        "app.finder"
+      ],
+      "statement": "Save panels can constrain content types and prompt about other extensions when configured to allow them.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.outline",
+      "source_id": "g27-17-source.outline",
+      "locator": "Expansion and selection notifications",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "visual.selection-styles",
+        "app.finder"
+      ],
+      "statement": "Outline views expose expansion state and may notify selection changes during mouse tracking.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.disclosure",
+      "source_id": "g27-17-source.disclosure",
+      "locator": "Disclosure button example",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "window.sheets",
+        "window.toolbar"
+      ],
+      "statement": "Disclosure controls reveal related functionality; the save sheet is an example.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
+    },
+    {
+      "id": "g27-17.progress",
+      "source_id": "g27-17-source.progress",
+      "locator": "Progress and activity indicators",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "motion.progress"
+      ],
+      "statement": "Design guidance distinguishes spinners and progress bars and cautions against distracting shape changes.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior"
     }
   ],
   "components": [
@@ -968,7 +1160,10 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-17.menu-validation",
+        "g27-17.menu-state"
+      ],
       "visual_ids": [
         "menus",
         "gallery-007"
@@ -1055,7 +1250,9 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-17.continuous"
+      ],
       "visual_ids": [
         "gallery-021",
         "gallery-022"
@@ -1329,7 +1526,10 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-17.menu-validation",
+        "g27-17.context"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
@@ -1763,7 +1963,9 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.sidebar"
+        "g27-14.sidebar",
+        "g27-17.menu-state",
+        "g27-17.outline"
       ],
       "visual_ids": [
         "spotlight-results",
@@ -2028,7 +2230,8 @@
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
         "g27-14.sidebar",
-        "g27-14.scroll-edge"
+        "g27-14.scroll-edge",
+        "g27-17.disclosure"
       ],
       "visual_ids": [
         "glass",
@@ -2207,7 +2410,9 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.graceful-quit"
+        "g27-14.graceful-quit",
+        "g27-17.save-panel",
+        "g27-17.disclosure"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
@@ -2242,7 +2447,9 @@
         "behavior"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-17.popover"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
@@ -2323,7 +2530,9 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.hit-test"
+        "g27-14.hit-test",
+        "g27-17.tracking",
+        "g27-17.tooltip"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
@@ -2341,7 +2550,8 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.hit-test"
+        "g27-14.hit-test",
+        "g27-17.tracking"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
@@ -2375,7 +2585,8 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.glass-press"
+        "g27-14.glass-press",
+        "g27-17.release"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
@@ -2393,7 +2604,9 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.glass-press"
+        "g27-14.glass-press",
+        "g27-17.release",
+        "g27-17.continuous"
       ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
@@ -2716,7 +2929,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-17.progress"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
@@ -2732,7 +2947,9 @@
         "visual"
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
-      "claim_ids": [],
+      "claim_ids": [
+        "g27-17.tracking"
+      ],
       "visual_ids": [],
       "visual_requirement": "MISSING",
       "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
@@ -2834,7 +3051,9 @@
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
         "g27-14.tab-loop",
-        "g27-14.rtl-physical"
+        "g27-14.rtl-physical",
+        "g27-17.text-input",
+        "g27-17.key-routing"
       ],
       "visual_ids": [
         "gallery-152"
@@ -3042,7 +3261,8 @@
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
         "g27-14.text-selection",
-        "g27-14.bidi"
+        "g27-14.bidi",
+        "g27-17.text-input"
       ],
       "visual_ids": [],
       "visual_requirement": "NOT_PRIMARY_EVIDENCE",
@@ -3184,7 +3404,9 @@
       ],
       "classification": "PROVISIONAL_REVIEW_REQUIRED",
       "claim_ids": [
-        "g27-14.sidebar"
+        "g27-14.sidebar",
+        "g27-17.save-panel",
+        "g27-17.outline"
       ],
       "visual_ids": [
         "finder-windows",

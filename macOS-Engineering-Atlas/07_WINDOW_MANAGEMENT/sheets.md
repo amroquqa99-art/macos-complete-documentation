@@ -19,3 +19,10 @@
 Independent Linux candidate: Queue per stable owner; only its front sheet takes input in the candidate scope. Record explicit outcome, correlate response to request ID, resolve queued requests on owner destruction, restore valid focus; do not report cancellation as successful save.
 
 [Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.save-panel`: Save panels can constrain content types and prompt about other extensions when configured to allow them. Independent Linux candidate: Validate filename, type and actual backend permission separately; never treat a dialog response as successful write.
+- `g27-17.disclosure`: Disclosure controls reveal related functionality; the save sheet is an example. Independent Linux candidate: Collapse preserves input and focus when possible; no unrequested action on reveal.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.

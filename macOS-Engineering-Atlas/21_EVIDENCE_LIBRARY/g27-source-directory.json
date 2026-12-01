@@ -680,6 +680,132 @@
       "notes": "Apple describes Boot Camp Assistant as a tool for using Windows on an Intel-based Mac.",
       "accessed": "2026-12-01",
       "scope": "LEGACY_INTEL_ONLY; indexed text; installation not verified"
+    },
+    {
+      "id": "g27-17-source.tracking",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nstrackingarea?language=objc",
+      "access": "INDEXED",
+      "notes": "Tracking has independently selected event types and activation scopes; visible-rectangle tracking and drag tracking are optional.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.release",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nscontrol",
+      "access": "INDEXED",
+      "notes": "The documented ordinary control release outside its bounds does not send an action; continuous controls have separate semantics.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.continuous",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nscontrol/sendaction%28on%3A%29?changes=_11",
+      "access": "INDEXED",
+      "notes": "Action events can be configured for mouse down, up, drag or periodic tracking; continuous delivery is configurable.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.menu-validation",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate/menuneedsupdate%28_%3A%29?changes=_1_5&language=objc",
+      "access": "INDEXED",
+      "notes": "AppKit validates menu items after the delegate update callback; incremental population is available for slow menus.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.menu-state",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus",
+      "access": "INDEXED",
+      "notes": "Menu-bar commands, context actions and pop-up choices have different scopes; checkmarks may convey current formatting choices.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.context",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/context-menus",
+      "access": "INDEXED",
+      "notes": "Context menus provide actions related to the current item; guidance places destructive commands at the end and identifies their role.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.popover",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nspopover?changes=_1",
+      "access": "INDEXED",
+      "notes": "Transient, semitransient and application-defined popovers have different dismissal policies; exact AppKit closing interactions are not guaranteed.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.text-input",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nstextinputclient?language=objc",
+      "access": "INDEXED",
+      "notes": "Custom text views can implement NSTextInputClient, including marked-text handling and command dispatch.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.key-routing",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsresponder/interpretkeyevents%28_%3A%29?changes=_5_5&language=objc",
+      "access": "INDEXED",
+      "notes": "The input manager interprets keyboard input as inserted text or commands.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.tooltip",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsview/addtooltip%28_%3Aowner%3Auserdata%3A%29",
+      "access": "INDEXED",
+      "notes": "A tooltip can be registered for a region and its text obtained dynamically from the owner.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.save-panel",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nssavepanel/allowedcontenttypes?changes=_8",
+      "access": "INDEXED",
+      "notes": "Save panels can constrain content types and prompt about other extensions when configured to allow them.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.outline",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/appkit/nsoutlineview",
+      "access": "INDEXED",
+      "notes": "Outline views expose expansion state and may notify selection changes during mouse tracking.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.disclosure",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls",
+      "access": "INDEXED",
+      "notes": "Disclosure controls reveal related functionality; the save sheet is an example.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-17-source.progress",
+      "type": "official",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators?changes=_6",
+      "access": "INDEXED",
+      "notes": "Design guidance distinguishes spinners and progress bars and cautions against distracting shape changes.",
+      "scope": "Rolling Apple API or HIG; not measured 26B131 behavior",
+      "accessed": "2026-12-01"
     }
   ]
 }
