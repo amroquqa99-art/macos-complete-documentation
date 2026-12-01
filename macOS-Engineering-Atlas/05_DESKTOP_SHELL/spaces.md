@@ -11,3 +11,11 @@
 | 24–25: implementation | افصل سياسة إحالة التطبيق عن عضوية كل نافذة، واحتفظ بمعرّف Space مستقر عند إعادة ترتيبها. / Separate app assignment from window membership and keep stable IDs across reorder. |
 | 26–29: evidence, tests, acceptance, sources | `windows.spaces-routing`, `apple.spaces.guide`. أنشئ A وB، انقل نافذة إلى B، احذف B؛ تأكد من بقائها في Space موجودة، دون افتراض وجهة معينة. / Test rehoming after deletion without assuming which survivor receives the window. |
 | 30–32: confidence, unknowns, limits | المدخلات والعضوية موثقة؛ سياسة اختيار Space البديلة والأولوية عند فصل الشاشة غير مثبتة. / Routing is documented; survivor selection and output removal are unverified. |
+
+## G27-03 — Current experience contracts (partial)
+
+- `g27-03.app-routing`: App assignment and automatic switching to a space containing app windows are separately configurable.
+
+Independent Linux candidate: Use stable workspace IDs and independent window membership, app assignment and activation-routing policies. Treat workspace removal as an atomic rehome operation; no window should disappear. Re-resolve target identity at gesture commit, and cancel if the target was removed.
+
+[Cross-component contracts and fixtures](../G27_03_WORKSPACE_CONTRACTS.md). No reference-build measurements; geometry, timings and default preferences remain unverified.
