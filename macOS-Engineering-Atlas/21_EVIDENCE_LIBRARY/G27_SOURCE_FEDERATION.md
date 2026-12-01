@@ -1,0 +1,87 @@
+# G27 external evidence federation / توحيد مصادر الأطلس
+
+Reference: 27.2.1 (26B131), 2026-11-09; verified 2026-12-01. Apple lists 27.3 beta 2 (26C5047e), Nov 16, separately. This is a research index, NOT full coverage or acceptance. Read the existing [experience plan](../G27_EXPERIENCE_PLAN.md).
+
+## AI retrieval contract
+Join the exact component ID in [component evidence routes](g27-component-evidence.json) to the specification, [source directory](g27-source-directory.json) and [visual links](g27-visual-links.json). Route = discovery lead, not proof. Open the precise source before asserting a feature; resolve versions, hardware, region, account and accessibility. DIRECT_IMAGE_INSPECTED means an editorial image was opened and visually inspected; GALLERY_LABEL_ONLY means the publisher lists a named screenshot, not that we retrieved the binary. No captures are calibrated to 26B131. Do not infer motion, pixel dimensions, alpha or timing from compressed images. No third-party images or fonts redistributed. No digests invented. Record image provenance and license before retaining copies.
+
+| Metric | Count |
+|---|---:|
+| sources | 48 |
+| direct_images | 13 |
+| gallery_selectors | 155 |
+| components | 378 |
+| component_direct | 37 |
+| component_gallery | 78 |
+| component_missing | 263 |
+
+## Source directory
+- [release](https://developer.apple.com/news/releases/) — official; DIRECT_TEXT. Stable and beta build separation; 27.2.1 26B131 Nov 9; 27.3 beta 2 Nov 16.
+- [update](https://support.apple.com/en-us/127257) — official; DIRECT_TEXT. 27.2 personal context, Messages suggestions, Photos shared albums, SynthID, Podcasts Home, FaceTime interpreters.
+- [guide](https://support.apple.com/en-gb/guide/mac-help/welcome/27) — official; INDEXED. 27 user workflows; inspect specific child pages.
+- [whats-new](https://support.apple.com/en-gb/guide/mac-help/apd07d671600/27/mac) — official; INDEXED. Feature discovery.
+- [release-notes](https://developer.apple.com/documentation/macos-release-notes/macos-27-release-notes?changes=latest_minor) — official; INDEXED. 27 SDK APIs and regressions; not universal runtime availability.
+- [beta-notes](https://developer.apple.com/documentation/macos-release-notes/macos-27_3-release-notes) — official; INDEXED. 27.3 beta; excluded from stable baseline.
+- [apple-product](https://www.apple.com/os/macos/) — official; INDEXED. Product illustrations and feature descriptions; marketing not measurement.
+- [design-kit](https://developer.apple.com/design/resources/) — official; DIRECT_TEXT. 27 Figma and Sketch templates; actual kit not downloaded; license limits.
+- [design-news](https://developer.apple.com/design/whats-new/) — official; INDEXED. Sep 17 updated components, colors and icons.
+- [wwdc](https://developer.apple.com/videos/play/wwdc2026/102/?id=506) — official; INDEXED. Unified toolbar, show borders, layered icons; not final capture.
+- [display-guide](https://support.apple.com/en-ie/guide/mac-help/mh40768/27/mac/27) — official; INDEXED_429. Display settings, capability gates; direct request rate-limited.
+- [compat](https://support.apple.com/en-us/127255) — official; INDEXED. Apple silicon compatibility; model-specific features differ.
+- [security](https://support.apple.com/en-by/149718) — official; INDEXED. 27.2.1 security fixes.
+- [enterprise](https://support.apple.com/en-us/148830) — official; INDEXED. 27 managed-device variants.
+- [gallery](https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/) — independent-gallery; DIRECT_TEXT. Named screenshot gallery; direct media URLs not exposed by parser; point build unknown.
+- [gallery-compare](https://512pixels.net/projects/aqua-screenshot-library/compare/) — independent-gallery; DIRECT_TEXT. Historical visual comparison.
+- [macstories](https://www.macstories.net/stories/macos-27-the-macstories-review/) — independent-review; DIRECT_TEXT. 15-page review TOC; selected pages 2, 10, 13 inspected.
+- [macstories-design](https://www.macstories.net/stories/macos-27-the-macstories-review/2/) — independent-review; DIRECT_TEXT. Menu icon restraint, toolbar and transparency.
+- [macstories-performance](https://www.macstories.net/stories/macos-27-the-macstories-review/10/) — independent-review; DIRECT_TEXT. Subjective everyday responsiveness observations, not benchmark.
+- [macstories-other](https://www.macstories.net/stories/macos-27-the-macstories-review/13/) — independent-review; DIRECT_TEXT. Display restoration, 4K/120Hz example, background Dock indicator and pull-to-refresh.
+- [sixcolors](https://sixcolors.com/post/2026/09/macos-27-golden-gate-review-bridging-the-tahoe-gap/) — independent-review; DIRECT_TEXT. 26/27 Finder, Photos, corners, traffic lights and sidebars comparison.
+- [ars](https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/) — independent-review; DIRECT_TEXT. Matched M1 storage comparison, beta 7 not stable.
+- [macrumors](https://www.macrumors.com/2026/09/17/new-features-changes-macos-27/) — independent-review; DIRECT_TEXT. 50 illustrated features; only inspected sections support claims.
+- [osimulator](https://www.osimulator.com/os/macos/) — simulation; DIRECT_TEXT. Settings simulator; not native screenshots.
+- [defaults](https://macos-defaults.com/) — independent-project; DIRECT_TEXT. Dock/Finder/mouse/trackpad/Mission Control preference demos; verify version.
+- [defaults-repo](https://github.com/yannbertrand/macos-defaults) — independent-project; INDEXED. Differential settings research; no live write commands.
+- [hammerspoon](https://www.hammerspoon.org/docs/) — independent-project; INDEXED. Window, input, screen, audio and event API discovery.
+- [hs-window](https://www.hammerspoon.org/docs/hs.window.html) — independent-project; INDEXED. Coordinate and Space constraints; private APIs fragile.
+- [hs-spaces](https://www.hammerspoon.org/docs/hs.spaces.html) — independent-project; INDEXED. Space/fullscreen constraints; verify stable build.
+- [hs-eventtap](https://www.hammerspoon.org/docs/hs.eventtap.html) — independent-project; INDEXED. Secure Input constraints; no bypass.
+- [yabai](https://github.com/asmvik/yabai) — independent-project; INDEXED. Window management and Spaces; version-gated; no security weakening.
+- [spacekit](https://github.com/cehbz/spacekit/blob/main/macos-spaces-research.md) — independent-project; INDEXED. Older 26.5.1 observations; not 27.
+- [betterdisplay](https://github.com/waydabber/betterdisplay) — independent-project; INDEXED. Display scaling, HDR, DDC, virtual displays; third-party app not stock OS.
+- [asahi](https://asahilinux.org/docs/platform/introduction/) — independent-project; INDEXED. Apple silicon boot and hardware; not Intel laptop.
+- [apple-oss](https://github.com/apple-oss-distributions) — official-source; INDEXED. Pin distribution tag and license; closed shell not included.
+- [mscp](https://pages.nist.gov/macos_security/) — independent-project; INDEXED. 27 security compliance baseline; not visual benchmark.
+- [sofa](https://sofa.macadmins.io/) — independent-project; INDEXED. Release metadata; cross-check against Apple.
+- [eclectic-boot](https://eclecticlight.co/2026/09/29/create-an-external-boot-disk-in-golden-gate/) — independent-project; INDEXED. 27 external boot/APFS research.
+- [eclectic-mints](https://eclecticlight.co/mints-a-multifunction-utility/) — independent-project; INDEXED. Diagnostic logs and subsystems.
+- [nbc-air](https://www.notebookcheck.net/Insane-performance-and-efficiency-without-fans-Apple-MacBook-Air-13-M5-Entry-Review.1242707.0.html) — benchmark; DIRECT_TEXT. March 2026 hardware review predates 27; hardware metrics only.
+- [nbc-pro](https://www.notebookcheck.net/Apple-MacBook-Pro-M5-2025-review-The-fastest-single-core-performance-in-the-world.1144391.0.html) — benchmark; INDEXED. 2025 hardware review, display PWM and response; predates 27.
+- [computerbase](https://www.computerbase.de/artikel/prozessoren/apple-m6-m5-m4-m3-m2-m1-benchmarks.99501/) — benchmark; INDEXED. Mixed chips and 26/27; confounded.
+- [beta-benchmark](https://preslav.me/2026/07/29/installing-macos-27-m1/) — individual-test; INDEXED. M1 Mini Sequoia versus beta; not stable.
+- [wayland-color](https://wayland.freedesktop.org/docs/book/Color.html) — linux-upstream; INDEXED. Content image descriptions and output preferences; probe actual protocol.
+- [wayland-arch](https://wayland.freedesktop.org/docs/book/Architecture.html) — linux-upstream; INDEXED. Compositor ownership and atomic KMS.
+- [mutter-display](https://browse.dgit.debian.org/mutter.git/tree/data/dbus-interfaces/org.gnome.Mutter.DisplayConfig.xml) — linux-upstream-mirror; INDEXED. Interface mirror; pin installed version.
+- [drm](https://docs.kernel.org/gpu/drm-kms.html) — linux-upstream; INDEXED. HDR properties, display pipeline; probe driver, no raw writes.
+- [air-spec](https://support.apple.com/en-us/126320) — official; INDEXED. M5 Air physical display/battery; not all Macs.
+
+## Direct images
+- [menus](https://cdn.macstories.net/images/uploads/2026/09/12/download-1789223230153-5996c7aeb0.png) — shell.application-menus, visual.iconography, shell.menu-bar, app.preview. Tahoe vs 27 Preview File menu; compare separators, disabled items, glyph density and selection. Composite, scale unknown. ([parent](https://www.macstories.net/stories/macos-27-the-macstories-review/2/))
+- [glass](https://cdn.macstories.net/images/uploads/2026/09/12/liquid-glass-slider-comparison-1789219103054-3a50da3f6a.png) — visual.liquid-glass, visual.opacity, visual.transparency, visual.blur, window.toolbar, app.system-settings. Three transparency slider positions; rendered preview, not calibrated alpha. ([parent](https://www.macstories.net/stories/macos-27-the-macstories-review/2/))
+- [photos-toolbar](https://cdn.macstories.net/images/uploads/2026/09/12/photos-toolbar-tahoe-golden-gate-1789224483885-d740064450.png) — app.photos, window.toolbar, visual.visual-hierarchy, window.traffic-lights. Stacked Photos comparison; different content, structural only. ([parent](https://www.macstories.net/stories/macos-27-the-macstories-review/2/))
+- [finder-windows](https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/09/two-windows-gg-tahoe-6c.jpg?quality=90&ssl=1&w=1380) — app.finder, window.toolbar, window.title-bar, visual.corner-radii, visual.iconography. Finder window comparison; compressed crop. ([parent](https://sixcolors.com/post/2026/09/macos-27-golden-gate-review-bridging-the-tahoe-gap/))
+- [photos-windows](https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/09/photos-compare-tahoe-gg-6c.jpg?quality=90&ssl=1&w=1380) — app.photos, window.toolbar, visual.depth. Photos 26/27 toolbar and sidebar comparison; compressed crop. ([parent](https://sixcolors.com/post/2026/09/macos-27-golden-gate-review-bridging-the-tahoe-gap/))
+- [ask-siri](https://images.macrumors.com/t/P_erTa0tR8ku-_oeZMFBlSdH8E0%3D/400x0/article-new/2026/09/ask-siri-or-search.jpg?lossy=) — shell.spotlight, app.siri, ecosystem.siri. Search or Ask; 400px derivative; eligibility separate. ([parent](https://www.macrumors.com/2026/09/17/new-features-changes-macos-27/))
+- [appearance](https://images.macrumors.com/t/pAlhrUChLSidaD15haI6QV_YAAc%3D/400x0/article-new/2026/09/liquid-glass-slider.jpg?lossy=) — app.system-settings, visual.dark-appearance, visual.liquid-glass. Dark Appearance; annotated derivative. ([parent](https://www.macrumors.com/2026/09/17/new-features-changes-macos-27/))
+- [visual-intelligence](https://images.macrumors.com/t/550VYcnNAEUviazU2rP_qljTs9k%3D/400x0/article-new/2026/09/visual-intelligence-macos.jpg?lossy=) — ecosystem.visual-intelligence, shell.system-overlays. Screen selection and contextual actions; derivative. ([parent](https://www.macrumors.com/2026/09/17/new-features-changes-macos-27/))
+- [displays](https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-72307-pm2x-1789255418656-aba6d25239.png) — hw.external-displays, hw.display-scaling, hw.adaptive-refresh-rate, window.multiple-displays, app.system-settings. Two displays, scale previews, color profile, 120 Hz, rotation, TV, Night Shift. ([parent](https://www.macstories.net/stories/macos-27-the-macstories-review/13/))
+- [dock-background](https://cdn.macstories.net/images/uploads/2026/09/12/untitled-18-1789255842646-e6a6d1131b.png) — shell.dock, shell.dock-tiles, service.background-tasks, edge.close-vs-quit. Dark vs light-gray Dock indicators; exact colors unknown. ([parent](https://www.macstories.net/stories/macos-27-the-macstories-review/13/))
+- [intel-warning](https://cdn.macstories.net/images/uploads/2026/09/12/codex-image-sep-12-2026-07-40-00-pm-1789256432313-012650677e.png) — app.system-settings, arch.dyld, window.modal-windows. Warning listing Intel apps; precise build unknown. ([parent](https://www.macstories.net/stories/macos-27-the-macstories-review/13/))
+- [network-finder](https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-43645-pm2x-1789245518143-c153b2b818.png) — app.finder, hw.wi-fi, fs.hierarchy. Network Finder listing; cannot quantify speed. ([parent](https://www.macstories.net/stories/macos-27-the-macstories-review/10/))
+- [spotlight-results](https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-42054-pm2x-1789244723349-ec2e3419c2.png) — shell.spotlight, fs.spotlight-indexing, visual.selection-styles. Dark results, filter chips and multiple apps; redact personal content in derivatives. ([parent](https://www.macstories.net/stories/macos-27-the-macstories-review/10/))
+
+## Gallery lookup
+[Golden Gate screenshot library](https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/) — search by exact selector from the visual index. Includes appearance modes, accent-color variants, Settings and native applications. Captures reported on Indigo MacBook Neo for theme variants; exact build unknown. Individual binary URLs have not been resolved. Stickies is an unmapped discovery lead, not a fabricated component.
+
+## Remaining gaps
+Every row remains OPEN for measured acceptance. For each component, record state, layout, geometry, type, material, input, motion, persistence, service/security boundary, accessibility, RTL, display scale and error paths. Nonvisual internals need trace/API evidence, not screenshots. Capture 26B131 native frames with hardware, color space, scale, timing, uncertainty, hash and license. Use explicit nulls for unknowns. Investigate all app manuals, remaining review chapters, individual screenshots, and compare the stable release with Fedora using matched scenarios; do not replace reference data with simulation. No independent reviewer or host measurement here.
