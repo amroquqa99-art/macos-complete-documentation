@@ -1,0 +1,683 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "release": "macOS 27.2.1",
+    "build": "26B131",
+    "status": "inherited; no native reference capture"
+  },
+  "menu_bar": {
+    "order": [
+      "Apple menu",
+      "active app",
+      "File",
+      "Edit",
+      "Format",
+      "View",
+      "app-specific",
+      "Window",
+      "Help"
+    ],
+    "extras_position": "trailing",
+    "active_app_bold": true,
+    "space_policy": [
+      "prioritize menus",
+      "preserve essential extras",
+      "reduce spacing",
+      "truncate titles",
+      "hide some extras"
+    ],
+    "title_guidance": "prefer short one-word titles",
+    "fullscreen": "menu bar typically hides until pointer reaches top edge"
+  },
+  "menu_item": {
+    "image_visibility_default": "automatic",
+    "image_visibility_values": [
+      "automatic",
+      "hidden",
+      "visible"
+    ],
+    "automatic_rule": "AppKit decides using system configuration",
+    "visible_override_caveat": "AppKit may still hide the image in some cases",
+    "command_availability": "keep stable menu set visible; disable unavailable actions instead of hiding",
+    "states": [
+      "enabled",
+      "hidden",
+      "off",
+      "on",
+      "mixed",
+      "highlighted",
+      "badge",
+      "section-header",
+      "submenu",
+      "alternate",
+      "key-equivalent"
+    ],
+    "rtl_support": [
+      "allowsAutomaticKeyEquivalentLocalization",
+      "allowsAutomaticKeyEquivalentMirroring"
+    ]
+  },
+  "menu_structure": {
+    "app_menu": [
+      "About",
+      "separator",
+      "Settings",
+      "app-level options",
+      "Services",
+      "Hide",
+      "Hide Others",
+      "Show All",
+      "Quit"
+    ],
+    "window_menu_even_single_window": true,
+    "window_menu": [
+      "Minimize",
+      "Zoom",
+      "Show Previous Tab",
+      "Show Next Tab",
+      "Move Tab to New Window",
+      "Merge All Windows",
+      "Enter/Exit Full Screen",
+      "Bring All to Front",
+      "open window names"
+    ],
+    "view_menu_role": "window appearance and sidebar/toolbar visibility",
+    "file_menu_role": "document and close actions",
+    "dynamic_alternates": {
+      "hidden_by_default": true,
+      "modifier": "one modifier preferred",
+      "never_sole_path": true,
+      "preferred_surface": "menu bar"
+    }
+  },
+  "status_item": {
+    "width_modes": [
+      "fixed",
+      "squareLength",
+      "variableLength"
+    ],
+    "isVisible_default": true,
+    "space_pressure": "may be temporarily hidden while isVisible remains true",
+    "manual_removal": "user may remove item; autosaveName persists visibility",
+    "ownership": "NSStatusBar does not retain created status item; app must retain reference"
+  },
+  "menu_bar_extra": {
+    "styles": [
+      "automatic",
+      "menu",
+      "window"
+    ],
+    "default": "automatic",
+    "window_style": "popover-like window with standard controls",
+    "utility_only_removal": "utility app terminates if user removes its only extra",
+    "lsuielement": "true hides utility app from Dock and application switcher",
+    "accessibility": "provide a useful title for image-based label"
+  },
+  "presentation_options": {
+    "scope": "application presentation, typically full-screen/kiosk; not global user Dock settings",
+    "mutual_exclusions": [
+      [
+        "autoHideDock",
+        "hideDock"
+      ],
+      [
+        "autoHideMenuBar",
+        "hideMenuBar"
+      ]
+    ],
+    "dependencies": [
+      "hideMenuBar requires hideDock",
+      "autoHideMenuBar requires hideDock or autoHideDock",
+      "autoHideToolbar requires fullScreen and autoHideMenuBar"
+    ],
+    "invalid_combination": "raises invalidArgumentException"
+  },
+  "visual_reference": {
+    "id": "menus",
+    "url": "https://cdn.macstories.net/images/uploads/2026/09/12/download-1789223230153-5996c7aeb0.png",
+    "components": [
+      "shell.application-menus",
+      "visual.iconography",
+      "shell.menu-bar",
+      "app.preview"
+    ],
+    "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+    "calibrated": false
+  },
+  "fixtures": [
+    {
+      "id": "g27-20.menubar-layout",
+      "surface": "Menu Bar",
+      "precondition": "active app; Apple menu and app menus; status extras present",
+      "goal": "Capture leading/trailing alignment and all menu groups",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.app-menu-active",
+      "surface": "App Menu",
+      "precondition": "app frontmost",
+      "goal": "Active app title bold and menu order",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.app-menu-inactive",
+      "surface": "App Menu",
+      "precondition": "another app active",
+      "goal": "Menu set and bold active app change",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.app-menu-about",
+      "surface": "App Menu",
+      "precondition": "open About group",
+      "goal": "About first, separator and short app name",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.app-menu-settings",
+      "surface": "App Menu",
+      "precondition": "open Settings and app configuration group",
+      "goal": "Settings follows About; document-specific settings stay in File",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.file-menu",
+      "surface": "File Menu",
+      "precondition": "open File menu with synthetic documents",
+      "goal": "New/Open/Open Recent/Close/Close Tab and submenu state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.edit-menu",
+      "surface": "Edit Menu",
+      "precondition": "text field focused; selected text",
+      "goal": "Copy/Cut/Paste and writing direction actions",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.view-menu",
+      "surface": "View Menu",
+      "precondition": "sidebar/toolbar visible and hidden",
+      "goal": "Appearance commands remain in View",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.window-menu",
+      "surface": "Window Menu",
+      "precondition": "one and multiple windows/tabs",
+      "goal": "Minimize, Zoom, tabs, merge, full screen, Bring All to Front",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.help-menu",
+      "surface": "Help Menu",
+      "precondition": "open Help menu",
+      "goal": "Search help and help resources",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-command-disabled",
+      "surface": "Menu Item",
+      "precondition": "command unavailable in current context",
+      "goal": "Visible but disabled; not removed",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-command-hidden",
+      "surface": "Menu Item",
+      "precondition": "explicitly hidden optional item",
+      "goal": "Separate hidden from disabled and unavailable",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-state-check",
+      "surface": "Menu Item",
+      "precondition": "checked, mixed and unchecked variants",
+      "goal": "State independent of highlight",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-image-automatic",
+      "surface": "Menu Icon",
+      "precondition": "preferredImageVisibility automatic",
+      "goal": "Record system-config-dependent icon visibility",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-image-hidden",
+      "surface": "Menu Icon",
+      "precondition": "preferredImageVisibility hidden",
+      "goal": "Icon hidden but command and shortcut remain",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-image-visible",
+      "surface": "Menu Icon",
+      "precondition": "preferredImageVisibility visible",
+      "goal": "System may still override visibility",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-icon-consistency",
+      "surface": "Menu Icons",
+      "precondition": "same logical group with familiar action symbols",
+      "goal": "Consistent iconography within group",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-submenu",
+      "surface": "Menu",
+      "precondition": "open submenu via hover and keyboard",
+      "goal": "Track open delay, focus and escape",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-open-close",
+      "surface": "Menu",
+      "precondition": "mouse open, keyboard open, outside click and Escape",
+      "goal": "Record open/close causes and focus restore",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-validation",
+      "surface": "Menu",
+      "precondition": "change command availability before opening",
+      "goal": "menuNeedsUpdate then validation before dispatch",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-stale-target",
+      "surface": "Menu",
+      "precondition": "open menu then delete/replace target",
+      "goal": "Reject stale command",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-alternate-option",
+      "surface": "Menu Item",
+      "precondition": "press Option to reveal alternate",
+      "goal": "Alternate hidden by default and not sole action",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-keyboard-standard",
+      "surface": "Keyboard",
+      "precondition": "standard shortcut set on US layout",
+      "goal": "Check standard Command equivalents",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-keyboard-arabic",
+      "surface": "Keyboard",
+      "precondition": "Arabic input source and RTL app/system",
+      "goal": "Check key-equivalent localization/mirroring",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-title-space",
+      "surface": "Menu Bar",
+      "precondition": "narrow display and many extras",
+      "goal": "Record title spacing, truncation and prioritized menus",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.status-fixed-width",
+      "surface": "Menu Bar Extra",
+      "precondition": "fixed-width status item",
+      "goal": "Measure reserved width and alignment",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.status-square-width",
+      "surface": "Menu Bar Extra",
+      "precondition": "squareLength status item",
+      "goal": "Width equals status bar thickness",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.status-variable-width",
+      "surface": "Menu Bar Extra",
+      "precondition": "variableLength status item; text changes",
+      "goal": "Width tracks content",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.status-space-overflow",
+      "surface": "Menu Bar Extra",
+      "precondition": "constrained menu-bar space",
+      "goal": "System may hide extras; isVisible can still be true",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.status-user-remove",
+      "surface": "Menu Bar Extra",
+      "precondition": "user removes extra from menu bar",
+      "goal": "Observe isVisible and persisted autosave state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.status-restore",
+      "surface": "Menu Bar Extra",
+      "precondition": "relaunch after manual removal or restore",
+      "goal": "Verify autosave behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menubarextra-menu-style",
+      "surface": "MenuBarExtra",
+      "precondition": "menu style",
+      "goal": "Pull-down menu anchored to icon",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menubarextra-window-style",
+      "surface": "MenuBarExtra",
+      "precondition": "window style",
+      "goal": "Popover-like window with standard controls",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menubarextra-automatic",
+      "surface": "MenuBarExtra",
+      "precondition": "automatic style",
+      "goal": "Record resolved style, not only requested style",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menubarextra-remove",
+      "surface": "MenuBarExtra",
+      "precondition": "utility-only app; user removes extra",
+      "goal": "App terminates when sole extra is removed",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.lsuielement",
+      "surface": "MenuBarExtra",
+      "precondition": "LSUIElement true/false",
+      "goal": "Dock and application-switcher presence",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.fullscreen-auto-hide-dock",
+      "surface": "Full Screen",
+      "precondition": "autoHideDock presentation option",
+      "goal": "Dock appears when pointer approaches edge",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.fullscreen-auto-hide-menubar",
+      "surface": "Full Screen",
+      "precondition": "autoHideMenuBar with valid Dock option",
+      "goal": "Menu bar reveals at top edge",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.fullscreen-hide-menu",
+      "surface": "Full Screen",
+      "precondition": "hideMenuBar plus hideDock",
+      "goal": "Validate required combination",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.presentation-invalid",
+      "surface": "Full Screen",
+      "precondition": "mutually exclusive or incomplete option combination",
+      "goal": "Expect rejection/invalidArgumentException",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.dynamic-menu-alternate",
+      "surface": "Menu",
+      "precondition": "single modifier reveals alternate",
+      "goal": "Must retain another path to action",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-extras-priority",
+      "surface": "Menu Bar",
+      "precondition": "many status items and constrained width",
+      "goal": "Menus and essential extras prioritized",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-full-keyboard-access",
+      "surface": "Keyboard",
+      "precondition": "Full Keyboard Access enabled",
+      "goal": "All app commands reachable from menu bar",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-20.menu-rtl-direction",
+      "surface": "RTL",
+      "precondition": "Arabic primary language; English-only app",
+      "goal": "Verify menu alignment, title and shortcut mirroring",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "stats": {
+    "fixtures": 44,
+    "executed_reference": 0,
+    "executed_target": 0,
+    "accepted": 0
+  }
+}
