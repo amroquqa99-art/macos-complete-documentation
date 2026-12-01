@@ -15,3 +15,9 @@
 Independent Linux candidate: Separate text scale, logical geometry, device raster scale and compositor output scale. Invalidate per-output caches on display changes; use toolkit-provided transforms, not integer-only assumptions.
 
 [Typography and display handoff](../G27_07_TYPOGRAPHY_DISPLAY.md). No reference-build measurements.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.backing-scale`: AppKit exposes conversion between window points and backing pixels. backingScaleFactor is 2.0 for high-resolution scaled modes and 1.0 otherwise, but is not physical pixel density and should not drive layout calculations.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
