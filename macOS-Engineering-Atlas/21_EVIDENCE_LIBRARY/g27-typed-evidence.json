@@ -1820,7 +1820,7 @@
     },
     {
       "id": "g27-22.universal-clipboard-lifetime",
-      "source_id": "g27-22.support-universal-clipboard",
+      "source_id": "g27-22.support-universal-clipboard-overview",
       "locator": "Universal Clipboard lifetime and payload scope",
       "kind": "OFFICIAL_SUPPORT_HIG_API",
       "components": [
@@ -1904,7 +1904,7 @@
     },
     {
       "id": "g27-22.universal-control-topology",
-      "source_id": "g27-22.support-universal-control",
+      "source_id": "g27-22.support-universal-control-overview",
       "locator": "Universal Control device topology",
       "kind": "OFFICIAL_SUPPORT_HIG_API",
       "components": [
@@ -2183,7 +2183,7 @@
     },
     {
       "id": "g27-22.iphone-mirroring-notifications-distance",
-      "source_id": "g27-22.support-iphone-mirroring-iphone",
+      "source_id": "g27-22.support-iphone-notifications-live-activities",
       "locator": "Mirroring versus notification reachability",
       "kind": "OFFICIAL_SUPPORT_HIG_API",
       "components": [
@@ -2197,7 +2197,7 @@
     },
     {
       "id": "g27-22.iphone-mirroring-multiple-devices",
-      "source_id": "g27-22.support-iphone-mirroring-mac",
+      "source_id": "g27-22.support-iphone-notifications-live-activities",
       "locator": "Multiple paired iPhones, one active session",
       "kind": "OFFICIAL_SUPPORT_HIG_API",
       "components": [
@@ -2340,7 +2340,7 @@
     },
     {
       "id": "g27-22.iphone-mirroring-live-activities",
-      "source_id": "g27-22.support-iphone-mirroring-iphone",
+      "source_id": "g27-22.support-iphone-notifications-live-activities",
       "locator": "Live Activities and notification surface",
       "kind": "OFFICIAL_SUPPORT_HIG_API",
       "components": [
