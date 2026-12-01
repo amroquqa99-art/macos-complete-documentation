@@ -16,3 +16,10 @@
 - `g27-22.autounlock-prerequisites`: Auto Unlock requires a compatible Mac, same Apple Account with two-factor authentication, Wi-Fi/Bluetooth, an Apple Watch passcode, and a watch that is on-wrist and unlocked. This is a wake/unlock convenience, not a replacement for FileVault or local account authentication.
 
 [Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+### Developer-level input and platform edge cases
+
+- `g27-22.autounlock-legacy-watch-compatibility`: General Auto Unlock is listed at macOS High Sierra 10.13+ and watchOS 3+; Apple Watch Series 2 and earlier can use Auto Unlock with macOS Sierra 10.12+. Approving Mac administrator-password requests additionally requires watchOS 6+ and macOS Catalina 10.15+.
+- `g27-22.iphone-mirroring-biometric-companion`: The iPhone's Face ID and Touch ID sensors are not accessible from the Mac Mirroring session. Apps that need biometric-gated actions should use companion-device authentication policies or companion-enabled Keychain access rather than assuming the iPhone sensor is forwarded.
+- `g27-22.iphone-mirroring-setup-authentication`: First connection may require the iPhone passcode and Trust This Computer/Allow accessory prompts. The user chooses Ask Every Time or Authenticate Automatically; notification permission is a separate opt-in.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
