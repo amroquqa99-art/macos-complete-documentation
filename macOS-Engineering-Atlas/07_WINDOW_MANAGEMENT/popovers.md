@@ -20,3 +20,9 @@
 Independent Linux candidate: Track anchor, focus, close policy and draft separately. Incidental dismissal preserves work or commits only where explicitly designed and documented; explicit cancel can discard. Reposition on anchor movement, close or detach when permitted, never create a detached panel by accident.
 
 [Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.popover`: Transient, semitransient and application-defined popovers have different dismissal policies; exact AppKit closing interactions are not guaranteed. Independent Linux candidate: Model explicit close cause and scope; preserve dirty draft unless explicit discard policy; restore focus to live anchor.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.
