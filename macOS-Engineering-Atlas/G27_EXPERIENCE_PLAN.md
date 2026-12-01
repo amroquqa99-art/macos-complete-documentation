@@ -84,3 +84,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-13 source federation and displays
 
 [Source federation](21_EVIDENCE_LIBRARY/G27_SOURCE_FEDERATION.md) · [Display/release and benchmark evidence](G27_13_DISPLAY_AND_RELEASE_EVIDENCE.md). External discovery routes for all 378 components, 48 source records, 13 directly inspected editorial image URLs, 155 named gallery selectors. These are not measured reference coverage; no native 26B131 captures in this batch. All 378 acceptance states remain OPEN. Reconcile additional discoveries, including Stickies, with the catalog after evidence audit.
+
+## G27-14 — Typed evidence and Deep Research integration
+
+[Interaction contracts and evidence types](G27_14_TYPED_EVIDENCE_AND_INTERACTION.md). G27-13 merged after passing Verify Media. 63 sources, 15 direct editorial links, 155 gallery selectors, 19 scoped claims linked to 57 components, 378 provisionally classified rows; 133 visual-required rows lack a visual link, 130 do not have visual as primary evidence. All gates OPEN. Priority: direct gallery media resolution, detailed per-record review and native capture.
