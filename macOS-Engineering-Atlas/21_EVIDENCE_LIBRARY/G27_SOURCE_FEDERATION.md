@@ -7,7 +7,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 
 | Metric | Count |
 |---|---:|
-| source routes | 181 |
+| source routes | 204 |
 | direct_images | 15 |
 | gallery_selectors | 156 |
 | components | 390 |
@@ -125,3 +125,16 @@ Every row remains OPEN for measured acceptance. For each component, record state
 - [Core Spotlight indexing](https://developer.apple.com/documentation/corespotlight/adding-your-app-s-content-to-spotlight-indexes) · [CSSearchQuery](https://developer.apple.com/documentation/corespotlight/cssearchquery) · [NSUserActivity](https://developer.apple.com/documentation/foundation/nsuseractivity).
 - [WidgetKit strategy](https://developer.apple.com/documentation/widgetkit/developing-a-widgetkit-strategy) — Mac Live Activities require 27.3+, not the 27.2.1 baseline.
 - [G27-21 complete specification and 67 fixtures](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md).
+
+## G27-22 Continuity and iCloud source routes
+
+- [Apple Continuity feature requirements matrix](https://support.apple.com/en-gb/108046) · [macOS 27 Continuity guide](https://support.apple.com/en-gb/guide/mac-help/mchl1d734309/27/mac/27).
+- [AirDrop: encrypted transfer, receiver consent, AirDrop codes and 30-day trust](https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac).
+- [Handoff](https://support.apple.com/en-mt/guide/mac-help/mchl732d3c0a/27/mac/27) · [Universal Clipboard](https://support.apple.com/en-ie/guide/mac-help/mchl70368996/27/mac/27) · [Universal Control](https://support.apple.com/en-euro/guide/mac-help/mchl412faecf/27/mac/27).
+- [Sidecar macOS 27 / iPadOS 27](https://support.apple.com/guide/ipad/use-your-ipad-as-a-second-display-ipad2b1aa3be/27/ipados/27) · [Apple TN3212 gesture recognizers for Sidecar touch](https://developer.apple.com/documentation/technotes/tn3212-adopting-gesture-recognizers-for-sidecar-touch-support).
+- [iPhone Mirroring for iPhone](https://support.apple.com/guide/iphone/control-your-iphone-from-your-mac-iph505911a40/27/ios/27) · [macOS 27 guide](https://support.apple.com/en-gb/guide/mac-help/mchl444d53a6/27/mac/27).
+- [Continuity Camera](https://support.apple.com/en-euro/guide/mac-help/mchl77879b8a/27/mac/27) · [AirPlay Receiver](https://support.apple.com/en-ie/guide/mac-help/mchld7e543a0/27/mac/27).
+- [iCloud Drive](https://support.apple.com/en-gb/guide/mac-help/mchle5a61431/mac) · [Desktop and Documents](https://support.apple.com/en-us/109344) · [iCloud collaboration](https://support.apple.com/en-ie/guide/mac-help/mchl91854a7a/27/mac/27).
+- [Auto Unlock with Apple Watch](https://support.apple.com/en-gb/guide/watch/apd4200675b8/27/watchos/27) · [NSUserActivity Handoff API](https://developer.apple.com/documentation/foundation/nsuseractivity).
+- [MacStories macOS 27 review](https://www.macstories.net/stories/macos-27-the-macstories-review/10/) · [Ars Technica macOS 27 review](https://arstechnica.com/gadgets/2026/09/macos-27-golden-gate-the-ars-technica-review/) · [MacRumors Sidecar touch report](https://www.macrumors.com/2026/06/09/macos-27-brings-direct-touch-control-to-sidecar/).
+- [G27-22 specification, exact image URLs and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md).
