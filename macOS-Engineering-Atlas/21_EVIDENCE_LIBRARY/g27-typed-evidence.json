@@ -8413,7 +8413,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "airplay-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
@@ -8437,7 +8439,8 @@
       "acceptance": "OPEN",
       "reference_assets": [
         "sidecar-macos15-hero",
-        "sidecar-touch-g27"
+        "sidecar-touch-g27",
+        "universal-control-sidecar-marketing"
       ],
       "visual_evidence_status": "MISSING"
     },
@@ -8459,7 +8462,9 @@
       "behavior_requirement": "OPEN",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN",
-      "reference_assets": [],
+      "reference_assets": [
+        "universal-control-sidecar-marketing"
+      ],
       "visual_evidence_status": "MISSING"
     },
     {
