@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "reference_build": "26B131",
+  "scope": "Independent implementation capability inventory based on G27-11 documentation and prior Atlas. Not an exhaustive macOS list. Local means candidate local implementation, not tested support.",
+  "capabilities": [
+    {
+      "id": "apps",
+      "kind": "search",
+      "availability": "local",
+      "atlas_component": "shell.application-launcher",
+      "adapter_candidate": "desktop application registry",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "files",
+      "kind": "search",
+      "availability": "local",
+      "atlas_component": "fs.spotlight-indexing",
+      "adapter_candidate": "authorized file index",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "settings",
+      "kind": "search",
+      "availability": "local",
+      "atlas_component": "app.system-settings",
+      "adapter_candidate": "G27-09 settings catalog",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "mail-messages",
+      "kind": "search",
+      "availability": "conditional",
+      "atlas_component": "shell.spotlight",
+      "adapter_candidate": "authorized cooperating provider",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "web",
+      "kind": "search",
+      "availability": "conditional",
+      "atlas_component": "shell.spotlight",
+      "adapter_candidate": "explicit network provider",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "clipboard-history",
+      "kind": "search",
+      "availability": "conditional",
+      "atlas_component": "input.clipboard",
+      "adapter_candidate": "opt-in compositor-authorized history",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "preview",
+      "kind": "action",
+      "availability": "local",
+      "atlas_component": "fs.quick-look",
+      "adapter_candidate": "sandboxed preview provider",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "open-result",
+      "kind": "action",
+      "availability": "local",
+      "atlas_component": "service.launch-services",
+      "adapter_candidate": "registered app/URI adapter",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "locate-file",
+      "kind": "action",
+      "availability": "local",
+      "atlas_component": "app.finder",
+      "adapter_candidate": "authorized file manager",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "calculator",
+      "kind": "inline",
+      "availability": "local",
+      "atlas_component": "shell.spotlight",
+      "adapter_candidate": "restricted arithmetic parser",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "unit-conversion",
+      "kind": "inline",
+      "availability": "local",
+      "atlas_component": "shell.spotlight",
+      "adapter_candidate": "typed unit registry",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "currency-conversion",
+      "kind": "inline",
+      "availability": "conditional",
+      "atlas_component": "shell.spotlight",
+      "adapter_candidate": "timestamped exchange data",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "dictionary",
+      "kind": "inline",
+      "availability": "conditional",
+      "atlas_component": "shell.spotlight",
+      "adapter_candidate": "licensed local dictionary",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "change-case",
+      "kind": "action",
+      "availability": "local",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "explicit text input",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "random-number",
+      "kind": "action",
+      "availability": "local",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "validated numeric bounds",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "add-file-to-note",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "cooperating notes adapter",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "translate-text",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "local model or authorized network",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "recognize-music",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "authorized audio provider",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "remove-image-background",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "local image model",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "send-email",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "authorized mail adapter; explicit send confirmation",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "start-call",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "authorized communications adapter",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "create-image",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "optional image provider",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "ask-assistant",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.siri",
+      "adapter_candidate": "optional consent-gated AI",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "use-model",
+      "kind": "action",
+      "availability": "conditional",
+      "atlas_component": "app.siri",
+      "adapter_candidate": "optional model provider",
+      "binding": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "quick-key",
+      "kind": "routing",
+      "availability": "local",
+      "atlas_component": "app.shortcuts",
+      "adapter_candidate": "unique alias registry",
+      "binding": null,
+      "acceptance": "OPEN"
+    }
+  ]
+}

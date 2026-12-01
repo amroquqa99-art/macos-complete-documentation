@@ -72,3 +72,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-10 keyboard and accessibility handoff
 
 [Keyboard contracts](G27_10_KEYBOARD_ACCESSIBILITY.md) · [shortcut registry](23_DESIGN_TOKENS/g27-shortcut-contracts.json). Separate shell, app, widget, Full Keyboard Access and IME contexts; effective Linux triggers remain unbound until host capability and conflict checks. No blanket modifier remap or global capture. Orca is a candidate accessibility provider, not VoiceOver parity.
+
+## G27-11 Spotlight handoff
+
+[Search, actions and clipboard contracts](G27_11_SPOTLIGHT_ACTIONS.md) · [capability inventory](23_DESIGN_TOKENS/g27-search-capabilities.json). Route providers by consent and scope, do not dispatch actions from search strings. GNOME SearchProvider2 is a candidate local provider interface, not a complete Spotlight replacement. Clipboard history requires an authorized compositor route; no bypass for unavailable capability. Optional AI is separate from baseline search.
