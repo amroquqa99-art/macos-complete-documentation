@@ -192,3 +192,7 @@ PR45 merged at edd5ad0d4f7fe3d5f62465a972f1502177caef82 after CI 46635712155 suc
 ## G27-02 — Shell interaction and current-release deltas (partial)
 
 G27-01 merged at c5d35b4df59abb1252d000d5c2d9cb74f2b90171 after successful CI 46637018534. Added 6 sources and twelve claims across six components. Apple background, overflow and introductory guide indexed; direct retries returned 429. Directly inspected Ars September review, reported 27.0.1 title-bar walkthrough and GNOME lifecycle guidance. Retained overflow/notch conflict instead of resolving it by assumption. Candidate state model, token gaps and Linux handoff separate from Apple claims. CI pending; no empirical Mac capture, Linux session change, or independent reviewer. Continue P0 notification/widgets, gestures, overview and material measurements.
+
+## G27-03 — Notification, workspace and gesture contracts (partial)
+
+PR47 merged at 607c2e37669649300866fb0a39ab6886779f4cf5 after CI 46639142776 succeeded. Added 7 source records and 15 scoped claims across six components, including four Linux-only libinput claims. Direct 27 notification/widget guides and libinput manual; three cited Apple direct opens returned HTTP 429, and the introduction/API excerpts are indexed. No claim of new Apple behavior beyond the cited scope. Added cross-component state/gesture policy, proposed fixtures and synthetic tests. No Mac capture, actual Linux changes or independent reviewer. CI pending; next P0 material and motion instrumentation, keyboard and focus. All acceptance states remain OPEN.
