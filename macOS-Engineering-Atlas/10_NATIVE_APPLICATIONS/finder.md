@@ -116,3 +116,12 @@ Independent Linux candidate: Keep location, per-location view settings, toolbar/
 - `g27-21.spotlight-private-index`: Core Spotlight stores app-specific search indexes on device. Use named indexes; create a protected index for sensitive data and delete indexed items when their source content is removed.
 
 [System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
+## G27-22 — Continuity, cross-device behavior and iCloud
+
+**حدود الإصدار / Version boundary:** macOS 27.2.1 (26B131) unless a minimum OS or inherited 26.2+ behavior is explicitly stated. These are documented contracts, not native captures.
+
+- `g27-22.airdrop-accept-destination`: Devices signed in to the same Apple Account automatically accept and save transfers. Other transfers require explicit acceptance. The destination depends on item type and receiving app; if AirDrop is open in Finder, the accept/decline prompt appears in Finder rather than Notification Center.
+- `g27-22.icloud-drive-sync-state`: iCloud Drive requires the same Apple Account and Sync this Mac. Finder exposes sync status. Turning iCloud Drive off on one device means that device's documents/data are not kept current; an item appearing in Finder does not prove its full bytes are local.
+- `g27-22.icloud-sharing-permissions`: Shared files/folders distinguish Only Invited People from Anyone with the Link, Can View Only from Can Make Changes, and whether participants may add others. Stop sharing revokes access to the shared source, but a participant's independent copy may remain accessible.
+
+[Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
