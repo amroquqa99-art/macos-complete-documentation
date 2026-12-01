@@ -11,4 +11,4 @@
 
 - `g27-22.universal-clipboard-lifetime`: Universal Clipboard behaves like ordinary copy/paste across eligible nearby Apple devices; copied content is available only for a short time. Text and media sharing is distinct from whole-file Mac-to-Mac transfer, which has a separate minimum OS requirement.
 
-[Full feature matrix, image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+[Full feature matrix, image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
