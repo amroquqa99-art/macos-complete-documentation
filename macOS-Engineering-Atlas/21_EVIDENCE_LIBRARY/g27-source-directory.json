@@ -1634,6 +1634,213 @@
       "notes": "Live Activities appear in the Mac menu bar when mirrored from a nearby iPhone; creating Live Activities for Mac apps requires macOS 27.3 or later.",
       "accessed": "2026-12-01",
       "scope": "macOS 27.3+ only; outside inherited 27.2.1 baseline"
+    },
+    {
+      "id": "g27-22.lock-screen-settings",
+      "type": "support",
+      "url": "https://support.apple.com/en-am/guide/mac-help/mh11784/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Lock Screen: battery/power inactive timeouts, screen saver, require-password delay, password hints, locked message, user-list vs name/password, sleep/restart/shutdown buttons and accessibility options.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.startup-methods",
+      "type": "support",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh26785/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Mac startup methods, restart, select startup disk, recovery, safe mode, preventing automatic login and temporarily suppressing login items.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.safe-mode",
+      "type": "support",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh21245/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Apple silicon safe mode: hold power to Loading Startup Options, select volume, hold Shift and Continue in Safe Mode; Intel: hold Shift immediately after start.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.filevault-overview",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/flvlt001/26/mac/26",
+      "access": "INDEXED",
+      "notes": "Apple silicon/T2 internal data is encrypted automatically; FileVault adds a login-password gate; password required after wake/screen saver; only FileVault-enabled users can unlock the volume directly.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 26 guide; core FileVault behavior, version scope explicitly limited"
+    },
+    {
+      "id": "g27-22.filevault-securetoken",
+      "type": "support",
+      "url": "https://support.apple.com/en-mide/guide/security-pdf/sec8447f5049/1/web/1",
+      "access": "INDEXED",
+      "notes": "APFS Secure Token is a password-wrapped key-encryption key; Bootstrap Token can grant Secure Token to users and authorize kernel extensions/software updates on Apple silicon; PRK preferred over IRK on Apple silicon.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Platform Security/Deployment guide"
+    },
+    {
+      "id": "g27-22.secure-boot-chain",
+      "type": "support",
+      "url": "https://support.apple.com/en-is/guide/security/secac71d5623/web",
+      "access": "INDEXED",
+      "notes": "Apple silicon boot chain: Boot ROM, LLB, LocalPolicy signed by Secure Enclave, iBoot, paired firmware, AuxKC and Signed System Volume verification; Full/Reduced/Permissive security modes.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Platform Security guide"
+    },
+    {
+      "id": "g27-22.boot-modes",
+      "type": "support",
+      "url": "https://support.apple.com/en-jo/guide/security/sec10869885b/web",
+      "access": "INDEXED",
+      "notes": "Apple silicon boot modes: normal macOS, paired recoveryOS, fallback recoveryOS and Safe Mode; hold power for paired recovery, double-press-and-hold for fallback recovery.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Platform Security guide"
+    },
+    {
+      "id": "g27-22.touch-id-support",
+      "type": "support",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/mchl16fbf90a/mac",
+      "access": "INDEXED",
+      "notes": "Touch ID unlock/login/switching; password required for first login after restart; only password-protected user accounts; target account must have logged in with password before Touch ID fast switching.",
+      "accessed": "2026-12-01",
+      "scope": "Current Apple Mac User Guide"
+    },
+    {
+      "id": "g27-22.apple-watch-unlock",
+      "type": "support",
+      "url": "https://support.apple.com/en-eg/102442",
+      "access": "INDEXED",
+      "notes": "Auto Unlock requires Wi-Fi/Bluetooth, same Apple Account, two-factor authentication, watch passcode, unlocked/worn/near watch; first login after startup/restart/logout requires manual password; double-click side button approves admin-password requests.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Support; published May 2026"
+    },
+    {
+      "id": "g27-22.users-groups",
+      "type": "support",
+      "url": "https://support.apple.com/en-bn/guide/mac-help/mtusr001/mac",
+      "access": "INDEXED",
+      "notes": "Administrator, Standard, Sharing Only and Guest accounts; automatic login; automatic login disabled when FileVault is on; login window options and network users.",
+      "accessed": "2026-12-01",
+      "scope": "Current Apple Mac User Guide"
+    },
+    {
+      "id": "g27-22.login-items-support",
+      "type": "support",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh15189/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Login Items & Extensions: apps/documents/folders/server connections at login; App Background Activity; hold Shift at login to temporarily suppress automatic items.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.fast-user-switching",
+      "type": "support",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchlp2439/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Fast User Switching can appear in menu bar or Control Center; switch between active sessions by password or Touch ID; target user must have logged in with password once.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.login-window-accessibility",
+      "type": "support",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/mchlaa57f797/27/mac/27",
+      "access": "INDEXED",
+      "notes": "VoiceOver, Zoom, Accessibility Keyboard and Switch Control can be enabled at the login window and apply to all users; temporary accessibility shortcuts are available.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-22.platform-sso-deployment",
+      "type": "support",
+      "url": "https://support.apple.com/en-by/guide/deployment/dep7bbb05313/1/web/1.0",
+      "access": "INDEXED",
+      "notes": "Platform SSO supports passwords, Secure Enclave-backed keys, web auth, access keys, smart cards, on-demand local users, password sync, Touch ID requirements, guest sessions and IdP login policies.",
+      "accessed": "2026-12-01",
+      "scope": "Current Apple Platform Deployment guide"
+    },
+    {
+      "id": "g27-22.platform-sso-updates",
+      "type": "support",
+      "url": "https://support.apple.com/en-euro/guide/deployment/dep956785e70/1/web/1.0",
+      "access": "INDEXED",
+      "notes": "macOS 27 managed login network: different Wi-Fi and captive portals at FileVault unlock, Lock Screen and login window; ForceWifiConfigurationOnLockScreen and ForceCaptivePortalConnectionFromLockScreen default false; Touch ID policy.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 enterprise deployment updates"
+    },
+    {
+      "id": "g27-22.platform-sso-release-notes",
+      "type": "support",
+      "url": "https://support.apple.com/en-eg/148830",
+      "access": "INDEXED",
+      "notes": "macOS 27 enterprise changes include captive network support at login/unlock, require Touch ID or Apple Watch, FileVault Authenticated Guest Mode and managed controls.",
+      "accessed": "2026-12-01",
+      "scope": "macOS 27 enterprise release notes"
+    },
+    {
+      "id": "g27-22.wwdc26-platform-sso",
+      "type": "official",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/206/",
+      "access": "DIRECT_TRANSCRIPT",
+      "notes": "WWDC26 session 206 at 15:31–18:38: new Platform SSO login/unlock experience, Touch ID as second factor, secure web view, QR scan in isolated system process, offline auth and Authenticated Guest Mode with FileVault.",
+      "accessed": "2026-12-01",
+      "scope": "WWDC26; timestamps 15:31–18:38"
+    },
+    {
+      "id": "g27-22.platform-sso-configuration",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/devicemanagement/configuring-platform-single-sign-on",
+      "access": "INDEXED",
+      "notes": "Platform SSO uses its own login UI for OpenID or RequireTouchID/RequireTouchIDOrWatch policies; AlwaysUseLoginUI can force it for other authentication methods.",
+      "accessed": "2026-12-01",
+      "scope": "current Device Management API docs"
+    },
+    {
+      "id": "g27-22.local-authentication",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/localauthentication/lacontext",
+      "access": "INDEXED",
+      "notes": "LAContext coordinates Touch ID/Apple Watch/password authentication with Secure Enclave; app receives success/failure only, never fingerprint images or biometric templates.",
+      "accessed": "2026-12-01",
+      "scope": "current LocalAuthentication docs"
+    },
+    {
+      "id": "g27-22.device-owner-authentication",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/localauthentication/lapolicy/deviceownerauthentication",
+      "access": "INDEXED",
+      "notes": "deviceOwnerAuthentication on macOS can use Touch ID, a nearby paired Apple Watch (watchOS 6+) or password; biometry is tried first when available.",
+      "accessed": "2026-12-01",
+      "scope": "current LocalAuthentication docs"
+    },
+    {
+      "id": "g27-22.service-management",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/servicemanagement/smappservice",
+      "access": "INDEXED",
+      "notes": "SMAppService manages LoginItems, LaunchAgents and LaunchDaemons; register/unregister subject to user/admin approval; exposes status and opens Login Items settings.",
+      "accessed": "2026-12-01",
+      "scope": "current Service Management docs"
+    },
+    {
+      "id": "g27-22.service-management-status",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/servicemanagement/smappservice/status-swift.enum",
+      "access": "INDEXED",
+      "notes": "SMAppService.Status values: notRegistered, enabled, requiresApproval and notFound; requiresApproval means user action in System Settings is needed.",
+      "accessed": "2026-12-01",
+      "scope": "current Service Management docs"
+    },
+    {
+      "id": "g27-22.service-management-register",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/servicemanagement/smappservice/register%28%29",
+      "access": "INDEXED",
+      "notes": "LoginItem starts immediately and on subsequent logins; LaunchAgent bootstraps in user session; LaunchDaemon waits for admin approval and may run before any user login.",
+      "accessed": "2026-12-01",
+      "scope": "current Service Management docs"
     }
   ]
 }
