@@ -39,3 +39,7 @@ The digest establishes byte identity against the manifest. Source placement supp
 ## G27-21 system surfaces
 
 [Dock, Control Center, Notification Center, Spotlight and Siri AI](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md) · [machine-readable system overlay contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json). 26 source routes, 23 claims and 27 component records; 67 proposed fixtures, no native captures. Arabic and 27.3+ Live Activities are explicitly capability/version gated.
+
+## G27-22 Continuity and iCloud
+
+[Detailed feature and compatibility specification](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable claims, image links and 66 fixtures](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json). Added 23 source routes and 25 claims. Eight image links are individually release-scoped; none is a calibrated 26B131 capture. Distinguish indexed Apple pages from pages opened in full, and do not turn a qualitative AirDrop speed report into a benchmark.
