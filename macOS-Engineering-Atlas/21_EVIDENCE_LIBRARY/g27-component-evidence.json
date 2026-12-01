@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 63,
+    "sources": 75,
     "direct_images": 15,
-    "gallery_selectors": 155,
-    "components": 378,
+    "gallery_selectors": 156,
+    "components": 390,
     "component_direct": 37,
-    "component_gallery": 78,
-    "component_missing": 263
+    "component_gallery": 79,
+    "component_missing": 274
   },
   "components": [
     {
@@ -6657,6 +6657,177 @@
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence."
+    },
+    {
+      "component_id": "app.stickies",
+      "record": "10_NATIVE_APPLICATIONS/stickies.md",
+      "discovery_sources": [
+        "g27-16-source.stickies",
+        "gallery"
+      ],
+      "visual_ids": [
+        "gallery-stickies"
+      ],
+      "visual_status": "GALLERY_SELECTOR_ONLY",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.magnifier",
+      "record": "10_NATIVE_APPLICATIONS/magnifier.md",
+      "discovery_sources": [
+        "g27-16-source.magnifier"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.directory-utility",
+      "record": "10_NATIVE_APPLICATIONS/directory-utility.md",
+      "discovery_sources": [
+        "g27-16-source.directory-utility"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.dvd-player",
+      "record": "10_NATIVE_APPLICATIONS/dvd-player.md",
+      "discovery_sources": [
+        "g27-16-source.dvd-player"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.phone",
+      "record": "10_NATIVE_APPLICATIONS/phone.md",
+      "discovery_sources": [
+        "g27-16-source.phone"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.imovie",
+      "record": "10_NATIVE_APPLICATIONS/imovie.md",
+      "discovery_sources": [
+        "g27-16-source.imovie"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.garageband",
+      "record": "10_NATIVE_APPLICATIONS/garageband.md",
+      "discovery_sources": [
+        "g27-16-source.garageband"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.pages",
+      "record": "10_NATIVE_APPLICATIONS/pages.md",
+      "discovery_sources": [
+        "g27-16-source.pages"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.numbers",
+      "record": "10_NATIVE_APPLICATIONS/numbers.md",
+      "discovery_sources": [
+        "g27-16-source.numbers"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.keynote",
+      "record": "10_NATIVE_APPLICATIONS/keynote.md",
+      "discovery_sources": [
+        "g27-16-source.keynote"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.airport-utility",
+      "record": "10_NATIVE_APPLICATIONS/airport-utility.md",
+      "discovery_sources": [
+        "g27-16-source.airport-utility"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "LEGACY_UPGRADE_RETAINED"
+    },
+    {
+      "component_id": "app.boot-camp-assistant",
+      "record": "10_NATIVE_APPLICATIONS/boot-camp-assistant.md",
+      "discovery_sources": [
+        "g27-16-source.boot-camp-assistant"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
+      "availability": "LEGACY_INTEL_ONLY"
     }
   ]
 }
