@@ -1,19 +1,20 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 210,
-    "direct_images": 15,
+    "sources": 240,
+    "direct_images": 27,
     "gallery_selectors": 156,
     "components": 390,
-    "component_direct": 37,
-    "component_gallery": 77,
+    "component_direct": 41,
+    "component_gallery": 75,
     "component_missing": 270,
     "gallery_selectors_verified": 0,
     "gallery_selectors_unverified": 156,
     "component_gallery_verified": 0,
-    "component_gallery_unverified": 77,
+    "component_gallery_unverified": 75,
     "new_reference_assets": 4,
-    "component_reference_only": 6
+    "component_reference_only": 4,
+    "official_direct_images": 6
   },
   "components": [
     {
@@ -31,7 +32,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.xnu",
@@ -48,7 +50,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.mach",
@@ -65,7 +68,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.bsd",
@@ -82,7 +86,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.i-o-kit",
@@ -99,7 +104,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.process-lifecycle",
@@ -116,7 +122,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.virtual-memory",
@@ -133,7 +140,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.cpu-scheduling",
@@ -150,7 +158,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.gpu-scheduling",
@@ -167,7 +176,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.ipc",
@@ -184,7 +194,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.xpc",
@@ -201,7 +212,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.appkit",
@@ -218,7 +230,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.swiftui",
@@ -235,7 +248,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.foundation",
@@ -252,7 +266,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.core-foundation",
@@ -269,7 +284,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.core-graphics",
@@ -286,7 +302,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.core-animation",
@@ -303,7 +320,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.core-image",
@@ -320,7 +338,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.metal",
@@ -337,7 +356,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.windowserver",
@@ -354,7 +374,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.quartz",
@@ -371,7 +392,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.core-text",
@@ -388,7 +410,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.core-audio",
@@ -405,7 +428,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.core-media",
@@ -422,7 +446,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.driverkit",
@@ -439,7 +464,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.mach-o",
@@ -456,7 +482,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "arch.dyld",
@@ -470,13 +497,16 @@
       "visual_ids": [
         "intel-warning"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "shell.desktop",
@@ -498,7 +528,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.menu-bar",
@@ -526,7 +557,7 @@
         "menus",
         "gallery-136"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
@@ -534,7 +565,10 @@
       "reference_assets": [
         "iphone-live-activity-menu-tahoe26"
       ],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "shell.apple-menu",
@@ -555,7 +589,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.application-menus",
@@ -578,13 +613,16 @@
         "menus",
         "gallery-007"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "shell.menu-extras",
@@ -611,7 +649,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.dock",
@@ -635,13 +674,16 @@
         "dock-background",
         "gallery-134"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "shell.dock-tiles",
@@ -659,13 +701,16 @@
       "visual_ids": [
         "dock-background"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "shell.dock-badges",
@@ -686,7 +731,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.control-center",
@@ -713,7 +759,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.notification-center",
@@ -744,7 +791,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.widgets",
@@ -767,7 +815,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.spotlight",
@@ -793,13 +842,16 @@
         "gallery-033",
         "gallery-138"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "shell.mission-control",
@@ -820,7 +872,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.spaces",
@@ -839,7 +892,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.stage-manager",
@@ -860,7 +914,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.application-launcher",
@@ -889,7 +944,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.hot-corners",
@@ -908,7 +964,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.lock-screen",
@@ -931,7 +988,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.login-screen",
@@ -953,7 +1011,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.screen-saver",
@@ -972,7 +1031,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.wallpaper",
@@ -993,7 +1053,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.dynamic-wallpaper",
@@ -1012,7 +1073,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.cursor",
@@ -1031,7 +1093,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.desktop-icons",
@@ -1052,7 +1115,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.context-menus",
@@ -1074,7 +1138,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "shell.system-overlays",
@@ -1099,13 +1164,16 @@
       "visual_ids": [
         "visual-intelligence"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.color",
@@ -1128,7 +1196,8 @@
       "reference_assets": [
         "apple-macos27-ui-kit-preview"
       ],
-      "visual_audit_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY"
+      "visual_audit_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.semantic-colors",
@@ -1148,7 +1217,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.accent-colors",
@@ -1191,7 +1261,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.opacity",
@@ -1206,13 +1277,16 @@
       "visual_ids": [
         "glass"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.vibrancy",
@@ -1234,7 +1308,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.transparency",
@@ -1250,13 +1325,16 @@
       "visual_ids": [
         "glass"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.blur",
@@ -1274,13 +1352,16 @@
       "visual_ids": [
         "glass"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.liquid-glass",
@@ -1302,13 +1383,16 @@
         "glass",
         "appearance"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.reflection",
@@ -1327,7 +1411,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.refraction",
@@ -1346,7 +1431,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.distortion",
@@ -1365,7 +1451,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.gradients",
@@ -1384,7 +1471,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.shadows",
@@ -1404,7 +1492,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.borders",
@@ -1423,7 +1512,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.corner-radii",
@@ -1441,13 +1531,16 @@
       "visual_ids": [
         "finder-windows"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.spacing",
@@ -1471,7 +1564,8 @@
       "reference_assets": [
         "apple-macos27-ui-kit-preview"
       ],
-      "visual_audit_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY"
+      "visual_audit_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.padding",
@@ -1491,7 +1585,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.alignment",
@@ -1513,7 +1608,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.layout-grid",
@@ -1537,7 +1633,8 @@
       "reference_assets": [
         "apple-macos27-ui-kit-preview"
       ],
-      "visual_audit_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY"
+      "visual_audit_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.typography",
@@ -1563,7 +1660,8 @@
       "reference_assets": [
         "apple-macos27-ui-kit-preview"
       ],
-      "visual_audit_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY"
+      "visual_audit_status": "OFFICIAL_UI_KIT_PREVIEW_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.font-weights",
@@ -1583,7 +1681,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.line-heights",
@@ -1603,7 +1702,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.iconography",
@@ -1637,7 +1737,7 @@
         "gallery-103",
         "gallery-104"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
@@ -1648,7 +1748,10 @@
         "macos27-icon-maps-preview",
         "macos27-icon-siri-preview"
       ],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.sf-symbols",
@@ -1670,7 +1773,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.selection-styles",
@@ -1695,7 +1799,7 @@
         "spotlight-results",
         "finder-sidebar-27"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
@@ -1703,7 +1807,10 @@
       "reference_assets": [
         "apple-macos27-ui-kit-preview"
       ],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.focus-indicator",
@@ -1722,7 +1829,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.light-appearance",
@@ -1745,7 +1853,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.dark-appearance",
@@ -1763,13 +1872,16 @@
       "visual_ids": [
         "appearance"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.high-contrast",
@@ -1789,7 +1901,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.reduced-transparency",
@@ -1808,7 +1921,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.responsive-layout",
@@ -1829,7 +1943,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "visual.visual-hierarchy",
@@ -1846,13 +1961,16 @@
       "visual_ids": [
         "photos-toolbar"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "visual.depth",
@@ -1871,13 +1989,16 @@
         "photos-windows",
         "finder-sidebar-27"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "window.lifecycle",
@@ -1898,7 +2019,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.focus",
@@ -1921,7 +2043,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.z-order",
@@ -1941,7 +2064,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.stacking",
@@ -1961,7 +2085,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.active-and-inactive-windows",
@@ -1982,7 +2107,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.traffic-lights",
@@ -2002,13 +2128,16 @@
       "visual_ids": [
         "photos-toolbar"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "window.title-bar",
@@ -2040,13 +2169,16 @@
       "visual_ids": [
         "finder-windows"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "window.toolbar",
@@ -2079,13 +2211,16 @@
         "photos-windows",
         "finder-sidebar-27"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "window.shadow",
@@ -2106,7 +2241,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.resize",
@@ -2136,7 +2272,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.drag",
@@ -2156,7 +2293,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.minimize",
@@ -2176,7 +2314,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.fill",
@@ -2196,7 +2335,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.zoom",
@@ -2216,7 +2356,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.full-screen",
@@ -2238,7 +2379,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.split-view",
@@ -2261,7 +2403,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.tiling",
@@ -2284,7 +2427,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.tabs",
@@ -2305,7 +2449,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.sheets",
@@ -2329,7 +2474,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.modal-windows",
@@ -2346,13 +2492,16 @@
       "visual_ids": [
         "intel-warning"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "window.popovers",
@@ -2376,7 +2525,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.floating-panels",
@@ -2396,7 +2546,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.utility-windows",
@@ -2417,7 +2568,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "window.multiple-displays",
@@ -2437,13 +2589,16 @@
       "visual_ids": [
         "displays"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "window.restoration",
@@ -2463,7 +2618,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.hover",
@@ -2483,7 +2639,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.pointer-enter",
@@ -2504,7 +2661,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.pointer-leave",
@@ -2522,7 +2680,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.pressed-state",
@@ -2542,7 +2701,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.button-feedback",
@@ -2563,7 +2723,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.focus-change",
@@ -2581,7 +2742,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.dock-magnification",
@@ -2601,7 +2763,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.app-launch-bounce",
@@ -2619,7 +2782,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.minimize",
@@ -2637,7 +2801,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.window-opening",
@@ -2656,7 +2821,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.window-closing",
@@ -2675,7 +2841,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.genie-effect",
@@ -2693,7 +2860,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.scale-effect",
@@ -2711,7 +2879,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.full-screen",
@@ -2729,7 +2898,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.space-switching",
@@ -2747,7 +2917,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.mission-control",
@@ -2765,7 +2936,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.menu-expansion",
@@ -2785,7 +2957,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.notification-appearance",
@@ -2806,7 +2979,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.widget-transition",
@@ -2824,7 +2998,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.scroll-physics",
@@ -2842,7 +3017,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.elastic-overscroll",
@@ -2860,7 +3036,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.drag-and-drop",
@@ -2878,7 +3055,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.selection",
@@ -2896,7 +3074,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.loading",
@@ -2914,7 +3093,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.progress",
@@ -2933,7 +3113,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.cursor-change",
@@ -2953,7 +3134,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.wallpaper-transition",
@@ -2971,7 +3153,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.idle",
@@ -2989,7 +3172,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.interruption",
@@ -3008,7 +3192,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.gesture-driven-animation",
@@ -3027,7 +3212,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "motion.reduced-motion",
@@ -3046,7 +3232,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.keyboard",
@@ -3075,7 +3262,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.mouse",
@@ -3099,7 +3287,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.trackpad",
@@ -3121,7 +3310,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.multi-touch",
@@ -3139,7 +3329,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.force-touch",
@@ -3157,7 +3348,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.haptic-feedback",
@@ -3175,7 +3367,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.pointer-acceleration",
@@ -3193,7 +3386,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.scroll-direction",
@@ -3211,7 +3405,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.momentum-scrolling",
@@ -3229,7 +3424,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.gesture-thresholds",
@@ -3249,7 +3445,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.keyboard-shortcuts",
@@ -3272,7 +3469,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.modifier-keys",
@@ -3290,7 +3488,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.drag-and-drop",
@@ -3308,7 +3507,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.text-selection",
@@ -3327,7 +3527,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.clipboard",
@@ -3345,7 +3546,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.double-click",
@@ -3363,7 +3565,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.long-press",
@@ -3381,7 +3584,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.secondary-click",
@@ -3399,7 +3603,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.voice-control",
@@ -3417,7 +3622,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.dictation",
@@ -3438,7 +3644,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.input-sources",
@@ -3456,7 +3663,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "input.accessibility-input",
@@ -3474,7 +3682,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.finder",
@@ -3507,7 +3716,9 @@
         "macstories-performance",
         "macstories-sidebar",
         "sixcolors",
-        "update"
+        "update",
+        "g27-23.mactechnews-finder",
+        "g27-23.macstories-finder"
       ],
       "visual_ids": [
         "finder-windows",
@@ -3519,15 +3730,22 @@
         "gallery-012",
         "gallery-013",
         "gallery-014",
-        "finder-sidebar-27"
+        "finder-sidebar-27",
+        "finder-mactechnews-27",
+        "finder-macstories-27"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE",
+        "INDEPENDENT_RELEASE_ERA_SCREENSHOT",
+        "INDEPENDENT_BETA_SCREENSHOT"
+      ]
     },
     {
       "component_id": "app.safari",
@@ -3537,7 +3755,13 @@
         "guide",
         "macrumors",
         "macstories",
-        "update"
+        "update",
+        "g27-23.apple-safari-tab-settings-27",
+        "g27-23.apple-safari-notify-me-27",
+        "g27-23.apple-intelligence-cross-app-27",
+        "g27-23.apple-macos27-whats-new",
+        "g27-23.digitaltrends-safari",
+        "g27-23.apple-wwdc26-intelligence"
       ],
       "visual_ids": [
         "gallery-092",
@@ -3546,15 +3770,21 @@
         "gallery-095",
         "gallery-096",
         "gallery-097",
-        "gallery-098"
+        "gallery-098",
+        "safari-topic-groups-cross-device",
+        "safari-notify-me-27"
       ],
-      "visual_status": "GALLERY_SELECTOR_ONLY",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_CROSS_DEVICE_ILLUSTRATION",
+        "OFFICIAL_MARKETING_SCREENSHOT"
+      ]
     },
     {
       "component_id": "app.preview",
@@ -3565,20 +3795,29 @@
         "macrumors",
         "macstories",
         "macstories-design",
-        "update"
+        "update",
+        "g27-23.apple-preview-3d",
+        "g27-23.apple-preview-3d-formats",
+        "g27-23.apple-preview-guide-27",
+        "g27-23.notebookcheck-preview"
       ],
       "visual_ids": [
         "menus",
         "gallery-080",
-        "gallery-081"
+        "gallery-081",
+        "preview-macos27-window"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE",
+        "INDEPENDENT_RELEASE_ERA_SCREENSHOT"
+      ]
     },
     {
       "component_id": "app.notes",
@@ -3588,18 +3827,27 @@
         "guide",
         "macrumors",
         "macstories",
-        "update"
+        "update",
+        "g27-23.apple-notes-audio-27",
+        "g27-23.apple-notes-import-export",
+        "g27-23.apple-notes-user-guide-27",
+        "g27-23.apple-notes-audio-image",
+        "g27-23.apple-intelligence-cross-app-27"
       ],
       "visual_ids": [
-        "gallery-074"
+        "gallery-074",
+        "notes-audio-transcription-legacy"
       ],
-      "visual_status": "GALLERY_SELECTOR_ONLY",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "DIRECT_OFFICIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "OFFICIAL_SUPPORT_SCREENSHOT"
+      ]
     },
     {
       "component_id": "app.reminders",
@@ -3620,7 +3868,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.calendar",
@@ -3632,19 +3881,27 @@
         "guide",
         "macrumors",
         "macstories",
-        "update"
+        "update",
+        "g27-23.apple-calendar-events",
+        "g27-23.apple-calendar-reminders",
+        "g27-23.apple-intelligence-cross-app-27"
       ],
       "visual_ids": [
         "gallery-053",
-        "gallery-054"
+        "gallery-054",
+        "calendar-event-detail-legacy",
+        "calendar-reminders-legacy"
       ],
-      "visual_status": "GALLERY_SELECTOR_ONLY",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "DIRECT_OFFICIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "OFFICIAL_SUPPORT_SCREENSHOT"
+      ]
     },
     {
       "component_id": "app.mail",
@@ -3658,20 +3915,30 @@
         "guide",
         "macrumors",
         "macstories",
-        "update"
+        "update",
+        "g27-23.apple-mail-priority-27",
+        "g27-23.apple-mail-read-respond-27",
+        "g27-23.apple-mail-guide-27",
+        "g27-23.apple-macstudio-mail"
       ],
       "visual_ids": [
         "gallery-066",
         "gallery-067",
-        "gallery-068"
+        "gallery-068",
+        "mail-priority-inbox-27",
+        "mail-search-27"
       ],
-      "visual_status": "GALLERY_SELECTOR_ONLY",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "OFFICIAL_MARKETING_SCREENSHOT",
+        "INDEPENDENT_RELEASE_ERA_SCREENSHOT"
+      ]
     },
     {
       "component_id": "app.messages",
@@ -3696,7 +3963,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.facetime",
@@ -3717,7 +3985,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.photos",
@@ -3734,20 +4003,35 @@
         "macstories",
         "macstories-design",
         "sixcolors",
-        "update"
+        "update",
+        "g27-23.apple-photos-edit-27",
+        "g27-23.apple-photos-extend-reframe",
+        "g27-23.apple-photos-clean-up",
+        "g27-23.apple-shared-album-upgrade",
+        "g27-23.apple-macos27-whats-new",
+        "g27-23.apple-macos27-overview",
+        "g27-23.tinhte-reframe",
+        "g27-23.apple-wwdc26-intelligence"
       ],
       "visual_ids": [
         "photos-toolbar",
         "photos-windows",
-        "gallery-077"
+        "gallery-077",
+        "photos-ai-tools-27",
+        "photos-reframe-beta-27"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE",
+        "OFFICIAL_MARKETING_SCREENSHOT",
+        "INDEPENDENT_DEVELOPER_BETA_SCREENSHOT"
+      ]
     },
     {
       "component_id": "app.music",
@@ -3769,7 +4053,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.tv",
@@ -3791,7 +4076,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.podcasts",
@@ -3813,7 +4099,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.books",
@@ -3834,7 +4121,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.maps",
@@ -3858,7 +4146,8 @@
       "reference_assets": [
         "macos27-icon-maps-preview"
       ],
-      "visual_audit_status": "EXTRACTED_ICON_PREVIEW_LINK_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.contacts",
@@ -3879,7 +4168,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.calculator",
@@ -3900,7 +4190,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.clock",
@@ -3921,7 +4212,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.weather",
@@ -3942,7 +4234,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.freeform",
@@ -3961,7 +4254,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.journal",
@@ -3980,7 +4274,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.terminal",
@@ -3999,7 +4294,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.activity-monitor",
@@ -4009,7 +4305,8 @@
         "guide",
         "macrumors",
         "macstories",
-        "update"
+        "update",
+        "g27-23.apple-activity-monitor-27"
       ],
       "visual_ids": [
         "gallery-048"
@@ -4020,7 +4317,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.disk-utility",
@@ -4041,7 +4339,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.console",
@@ -4062,7 +4361,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.migration-assistant",
@@ -4081,7 +4381,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.time-machine",
@@ -4102,7 +4403,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.screenshot",
@@ -4121,7 +4423,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.quicktime-player",
@@ -4142,7 +4445,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.textedit",
@@ -4164,7 +4468,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.automator",
@@ -4185,7 +4490,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.shortcuts",
@@ -4206,7 +4512,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.voice-memos",
@@ -4227,7 +4534,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.passwords",
@@ -4248,7 +4556,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.app-store",
@@ -4272,7 +4581,8 @@
       "reference_assets": [
         "macos27-icon-appstore-preview"
       ],
-      "visual_audit_status": "EXTRACTED_ICON_PREVIEW_LINK_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.system-settings",
@@ -4317,13 +4627,16 @@
         "gallery-151",
         "siri-voice-controls"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "app.font-book",
@@ -4344,7 +4657,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.keychain-access",
@@ -4363,7 +4677,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.digital-color-meter",
@@ -4382,7 +4697,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.audio-midi-setup",
@@ -4401,7 +4717,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.chess",
@@ -4422,7 +4739,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.dictionary",
@@ -4443,7 +4761,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.home",
@@ -4462,7 +4781,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.image-capture",
@@ -4481,7 +4801,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.photo-booth",
@@ -4502,7 +4823,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.stocks",
@@ -4523,7 +4845,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.news",
@@ -4544,7 +4867,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.games",
@@ -4563,7 +4887,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.find-my",
@@ -4584,7 +4909,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.tips",
@@ -4605,7 +4931,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.siri",
@@ -4625,7 +4952,7 @@
         "gallery-137",
         "siri-voice-controls"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
@@ -4633,7 +4960,10 @@
       "reference_assets": [
         "macos27-icon-siri-preview"
       ],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "app.image-playground",
@@ -4652,7 +4982,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.colorsync-utility",
@@ -4671,7 +5002,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.grapher",
@@ -4690,7 +5022,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.script-editor",
@@ -4711,7 +5044,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.system-information",
@@ -4732,7 +5066,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.wireless-diagnostics",
@@ -4751,7 +5086,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.screen-sharing",
@@ -4770,7 +5106,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.bluetooth-file-exchange",
@@ -4789,7 +5126,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.voiceover-utility",
@@ -4808,7 +5146,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.feedback-assistant",
@@ -4827,7 +5166,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.print-center",
@@ -4846,7 +5186,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.apfs",
@@ -4864,7 +5205,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.hierarchy",
@@ -4878,13 +5220,16 @@
       "visual_ids": [
         "network-finder"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "fs.permissions",
@@ -4902,7 +5247,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.metadata",
@@ -4923,7 +5269,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.extended-attributes",
@@ -4941,7 +5288,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.tags",
@@ -4959,7 +5307,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.finder-search",
@@ -4980,7 +5329,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.spotlight-indexing",
@@ -4994,13 +5344,16 @@
       "visual_ids": [
         "spotlight-results"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "fs.quick-look",
@@ -5021,7 +5374,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.file-previews",
@@ -5042,7 +5396,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.file-associations",
@@ -5060,7 +5415,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.trash",
@@ -5083,7 +5439,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.aliases",
@@ -5101,7 +5458,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.symbolic-links",
@@ -5119,7 +5477,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.copy",
@@ -5140,7 +5499,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.move",
@@ -5158,7 +5518,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.conflicts",
@@ -5179,7 +5540,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.packages",
@@ -5197,7 +5559,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.bundles",
@@ -5215,7 +5578,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.dmg",
@@ -5233,7 +5597,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.pkg",
@@ -5251,7 +5616,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.snapshots",
@@ -5269,7 +5635,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.backup",
@@ -5287,7 +5654,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.recovery",
@@ -5305,7 +5673,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.external-storage",
@@ -5323,7 +5692,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "fs.icloud-drive",
@@ -5348,7 +5718,8 @@
       "reference_assets": [
         "icloud-settings-tahoe26"
       ],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.launchd",
@@ -5367,7 +5738,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.daemons",
@@ -5386,7 +5758,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.agents",
@@ -5405,7 +5778,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.launch-services",
@@ -5424,7 +5798,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.user-notifications",
@@ -5443,7 +5818,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.background-tasks",
@@ -5459,13 +5835,16 @@
       "visual_ids": [
         "dock-background"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "service.login-items",
@@ -5484,7 +5863,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.printing",
@@ -5507,7 +5887,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.screen-sharing",
@@ -5526,7 +5907,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.software-update",
@@ -5545,7 +5927,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.network-configuration",
@@ -5564,7 +5947,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.time-synchronization",
@@ -5583,7 +5967,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "service.power-management",
@@ -5602,7 +5987,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.boot",
@@ -5623,7 +6009,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.sleep",
@@ -5644,7 +6031,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.wake",
@@ -5665,7 +6053,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.shutdown",
@@ -5686,7 +6075,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.restart",
@@ -5707,7 +6097,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.battery-management",
@@ -5731,7 +6122,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.thermal-management",
@@ -5752,7 +6144,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.fan-behavior",
@@ -5773,7 +6166,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.power-modes",
@@ -5794,7 +6188,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.display-scaling",
@@ -5813,13 +6208,16 @@
       "visual_ids": [
         "displays"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "hw.retina-rendering",
@@ -5841,7 +6239,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.hdr",
@@ -5862,7 +6261,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.true-tone",
@@ -5883,7 +6283,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.night-shift",
@@ -5904,7 +6305,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.adaptive-refresh-rate",
@@ -5922,13 +6324,16 @@
       "visual_ids": [
         "displays"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "hw.external-displays",
@@ -5954,13 +6359,16 @@
         "displays",
         "gallery-135"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "hw.bluetooth",
@@ -5984,7 +6392,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.wi-fi",
@@ -6004,13 +6413,16 @@
         "network-finder",
         "gallery-126"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "hw.audio-devices",
@@ -6031,7 +6443,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.microphone",
@@ -6052,7 +6465,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.camera",
@@ -6076,7 +6490,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.touch-id",
@@ -6100,7 +6515,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.notch-aware-layout",
@@ -6121,7 +6537,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.keyboard-backlight",
@@ -6142,7 +6559,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.charging",
@@ -6163,7 +6581,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.lid",
@@ -6184,7 +6603,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.device-connection",
@@ -6205,7 +6625,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "hw.device-disconnection",
@@ -6229,7 +6650,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.secure-boot",
@@ -6247,7 +6669,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.filevault",
@@ -6265,7 +6688,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.gatekeeper",
@@ -6283,7 +6707,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.xprotect",
@@ -6301,7 +6726,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.sip",
@@ -6319,7 +6745,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.app-sandbox",
@@ -6337,7 +6764,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.tcc",
@@ -6355,7 +6783,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.keychain",
@@ -6373,7 +6802,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.code-signing",
@@ -6391,7 +6821,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.notarization",
@@ -6409,7 +6840,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.secure-enclave",
@@ -6427,7 +6859,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.app-permissions",
@@ -6449,7 +6882,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.privacy-indicators",
@@ -6467,7 +6901,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.authentication-dialogs",
@@ -6488,7 +6923,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.system-updates",
@@ -6506,7 +6942,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.recovery-environment",
@@ -6524,7 +6961,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "security.signed-system-volume",
@@ -6542,7 +6980,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.continuity",
@@ -6569,7 +7008,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.handoff",
@@ -6593,7 +7033,8 @@
       "reference_assets": [
         "handoff-marketing"
       ],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.universal-clipboard",
@@ -6616,7 +7057,8 @@
       "reference_assets": [
         "universal-clipboard-transfer-ventura"
       ],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.airdrop",
@@ -6640,7 +7082,8 @@
         "airdrop-marketing",
         "airdrop-support-guide"
       ],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.airplay",
@@ -6663,7 +7106,8 @@
       "reference_assets": [
         "airplay-marketing"
       ],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.sidecar",
@@ -6691,7 +7135,8 @@
         "sidecar-window-move-sequoia",
         "universal-control-sidecar-marketing"
       ],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.universal-control",
@@ -6717,7 +7162,8 @@
         "universal-control-pointer-push-ventura",
         "universal-control-sidecar-marketing"
       ],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.iphone-mirroring",
@@ -6751,7 +7197,8 @@
         "iphone-mirroring-g27",
         "iphone-notifications-tahoe26"
       ],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.continuity-camera",
@@ -6774,7 +7221,8 @@
       "reference_assets": [
         "continuity-camera-marketing"
       ],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.instant-hotspot",
@@ -6793,7 +7241,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.icloud",
@@ -6821,7 +7270,8 @@
       "reference_assets": [
         "icloud-settings-tahoe26"
       ],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.apple-account",
@@ -6849,7 +7299,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.find-my",
@@ -6867,7 +7318,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.siri",
@@ -6884,13 +7336,16 @@
         "ask-siri",
         "siri-voice-controls"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "ecosystem.apple-intelligence",
@@ -6908,7 +7363,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.writing-tools",
@@ -6929,7 +7385,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.notification-intelligence",
@@ -6947,7 +7404,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ecosystem.visual-intelligence",
@@ -6962,13 +7420,16 @@
       "visual_ids": [
         "visual-intelligence"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "ecosystem.private-cloud-compute",
@@ -6986,7 +7447,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.voiceover",
@@ -7003,7 +7465,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.voice-control",
@@ -7020,7 +7483,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.zoom",
@@ -7037,7 +7501,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.switch-control",
@@ -7054,7 +7519,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.full-keyboard-access",
@@ -7074,7 +7540,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.reduced-motion",
@@ -7091,7 +7558,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.increased-contrast",
@@ -7108,7 +7576,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.reduced-transparency",
@@ -7125,7 +7594,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.color-filters",
@@ -7142,7 +7612,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.live-captions",
@@ -7159,7 +7630,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.rtl-layout",
@@ -7176,7 +7648,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.arabic-support",
@@ -7193,7 +7666,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.internationalization",
@@ -7210,7 +7684,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.language-switching",
@@ -7227,7 +7702,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "ax.regional-formatting",
@@ -7244,7 +7720,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "sound.startup-chime",
@@ -7261,7 +7738,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "sound.alert-sounds",
@@ -7281,7 +7759,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "sound.volume-feedback",
@@ -7298,7 +7777,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "sound.trash-sound",
@@ -7315,7 +7795,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "sound.notifications",
@@ -7332,7 +7813,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "sound.device-audio-routing",
@@ -7349,7 +7831,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "sound.accessibility-audio",
@@ -7366,7 +7849,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.no-windows",
@@ -7384,7 +7868,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.active-application-menu",
@@ -7402,7 +7887,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.close-vs-quit",
@@ -7416,13 +7902,16 @@
       "visual_ids": [
         "dock-background"
       ],
-      "visual_status": "DIRECT_EDITORIAL_IMAGE",
+      "visual_status": "DIRECT_IMAGE_UNCALIBRATED",
       "reference_build_capture": "MISSING",
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED"
+      "visual_audit_status": "DIRECT_EDITORIAL_IMAGE_UNCALIBRATED",
+      "visual_evidence_classes": [
+        "INDEPENDENT_EDITORIAL_IMAGE"
+      ]
     },
     {
       "component_id": "edge.contextual-cursor",
@@ -7440,7 +7929,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.unresponsive-window",
@@ -7461,7 +7951,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Capture native geometry/state variants on 26B131; current link is editorial or gallery only.",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.menu-at-screen-edge",
@@ -7479,7 +7970,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.restore-window-position",
@@ -7497,7 +7989,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.backdrop-appearance",
@@ -7515,7 +8008,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.display-disconnect",
@@ -7533,7 +8027,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.gesture-conflict",
@@ -7551,7 +8046,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.concurrent-animations",
@@ -7569,7 +8065,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.invalid-drop",
@@ -7587,7 +8084,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.error-recovery",
@@ -7605,7 +8103,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.empty-state",
@@ -7623,7 +8122,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.weak-connectivity",
@@ -7641,7 +8141,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.low-battery",
@@ -7659,7 +8160,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.user-privileges",
@@ -7677,7 +8179,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "edge.screen-size-and-accessibility",
@@ -7695,7 +8198,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.system-1-0",
@@ -7712,7 +8216,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.classic-mac-os",
@@ -7729,7 +8234,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.nextstep",
@@ -7746,7 +8252,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.mac-os-x",
@@ -7763,7 +8270,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.os-x",
@@ -7780,7 +8288,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.macos",
@@ -7797,7 +8306,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.powerpc-to-intel",
@@ -7814,7 +8324,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.intel-to-apple-silicon",
@@ -7831,7 +8342,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "history.golden-gate",
@@ -7848,7 +8360,8 @@
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.stickies",
@@ -7867,7 +8380,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "CURRENT_GUIDE_LISTED",
       "reference_assets": [],
-      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY"
+      "visual_audit_status": "UNVERIFIED_GALLERY_ROUTE_ONLY",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.magnifier",
@@ -7883,7 +8397,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "CURRENT_GUIDE_LISTED",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.directory-utility",
@@ -7899,7 +8414,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "CURRENT_GUIDE_LISTED",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.dvd-player",
@@ -7915,7 +8431,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "CURRENT_GUIDE_LISTED",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.phone",
@@ -7931,7 +8448,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "CURRENT_GUIDE_LISTED",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.imovie",
@@ -7947,7 +8465,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "OPTIONAL_APP",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.garageband",
@@ -7963,7 +8482,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "OPTIONAL_APP",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.pages",
@@ -7979,7 +8499,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "OPTIONAL_APP",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.numbers",
@@ -7995,7 +8516,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "OPTIONAL_APP",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.keynote",
@@ -8011,7 +8533,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "OPTIONAL_APP",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.airport-utility",
@@ -8027,7 +8550,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "LEGACY_UPGRADE_RETAINED",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     },
     {
       "component_id": "app.boot-camp-assistant",
@@ -8043,7 +8567,8 @@
       "next_capture": "Verify installation and app build in applicable configuration; capture exact states or document unsupported scope.",
       "availability": "LEGACY_INTEL_ONLY",
       "reference_assets": [],
-      "visual_audit_status": "MISSING"
+      "visual_audit_status": "MISSING",
+      "visual_evidence_classes": []
     }
   ],
   "claims": [
@@ -9858,6 +10383,377 @@
       "value": null,
       "reference_measurement": null,
       "scope": "macOS 27.2.1 / 26B131 unless an earlier minimum OS or explicit iOS 27 peer requirement is stated; no native reference capture"
+    },
+    {
+      "id": "g27-23.finder-ai-file-names",
+      "source_id": "apple.fs.findersettings",
+      "locator": "Finder Settings > General > Suggest File Names",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.finder"
+      ],
+      "statement": "Apple Intelligence filename suggestions in supported create/rename/save/edit flows; preserve manual naming and feature eligibility gates.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.finder-column-sizing",
+      "source_id": "macrumors",
+      "locator": "Finder column-resize context menu",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "app.finder"
+      ],
+      "statement": "MacRumors reports column autosize/reset commands; release-era observation only, not Apple API contract.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.safari-auto-topic-groups",
+      "source_id": "safari-source.l08r-groups",
+      "locator": "Safari > Settings > Tabs > Organize tabs",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.safari"
+      ],
+      "statement": "Automatically Create Topics, Show Related Tabs or Never; Apple says two or more related tabs can surface a topic. Manual Tab Groups remain separate.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.safari-notify-me",
+      "source_id": "g27-23.apple-safari-notify-me-27",
+      "locator": "Safari Page menu > Notify Me",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.safari"
+      ],
+      "statement": "Natural-language page-change condition and schedule; Safari notification; eligibility and notification permission gates.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.safari-describe-extension",
+      "source_id": "g27-23.apple-intelligence-cross-app-27",
+      "locator": "Safari Page menu > Describe Extension",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.safari"
+      ],
+      "statement": "Generate a custom site extension from natural-language instructions; review before granting trust.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.safari-tab-retention-layout",
+      "source_id": "g27-23.apple-safari-tab-settings-27",
+      "locator": "Safari Settings > Tabs",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.safari"
+      ],
+      "statement": "Auto-close one day/week/month/manual; Separate/Compact layout, tab color/title and new-tab activation are independent settings.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.mail-priority-messages",
+      "source_id": "g27-23.apple-mail-priority-27",
+      "locator": "Mail > View > Show Priority Messages",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.mail"
+      ],
+      "statement": "Priority Messages surfaces time-sensitive mail; AI-dependent, not a replacement for VIPs, rules or unread filters.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.mail-summary-smart-reply",
+      "source_id": "g27-23.apple-mail-read-respond-27",
+      "locator": "Mail message/conversation reading pane",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.mail"
+      ],
+      "statement": "AI message/thread summaries and Smart Reply are suggestions; preserve source thread and require user verification and explicit send.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.mail-categories",
+      "source_id": "g27-23.apple-mail-guide-27",
+      "locator": "Mail inbox categories",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.mail"
+      ],
+      "statement": "Primary, Transactions, Updates and Promotions; preserve access to underlying mailbox.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.calendar-natural-language-events",
+      "source_id": "g27-23.apple-calendar-events",
+      "locator": "Calendar > Create Quick Event",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.calendar"
+      ],
+      "statement": "Natural-language event creation and AI event updates; confirm ambiguous date/time/participants/location before saving.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.calendar-scheduled-reminders",
+      "source_id": "g27-23.apple-calendar-reminders",
+      "locator": "Calendar > Scheduled Reminders",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.calendar"
+      ],
+      "statement": "Calendar shows/creates/edits/completes scheduled reminders; all-day/timed placement, sequential repeat instances and 30-day Recently Deleted.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.notes-audio-transcription",
+      "source_id": "g27-23.apple-notes-audio-27",
+      "locator": "Notes > Record Audio",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.notes"
+      ],
+      "statement": "Audio inside notes with live searchable transcript; test permission, language, save/share/delete and search.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.notes-audio-summary",
+      "source_id": "g27-23.apple-notes-audio-27",
+      "locator": "Notes recording > Summary",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.notes"
+      ],
+      "statement": "AI transcript summaries have different language eligibility from audio transcription.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.notes-markdown-interchange",
+      "source_id": "g27-23.apple-notes-import-export",
+      "locator": "Notes > File > Import/Export; Copy as Markdown",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.notes"
+      ],
+      "statement": "Import Markdown/TXT/RTF/RTFD/HTML/ENEX; preserve folder structure; export PDF/Markdown and Copy as Markdown.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.notes-inline-math",
+      "source_id": "g27-23.apple-notes-user-guide-27",
+      "locator": "Notes editor > expression followed by equals",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.notes"
+      ],
+      "statement": "Inline supported calculations after equals; variables documented; test locale separators.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.photos-ai-editing-tools",
+      "source_id": "g27-23.apple-photos-edit-27",
+      "locator": "Photos > Edit > Tools",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.photos"
+      ],
+      "statement": "Clean Up, Extend and Reframe are AI operations with device/language/region and possible server usage constraints.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.photos-nondestructive-crop",
+      "source_id": "g27-23.apple-photos-extend-reframe",
+      "locator": "Photos > Edit > Crop / Revert to Original",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.photos"
+      ],
+      "statement": "Crop affects all uses; duplicate to preserve original; test save/revert separately.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.photos-synthid-27-2",
+      "source_id": "g27-23.apple-photos-extend-reframe",
+      "locator": "Photos AI edit output; macOS 27.2+",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.photos"
+      ],
+      "statement": "Most AI-created/edited images in macOS 27.2+ include hidden SynthID watermark; preserve qualifier most.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.photos-shared-albums-27",
+      "source_id": "g27-23.apple-shared-album-upgrade",
+      "locator": "Photos > Shared Albums",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.photos"
+      ],
+      "statement": "Full-resolution sharing, filters/sorting, emoji reactions, link invites and web contributors; older albums require upgrade.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.preview-background-autofill",
+      "source_id": "g27-23.apple-preview-guide-27",
+      "locator": "Preview > Image > Remove Background; PDF AutoFill",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.preview"
+      ],
+      "statement": "Background removal and PDF AutoFill; distinguish AutoFill, markup signature and cryptographic signature.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.preview-usd-formats",
+      "source_id": "g27-23.apple-preview-3d",
+      "locator": "Preview > File > Open; USD/USDA/USDC/USDZ",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.preview"
+      ],
+      "statement": "Preview opens USD-family formats; USD may reference external textures, USDZ is self-contained.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.preview-layered-file-editing",
+      "source_id": "g27-23.apple-preview-3d-formats",
+      "locator": "Preview single-layer versus multi-layer USD",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.preview"
+      ],
+      "statement": "Single-layer USD edits directly; multi-layer/other formats save first edit to a copy.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.preview-rendering-workflows",
+      "source_id": "g27-23.apple-preview-3d",
+      "locator": "Preview > View > 3D Rendering / Hierarchy / Cameras",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.preview"
+      ],
+      "statement": "RealityKit, OpenUSD Storm, Raytracer and Photoreal modes; hierarchy, cameras, navigation and animation. Some controls disabled in Photoreal/playback.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.activity-monitor-coverage",
+      "source_id": "g27-23.apple-activity-monitor-27",
+      "locator": "Activity Monitor panes and View menu",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.activity-monitor"
+      ],
+      "statement": "CPU/GPU, memory, energy, disk, network, cache, diagnostics and process termination; proprietary energy/pressure formulas undisclosed.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.apple-intelligence-eligibility",
+      "source_id": "g27-23.apple-intelligence-cross-app-27",
+      "locator": "Apple Intelligence availability across apps",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "app.finder",
+        "app.safari",
+        "app.mail",
+        "app.notes",
+        "app.photos"
+      ],
+      "statement": "Feature-specific hardware/language/region eligibility and possible daily limits; use per-feature matrix, not global AI flag.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.review-app-ui-observations",
+      "source_id": "g27-23.sixcolors-public-beta",
+      "locator": "Independent macOS 27 visual review observations",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "app.finder",
+        "app.photos",
+        "window.title-bar",
+        "window.toolbar"
+      ],
+      "statement": "Reviewers report Finder/Photos sidebar, toolbar and window-corner refinements; state discovery only, not exact geometry or benchmarks.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.safari-notify-me-review-limits",
+      "source_id": "g27-18.ars-review",
+      "locator": "Ars review: Notify Me limitations",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "app.safari"
+      ],
+      "statement": "Reviewer observed hourly as fastest check and limitations on login/dynamic pages; not Apple service guarantee.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-23.safari-topic-threshold-conflict",
+      "source_id": "safari-source.l08r-groups",
+      "locator": "Apple guide versus review: topic threshold",
+      "kind": "SECONDARY_RESEARCH",
+      "components": [
+        "app.safari"
+      ],
+      "statement": "Apple says two or more related tabs; Ars describes at least three. Unresolved pending 26B131 test.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
     }
   ]
 }
