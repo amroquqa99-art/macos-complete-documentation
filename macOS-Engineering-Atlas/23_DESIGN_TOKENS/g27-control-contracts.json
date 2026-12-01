@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "reference_build": "26B131",
+  "status": "INFERRED_CANDIDATE",
+  "note": "Linux toolkit candidates, not Apple implementation or measured appearance. Inspect installed versions and actual accessibility roles. Each control has common orthogonal state and a semantic action; entries are not new verified Apple claims.",
+  "common_states": [
+    "normal",
+    "hover",
+    "focus-visible",
+    "disabled"
+  ],
+  "reference_geometry": null,
+  "controls": [
+    {
+      "id": "push-button",
+      "role": "button",
+      "action": "activate",
+      "states": [
+        "pressed",
+        "focused",
+        "disabled",
+        "busy"
+      ],
+      "gtk_candidate": "GtkButton",
+      "qt_candidate": "Button",
+      "atlas_component": "motion.button-feedback",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "toggle-button",
+      "role": "toggle",
+      "action": "set-checked",
+      "states": [
+        "checked",
+        "mixed",
+        "focused",
+        "disabled"
+      ],
+      "gtk_candidate": "GtkToggleButton",
+      "qt_candidate": "Button(checkable)",
+      "atlas_component": "motion.button-feedback",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "checkbox",
+      "role": "checkbox",
+      "action": "set-checked",
+      "states": [
+        "checked",
+        "mixed",
+        "focused",
+        "disabled"
+      ],
+      "gtk_candidate": "GtkCheckButton",
+      "qt_candidate": "CheckBox",
+      "atlas_component": "motion.button-feedback",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "radio-group",
+      "role": "radio-group",
+      "action": "select-option",
+      "states": [
+        "selected",
+        "focused",
+        "disabled"
+      ],
+      "gtk_candidate": "GtkCheckButton(group)",
+      "qt_candidate": "RadioButton/ButtonGroup",
+      "atlas_component": "motion.button-feedback",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "switch",
+      "role": "switch",
+      "action": "set-value",
+      "states": [
+        "on",
+        "off",
+        "pending",
+        "error",
+        "disabled"
+      ],
+      "gtk_candidate": "GtkSwitch",
+      "qt_candidate": "Switch",
+      "atlas_component": "shell.control-center",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "slider",
+      "role": "slider",
+      "action": "set-value",
+      "states": [
+        "dragging",
+        "focused",
+        "disabled",
+        "pending"
+      ],
+      "gtk_candidate": "GtkScale",
+      "qt_candidate": "Slider",
+      "atlas_component": "shell.control-center",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "text-field",
+      "role": "textbox",
+      "action": "edit-text",
+      "states": [
+        "empty",
+        "editing",
+        "preedit",
+        "invalid",
+        "read-only"
+      ],
+      "gtk_candidate": "GtkEntry",
+      "qt_candidate": "TextField",
+      "atlas_component": "input.keyboard",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "search-field",
+      "role": "searchbox",
+      "action": "search",
+      "states": [
+        "collapsed",
+        "expanded",
+        "preedit",
+        "loading",
+        "empty",
+        "error",
+        "results"
+      ],
+      "gtk_candidate": "GtkSearchEntry",
+      "qt_candidate": "TextField+ToolButton",
+      "atlas_component": "window.toolbar",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "combo-box",
+      "role": "combobox",
+      "action": "select-option",
+      "states": [
+        "collapsed",
+        "expanded",
+        "selected",
+        "disabled"
+      ],
+      "gtk_candidate": "GtkDropDown",
+      "qt_candidate": "ComboBox",
+      "atlas_component": "window.popovers",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "segmented-control",
+      "role": "radio-group",
+      "action": "select-option",
+      "states": [
+        "selected",
+        "focused",
+        "disabled"
+      ],
+      "gtk_candidate": "GtkToggleButton(group)",
+      "qt_candidate": "ButtonGroup",
+      "atlas_component": "motion.button-feedback",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "menu",
+      "role": "menu",
+      "action": "activate-item",
+      "states": [
+        "open",
+        "highlighted",
+        "submenu",
+        "disabled",
+        "closed"
+      ],
+      "gtk_candidate": "GtkPopoverMenu",
+      "qt_candidate": "Menu",
+      "atlas_component": "shell.context-menus",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "context-menu",
+      "role": "menu",
+      "action": "activate-target-action",
+      "states": [
+        "open",
+        "highlighted",
+        "stale",
+        "closed"
+      ],
+      "gtk_candidate": "GtkPopoverMenu",
+      "qt_candidate": "Menu",
+      "atlas_component": "shell.context-menus",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "popover",
+      "role": "dialog-or-menu",
+      "action": "dismiss-or-commit",
+      "states": [
+        "opening",
+        "open",
+        "closing",
+        "detached",
+        "dirty"
+      ],
+      "gtk_candidate": "GtkPopover",
+      "qt_candidate": "Popup",
+      "atlas_component": "window.popovers",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "sheet",
+      "role": "dialog",
+      "action": "respond",
+      "states": [
+        "queued",
+        "visible",
+        "resolving",
+        "closed"
+      ],
+      "gtk_candidate": "owned dialog adapter",
+      "qt_candidate": "owned Popup/Dialog adapter",
+      "atlas_component": "window.sheets",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "alert",
+      "role": "alertdialog",
+      "action": "respond",
+      "states": [
+        "visible",
+        "resolving",
+        "closed"
+      ],
+      "gtk_candidate": "AdwAlertDialog",
+      "qt_candidate": "Dialog",
+      "atlas_component": "window.modal-windows",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "toolbar",
+      "role": "toolbar",
+      "action": "activate-command",
+      "states": [
+        "normal",
+        "overflow",
+        "search-expanded"
+      ],
+      "gtk_candidate": "GtkBox/custom layout",
+      "qt_candidate": "ToolBar/custom layout",
+      "atlas_component": "window.toolbar",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "list-selection",
+      "role": "listbox",
+      "action": "select-item",
+      "states": [
+        "selected",
+        "focused",
+        "disabled",
+        "empty"
+      ],
+      "gtk_candidate": "GtkListView+SelectionModel",
+      "qt_candidate": "ListView+selection adapter",
+      "atlas_component": "visual.selection-styles",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "progress",
+      "role": "progressbar",
+      "action": "report-progress",
+      "states": [
+        "determinate",
+        "indeterminate",
+        "error",
+        "completed"
+      ],
+      "gtk_candidate": "GtkProgressBar",
+      "qt_candidate": "ProgressBar",
+      "atlas_component": "motion.progress",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "tab-strip",
+      "role": "tablist",
+      "action": "select-tab",
+      "states": [
+        "selected",
+        "focused",
+        "overflow",
+        "disabled"
+      ],
+      "gtk_candidate": "GtkStackSwitcher/custom",
+      "qt_candidate": "TabBar",
+      "atlas_component": "window.focus",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "tooltip",
+      "role": "tooltip",
+      "action": "describe",
+      "states": [
+        "pending",
+        "visible",
+        "hidden"
+      ],
+      "gtk_candidate": "GtkWidget tooltip",
+      "qt_candidate": "ToolTip",
+      "atlas_component": "motion.hover",
+      "reference_dimensions": null,
+      "reference_motion": null,
+      "acceptance": "OPEN"
+    }
+  ]
+}
