@@ -130,3 +130,12 @@ Independent Linux candidate: Keep location, per-location view settings, toolbar/
 - `g27-22.iphone-mirroring-drag-drop`: Supported apps can transfer files, photos and videos between Mac and iPhone by dragging into or out of the Mirroring window. This is an app-supported transfer path, not a guarantee that every app exposes arbitrary filesystem access.
 
 [Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+
+## G27-23 — Finder filename intelligence and column sizing
+
+- `g27-23.finder-ai-file-names`: Finder Settings > General > Suggest File Names enables Apple Intelligence filename suggestions in supported creation, rename, save and editing flows. Keep manual naming as the fallback; do not assume all file types or language/region/device combinations are eligible.
+- `g27-23.finder-column-sizing`: MacRumors reports column autosize/reset commands from a column's bottom context menu. This is release-era reviewer evidence, not an Apple API guarantee. Capture actual width, focus and keyboard behavior on 26B131.
+- `g27-23.apple-intelligence-eligibility`: feature-specific hardware, language, region and possible daily usage gates apply; do not expose a single global AI-enabled state.
+- `g27-23.review-app-ui-observations`: independent review screenshots help locate changed sidebar and toolbar states, but are not geometry measurements.
+
+[Full G27-23 native-app workflows and exact image references](../G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts and fixtures](../23_DESIGN_TOKENS/g27-23-native-app-contracts.json).
