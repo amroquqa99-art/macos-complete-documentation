@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 240,
+    "sources": 242,
     "direct_images": 27,
     "gallery_selectors": 156,
     "components": 390,
