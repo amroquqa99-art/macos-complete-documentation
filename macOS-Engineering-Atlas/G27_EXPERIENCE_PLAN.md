@@ -52,3 +52,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-04 rendering and calibration handoff
 
 [Rendering contracts](G27_04_VISUAL_MOTION_RENDERING_CONTRACTS.md) and [reference token register](23_DESIGN_TOKENS/g27-reference-calibration.json). Fedora package index lists GNOME Shell 51.1-1.fc45 for Fedora 45 (2026-12-01 indexed result); direct generic overview was older. Probe actual installed GNOME/Mutter, toolkit, GPU and protocol versions before choosing APIs. Never treat rolling GTK/Qt documentation as proof of installed support. G27-05 empirical capture is hardware-blocked; documentary P0 work may continue independently.
+
+## G27-06 shared interaction layer
+
+[Shared control and interaction contracts](G27_06_UNIFIED_CONTROLS.md) and [control catalog](23_DESIGN_TOKENS/g27-control-contracts.json). Apply one semantic action and state model across shell and cooperating GTK/Qt clients; nonparticipating apps require separately tested adapters or native fallback. These are independent contracts, not measured Apple geometry. G27-05 remains open.

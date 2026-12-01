@@ -11,3 +11,11 @@
 | 24–25: implementation | اعزل حالة الانتظار لكل نافذة مالكة. اربط نتيجة الإغلاق بالطلب الصحيح لا بآخر Sheet أُنشئت. / Scope pending requests to their owner and correlate modal responses. |
 | 26–29: evidence and acceptance | `windows.sheet-queue`. افتح S1 ثم اطلب S2 لنفس المالك؛ افحص ترتيب العرض وهوية الاستجابة، وافحص أن النافذة B ليست هي مستقبِل الحجب المذكور في العقد. / Check presentation order and response correlation; observe another window separately. |
 | 30–32: status and limits | موثّق في API؛ لا تعميم على كل حوارات SwiftUI أو كل مسارات الأحداث. / API-scoped; do not generalize to all dialogs or event types. |
+
+## G27-06 — Shared interaction semantics (partial)
+
+- `g27-06.sheet-card`: HIG describes a rounded card-like sheet above its parent window; this does not establish dimensions or presentation timing.
+
+Independent Linux candidate: Queue per stable owner; only its front sheet takes input in the candidate scope. Record explicit outcome, correlate response to request ID, resolve queued requests on owner destruction, restore valid focus; do not report cancellation as successful save.
+
+[Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.

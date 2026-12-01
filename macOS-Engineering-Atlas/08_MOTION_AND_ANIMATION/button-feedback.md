@@ -15,3 +15,11 @@
 Independent implementation boundary: Optional glass response cannot change hit target or repeat the action. Preserve non-motion feedback. Duration, displacement, easing and interruption remain unmeasured.
 
 [Experience plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.
+
+## G27-06 — Shared interaction semantics (partial)
+
+- `g27-06.button-role`: HIG distinguishes normal, primary, cancel and destructive roles, which may affect styling and keyboard confirmation. It advises against assigning primary role to a destructive action.
+
+Independent Linux candidate: Semantic role, enablement, pointer press, keyboard focus and asynchronous action state remain separate. Cancel drag-away; dispatch once on valid activation; expose accessible name and disabled reason. Never assign destructive work to an implicit Return action.
+
+[Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.

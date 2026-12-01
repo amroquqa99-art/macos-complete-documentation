@@ -11,3 +11,12 @@
 | 24–25: implementation | افصل حساب الموضع عن سياسة الإغلاق، وتتبّع تغيّر العنصر ما دام مرتبطًا. / Separate placement from dismissal and update geometry while attached. |
 | 26–29: evidence and acceptance | `windows.popover-anchor`. حرّك العنصر وقِس ثبات الارتباط؛ كرّر اختبارات النقر لكل سياسة على حدة. / Move the anchor and test dismissal independently for each policy. |
 | 30–32: status and limits | عقد AppKit الرسمي؛ السلوك البصري وحدود الشاشات على البناء غير مختبرة. / API documented; build-specific visuals and edges untested. |
+
+## G27-06 — Shared interaction semantics (partial)
+
+- `g27-06.popover-draft`: HIG advises that work should not be discarded merely on incidental dismissal; use explicit cancellation to discard changes.
+- `g27-06.qt-popup`: Qt Quick Popup separates requested focus from active focus and provides explicit dismissal policy; default outside-press closure must not be assumed suitable for every modal workflow.
+
+Independent Linux candidate: Track anchor, focus, close policy and draft separately. Incidental dismissal preserves work or commits only where explicitly designed and documented; explicit cancel can discard. Reposition on anchor movement, close or detach when permitted, never create a detached panel by accident.
+
+[Unified control contracts](../G27_06_UNIFIED_CONTROLS.md). Geometry, animation, accessibility traversal and defaults on 26B131 are not measured.
