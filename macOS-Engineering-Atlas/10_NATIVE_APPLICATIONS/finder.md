@@ -71,3 +71,10 @@ Independent Linux proposal: never infer successful remote upload from local avai
 Independent Linux candidate: Keep location, per-location view settings, toolbar/sidebar visibility, section collapse and favorites distinct. Adding or removing shortcuts does not mutate the target file. A path-bar command operates on its own ancestor, not the selection. Capture precise geometry, transition timing and focus on Mac.
 
 [Cross-component workflows and fixtures](../G27_08_FINDER_WORKFLOWS.md). No reference-build capture.
+
+## G27-17 — Control microstates (partial)
+
+- `g27-17.save-panel`: Save panels can constrain content types and prompt about other extensions when configured to allow them. Independent Linux candidate: Validate filename, type and actual backend permission separately; never treat a dialog response as successful write.
+- `g27-17.outline`: Outline views expose expansion state and may notify selection changes during mouse tracking. Independent Linux candidate: Keep stable item IDs, expansion, focus and selection distinct; cancel stale selection after removal.
+
+[Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.
