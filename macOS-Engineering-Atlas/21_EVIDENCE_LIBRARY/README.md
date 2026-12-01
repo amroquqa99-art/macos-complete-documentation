@@ -42,4 +42,4 @@ The digest establishes byte identity against the manifest. Source placement supp
 
 ## G27-22 Continuity and iCloud
 
-[Detailed feature and compatibility specification](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable claims, image links and 66 fixtures](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json). Added 23 source routes and 25 claims. Ten image links are individually release-scoped; none is a calibrated 26B131 capture. Distinguish indexed Apple pages from pages opened in full, and do not turn a qualitative AirDrop speed report into a benchmark.
+[Detailed feature and compatibility specification](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable claims, image links and 84 fixtures](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json). Added 26 source routes and 51 claims. Ten image links are individually release-scoped; none is a calibrated 26B131 capture. Distinguish indexed Apple pages from pages opened in full, and do not turn a qualitative AirDrop speed report into a benchmark.
