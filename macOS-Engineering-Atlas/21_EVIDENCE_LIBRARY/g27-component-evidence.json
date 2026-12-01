@@ -6636,7 +6636,9 @@
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
-      "reference_assets": [],
+      "reference_assets": [
+        "airplay-marketing"
+      ],
       "visual_audit_status": "MISSING"
     },
     {
@@ -6661,7 +6663,8 @@
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
       "reference_assets": [
         "sidecar-macos15-hero",
-        "sidecar-touch-g27"
+        "sidecar-touch-g27",
+        "universal-control-sidecar-marketing"
       ],
       "visual_audit_status": "MISSING"
     },
@@ -6683,7 +6686,9 @@
       "behavior_measurement": "OPEN",
       "implementation_acceptance": "OPEN",
       "next_capture": "Find exact surface/state or classify nonvisual with evidence.",
-      "reference_assets": [],
+      "reference_assets": [
+        "universal-control-sidecar-marketing"
+      ],
       "visual_audit_status": "MISSING"
     },
     {
