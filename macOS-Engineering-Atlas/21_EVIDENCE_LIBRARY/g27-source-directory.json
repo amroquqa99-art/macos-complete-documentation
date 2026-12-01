@@ -1683,9 +1683,9 @@
     {
       "id": "g27-22.support-sidecar-mac",
       "type": "support",
-      "url": "https://support.apple.com/en-us/102597",
-      "access": "INDEXED",
-      "notes": "Sidecar extends or mirrors the Mac desktop to iPad; Apple Pencil, sidebar, Touch Bar, wired/wireless modes and model requirements.",
+      "url": "https://support.apple.com/en-gb/102597",
+      "access": "DIRECT_TEXT",
+      "notes": "Direct Apple Support article: Sidecar display topology, window movement, gestures, Pencil, wired/wireless requirements and exact model compatibility.",
       "accessed": "2026-12-01",
       "scope": "General support article; older screenshots are not macOS 27 captures."
     },
@@ -1868,6 +1868,33 @@
       "notes": "WWDC26 app-adaptivity guidance for resizable iPhone Mirroring windows and iOS 27 scene behavior.",
       "accessed": "2026-12-01",
       "scope": "WWDC26 UIKit app-adaptivity session; iPhone Mirroring resizable environment"
+    },
+    {
+      "id": "g27-22.support-universal-clipboard-overview",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/102430",
+      "access": "DIRECT_TEXT",
+      "notes": "Direct Apple support article: Universal Clipboard requirements and brief clipboard lifetime.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Support article; Universal Clipboard requirements, transient clipboard lifetime and payload types"
+    },
+    {
+      "id": "g27-22.support-universal-control-overview",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/102459",
+      "access": "DIRECT_TEXT",
+      "notes": "Direct Apple support article: up to two peers, independent screens, pointer transition, drag/drop and disconnect.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Support article; Universal Control topology, display independence, pointer transition, drag/drop and disconnect"
+    },
+    {
+      "id": "g27-22.support-iphone-notifications-live-activities",
+      "type": "support",
+      "url": "https://support.apple.com/en-gb/120684",
+      "access": "DIRECT_TEXT",
+      "notes": "Direct Apple support article: notifications can arrive when iPhone is powered on but not nearby; Live Activities in menu bar; choose one iPhone.",
+      "accessed": "2026-12-01",
+      "scope": "Apple Support article published 2026-04-14; iPhone notification and Live Activity behavior on Mac"
     }
   ]
 }
