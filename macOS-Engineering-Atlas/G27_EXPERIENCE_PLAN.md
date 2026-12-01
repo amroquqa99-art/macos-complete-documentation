@@ -9,7 +9,7 @@
 - P2: internal architecture where it affects fidelity, reliability, security or performance. Rewriting Darwin is not required to mimic a desktop.
 - DEFER_HISTORY: historical archaeology except where needed to establish present behavior. No historical acceptance gate is deleted.
 
-[Component queue](G27_EXPERIENCE_QUEUE.csv): all 378 existing components, P0 165, P1 183, P2 21, DEFER_HISTORY 9. Every acceptance state is OPEN. Reconcile discoveries with official 27 guide and a clean installation; add missing IDs. Counts do not measure completeness.
+[Component queue](G27_EXPERIENCE_QUEUE.csv): all 390 catalogued components, P0 166, P1 192, P2 23, DEFER_HISTORY 9. Every acceptance state is OPEN. Reconcile discoveries with official 27 guide and a clean installation; add missing IDs. Counts do not measure completeness.
 
 ## Per-feature engineering deliverable
 
@@ -92,3 +92,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-15 — Native app states and gallery extraction
 
 [State contracts and resolver](G27_15_NATIVE_APP_STATES_AND_GALLERY.md). Supplemental state evidence; no image promotion or runtime acceptance. Stickies confirmed discovery candidate awaiting canonical catalog migration.
+
+## G27-16 — Native inventory reconciliation
+
+[Scoped inventory](21_EVIDENCE_LIBRARY/g27-native-inventory.json) adds 12 initial application records: five current-guide entries, five optional applications and two legacy profiles. Presence on 26B131 is unverified; optional and legacy profiles are not mandatory clean-install gates. The source directory now has 75 records, including scope-specific duplicate URLs, and 156 named gallery selectors. No new verified image binaries.
