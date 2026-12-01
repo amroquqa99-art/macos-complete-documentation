@@ -1,0 +1,50 @@
+# Golden Gate 27 — Experience parity / تطابق التجربة
+
+**Priority as of 2026-12-01:** Current macOS 27.2.1 (26B131), not historical completeness, is the active deliverable. Preserve prior research and L08/L09 gates. [Apple release](https://developer.apple.com/news/releases/?id=11092026d) · [Family guidance](https://support.apple.com/en-us/127257). Beta, server rollout, region, account, hardware and language-dependent features are separate configurations, not baseline promises.
+
+## Execution order / ترتيب التنفيذ
+
+- P0: visible shell, visual system, windows, motion, Dock, menu bar, Control/Notification Center, Spotlight, Spaces, Mission Control, Stage Manager, gestures, keyboard, focus and accessibility, Finder, everyday settings and key supporting frameworks. Cross-toolkit applications are part of the experience.
+- P1: other applications, files and services, hardware, permissions, audio, ecosystem and recovery.
+- P2: internal architecture where it affects fidelity, reliability, security or performance. Rewriting Darwin is not required to mimic a desktop.
+- DEFER_HISTORY: historical archaeology except where needed to establish present behavior. No historical acceptance gate is deleted.
+
+[Component queue](G27_EXPERIENCE_QUEUE.csv): all 378 existing components, P0 165, P1 183, P2 21, DEFER_HISTORY 9. Every acceptance state is OPEN. Reconcile discoveries with official 27 guide and a clean installation; add missing IDs. Counts do not measure completeness.
+
+## Per-feature engineering deliverable
+
+Record reference build and configuration (hardware, display scale/refresh, input, locale, region, account, accessibility), source IDs, screen anatomy and all applicable states (normal, hover, pressed, focused, inactive, disabled, busy, empty, error, offline, interrupted), geometry in points and pixels, semantic colors, materials, shadows, typography, motion and interruption, input, shortcuts, gestures, actual effects, settings and persistence, service/security boundaries, Linux implementation owner and fallback, performance scenario, verification and unknowns. Explicitly mark non-applicable fields.
+
+Tokens are surface-specific. Measurements need units, raw capture digest, sample count, method, device, uncertainty and provenance. Keep unknown reference values null; candidate design defaults are separate. Use original or appropriately licensed assets; no redistribution of unlicensed Apple fonts, icons or other assets.
+
+## Linux handoff / قابلية التطبيق
+
+Initial target candidate Fedora 45 + GNOME/Mutter Wayland; probe installed versions, GPU driver and session capabilities. KDE/KWin or a dedicated compositor is a fallback decision only after feasibility tests. One owner per session operation.
+- Shell extension for shell-owned surfaces; compositor-owned operations only through supported integration.
+- Application-owned GTK/Qt/web widgets with shared semantic tokens and adapters; CSS cannot uniformly override all applications.
+- Authorized services for search, notification, audio, power, settings, file operations and clipboard.
+- Distinguish equivalent local functions from unsupported Apple services, proprietary protocols and hardware.
+
+Each slice must include version pins, dependency/conflict matrix, reversible configuration, automated tests and rollback. Test compositor upgrades, crash/restart, GPU fallback, missing monitors. No changes to the user's live machine in this research pass.
+
+## Smoothness and performance
+
+Use actual presentation timestamps. Probe presentation-time protocol; its clock is not automatically the input-event clock. Use calibrated high-speed capture when clocks cannot be related. Report p50/p95/p99 frame intervals, missed interval fraction, longest stall, CPU/GPU utilization, memory/PSS, VRAM, startup-to-interactive, idle wakeups and energy when observable. Record refresh/VRR, scale, light/dark, accessibility, thermal/power condition and workload. Compare unmodified Linux and measured Mac under matched scenarios, with at least five runs per configuration and cold/warm state separately.
+
+Initial candidate goals (not Apple measurements): for a scripted continuous animation on a fixed-refresh display, p95 interval <= 1.1 periods, p99 <= 2 periods, fraction of intervals exceeding 1.5 periods <= 1%; avoid persistent idle polling. These are provisional engineering targets, not measured parity. VRR needs a separate analysis. Measure latency and resource overhead separately; degrade expensive material effects before sacrificing input feedback and usability.
+
+## Acceptance
+
+1. Evidence and release scope audit; no mixed 26/27 tokens.
+2. Calibrated Mac and Linux captures, paired geometry and frame traces; preregister tolerances.
+3. Event trace equivalence, focus, gestures, cancellation, keyboard, RTL, accessibility, multi-display and error paths.
+4. Performance/resource test with reproducible environment and workload manifest.
+5. Named host adapter, rollback, passing tests, observed target behavior, independent reviewer and documented unsupported boundaries.
+
+Do not claim pixel-perfect, feature-complete or accepted based on a source count, screenshot, CI or policy-model test. Hardware reference and independent reviewer remain blocked.
+
+## G27-01 first evidence batch
+
+Direct sources: [WWDC26 State of the Union](https://developer.apple.com/videos/play/wwdc2026/102/?id=506), [Modernize your AppKit app](https://developer.apple.com/videos/play/wwdc2026/289/?time=0), [release changes](https://support.apple.com/en-us/127257). [Instruments 27](https://developer.apple.com/videos/play/wwdc2026/268/) and [presentation-time](https://wayland.app/protocols/presentation-time) indexed excerpts are profiling/backend guidance, not measured host capabilities. Registry IDs g27.* map to seven component records.
+
+Reference fixtures (unexecuted): glass over simple/complex backdrops across appearance and accessibility settings; active/inactive windows, nested corners and layered icons; scroll under title/toolbar/sidebar at narrow/wide widths; click glass with mouse/keyboard, cancel and re-trigger; relaunch after missing monitor or document; Spotlight cancellation and excluded apps. Next: shell settings and state transitions; token capture and motion/performance instrumentation; daily workflows and remaining apps/services. [Acceptance matrix](ACCEPTANCE_MATRIX.md) remains authoritative.
