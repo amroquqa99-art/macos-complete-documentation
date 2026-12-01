@@ -3403,6 +3403,54 @@
       "url": "https://support.apple.com/en-lamr/guide/journal/dev883fc2329/mac",
       "version_scope": "rolling guide; preceding direct audit, current indexed excerpt and direct HTTP 429",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ah-source.shell",
+      "url": "https://support.apple.com/en-lamr/guide/terminal/trmlshll/mac",
+      "version_scope": "rolling Apple guide; directly inspected lines 81–103",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ah-source.general",
+      "url": "https://support.apple.com/en-afri/guide/terminal/trmlstrtup/mac",
+      "version_scope": "rolling Apple guide; directly inspected lines 61–87",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ah-source.groups",
+      "url": "https://support.apple.com/en-mide/guide/terminal/trml15652/mac",
+      "version_scope": "rolling guide; indexed full body, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ah-source.profiles",
+      "url": "https://support.apple.com/en-lamr/guide/terminal/trml4299c696/mac",
+      "version_scope": "rolling guide; indexed full body, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ah-source.marks",
+      "url": "https://support.apple.com/en-bh/guide/terminal/trml135fbc26/mac",
+      "version_scope": "rolling guide; indexed introduction, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ah-source.secure",
+      "url": "https://support.apple.com/en-ph/guide/terminal/trml109/mac",
+      "version_scope": "rolling guide; directly inspected lines 85–96",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ah-source.tabs27",
+      "url": "https://support.apple.com/en-qa/guide/terminal/trmlb20c7888/2.15/mac/27",
+      "version_scope": "explicit macOS 27 guide; indexed excerpt, direct HTTP 429",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "l08ah-source.paste26",
+      "url": "https://support.apple.com/en-ie/guide/security/sece3b202c4b/web",
+      "version_scope": "Apple Platform Security indexed excerpt; macOS 26.4 and later; direct HTTP 429",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -12003,6 +12051,132 @@
       ],
       "locator": "Journal section, lines 114–115",
       "statement": "The macOS 26 reviewer reports a difference in toolbar translucency between browsing and editing; no opacity or timing measurement is established."
+    },
+    {
+      "id": "terminal.l08ah-startup",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.general"
+      ],
+      "locator": "Startup configuration",
+      "statement": "The initial Terminal window can use a chosen profile or a stored window group."
+    },
+    {
+      "id": "terminal.l08ah-shell",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.general"
+      ],
+      "locator": "Shells open with",
+      "statement": "The default login shell is zsh; a custom shell can be specified by absolute path."
+    },
+    {
+      "id": "terminal.l08ah-profile-cwd",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.general"
+      ],
+      "locator": "New windows and tabs",
+      "statement": "New windows and new tabs have separate settings for profile and working directory, each supporting default or current context."
+    },
+    {
+      "id": "terminal.l08ah-tab-shortcuts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.general"
+      ],
+      "locator": "Tab selection",
+      "statement": "An optional setting enables Command plus digits 1–9 to select the first nine tabs."
+    },
+    {
+      "id": "terminal.l08ah-startup-command",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.shell"
+      ],
+      "locator": "Startup",
+      "statement": "A profile may specify a startup command and whether to invoke it inside the shell."
+    },
+    {
+      "id": "terminal.l08ah-exit-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.shell"
+      ],
+      "locator": "When the shell exits",
+      "statement": "A profile can close on every exit, close only after clean exit, or keep the window open."
+    },
+    {
+      "id": "terminal.l08ah-close-warning",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.shell"
+      ],
+      "locator": "Ask before closing",
+      "statement": "A profile can always ask, never ask, or ask only for processes beyond the login shell and an exception list."
+    },
+    {
+      "id": "terminal.l08ah-group-layout",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.groups"
+      ],
+      "locator": "Create a window group",
+      "statement": "A stored group preserves window arrangement, tab configuration and settings and can be selected for startup."
+    },
+    {
+      "id": "terminal.l08ah-group-restore",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.groups"
+      ],
+      "locator": "Restore all commands",
+      "statement": "The group setup offers optional restoration of remote connections and commands classified as safe to resume without confirmation; classification details are not established."
+    },
+    {
+      "id": "terminal.l08ah-profile-transfer",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.profiles"
+      ],
+      "locator": "Import and export",
+      "statement": "Terminal profile exchange uses files with a .terminal extension and supports import or export through settings."
+    },
+    {
+      "id": "terminal.l08ah-marks",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.marks"
+      ],
+      "locator": "Introduction",
+      "statement": "Marks organize existing output into navigable sections, while bookmarks can identify larger selections or insert labeled markers."
+    },
+    {
+      "id": "terminal.l08ah-secure-input",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.secure"
+      ],
+      "locator": "Secure Keyboard Entry",
+      "statement": "A menu toggle enables secure keyboard entry and displays a checkmark; Apple describes it as potentially preventing interception, not a universal security guarantee."
+    },
+    {
+      "id": "terminal.l08ah-finder-cwd",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.tabs27"
+      ],
+      "locator": "Indexed macOS 27 guide",
+      "statement": "Finder path-bar integration can open a Terminal window or tab at the selected folder."
+    },
+    {
+      "id": "terminal.l08ah-paste-protection",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "l08ah-source.paste26"
+      ],
+      "locator": "Indexed security guide",
+      "statement": "Apple describes Terminal paste warnings and pasteboard command blocking introduced for macOS 26.4 and later; no implementation or reference-build equivalence is inferred."
     }
   ]
 }
