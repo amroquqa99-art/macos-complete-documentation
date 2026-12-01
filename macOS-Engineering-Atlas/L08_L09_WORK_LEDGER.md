@@ -1,6 +1,6 @@
 # L08/L09 component work ledger — 2026-11-30
 
-Derived from components.csv and relations.csv on the branch based on b6e0d744c8fa4f375d5ff879858d5976378b7d5d, including L08ad–L08ai additions. Evidence-edge counts are discovery signals only, not coverage percentages. All rows remain open pending claim-by-claim audit, completeness and scoped acceptance. A later run must reconcile new candidates with the catalog and refresh this ledger, rather than declaring completion from counts.
+Derived from components.csv and relations.csv on the branch based on b6e0d744c8fa4f375d5ff879858d5976378b7d5d, including L08ad–L08aj additions. Evidence-edge counts are discovery signals only, not coverage percentages. All rows remain open pending claim-by-claim audit, completeness and scoped acceptance. A later run must reconcile new candidates with the catalog and refresh this ledger, rather than declaring completion from counts.
 
 Acceptance per component: version-scoped source review; behavior, controls, states, error paths, settings, shortcuts, accessibility where applicable; architecture/dependencies and independent Linux translation boundaries; reference fixtures and executed available tests; explicit blockers and unresolved conflicts; review with CI and no fabricated observations. L08 includes native applications; L09 includes architecture, files, services and cross-cutting subsystem dependencies. Overlap with earlier phases does not certify depth. Reference Mac measurement and independent reviewer are currently unavailable; keep these gates open.
 
@@ -80,8 +80,8 @@ Acceptance per component: version-scoped source review; behavior, controls, stat
 | L08 | app.activity-monitor | 10 | partial; scoped source review and fixtures, empirical gates open | 10_NATIVE_APPLICATIONS/activity-monitor.md |
 | L08 | app.disk-utility | 8 | partial; scoped source review and fixtures, empirical gates open | 10_NATIVE_APPLICATIONS/disk-utility.md |
 | L08 | app.console | 5 | partial; scoped source review and fixtures, empirical gates open | 10_NATIVE_APPLICATIONS/console.md |
-| L08 | app.migration-assistant | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/migration-assistant.md |
-| L08 | app.time-machine | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/time-machine.md |
+| L08 | app.migration-assistant | 9 | partial; scoped source review and fixtures, empirical gates open | 10_NATIVE_APPLICATIONS/migration-assistant.md |
+| L08 | app.time-machine | 13 | partial; scoped source review and fixtures, empirical gates open | 10_NATIVE_APPLICATIONS/time-machine.md |
 | L08 | app.screenshot | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/screenshot.md |
 | L08 | app.quicktime-player | 1 | initial inventory; deepen and audit | 10_NATIVE_APPLICATIONS/quicktime-player.md |
 | L08 | app.textedit | 31 | evidence present; audit/depth pending | 10_NATIVE_APPLICATIONS/textedit.md |
