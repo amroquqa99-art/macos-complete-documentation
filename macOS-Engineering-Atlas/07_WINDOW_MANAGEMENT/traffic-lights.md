@@ -19,3 +19,9 @@
 Candidate Linux contract: Keep hit regions and appearance distinct. Expose hover menu independently of click, preserve keyboard and accessible actions, and do not collapse close-window into quit-app.
 
 [Cross-component fixtures and handoff](../G27_02_SHELL_CONTRACTS.md). Reference geometry and timing remain unmeasured.
+
+## G27-18 — Visual reference and measurement
+
+- `g27-18.editorial-comparisons`: Independent reviews provide useful qualitative evidence for Liquid Glass, window corners, title bars, sidebars, toolbars and icons. Their compressed/composite images have unknown calibration and exact point-build capture conditions.
+
+[Visual reference registry](../23_DESIGN_TOKENS/g27-18-visual-reference-registry.json) · [Measurement protocol](../23_DESIGN_TOKENS/g27-18-measurement-protocol.json). All image links remain uncalibrated unless explicitly stated.
