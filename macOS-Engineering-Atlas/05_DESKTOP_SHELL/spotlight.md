@@ -14,3 +14,12 @@
 | 24–25: implementation | نموذج مرشح: استعلام ← موفّرات ← قائمة نتائج ← أفعال سياقية؛ تجاهل نتيجة استعلام قديم بعد كتابة جديدة. / Candidate pipeline: query → providers → results → contextual actions; ignore stale responses. |
 | 26–29: evidence, tests, acceptance, sources | `apple.spotlight.guide`. اختبر `Command-Space` والكتابة والمعاينة ثم الفتح كإجراءات منفصلة؛ قارن نافذة مدفوعة إلى موقع آخر عند الفتح التالي. / Test invocation, typing, preview and open separately; compare placement on reopening after dragging. |
 | 30–32: confidence, unknowns, limits | `VERIFIED_OFFICIAL` للاختصارات المذكورة؛ `UNKNOWN` للترتيب الداخلي وسياسات الفهرسة وRTL وتجربة دون اتصال. / Documented shortcuts are official; ranking internals, index policy, RTL and offline behavior remain unverified. |
+
+## G27-01 — Golden Gate experience contracts
+
+- `g27.excluded-apps`: In 27.2, a shared exclusion setting controls access by Siri, Search and suggestions; personal context and language availability have eligibility restrictions.
+- `g27.siri-search`: Siri AI integrates with Spotlight search; the dedicated Siri application supports resuming synced conversations when eligible.
+
+Independent implementation boundary: Cancel stale queries using generation IDs; honor per-provider access gates and exclusions before requesting personal context. Apple account-dependent behavior is not promised on Linux.
+
+[Experience plan and measurement gates](../G27_EXPERIENCE_PLAN.md). No reference-build capture.

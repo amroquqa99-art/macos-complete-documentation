@@ -881,6 +881,7 @@ input.text-selection,input.selection-api,input
 input.trackpad,input.trackpad-settings,input
 input.voice-control,input.voice-mode,input
 motion.app-launch-bounce,dock.presentation,dock
+motion.button-feedback,g27.interactive-glass,g27
 motion.button-feedback,motion.guidance,motion
 motion.button-feedback,motion.highlight,motion
 motion.cursor-change,motion.tracking,motion
@@ -1017,6 +1018,8 @@ shell.notification-center,shell.notification-actions,shell
 shell.screen-saver,shell.saver-lifecycle,shell
 shell.screen-saver,shell.wallpaper-kinds,shell
 shell.spaces,windows.spaces-routing,windows
+shell.spotlight,g27.excluded-apps,g27
+shell.spotlight,g27.siri-search,g27
 shell.spotlight,spotlight.actions,spotlight
 shell.spotlight,spotlight.variants,spotlight
 shell.stage-manager,windows.stage-groups,windows
@@ -1042,6 +1045,8 @@ visual.blur,visual.l07b-backdrop-domain,visual
 visual.blur,visual.material-usage,visual
 visual.borders,visual.display-settings,visual
 visual.color,visual.color-adaptivity,visual
+visual.corner-radii,g27.concentric,g27
+visual.corner-radii,g27.window-radius,g27
 visual.corner-radii,visual.glass-api,visual
 visual.dark-appearance,visual.appearance-modes,visual
 visual.dark-appearance,visual.dark-legibility,visual
@@ -1054,11 +1059,14 @@ visual.font-weights,visual.variable-fonts,visual
 visual.gradients,visual.gradient-api,visual
 visual.high-contrast,visual.color-adaptivity,visual
 visual.high-contrast,visual.display-settings,visual
+visual.iconography,g27.layered-icons,g27
 visual.iconography,visual.interface-icons,visual
 visual.layout-grid,visual.grid-api,visual
 visual.light-appearance,visual.appearance-modes,visual
 visual.line-heights,visual.font-metrics,visual
 visual.line-heights,visual.line-height-api,visual
+visual.liquid-glass,g27.diffusion,g27
+visual.liquid-glass,g27.preference,g27
 visual.liquid-glass,visual.appearance-modes,visual
 visual.liquid-glass,visual.glass-api,visual
 visual.liquid-glass,visual.l07b-clear-dimming,visual
@@ -1126,6 +1134,8 @@ window.resize,windows.l06-live-flag,windows
 window.resize,windows.l06-live-start,windows
 window.resize,windows.l06-ratio,windows
 window.resize,windows.resize-constraints,windows
+window.restoration,g27.restore-error,g27
+window.restoration,g27.restore-state,g27
 window.restoration,windows.restore-identity,windows
 window.shadow,windows.shadow-toggle,windows
 window.sheets,windows.sheet-queue,windows
@@ -1137,6 +1147,9 @@ window.tabs,windows.tab-operations,windows
 window.tiling,windows.tile-entry,windows
 window.title-bar,windows.title-bar-actions,windows
 window.title-bar,windows.title-visibility,windows
+window.toolbar,g27.hard-edge,g27
+window.toolbar,g27.scroll-edge,g27
+window.toolbar,g27.sidebar,g27
 window.toolbar,windows.toolbar-items,windows
 window.traffic-lights,windows.commands,windows
 window.traffic-lights,windows.full-screen-controls,windows

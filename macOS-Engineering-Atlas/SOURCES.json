@@ -3571,6 +3571,42 @@
       "url": "https://restic.readthedocs.io/en/v0.18.0/050_restore.html",
       "version_scope": "restic 0.18.0, directly read; independent candidate backend only",
       "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-source.sotu",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/102/?id=506",
+      "version_scope": "WWDC26 transcript lines 259–270, direct; design intent for 27 family, not patch measurements",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-source.appkit",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/289/?time=0",
+      "version_scope": "WWDC26 AppKit transcript lines 192–265, direct; SDK and adoption-dependent behavior",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-source.updates",
+      "url": "https://support.apple.com/en-us/127257",
+      "version_scope": "Apple support direct lines 36–95, 27 through 27.2.1",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-source.perf",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/268/",
+      "version_scope": "WWDC26 indexed excerpt, developer profiling guidance; not numerical benchmarks",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-source.presentation",
+      "url": "https://wayland.app/protocols/presentation-time",
+      "version_scope": "Indexed protocol excerpt, Linux candidate interface only; availability must be probed",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "g27-source.release",
+      "url": "https://developer.apple.com/news/releases/?id=11092026d",
+      "version_scope": "Indexed Apple Developer release entry, 27.2.1 build 26B131, November 9 2026",
+      "accessed": "2026-12-01"
     }
   ],
   "claims": [
@@ -12657,6 +12693,123 @@
       ],
       "locator": "Lines 87–89",
       "statement": "Transferred mail may still require account setup before it can be accessed."
+    },
+    {
+      "id": "g27.diffusion",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.sotu"
+      ],
+      "locator": "259–263",
+      "statement": "The 27-family design increases diffusion for visually complex backgrounds and adds edge darkening and stronger specular highlights."
+    },
+    {
+      "id": "g27.preference",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.sotu"
+      ],
+      "locator": "262–263",
+      "statement": "The 27-family material preference spans clearer to tinted appearances; accessibility preferences can change material rendering. Exact slider transfer and per-surface scope remain unmeasured."
+    },
+    {
+      "id": "g27.window-radius",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.sotu"
+      ],
+      "locator": "264–265",
+      "statement": "Apple describes a smaller, more consistent window-corner radius in macOS 27 relative to the previous design. No point value is stated."
+    },
+    {
+      "id": "g27.concentric",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.appkit"
+      ],
+      "locator": "244–258",
+      "statement": "AppKit 27 provides container-relative corner configuration for participating views, with a minimum radius option."
+    },
+    {
+      "id": "g27.layered-icons",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.sotu"
+      ],
+      "locator": "268–270",
+      "statement": "The 27-family icon renderer increases definition and permits selectively authored refraction and layered glass effects through Icon Composer."
+    },
+    {
+      "id": "g27.scroll-edge",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.sotu"
+      ],
+      "locator": "265–266",
+      "statement": "Standard floating toolbars gain a continuous top treatment as content scrolls below them, with customizable scroll-edge effects."
+    },
+    {
+      "id": "g27.sidebar",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.appkit"
+      ],
+      "locator": "236–241",
+      "statement": "In adopting AppKit interfaces, edge-reaching sidebars retain background content effects; selected text is semibold and bordered toolbar controls over a sidebar use glass."
+    },
+    {
+      "id": "g27.hard-edge",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.appkit"
+      ],
+      "locator": "236",
+      "statement": "Automatic scroll-edge style uses a hard edge for free-floating title text."
+    },
+    {
+      "id": "g27.interactive-glass",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.appkit"
+      ],
+      "locator": "243–244",
+      "statement": "AppKit 27 offers optional small glass deformation on click for interactive controls, not every glass surface."
+    },
+    {
+      "id": "g27.restore-state",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.appkit"
+      ],
+      "locator": "209–225",
+      "statement": "Restorable AppKit windows may retain placement and frontmost, minimized or fullscreen state; application UI identifiers and restoration callbacks are separate from document data."
+    },
+    {
+      "id": "g27.restore-error",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.appkit"
+      ],
+      "locator": "224–229",
+      "statement": "The restoration completion callback must run even when creating a window fails."
+    },
+    {
+      "id": "g27.siri-search",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.updates"
+      ],
+      "locator": "66–72",
+      "statement": "Siri AI integrates with Spotlight search; the dedicated Siri application supports resuming synced conversations when eligible."
+    },
+    {
+      "id": "g27.excluded-apps",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-source.updates"
+      ],
+      "locator": "39–51",
+      "statement": "In 27.2, a shared exclusion setting controls access by Siri, Search and suggestions; personal context and language availability have eligibility restrictions."
     }
   ]
 }

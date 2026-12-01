@@ -9,3 +9,5 @@ A bilingual engineering reference in progress. Start with the [index](MASTER_IND
 ```sh
 python3 -B -m unittest discover -s macOS-Engineering-Atlas/25_TEST_SCENARIOS -v
 ```
+
+**أولوية التنفيذ الحالية / Current execution priority:** [Golden Gate 27 experience parity](G27_EXPERIENCE_PLAN.md) · [component queue](G27_EXPERIENCE_QUEUE.csv). Complete current experience and Linux implementation evidence before expanding history. Existing acceptance gates remain in force.
