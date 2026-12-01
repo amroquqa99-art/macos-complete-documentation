@@ -7,7 +7,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 
 | Metric | Count |
 |---|---:|
-| source routes | 155 |
+| source routes | 181 |
 | direct_images | 15 |
 | gallery_selectors | 156 |
 | components | 390 |
@@ -113,3 +113,15 @@ Every row remains OPEN for measured acceptance. For each component, record state
 - [NSStatusItem](https://developer.apple.com/documentation/appkit/nsstatusitem) · [NSStatusBar.statusItem(withLength:)](https://developer.apple.com/documentation/appkit/nsstatusbar/statusitem%28withlength%3A%29) · [SwiftUI MenuBarExtra](https://developer.apple.com/documentation/swiftui/menubarextra) · [MenuBarExtraStyle](https://developer.apple.com/documentation/swiftui/menubarextrastyle).
 - [NSApplication.PresentationOptions](https://developer.apple.com/documentation/appkit/nsapplication/presentationoptions-swift.struct) — app-level full-screen/kiosk presentation constraints, not global Dock settings.
 - [G27-20 full specification and 44 fixtures](../G27_20_MENU_BAR_MENUS.md).
+
+## G27-21 Dock, notifications, Control Center and Spotlight sources
+
+- [Desktop & Dock settings](https://support.apple.com/en-mt/guide/mac-help/mchlp1119/27/mac/27) · [Control Center](https://support.apple.com/en-mide/guide/mac-help/mchlc9d0e1f2/27/mac/27) · [Notification Center](https://support.apple.com/en-lamr/guide/mac-help/mchle7f8a9b0/27/mac/27).
+- [Notification settings](https://support.apple.com/en-sg/guide/mac-help/mh40583/27/mac/27) · [Apple Intelligence notification summaries](https://support.apple.com/en-gb/guide/mac-help/mchldf5e4cb6/27/mac/27).
+- [Spotlight keyboard shortcuts](https://support.apple.com/en-euro/guide/mac-help/mh26783/mac) · [Spotlight browse modes](https://support.apple.com/en-euro/guide/mac-help/mchl4d69efd3/mac).
+- [Siri AI beta requirements and supported languages](https://support.apple.com/en-us/127893) · [Siri settings and Apple Intelligence language list](https://support.apple.com/guide/mac-help/siri-settings-on-mac-mchl3fd7fc15/27/mac/27).
+- [NSDockTile](https://developer.apple.com/documentation/appkit/nsdocktile) · [Dock menus HIG](https://developer.apple.com/design/human-interface-guidelines/dock-menus) · [WidgetKit Controls](https://developer.apple.com/documentation/widgetkit/controls-collection).
+- [UNUserNotificationCenter](https://developer.apple.com/documentation/usernotifications/unusernotificationcenter) · [Presentation options](https://developer.apple.com/documentation/usernotifications/unnotificationpresentationoptions) · [Interruption levels](https://developer.apple.com/documentation/usernotifications/unnotificationinterruptionlevel).
+- [Core Spotlight indexing](https://developer.apple.com/documentation/corespotlight/adding-your-app-s-content-to-spotlight-indexes) · [CSSearchQuery](https://developer.apple.com/documentation/corespotlight/cssearchquery) · [NSUserActivity](https://developer.apple.com/documentation/foundation/nsuseractivity).
+- [WidgetKit strategy](https://developer.apple.com/documentation/widgetkit/developing-a-widgetkit-strategy) — Mac Live Activities require 27.3+, not the 27.2.1 baseline.
+- [G27-21 complete specification and 67 fixtures](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md).

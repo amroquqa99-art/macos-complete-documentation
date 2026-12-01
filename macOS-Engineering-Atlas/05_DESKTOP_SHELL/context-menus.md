@@ -20,3 +20,9 @@ Independent Linux candidate: Resolve action IDs against a snapshot of the select
 - `g27-17.context`: Context menus provide actions related to the current item; guidance places destructive commands at the end and identifies their role. Independent Linux candidate: Use stable item ID and context generation; no destructive default when dismissed.
 
 [Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.
+
+## G27-21 — Dock, system overlays and Spotlight
+
+- `g27-21.dock-menu`: Secondary-clicking an app icon opens system and custom Dock menu items. System items vary with app open state; custom actions should also be available in menu bar or app UI. applicationDockMenu supplies the app menu.
+
+[System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.

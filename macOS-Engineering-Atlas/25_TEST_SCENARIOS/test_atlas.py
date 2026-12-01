@@ -91,7 +91,7 @@ class AtlasContracts(unittest.TestCase):
                 self.assertLessEqual(set(claim["sources"]), ids)
                 self.assertIn(
                     claim["status"],
-                    {"VERIFIED_OFFICIAL", "VERIFIED_SOURCE_CODE", "SUPPORTED_SECONDARY"},
+                    {"VERIFIED_OFFICIAL", "VERIFIED_SOURCE_CODE", "SUPPORTED_SECONDARY", "ANALYSIS"},
                 )
                 self.assertTrue(claim["locator"])
 

@@ -20,3 +20,13 @@ Candidate Linux contract: Control layout must not change service values. Use ser
 - `g27-17.continuous`: Action events can be configured for mouse down, up, drag or periodic tracking; continuous delivery is configurable. Independent Linux candidate: Do not use button exactly-once policy for sliders; separate preview, commit and service acknowledgement; coalesce expensive updates.
 
 [Shared microstate fixtures](../G27_17_CONTROL_MICROSTATES.md). Indexed rolling documentation; no measured 26B131 geometry, timing or runtime acceptance.
+
+## G27-21 — Dock, system overlays and Spotlight
+
+- `g27-21.control-center-customization`: Users can add, remove, reorder and resize supported Control Center modules; pin selected controls to the menu bar. Module inventory includes AirDrop, Wi-Fi, Focus, Sound, Now Playing, Battery, Accessibility and Fast User Switching.
+- `g27-21.control-center-privacy-indicators`: Menu-bar privacy indicators: orange microphone, green camera, purple system-audio recording and location arrow. Only one privacy dot appears at a time; Control Center can identify apps using sensors.
+- `g27-21.control-widgets`: On Mac, apps can offer controls users place in Control Center or as menu-bar items. Controls are button/toggle actions; ControlCenter APIs expose configured controls and reload/update behavior.
+- `g27-21.notification-interruption-levels`: Passive enters the list without screen wake/sound; active presents immediately; timeSensitive can break through Focus/summary if user allows; critical bypasses mute/Do Not Disturb and requires approved entitlement.
+- `g27-21.system-ui-integration-boundary`: Public APIs customize app integrations (Dock tile/menu, Control widgets, notification content/actions, Spotlight indexing), not the complete system Dock/Control Center/Notification Center/Spotlight UI. Exact shell geometry requires native reference captures.
+
+[System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.

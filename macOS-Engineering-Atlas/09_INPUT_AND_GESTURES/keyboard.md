@@ -44,3 +44,10 @@ Independent Linux candidate: Probe per-device keymap and repeat settings; delay 
 - `g27-20.menu-validation-lifecycle`: NSMenuDelegate receives menuNeedsUpdate before display; item validation follows. Menu open/close, highlight and key-equivalent events are separate; slow menus can update incrementally. Revalidate the command target before dispatch.
 
 [Menu bar and menu contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json) · [Full behavior map](../G27_20_MENU_BAR_MENUS.md). Exact geometry and menu tracking timings remain unmeasured.
+
+## G27-21 — Dock, system overlays and Spotlight
+
+- `g27-21.siri-ai-capability-gate`: Siri AI beta on macOS 27 requires an Apple Intelligence-capable Mac (M1 or later, or MacBook Neo A18 Pro), matching device/Siri language and an eligible Apple Account region. It adds personal-context understanding, onscreen awareness and app actions.
+- `g27-21.siri-ai-language-matrix`: Apple Intelligence lists 15 supported languages; Siri AI beta starts with English, French, Japanese, Korean, Portuguese and Spanish. Arabic is absent from both published lists; keep Arabic UI localization separate from Siri AI capability.
+
+[System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.

@@ -34,3 +34,14 @@ Independent implementation boundary: Cancel stale queries using generation IDs; 
 Independent Linux candidate: Separate text, scope, selected result, preview, action arguments and activation. Use cancellation tokens and generation IDs; asynchronous results may not steal focus. Treat quick-key text as a lookup, not shell code. Arithmetic uses restricted parser; currency data requires timestamp and availability.
 
 [Search and actions handoff](../G27_11_SPOTLIGHT_ACTIONS.md). No reference-build measurements or tested host integration.
+
+## G27-21 — Dock, system overlays and Spotlight
+
+- `g27-21.spotlight-browse-modes`: Spotlight exposes Applications, Files, Actions and Clipboard browse modes. Command-1..4 select them; Tab searches within an app; slash filters; Space opens Quick Look; Command reveals path; Return opens.
+- `g27-21.spotlight-private-index`: Core Spotlight stores app-specific search indexes on device. Use named indexes; create a protected index for sensitive data and delete indexed items when their source content is removed.
+- `g27-21.spotlight-activity-indexing`: NSUserActivity.isEligibleForSearch defaults false and can donate user-initiated activity to the on-device index. CSSearchQuery searches the app's indexes; neither API is a public way to draw or skin the system Spotlight panel.
+- `g27-21.siri-ai-capability-gate`: Siri AI beta on macOS 27 requires an Apple Intelligence-capable Mac (M1 or later, or MacBook Neo A18 Pro), matching device/Siri language and an eligible Apple Account region. It adds personal-context understanding, onscreen awareness and app actions.
+- `g27-21.siri-ai-language-matrix`: Apple Intelligence lists 15 supported languages; Siri AI beta starts with English, French, Japanese, Korean, Portuguese and Spanish. Arabic is absent from both published lists; keep Arabic UI localization separate from Siri AI capability.
+- `g27-21.system-ui-integration-boundary`: Public APIs customize app integrations (Dock tile/menu, Control widgets, notification content/actions, Spotlight indexing), not the complete system Dock/Control Center/Notification Center/Spotlight UI. Exact shell geometry requires native reference captures.
+
+[System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.

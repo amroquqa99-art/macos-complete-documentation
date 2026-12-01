@@ -35,3 +35,7 @@ The digest establishes byte identity against the manifest. Source placement supp
 ## G27-20 menu bar
 
 [Menu bar and app menu behavior](../G27_20_MENU_BAR_MENUS.md) · [machine-readable contract](../23_DESIGN_TOKENS/g27-20-menu-bar-contracts.json). Includes 13 official claims, 15 component cross-references and 44 proposed fixtures. Menu icon visibility default is automatic, not assumed hidden.
+
+## G27-21 system surfaces
+
+[Dock, Control Center, Notification Center, Spotlight and Siri AI](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md) · [machine-readable system overlay contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json). 26 source routes, 23 claims and 27 component records; 67 proposed fixtures, no native captures. Arabic and 27.3+ Live Activities are explicitly capability/version gated.

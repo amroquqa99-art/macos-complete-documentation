@@ -4663,6 +4663,162 @@
       "url": "https://developer.apple.com/design/human-interface-guidelines/keyboard-shortcuts",
       "accessed": "2026-12-01",
       "version_scope": "rolling HIG"
+    },
+    {
+      "id": "g27-21.support-desktop-dock",
+      "url": "https://support.apple.com/en-mt/guide/mac-help/mchlp1119/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-21.support-control-center",
+      "url": "https://support.apple.com/en-mide/guide/mac-help/mchlc9d0e1f2/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-21.support-notification-center",
+      "url": "https://support.apple.com/en-lamr/guide/mac-help/mchle7f8a9b0/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-21.support-notification-settings",
+      "url": "https://support.apple.com/en-sg/guide/mac-help/mh40583/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-21.support-notification-summaries",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchldf5e4cb6/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-21.support-spotlight-shortcuts",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mh26783/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current Apple Mac User Guide"
+    },
+    {
+      "id": "g27-21.support-spotlight-browse-modes",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl4d69efd3/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "Current Apple Mac User Guide"
+    },
+    {
+      "id": "g27-21.support-siri-ai",
+      "url": "https://support.apple.com/en-us/127893",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27; beta; region and hardware gated"
+    },
+    {
+      "id": "g27-21.support-siri-settings",
+      "url": "https://support.apple.com/guide/mac-help/siri-settings-on-mac-mchl3fd7fc15/27/mac/27",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27 user guide"
+    },
+    {
+      "id": "g27-21.support-siri-screen",
+      "url": "https://support.apple.com/guide/mac-help/siri-ai-mac-screen-iphmk4p88mkuky/mac",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27; beta"
+    },
+    {
+      "id": "g27-21.hig-dock-menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/dock-menus",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling HIG retrieved 2026-12-01"
+    },
+    {
+      "id": "g27-21.hig-notifications",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/notifications",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling HIG"
+    },
+    {
+      "id": "g27-21.nsdocktile",
+      "url": "https://developer.apple.com/documentation/appkit/nsdocktile",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-21.nsapplication-docktile",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplication/docktile",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-21.application-dock-menu",
+      "url": "https://developer.apple.com/documentation/appkit/nsapplicationdelegate/applicationdockmenu%28_%3A%29",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling AppKit docs"
+    },
+    {
+      "id": "g27-21.widgetkit-controls",
+      "url": "https://developer.apple.com/documentation/widgetkit/controls-collection",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling WidgetKit docs"
+    },
+    {
+      "id": "g27-21.unusernotificationcenter",
+      "url": "https://developer.apple.com/documentation/usernotifications/unusernotificationcenter",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling UserNotifications docs"
+    },
+    {
+      "id": "g27-21.notification-request-authorization",
+      "url": "https://developer.apple.com/documentation/usernotifications/unusernotificationcenter/requestauthorization%28options%3Acompletionhandler%3A%29",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling UserNotifications docs"
+    },
+    {
+      "id": "g27-21.notification-delegate",
+      "url": "https://developer.apple.com/documentation/usernotifications/unusernotificationcenterdelegate",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling UserNotifications docs"
+    },
+    {
+      "id": "g27-21.notification-presentation-options",
+      "url": "https://developer.apple.com/documentation/usernotifications/unnotificationpresentationoptions",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling UserNotifications docs"
+    },
+    {
+      "id": "g27-21.notification-interruption-level",
+      "url": "https://developer.apple.com/documentation/usernotifications/unnotificationinterruptionlevel",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling UserNotifications docs"
+    },
+    {
+      "id": "g27-21.notification-content",
+      "url": "https://developer.apple.com/documentation/usernotifications/unmutablenotificationcontent",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling UserNotifications docs"
+    },
+    {
+      "id": "g27-21.core-spotlight-indexing",
+      "url": "https://developer.apple.com/documentation/corespotlight/adding-your-app-s-content-to-spotlight-indexes",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling Core Spotlight docs"
+    },
+    {
+      "id": "g27-21.cssearchquery",
+      "url": "https://developer.apple.com/documentation/corespotlight/cssearchquery",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling Core Spotlight docs"
+    },
+    {
+      "id": "g27-21.nsuseractivity",
+      "url": "https://developer.apple.com/documentation/foundation/nsuseractivity",
+      "accessed": "2026-12-01",
+      "version_scope": "rolling Foundation docs"
+    },
+    {
+      "id": "g27-21.widgetkit-strategy",
+      "url": "https://developer.apple.com/documentation/widgetkit/developing-a-widgetkit-strategy",
+      "accessed": "2026-12-01",
+      "version_scope": "macOS 27.3+ only; outside inherited 27.2.1 baseline"
     }
   ],
   "claims": [
@@ -15665,6 +15821,226 @@
       ],
       "locator": "Dynamic menu items",
       "statement": "Modifier-key alternates are hidden by default and are best used for advanced shortcuts in menu-bar menus. They must never be the only way to perform an action; one modifier is preferred."
+    },
+    {
+      "id": "g27-21.dock-preferences",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-desktop-dock"
+      ],
+      "locator": "Desktop & Dock settings",
+      "statement": "Dock size, magnification, edge position (left/bottom/right), minimize effect, titlebar double-click action, minimize-to-app-icon, auto-hide, launch bounce, running indicators and suggested/recent apps are independent user preferences."
+    },
+    {
+      "id": "g27-21.dock-tile-contract",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.nsdocktile",
+        "g27-21.nsapplication-docktile"
+      ],
+      "locator": "NSDockTile",
+      "statement": "App tile defaults to applicationIconImage; app tile can show a short string badge but never a smaller app-icon badge. Window tile defaults to miniaturized window content with app badge. Custom contentView draws the entire tile and requires explicit display() updates."
+    },
+    {
+      "id": "g27-21.dock-badges",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.nsdocktile"
+      ],
+      "locator": "NSDockTile badges",
+      "statement": "Application Dock tile badgeLabel is a short custom string. Window tile default badge derives from the app Dock icon; custom content view suppresses the app badge and leaves the label overlaid."
+    },
+    {
+      "id": "g27-21.dock-menu",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.hig-dock-menus",
+        "g27-21.application-dock-menu"
+      ],
+      "locator": "Dock menus",
+      "statement": "Secondary-clicking an app icon opens system and custom Dock menu items. System items vary with app open state; custom actions should also be available in menu bar or app UI. applicationDockMenu supplies the app menu."
+    },
+    {
+      "id": "g27-21.dock-running-recents",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-desktop-dock"
+      ],
+      "locator": "Dock running and recent items",
+      "statement": "Running-app indicators and suggested/recent apps are independent Dock settings; do not conflate a running indicator with an unread badge or recent-item tile."
+    },
+    {
+      "id": "g27-21.control-center-customization",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-control-center"
+      ],
+      "locator": "Control Center customization",
+      "statement": "Users can add, remove, reorder and resize supported Control Center modules; pin selected controls to the menu bar. Module inventory includes AirDrop, Wi-Fi, Focus, Sound, Now Playing, Battery, Accessibility and Fast User Switching."
+    },
+    {
+      "id": "g27-21.control-center-privacy-indicators",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-control-center"
+      ],
+      "locator": "Control Center privacy indicators",
+      "statement": "Menu-bar privacy indicators: orange microphone, green camera, purple system-audio recording and location arrow. Only one privacy dot appears at a time; Control Center can identify apps using sensors."
+    },
+    {
+      "id": "g27-21.control-widgets",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.widgetkit-controls"
+      ],
+      "locator": "WidgetKit Controls",
+      "statement": "On Mac, apps can offer controls users place in Control Center or as menu-bar items. Controls are button/toggle actions; ControlCenter APIs expose configured controls and reload/update behavior."
+    },
+    {
+      "id": "g27-21.notification-center-gestures-stacks",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-notification-center"
+      ],
+      "locator": "Notification Center interaction",
+      "statement": "Open Notification Center by clicking date/time or swiping left with two fingers from the trackpad's right edge; close by clicking desktop/date or swiping right. Notifications group into app stacks with expand/collapse, inline actions and clear."
+    },
+    {
+      "id": "g27-21.notification-center-widgets",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-notification-center"
+      ],
+      "locator": "Notification Center widgets",
+      "statement": "Widgets appear below notification stacks; users can resize, remove and interact with them. Widgets are separate from notifications and may launch the corresponding app."
+    },
+    {
+      "id": "g27-21.notification-settings-privacy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-notification-settings"
+      ],
+      "locator": "Notification Center settings",
+      "statement": "Previews have Always, When Unlocked and Never modes. Delivery can be paused/allowed during display sleep, lock screen and screen mirroring/sharing; per-app style can target Desktop, Notification Center or Lock Screen, Temporary or Persistent."
+    },
+    {
+      "id": "g27-21.notification-permission",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.unusernotificationcenter",
+        "g27-21.notification-request-authorization"
+      ],
+      "locator": "Notification authorization",
+      "statement": "Request notification authorization in context, before scheduling notifications. The first request prompts; later calls do not. Users can change authorization at any time in System Settings; query current settings before choosing behavior."
+    },
+    {
+      "id": "g27-21.notification-presentation",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.notification-presentation-options",
+        "g27-21.notification-delegate"
+      ],
+      "locator": "Foreground notification presentation",
+      "statement": "Foreground app presentation is selected by UNUserNotificationCenterDelegate. Options include banner, list, badge and sound; the alert presentation option is deprecated—use banner and list."
+    },
+    {
+      "id": "g27-21.notification-interruption-levels",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.notification-interruption-level"
+      ],
+      "locator": "Notification interruption levels",
+      "statement": "Passive enters the list without screen wake/sound; active presents immediately; timeSensitive can break through Focus/summary if user allows; critical bypasses mute/Do Not Disturb and requires approved entitlement."
+    },
+    {
+      "id": "g27-21.notification-grouping-summaries",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.notification-content",
+        "g27-21.support-notification-summaries"
+      ],
+      "locator": "Notification grouping and Apple Intelligence summaries",
+      "statement": "threadIdentifier groups related notifications; categoryIdentifier selects actions; relevanceScore helps choose summary feature; summaryArgument adds context. Apple Intelligence can summarize long/stacked notifications and Reduce Interruptions Focus prioritizes likely-urgent items."
+    },
+    {
+      "id": "g27-21.spotlight-browse-modes",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-spotlight-shortcuts",
+        "g27-21.support-spotlight-browse-modes"
+      ],
+      "locator": "Spotlight browse modes",
+      "statement": "Spotlight exposes Applications, Files, Actions and Clipboard browse modes. Command-1..4 select them; Tab searches within an app; slash filters; Space opens Quick Look; Command reveals path; Return opens."
+    },
+    {
+      "id": "g27-21.spotlight-private-index",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.core-spotlight-indexing"
+      ],
+      "locator": "Core Spotlight privacy",
+      "statement": "Core Spotlight stores app-specific search indexes on device. Use named indexes; create a protected index for sensitive data and delete indexed items when their source content is removed."
+    },
+    {
+      "id": "g27-21.spotlight-activity-indexing",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.nsuseractivity",
+        "g27-21.cssearchquery"
+      ],
+      "locator": "NSUserActivity and CSSearchQuery",
+      "statement": "NSUserActivity.isEligibleForSearch defaults false and can donate user-initiated activity to the on-device index. CSSearchQuery searches the app's indexes; neither API is a public way to draw or skin the system Spotlight panel."
+    },
+    {
+      "id": "g27-21.siri-ai-capability-gate",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-siri-ai",
+        "g27-21.support-siri-screen"
+      ],
+      "locator": "Siri AI beta requirements",
+      "statement": "Siri AI beta on macOS 27 requires an Apple Intelligence-capable Mac (M1 or later, or MacBook Neo A18 Pro), matching device/Siri language and an eligible Apple Account region. It adds personal-context understanding, onscreen awareness and app actions."
+    },
+    {
+      "id": "g27-21.siri-ai-language-matrix",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-siri-ai",
+        "g27-21.support-siri-settings"
+      ],
+      "locator": "Apple Intelligence and Siri AI languages",
+      "statement": "Apple Intelligence lists 15 supported languages; Siri AI beta starts with English, French, Japanese, Korean, Portuguese and Spanish. Arabic is absent from both published lists; keep Arabic UI localization separate from Siri AI capability."
+    },
+    {
+      "id": "g27-21.notification-summary-language-gate",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.support-notification-summaries",
+        "g27-21.support-siri-settings"
+      ],
+      "locator": "Notification summary availability",
+      "statement": "Notification summaries and Reduce Interruptions depend on Apple Intelligence being available for the device language and region; show an unavailable/disabled state when unsupported rather than rendering a functioning summary."
+    },
+    {
+      "id": "g27-21.live-activities-mac-future",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-21.widgetkit-strategy"
+      ],
+      "locator": "Live Activities on Mac",
+      "statement": "Mac can mirror Live Activities from a nearby iPhone; creating Live Activities for Mac apps requires macOS 27.3 or later. This is outside the inherited macOS 27.2.1 / 26B131 baseline and must be a deferred version-gated feature."
+    },
+    {
+      "id": "g27-21.system-ui-integration-boundary",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-21.nsdocktile",
+        "g27-21.widgetkit-controls",
+        "g27-21.unusernotificationcenter",
+        "g27-21.core-spotlight-indexing"
+      ],
+      "locator": "System-owned surface boundary",
+      "statement": "Public APIs customize app integrations (Dock tile/menu, Control widgets, notification content/actions, Spotlight indexing), not the complete system Dock/Control Center/Notification Center/Spotlight UI. Exact shell geometry requires native reference captures."
     }
   ]
 }
