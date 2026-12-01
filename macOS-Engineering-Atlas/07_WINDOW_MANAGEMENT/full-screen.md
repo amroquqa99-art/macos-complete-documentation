@@ -11,3 +11,9 @@
 | 24–25: implementation | افصل التزام عميل التطبيق بحالة fullscreen عن عضوية workspace. / Separate client fullscreen configuration from workspace membership. |
 | 26–29: evidence, tests, acceptance, sources | `windows.full-screen-controls`, `apple.windows.full-screen`, `apple.spaces.guide`. قارن إجراء Fill وإدخال Full Screen لنفس النافذة؛ افحص Spaces bar وظهور الشريط عند الحافة. / Test Fill vs Full Screen on one window; inspect Spaces bar and edge-triggered controls. |
 | 30–32: confidence, unknowns, limits | سلوك الواجهة العام موثق؛ استعادة الإطار وشروط الشاشات المتعددة لم ترصد مباشرة. / Family guide evidence; restore geometry and multi-display arbitration unobserved. |
+
+## G27-19 — Window chrome, toolbars and sidebars
+
+- `g27-19.window-titlebar-api`: AppKit exposes standard close/minimize/zoom/full-screen buttons, title visibility, titlebar accessories and window frame coordinates. The frame includes the titlebar; standardWindowButton may return nil for unsupported button types.
+
+[Window chrome contracts](../23_DESIGN_TOKENS/g27-19-window-chrome-contracts.json) · [Detailed design and state map](../G27_19_WINDOW_GLASS_CHROME.md). Numeric radii, heights and thresholds remain unmeasured.
