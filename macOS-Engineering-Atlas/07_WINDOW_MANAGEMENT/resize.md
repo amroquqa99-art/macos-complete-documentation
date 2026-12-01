@@ -43,3 +43,10 @@ Public API contracts, not a measured 26B131 implementation. / عقود واجه�
 - `g27-22.iphone-mirroring-resize`: macOS 27 supports resizing the iPhone Mirroring window for compatible iOS 27 devices/apps. Some apps adapt their layouts; others scale. App sizes can be remembered per app. View presets can restore iPhone size or choose actual/zoomed sizes.
 
 [Full feature matrix, exact image references and 66 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+### Developer-level input and platform edge cases
+
+- `g27-22.iphone-mirroring-window-presets`: The View menu offers iPhone Size, Actual Size, Zoom In and Zoom Out; keyboard shortcuts include Command-plus, Command-minus and Command-0 for size presets, with Command-9 returning to iPhone Size. Apps can reopen at their last resized size.
+- `g27-22.iphone-mirroring-app-adaptivity`: iOS 27 apps running in resizable iPhone Mirroring environments must adapt to changing scene bounds. Do not hard-code portrait orientation, device idiom or UIScreen.main as the scene's active display; use scene/window geometry, size classes and current traits.
+- `g27-22.ios27-mirroring-release-regressions`: Apple's iOS 27 release notes record resolved Mirroring issues involving resize after Home, app restart/freeze and iPhone Mini resizing. Treat these as point-release QA history, not current 27.2.1 defects unless reproduced on that exact build.
+
+[Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
