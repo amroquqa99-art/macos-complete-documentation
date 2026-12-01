@@ -44,3 +44,6 @@
 
 - [Golden Gate 27 experience parity — current priority](G27_EXPERIENCE_PLAN.md)
 - [Golden Gate component queue (CSV)](G27_EXPERIENCE_QUEUE.csv)
+
+- [G27 external source federation](21_EVIDENCE_LIBRARY/G27_SOURCE_FEDERATION.md) — AI-readable source/visual route for every catalog ID.
+- [G27-13 display, release and benchmark evidence](G27_13_DISPLAY_AND_RELEASE_EVIDENCE.md)
