@@ -1,0 +1,801 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "release": "macOS 27.2.1",
+    "build": "26B131",
+    "status": "inherited; no native reference capture"
+  },
+  "macos27_changes": {
+    "source": "g27-19.wwdc26-102",
+    "facts": [
+      "all windows use a consistent tighter corner radius; numeric radius not published",
+      "sidebars expand to window edges and refract app content/wallpaper",
+      "sidebar icons regain app accent tint; List and Label APIs support per-item tint",
+      "Show Borders environment value is supported",
+      "standard toolbars receive a uniform scroll-edge effect when content scrolls behind floating bars",
+      "Liquid Glass diffuses complex backgrounds more effectively and adds darker edges/brighter specular highlights",
+      "Liquid Glass user setting spans ultra-clear to fully tinted and adapts to accessibility preferences"
+    ],
+    "unmeasured": [
+      "window corner radius",
+      "sidebar edge geometry",
+      "specular highlight profile",
+      "material blur radius",
+      "scroll-edge profile",
+      "Show Borders exact rendering"
+    ]
+  },
+  "api": [
+    {
+      "id": "window-frame",
+      "source": "g27-19.nswindow",
+      "facts": [
+        "NSWindow.frame is screen-coordinate geometry and includes titlebar.",
+        "Record frame and content rectangle separately."
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "toolbar-style",
+      "source": "g27-19.toolbar-style",
+      "default": "automatic",
+      "values": [
+        "automatic",
+        "unified",
+        "expanded",
+        "preference",
+        "unifiedCompact"
+      ],
+      "notes": [
+        "unified places toolbar beside title",
+        "expanded places toolbar below title",
+        "unifiedCompact reduces margins"
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "titlebar-separator",
+      "source": "g27-19.titlebar-separator",
+      "default": "automatic",
+      "notes": [
+        "explicit value overrides NSSplitViewItem preference"
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "standard-window-buttons",
+      "source": "g27-19.standard-window-button",
+      "buttons": [
+        "close",
+        "minimize",
+        "zoom",
+        "fullScreen"
+      ],
+      "notes": [
+        "style-mask-dependent sizing",
+        "unsupported button can return nil",
+        "native button target and state should be retained"
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "titlebar-direction",
+      "source": "g27-19.titlebar-direction",
+      "values": [
+        "leftToRight",
+        "rightToLeft"
+      ],
+      "notes": [
+        "includes title and standard window buttons",
+        "usually follows primary system language even if app is not RTL-localized"
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "splitview-fullheight",
+      "source": "g27-19.splitview-fullheight",
+      "default": true,
+      "scope": [
+        "sidebar",
+        "inspector"
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "toolbar-items",
+      "source": "g27-19.nstoolbar",
+      "properties": [
+        "allowsUserCustomization",
+        "items",
+        "visibleItems",
+        "centeredItemIdentifiers",
+        "displayMode"
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "toolbar-item-group",
+      "source": "g27-19.toolbar-item-group",
+      "facts": [
+        "subitems are attached and dragged as one",
+        "system adapts presentation to space and settings",
+        "subitem action takes precedence over group action"
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "scroll-edge",
+      "source": "g27-19.scroll-edge-style",
+      "values": [
+        "automatic",
+        "hard",
+        "soft"
+      ],
+      "hig_default": "automatic",
+      "rules": [
+        "only when scroll content is behind floating interface",
+        "one effect per view",
+        "not decorative"
+      ],
+      "measured_values": null
+    },
+    {
+      "id": "background-extension",
+      "source": "g27-19.background-extension",
+      "facts": [
+        "extends content under titlebar/sidebar/inspector beyond safe area",
+        "modifies edge content to fill bounds",
+        "not a substitute for placing interactive content beneath sidebar"
+      ],
+      "measured_values": null
+    }
+  ],
+  "toolbar_hig": {
+    "title_max_characters": 15,
+    "grouping": [
+      "leading",
+      "center",
+      "trailing"
+    ],
+    "maximum_recommended_groups": 3,
+    "system_overflow": true,
+    "manual_overflow_menu": false,
+    "leading_customizable": false,
+    "center_collapses_on_resize": true,
+    "trailing_stays_visible": true,
+    "menu_bar_command_parity": true,
+    "toolbar_item_bezel": false,
+    "custom_backgrounds_or_tinted_controls": "avoid"
+  },
+  "sidebar_hig": {
+    "sizes": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "icon_size_user_setting": "General settings",
+    "hierarchy_levels_max": 2,
+    "hide_show_commands": [
+      "Show Sidebar",
+      "Hide Sidebar"
+    ],
+    "resize_auto_collapse": true,
+    "critical_actions_at_bottom": false,
+    "icon_color_default": "app accent color",
+    "custom_per_item_tint": true,
+    "edge_to_edge": true
+  },
+  "window_radius": {
+    "rule": "consistent tighter radius across macOS 27 windows",
+    "radius_points": null,
+    "radius_pixels": null,
+    "measurement_status": "NOT_MEASURED"
+  },
+  "image_references": [
+    {
+      "id": "glass",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/liquid-glass-slider-comparison-1789219103054-3a50da3f6a.png",
+      "components": [
+        "visual.liquid-glass",
+        "visual.opacity",
+        "visual.transparency",
+        "visual.blur",
+        "window.toolbar",
+        "app.system-settings"
+      ],
+      "source_id": "macstories-design",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "calibrated": false
+    },
+    {
+      "id": "photos-toolbar",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/photos-toolbar-tahoe-golden-gate-1789224483885-d740064450.png",
+      "components": [
+        "app.photos",
+        "window.toolbar",
+        "visual.visual-hierarchy",
+        "window.traffic-lights"
+      ],
+      "source_id": "macstories-design",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "calibrated": false
+    },
+    {
+      "id": "finder-windows",
+      "url": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/09/two-windows-gg-tahoe-6c.jpg?quality=90&ssl=1&w=1380",
+      "components": [
+        "app.finder",
+        "window.toolbar",
+        "window.title-bar",
+        "visual.corner-radii",
+        "visual.iconography"
+      ],
+      "source_id": "sixcolors",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "calibrated": false
+    },
+    {
+      "id": "photos-windows",
+      "url": "https://i0.wp.com/sixcolors.com/wp-content/uploads/2026/09/photos-compare-tahoe-gg-6c.jpg?quality=90&ssl=1&w=1380",
+      "components": [
+        "app.photos",
+        "window.toolbar",
+        "visual.depth"
+      ],
+      "source_id": "sixcolors",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "calibrated": false
+    },
+    {
+      "id": "finder-sidebar-27",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/finder-sidebars-tahoe-golden-gate-1789225084243-d4ced91963.png",
+      "components": [
+        "app.finder",
+        "window.toolbar",
+        "visual.selection-styles",
+        "visual.depth"
+      ],
+      "source_id": "macstories-sidebar",
+      "release_scope": "27 release-era, exact point build unknown",
+      "calibrated": false
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "g27-19.standard-active",
+      "surface": "Window",
+      "precondition": "normal window; active/key; toolbar visible",
+      "goal": "Frame, titlebar, traffic lights, toolbar, sidebar and shadow",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.standard-inactive",
+      "surface": "Window",
+      "precondition": "same geometry; window inactive",
+      "goal": "Compare inactive titlebar and sidebar tint",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.title-visible",
+      "surface": "Title Bar",
+      "precondition": "title and subtitle present",
+      "goal": "Measure title baseline and available title area",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.title-hidden",
+      "surface": "Title Bar",
+      "precondition": "title visibility hidden where supported",
+      "goal": "Record button and accessory layout",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-automatic",
+      "surface": "Toolbar",
+      "precondition": "toolbarStyle automatic",
+      "goal": "Record actual resolved placement, not just requested enum",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-unified",
+      "surface": "Toolbar",
+      "precondition": "toolbarStyle unified",
+      "goal": "Toolbar shares titlebar row",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-expanded",
+      "surface": "Toolbar",
+      "precondition": "toolbarStyle expanded",
+      "goal": "Toolbar below titlebar",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-preference",
+      "surface": "Toolbar",
+      "precondition": "toolbarStyle preference",
+      "goal": "Centered toolbar items",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-unified-compact",
+      "surface": "Toolbar",
+      "precondition": "toolbarStyle unifiedCompact",
+      "goal": "Reduced margins and content area",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-overflow-threshold",
+      "surface": "Toolbar",
+      "precondition": "shrink window in controlled increments",
+      "goal": "Record first overflow and each item migration",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-width-restore",
+      "surface": "Toolbar",
+      "precondition": "restore window width after overflow",
+      "goal": "Record item order and restoration",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-customization",
+      "surface": "Toolbar",
+      "precondition": "enter customize mode; reorder/add/remove",
+      "goal": "Record drag groups and persisted order",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-hidden-restore",
+      "surface": "Toolbar",
+      "precondition": "hide then restore toolbar",
+      "goal": "Verify menu command remains available",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-menu-parity",
+      "surface": "Toolbar",
+      "precondition": "trigger each toolbar action from menu bar",
+      "goal": "Verify command parity and enabled state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.scroll-edge-auto",
+      "surface": "Toolbar",
+      "precondition": "content scrolls behind floating toolbar; automatic style",
+      "goal": "Record edge profile and legibility",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.scroll-edge-hard",
+      "surface": "Toolbar",
+      "precondition": "hard edge style where supported",
+      "goal": "Record cutoff profile",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.scroll-edge-soft",
+      "surface": "Toolbar",
+      "precondition": "soft edge style where supported",
+      "goal": "Record fade profile",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.scroll-edge-no-scroll",
+      "surface": "Toolbar",
+      "precondition": "no scroll view behind floating controls",
+      "goal": "Verify edge effect absent",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-edge",
+      "surface": "Sidebar",
+      "precondition": "full-height edge-to-edge sidebar",
+      "goal": "Capture wallpaper/content refraction at both edges",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-background-extension",
+      "surface": "Sidebar",
+      "precondition": "image/content extends behind sidebar",
+      "goal": "Measure mirrored/blurred edge content and safe area",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-small",
+      "surface": "Sidebar",
+      "precondition": "small size selected in General settings",
+      "goal": "Measure row, text and glyph dimensions",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-medium",
+      "surface": "Sidebar",
+      "precondition": "medium size selected",
+      "goal": "Compare with small/large",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-large",
+      "surface": "Sidebar",
+      "precondition": "large size selected",
+      "goal": "Compare with small/medium",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-resize-collapse",
+      "surface": "Sidebar",
+      "precondition": "resize window below and above threshold",
+      "goal": "Record auto-collapse/reveal thresholds",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-hide-show",
+      "surface": "Sidebar",
+      "precondition": "View > Hide Sidebar and Show Sidebar",
+      "goal": "Record control location and restore state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-key-window",
+      "surface": "Sidebar",
+      "precondition": "active window and accent color variants",
+      "goal": "Record accent tint and key-window distinction",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-inactive-window",
+      "surface": "Sidebar",
+      "precondition": "same sidebar on inactive window",
+      "goal": "Record icon tint and contrast",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.sidebar-item-tint",
+      "surface": "Sidebar",
+      "precondition": "default accent and custom per-item tint",
+      "goal": "Record per-item semantics",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.splitview-fullheight",
+      "surface": "Split View",
+      "precondition": "sidebar and inspector with allowsFullHeightLayout true/false",
+      "goal": "Record titlebar/content boundary",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.splitview-separator",
+      "surface": "Split View",
+      "precondition": "automatic separator and explicit override",
+      "goal": "Record precedence and visual separator",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.inspector",
+      "surface": "Inspector",
+      "precondition": "show/hide inspector accessory",
+      "goal": "Record titlebar/sidebar relationship",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.show-borders-on",
+      "surface": "Accessibility",
+      "precondition": "Show Borders preference enabled",
+      "goal": "Capture system and custom control borders",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.show-borders-off",
+      "surface": "Accessibility",
+      "precondition": "Show Borders preference disabled",
+      "goal": "Compare control treatment",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.window-radius-standard",
+      "surface": "Window Radius",
+      "precondition": "standard document window",
+      "goal": "Measure outer radius in points and backing pixels",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.window-radius-dialog",
+      "surface": "Window Radius",
+      "precondition": "dialog and sheet",
+      "goal": "Compare shared radius claim across surface types",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.window-radius-utility",
+      "surface": "Window Radius",
+      "precondition": "utility/floating panel",
+      "goal": "Compare with standard window",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.window-radius-popover",
+      "surface": "Window Radius",
+      "precondition": "popover and contextual panel",
+      "goal": "Record whether same window-radius rule applies",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.rtl-arabic-titlebar",
+      "surface": "RTL",
+      "precondition": "primary system language Arabic",
+      "goal": "Record button/title direction and leading/trailing semantics",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.rtl-app-not-localized",
+      "surface": "RTL",
+      "precondition": "system Arabic; app English-only",
+      "goal": "Verify titlebar direction follows system language",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.frame-includes-titlebar",
+      "surface": "Geometry",
+      "precondition": "window frame and content bounds captured",
+      "goal": "Separate screen frame including titlebar from content rect",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.traffic-lights-hover",
+      "surface": "Traffic Lights",
+      "precondition": "active, inactive, hover, pressed, full-screen",
+      "goal": "Record state and hitbox independently",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.full-screen-toolbar",
+      "surface": "Full Screen",
+      "precondition": "enter/exit full screen with toolbar and accessory",
+      "goal": "Record transition, titlebar accessory and restoration",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.toolbar-group-drag",
+      "surface": "Toolbar",
+      "precondition": "drag NSToolbarItemGroup",
+      "goal": "Verify attached subitems move as one group",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-19.multi-display-window",
+      "surface": "Displays",
+      "precondition": "move window between displays with different scale",
+      "goal": "Record frame, point/pixel conversion and resolved style",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "stats": {
+    "claims": 15,
+    "fixtures": 44,
+    "components": 28,
+    "executed_reference": 0,
+    "executed_target": 0,
+    "accepted": 0
+  }
+}
