@@ -2414,6 +2414,45 @@
       "release_scope": "27; point build unknown; gallery reports Indigo MacBook Neo for theme captures",
       "license": "link only",
       "calibrated": false
+    },
+    {
+      "id": "finder-sidebar-27",
+      "source_id": "macstories-sidebar",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/finder-sidebars-tahoe-golden-gate-1789225084243-d4ced91963.png",
+      "components": [
+        "app.finder",
+        "window.toolbar",
+        "visual.selection-styles",
+        "visual.depth"
+      ],
+      "observation": "Finder sidebar comparison: edge-attached sidebar and selection treatment. Prior Deep Research directly inspected; current session not re-opened.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era, exact point build unknown",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Deep Research report 2026-12-01; not independently reopened in integration turn"
+    },
+    {
+      "id": "siri-voice-controls",
+      "source_id": "macstories-voice",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-23120-pm2x-1789237970380-0685af759f.png",
+      "components": [
+        "app.siri",
+        "ecosystem.siri",
+        "app.system-settings"
+      ],
+      "observation": "Voice controls with accent, pace and expressivity; eligibility conditional. Prior Deep Research directly inspected; current session not re-opened.",
+      "access": "DIRECT_IMAGE_INSPECTED",
+      "release_scope": "27 release-era, exact point build unknown",
+      "native_dimensions": null,
+      "sha256": null,
+      "capture_conditions": null,
+      "license": "third-party copyright; link only",
+      "calibrated": false,
+      "inspection_provenance": "Deep Research report 2026-12-01; not independently reopened in integration turn"
     }
   ],
   "unmapped_gallery_labels": [
