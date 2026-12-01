@@ -37,3 +37,7 @@ Two exact Apple image links were extracted from the opened settings search artic
 ## Next
 
 Obtain real gallery HTML, run resolver and independently audit matching; integrate Stickies across canonical indexes; inspect native app guide inventory and add missing component candidates before changing coverage denominators. Capture and verify exact reference build and Linux host in a separate measurement session.
+
+## G27-18 correction to the gallery evidence
+
+The current [512 Pixels parent index](https://512pixels.net/projects/aqua-screenshot-library/) lists macOS 26 Tahoe as its newest section. The previously indexed [macOS 27 Golden Gate route](https://512pixels.net/projects/aqua-screenshot-library/macos-27-golden-gate/) remains unverified. G27-18 now marks all 156 selector records `route_verification=UNVERIFIED`; they remain candidates for the offline resolver but are not image references. Verified binary count from that route is zero. See [G27-18 visual audit](G27_18_VISUAL_MEASUREMENT.md).
