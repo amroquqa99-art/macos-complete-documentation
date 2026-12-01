@@ -11,3 +11,12 @@
 | 24–25: implementation | امنح كل مجموعة هوية مستقلة، ولا تخلط المجموعة بالـ workspace. / Model group identity independently from workspace membership. |
 | 26–29: evidence, tests, acceptance, sources | `windows.stage-groups`, `apple.stage-manager.guide`. جمّع A وB ثم بدّل إلى C وعُد؛ افحص المجموعة ووضع العرض. / Group A/B, switch to C and back; compare group membership and mode. |
 | 30–32: confidence, unknowns, limits | الأوامر من دليل macOS 27؛ استمرار المجموعات بعد إعادة التشغيل وأولوية الحافة أمام Dock `UNKNOWN`. / Guide-level evidence; group persistence and edge arbitration unverified. |
+
+## G27-03 — Current experience contracts (partial)
+
+- `g27-03.availability`: Separate Spaces is the documented prerequisite to check when Stage Manager cannot be enabled.
+- `g27-03.recent-strip`: Disabling recent-app visibility hides the left-side list; pointer entry can expose the hidden strip.
+
+Independent Linux candidate: Separate stage groups from workspaces and application identities. Maintain recent-strip preference and transient edge reveal separately. Defer arbitration of competing Dock/Stage Manager edge gestures to a single shell owner; no measured Apple priority.
+
+[Cross-component contracts and fixtures](../G27_03_WORKSPACE_CONTRACTS.md). No reference-build measurements; geometry, timings and default preferences remain unverified.

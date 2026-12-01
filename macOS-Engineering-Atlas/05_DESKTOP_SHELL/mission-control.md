@@ -12,3 +12,11 @@
 | Verification | `WIN-22`: أنشئ نافذة مميزة بكل إخراج، وادخل من الثاني، وقارن عرض التطبيق فقط وعرض سطح المكتب. / Enter from the second display with distinguishable windows and verify mode/scope. |
 
 **Evidence / الدليل:** `shell.mission-control-entry-scope`, `apple.mission-control`. Layout algorithm, thumbnail geometry and animation remain unknown / خوارزمية الترتيب والقياسات والحركة مجهولة.
+
+## G27-03 — Current experience contracts (partial)
+
+- `g27-03.overview-entry`: Mission Control can be invoked by its key, Control-Up or a three-finger upward trackpad gesture in the introductory guide; configurable device variants remain relevant.
+
+Independent Linux candidate: Separate overview, application-only overview and desktop reveal modes. Freeze a stable inventory for interaction and reconcile closed or moved windows before selection commits. Use compositor-owned window metadata and previews with privacy boundaries; avoid CPU readback each animation frame.
+
+[Cross-component contracts and fixtures](../G27_03_WORKSPACE_CONTRACTS.md). No reference-build measurements; geometry, timings and default preferences remain unverified.
