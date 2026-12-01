@@ -1,0 +1,1036 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "release": "macOS 27.2.1",
+    "build": "26B131",
+    "status": "inherited; no native reference capture"
+  },
+  "facts": {
+    "dock": {
+      "settings": [
+        "size",
+        "magnification",
+        "position",
+        "minimize effect",
+        "titlebar double-click action",
+        "minimize into application icon",
+        "auto-hide",
+        "opening animation",
+        "running indicators",
+        "suggested/recent apps"
+      ],
+      "positions": [
+        "left",
+        "bottom",
+        "right"
+      ],
+      "titlebar_double_click": [
+        "Fill",
+        "Zoom",
+        "Minimize",
+        "No Action"
+      ],
+      "no_numeric_measurements": true
+    },
+    "dock_tile": {
+      "app_tile_default": "applicationIconImage",
+      "app_tile_small_icon_badge": false,
+      "app_tile_custom_string_badge": true,
+      "window_tile_default": "miniaturized window content with app badge",
+      "custom_content_view": "draws entire tile; custom app badge suppressed",
+      "redraw": "call display() after content changes"
+    },
+    "control_center": {
+      "editable": true,
+      "operations": [
+        "add",
+        "remove",
+        "reorder",
+        "resize supported modules",
+        "pin to menu bar"
+      ],
+      "privacy_indicators": {
+        "microphone": "orange dot",
+        "camera": "green dot",
+        "system_audio_recording": "purple dot",
+        "location": "arrow",
+        "simultaneous": "only one dot shown at a time"
+      }
+    },
+    "notifications": {
+      "open": [
+        "click date/time",
+        "two-finger swipe left from right trackpad edge"
+      ],
+      "close": [
+        "click desktop/date-time",
+        "two-finger swipe right"
+      ],
+      "grouping": "app-scoped stacks",
+      "preview_modes": [
+        "Always",
+        "When Unlocked",
+        "Never"
+      ],
+      "delivery_locations": [
+        "Desktop",
+        "Notification Center",
+        "Lock Screen"
+      ],
+      "styles": [
+        "Temporary",
+        "Persistent"
+      ],
+      "display_preferences": [
+        "when display sleeping",
+        "when screen locked",
+        "when mirroring or sharing"
+      ],
+      "foreground_options": [
+        "banner",
+        "list",
+        "badge",
+        "sound"
+      ],
+      "deprecated_option": "alert",
+      "interruption_levels": {
+        "passive": "list only; no wake or sound",
+        "active": "immediate; default; can sound",
+        "timeSensitive": "may break through Focus/summary if user allows",
+        "critical": "approved entitlement; bypasses mute and Do Not Disturb"
+      }
+    },
+    "spotlight": {
+      "invocation": "Command-Space",
+      "browse_modes": [
+        "Applications",
+        "Files",
+        "Actions",
+        "Clipboard"
+      ],
+      "browse_shortcuts": [
+        "Command-1",
+        "Command-2",
+        "Command-3",
+        "Command-4"
+      ],
+      "other_shortcuts": {
+        "Quick Look": "Space",
+        "show path": "Command",
+        "open": "Return",
+        "Finder search": "Option-Command-Space",
+        "search within app": "Tab",
+        "filter": "/"
+      },
+      "index_privacy": "Core Spotlight private on-device indexes; named indexes; protected index for sensitive data",
+      "system_ui_boundary": "Core Spotlight indexes app content; it does not provide a public API to skin the system Spotlight panel"
+    },
+    "siri_ai": {
+      "macos_version": "27 or later",
+      "hardware": [
+        "Apple Silicon M1 or later",
+        "MacBook Neo A18 Pro"
+      ],
+      "supported_languages": [
+        "English",
+        "French",
+        "Japanese",
+        "Korean",
+        "Portuguese",
+        "Spanish"
+      ],
+      "unsupported_language_example": "Arabic",
+      "requirements": [
+        "device and Siri language match",
+        "eligible Apple Account region",
+        "Apple Intelligence capable Mac"
+      ],
+      "capabilities": [
+        "personal context",
+        "onscreen awareness",
+        "app actions",
+        "Siri conversation history sync"
+      ],
+      "beta": true,
+      "usage_limits": true
+    },
+    "apple_intelligence": {
+      "supported_languages": [
+        "Chinese (Simplified)",
+        "Chinese (Traditional)",
+        "Danish",
+        "Dutch",
+        "English",
+        "French",
+        "German",
+        "Italian",
+        "Japanese",
+        "Korean",
+        "Norwegian",
+        "Portuguese",
+        "Spanish",
+        "Swedish",
+        "Turkish",
+        "Vietnamese"
+      ],
+      "arabic_supported": false,
+      "availability": "not all features or regions"
+    },
+    "future": {
+      "live_activities_mac": "macOS 27.3 or later only; outside 27.2.1 baseline"
+    }
+  },
+  "visual_references": [
+    {
+      "id": "dock-background",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/untitled-18-1789255842646-e6a6d1131b.png",
+      "components": [
+        "shell.dock",
+        "shell.dock-tiles",
+        "service.background-tasks",
+        "edge.close-vs-quit"
+      ],
+      "source_id": "macstories-other",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "calibrated": false
+    },
+    {
+      "id": "spotlight-results",
+      "url": "https://cdn.macstories.net/images/uploads/2026/09/12/cleanshot-2026-09-12-at-42054-pm2x-1789244723349-ec2e3419c2.png",
+      "components": [
+        "shell.spotlight",
+        "fs.spotlight-indexing",
+        "visual.selection-styles"
+      ],
+      "source_id": "macstories-performance",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "calibrated": false
+    },
+    {
+      "id": "ask-siri",
+      "url": "https://images.macrumors.com/t/P_erTa0tR8ku-_oeZMFBlSdH8E0%3D/400x0/article-new/2026/09/ask-siri-or-search.jpg?lossy=",
+      "components": [
+        "shell.spotlight",
+        "app.siri",
+        "ecosystem.siri"
+      ],
+      "source_id": "macrumors",
+      "release_scope": "27 release-era; exact point build unknown; some comparisons include 26",
+      "calibrated": false
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "g27-21.dock-size",
+      "surface": "Dock",
+      "precondition": "minimum, middle and maximum user size",
+      "goal": "Measure tile bounds and spacing",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-position-bottom",
+      "surface": "Dock",
+      "precondition": "Dock at bottom edge",
+      "goal": "Measure screen-edge inset and usable desktop",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-position-left",
+      "surface": "Dock",
+      "precondition": "Dock at left edge",
+      "goal": "Measure orientation and icon order",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-position-right",
+      "surface": "Dock",
+      "precondition": "Dock at right edge",
+      "goal": "Measure orientation and icon order",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-magnification",
+      "surface": "Dock",
+      "precondition": "pointer enters and moves across magnified icons",
+      "goal": "Trace magnification curve, neighboring displacement and timing",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-autohide",
+      "surface": "Dock",
+      "precondition": "auto-hide enabled; pointer approaches and leaves edge",
+      "goal": "Trace reveal and conceal behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-minimize-genie",
+      "surface": "Dock",
+      "precondition": "minimize window with Genie effect",
+      "goal": "Capture path, duration and frame pacing",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-minimize-scale",
+      "surface": "Dock",
+      "precondition": "minimize window with Scale effect",
+      "goal": "Capture path, duration and frame pacing",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-titlebar-fill",
+      "surface": "Dock",
+      "precondition": "double-click titlebar action Fill",
+      "goal": "Record resulting window frame",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-titlebar-zoom",
+      "surface": "Dock",
+      "precondition": "double-click titlebar action Zoom",
+      "goal": "Record resulting window frame",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-titlebar-minimize",
+      "surface": "Dock",
+      "precondition": "double-click titlebar action Minimize",
+      "goal": "Record Dock tile and restore",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-titlebar-none",
+      "surface": "Dock",
+      "precondition": "double-click titlebar action No Action",
+      "goal": "Verify no transition",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-open-bounce",
+      "surface": "Dock",
+      "precondition": "launch closed app with Animate opening applications",
+      "goal": "Trace bounce sequence",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-running-indicator",
+      "surface": "Dock",
+      "precondition": "running indicator on/off",
+      "goal": "Separate indicator from unread badge",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-recents",
+      "surface": "Dock",
+      "precondition": "suggested/recent apps on/off",
+      "goal": "Record trailing group and reorder",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-app-badge",
+      "surface": "Dock Tile",
+      "precondition": "application tile custom badge string",
+      "goal": "Measure badge geometry and clipping",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-window-tile",
+      "surface": "Dock Tile",
+      "precondition": "minimized window tile",
+      "goal": "Verify miniature content and app badge",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-custom-content",
+      "surface": "Dock Tile",
+      "precondition": "custom contentView and display()",
+      "goal": "Verify explicit redraw and no automatic app badge",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-context-menu-closed",
+      "surface": "Dock Menu",
+      "precondition": "secondary-click closed app",
+      "goal": "Record system-provided items",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.dock-context-menu-open",
+      "surface": "Dock Menu",
+      "precondition": "secondary-click app with open windows",
+      "goal": "Record dynamic window and app commands",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-open",
+      "surface": "Control Center",
+      "precondition": "open from menu bar",
+      "goal": "Capture panel geometry and anchor",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-edit",
+      "surface": "Control Center",
+      "precondition": "Edit Controls mode",
+      "goal": "Record edit affordances",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-add",
+      "surface": "Control Center",
+      "precondition": "add module",
+      "goal": "Record insertion and layout",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-remove",
+      "surface": "Control Center",
+      "precondition": "remove module",
+      "goal": "Record reflow",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-reorder",
+      "surface": "Control Center",
+      "precondition": "drag module to new position",
+      "goal": "Record placeholder and final order",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-resize",
+      "surface": "Control Center",
+      "precondition": "resize supported module",
+      "goal": "Record discrete size choices",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-pin",
+      "surface": "Control Center",
+      "precondition": "Add to Menu Bar / Copy to Menu Bar",
+      "goal": "Record menu-bar insertion and duplicate behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-wifi",
+      "surface": "Control Center",
+      "precondition": "Wi-Fi module expanded",
+      "goal": "Record subpanel and connection states",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-focus",
+      "surface": "Control Center",
+      "precondition": "Focus module expanded",
+      "goal": "Record mode list and active state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-privacy-mic",
+      "surface": "Control Center",
+      "precondition": "microphone in use",
+      "goal": "Orange indicator and app attribution",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-privacy-camera",
+      "surface": "Control Center",
+      "precondition": "camera in use",
+      "goal": "Green indicator and app attribution",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-privacy-audio",
+      "surface": "Control Center",
+      "precondition": "system audio recording",
+      "goal": "Purple indicator and app attribution",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-privacy-location",
+      "surface": "Control Center",
+      "precondition": "location in use",
+      "goal": "Arrow indicator and app attribution",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.control-center-multiple-privacy",
+      "surface": "Control Center",
+      "precondition": "microphone and camera both in use",
+      "goal": "Only one indicator dot; verify priority rule",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-center-open-click",
+      "surface": "Notification Center",
+      "precondition": "click date/time",
+      "goal": "Record panel opening transition",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-center-open-gesture",
+      "surface": "Notification Center",
+      "precondition": "two-finger swipe from right trackpad edge",
+      "goal": "Record gesture threshold and direction",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-center-close",
+      "surface": "Notification Center",
+      "precondition": "click desktop/date or swipe right",
+      "goal": "Record dismissal and focus return",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-stack",
+      "surface": "Notification Center",
+      "precondition": "multiple notifications from one app",
+      "goal": "Record grouping and collapsed summary",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-expand",
+      "surface": "Notification Center",
+      "precondition": "expand notification stack",
+      "goal": "Record stack transition and item order",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-inline-action",
+      "surface": "Notification Center",
+      "precondition": "Reply/Snooze/Archive action",
+      "goal": "Record action response without app activation",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-clear-one",
+      "surface": "Notification Center",
+      "precondition": "dismiss one notification",
+      "goal": "Record removal and stack count",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-widgets",
+      "surface": "Notification Center",
+      "precondition": "widgets below notifications",
+      "goal": "Record boundary and scroll behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-preview-always",
+      "surface": "Notifications",
+      "precondition": "Show previews Always",
+      "goal": "Record sensitive content exposure",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-preview-unlocked",
+      "surface": "Notifications",
+      "precondition": "Show previews When Unlocked",
+      "goal": "Compare locked and unlocked",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-preview-never",
+      "surface": "Notifications",
+      "precondition": "Show previews Never",
+      "goal": "Record redacted state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-sleep-lock-mirror",
+      "surface": "Notifications",
+      "precondition": "sleep, lock, mirroring and sharing combinations",
+      "goal": "Verify each independent delivery preference",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-temporary-persistent",
+      "surface": "Notifications",
+      "precondition": "Temporary and Persistent styles",
+      "goal": "Measure dismissal and persistence",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-foreground",
+      "surface": "Notifications",
+      "precondition": "app foreground when notification arrives",
+      "goal": "Record delegate-selected banner/list behavior",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-summary",
+      "surface": "Notifications",
+      "precondition": "Apple Intelligence summary enabled and supported locale",
+      "goal": "Capture summarized stack and Reduce Interruptions Focus",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.notification-summary-unsupported",
+      "surface": "Notifications",
+      "precondition": "unsupported language or region",
+      "goal": "Verify summary unavailable/disabled state",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-open",
+      "surface": "Spotlight",
+      "precondition": "Command-Space",
+      "goal": "Record invocation, placement and focus",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-apps",
+      "surface": "Spotlight",
+      "precondition": "Command-1",
+      "goal": "Applications browse mode",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-files",
+      "surface": "Spotlight",
+      "precondition": "Command-2",
+      "goal": "Files browse mode",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-actions",
+      "surface": "Spotlight",
+      "precondition": "Command-3",
+      "goal": "Actions browse mode",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-clipboard",
+      "surface": "Spotlight",
+      "precondition": "Command-4",
+      "goal": "Clipboard browse mode and privacy controls",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-app-tab",
+      "surface": "Spotlight",
+      "precondition": "type app name then Tab",
+      "goal": "Search within app",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-filter",
+      "surface": "Spotlight",
+      "precondition": "slash filter",
+      "goal": "Record filter chips and result scope",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-quicklook",
+      "surface": "Spotlight",
+      "precondition": "Space on result",
+      "goal": "Record Quick Look overlay",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-path",
+      "surface": "Spotlight",
+      "precondition": "Command on file result",
+      "goal": "Show path without opening",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-open-result",
+      "surface": "Spotlight",
+      "precondition": "Return on result",
+      "goal": "Open target and close/retain panel",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-private-index",
+      "surface": "Spotlight",
+      "precondition": "search synthetic private app data",
+      "goal": "Verify on-device indexing and secure index boundaries",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.spotlight-stale-index",
+      "surface": "Spotlight",
+      "precondition": "delete source content then query",
+      "goal": "Ensure indexed item removed",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.siri-ai-supported-language",
+      "surface": "Siri AI",
+      "precondition": "supported device/Siri language",
+      "goal": "Enable beta only when language/region/hardware gates pass",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.siri-ai-arabic",
+      "surface": "Siri AI",
+      "precondition": "Arabic device and Siri language",
+      "goal": "Show unsupported state; do not fake Arabic Siri AI",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.siri-ai-hardware",
+      "surface": "Siri AI",
+      "precondition": "Intel Mac vs M1+ Mac",
+      "goal": "Gate feature by hardware capability",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.siri-ai-onscreen",
+      "surface": "Siri AI",
+      "precondition": "supported Mac; ask about selected/on-screen content",
+      "goal": "Record permission and onscreen context indicator",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-21.live-activities-version",
+      "surface": "Live Activities",
+      "precondition": "macOS 27.2.1 then 27.3+",
+      "goal": "Feature absent in 27.2.1 baseline; enable only in 27.3+",
+      "reference_capture": null,
+      "target_capture": null,
+      "geometry": null,
+      "interaction_trace": null,
+      "measurement": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "stats": {
+    "claims": 23,
+    "fixtures": 67,
+    "components": 27,
+    "executed_reference": 0,
+    "executed_target": 0,
+    "accepted": 0
+  }
+}
