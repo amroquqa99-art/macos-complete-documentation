@@ -3,16 +3,16 @@
   "reference": "27.2.1 / 26B131",
   "classification_note": "Provisional, nonexclusive evidence requirements assigned by family plus explicit overrides; requires record-by-record review. NOT_PRIMARY_EVIDENCE is not an assertion that visual material cannot exist.",
   "stats": {
-    "component_count": 378,
-    "claims": 19,
-    "components_with_new_claims": 57,
+    "component_count": 390,
+    "claims": 31,
+    "components_with_new_claims": 69,
     "required_evidence_counts": {
-      "visual": 248,
-      "behavior": 309,
-      "architecture": 111,
+      "visual": 260,
+      "behavior": 321,
+      "architecture": 115,
       "instrumented": 145
     },
-    "visual_required_missing": 133,
+    "visual_required_missing": 144,
     "visual_not_primary": 130,
     "accepted": 0
   },
@@ -338,6 +338,162 @@
       },
       "reference_measurement": null,
       "scope": "see claim and source; 26B131 empirical validation OPEN"
+    },
+    {
+      "id": "g27-16.stickies",
+      "source_id": "g27-16-source.stickies",
+      "locator": "Create a note; collapsed title; export to Notes",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.stickies"
+      ],
+      "statement": "Sticky notes are independent desktop notes; collapsed title reflects the first line; notes can be exported to Notes.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "CURRENT_GUIDE_LISTED; no runtime verification"
+    },
+    {
+      "id": "g27-16.magnifier",
+      "source_id": "g27-16-source.magnifier",
+      "locator": "Camera connection; capture image; Ask Magnifier",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.magnifier"
+      ],
+      "statement": "Magnifier uses a camera to enlarge surroundings, can capture an image, and has conditional AI assistance.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "CURRENT_GUIDE_LISTED; no runtime verification"
+    },
+    {
+      "id": "g27-16.directory-utility",
+      "source_id": "g27-16-source.directory-utility",
+      "locator": "Services, Authentication, Contacts",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.directory-utility"
+      ],
+      "statement": "Directory service configuration changes the related authentication and contacts entries; Active Directory connectivity is supported.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "CURRENT_GUIDE_LISTED; no runtime verification"
+    },
+    {
+      "id": "g27-16.dvd-player",
+      "source_id": "g27-16-source.dvd-player",
+      "locator": "Play a DVD or DVD movie file",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.dvd-player"
+      ],
+      "statement": "DVD Player handles optical DVD media and DVD movie files.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "CURRENT_GUIDE_LISTED; no runtime verification"
+    },
+    {
+      "id": "g27-16.phone",
+      "source_id": "g27-16-source.phone",
+      "locator": "Make or receive calls",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.phone"
+      ],
+      "statement": "Phone allows dialing using keypad, favorites, recent calls or contacts.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "CURRENT_GUIDE_LISTED; no runtime verification"
+    },
+    {
+      "id": "g27-16.imovie",
+      "source_id": "g27-16-source.imovie",
+      "locator": "iMovie entry",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.imovie"
+      ],
+      "statement": "iMovie is a movie-editing application; Apple lists an App Store installation route if absent.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "OPTIONAL_APP; no runtime verification"
+    },
+    {
+      "id": "g27-16.garageband",
+      "source_id": "g27-16-source.garageband",
+      "locator": "GarageBand entry",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.garageband"
+      ],
+      "statement": "GarageBand is a music-creation application with an App Store installation route if absent.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "OPTIONAL_APP; no runtime verification"
+    },
+    {
+      "id": "g27-16.pages",
+      "source_id": "g27-16-source.pages",
+      "locator": "Pages entry",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.pages"
+      ],
+      "statement": "Pages supports word-processing and page layout; Apple lists installation via the App Store if absent.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "OPTIONAL_APP; no runtime verification"
+    },
+    {
+      "id": "g27-16.numbers",
+      "source_id": "g27-16-source.numbers",
+      "locator": "Numbers entry",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.numbers"
+      ],
+      "statement": "Numbers supports spreadsheets, formulas and interactive charts; it can be installed if absent.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "OPTIONAL_APP; no runtime verification"
+    },
+    {
+      "id": "g27-16.keynote",
+      "source_id": "g27-16-source.keynote",
+      "locator": "Keynote entry",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.keynote"
+      ],
+      "statement": "Keynote supports presentations and is available through the App Store if absent.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "OPTIONAL_APP; no runtime verification"
+    },
+    {
+      "id": "g27-16.airport-utility",
+      "source_id": "g27-16-source.airport-utility",
+      "locator": "Availability and compatibility",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.airport-utility"
+      ],
+      "statement": "Apple discontinued AirPort Utility; macOS 26 is the last officially supported Mac release, but upgrading to 27 does not remove the app.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "LEGACY_UPGRADE_RETAINED; no runtime verification"
+    },
+    {
+      "id": "g27-16.boot-camp-assistant",
+      "source_id": "g27-16-source.boot-camp-assistant",
+      "locator": "Boot Camp Assistant entry",
+      "kind": "OFFICIAL_INDEXED",
+      "components": [
+        "app.boot-camp-assistant"
+      ],
+      "statement": "Apple describes Boot Camp Assistant as a tool for using Windows on an Intel-based Mac.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "LEGACY_INTEL_ONLY; no runtime verification"
     }
   ],
   "components": [
@@ -6521,6 +6677,228 @@
       "behavior_requirement": "NOT_PRIMARY_EVIDENCE",
       "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
       "acceptance": "OPEN"
+    },
+    {
+      "component_id": "app.stickies",
+      "required_evidence": [
+        "visual",
+        "behavior"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.stickies"
+      ],
+      "visual_ids": [
+        "gallery-stickies"
+      ],
+      "visual_requirement": "EDITORIAL_OR_GALLERY_ONLY",
+      "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.magnifier",
+      "required_evidence": [
+        "visual",
+        "behavior"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.magnifier"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.directory-utility",
+      "required_evidence": [
+        "visual",
+        "behavior",
+        "architecture"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.directory-utility"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "OPEN",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.dvd-player",
+      "required_evidence": [
+        "visual",
+        "behavior"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.dvd-player"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.phone",
+      "required_evidence": [
+        "visual",
+        "behavior",
+        "architecture"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.phone"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "OPEN",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "CURRENT_GUIDE_LISTED"
+    },
+    {
+      "component_id": "app.imovie",
+      "required_evidence": [
+        "visual",
+        "behavior"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.imovie"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.garageband",
+      "required_evidence": [
+        "visual",
+        "behavior"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.garageband"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.pages",
+      "required_evidence": [
+        "visual",
+        "behavior"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.pages"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.numbers",
+      "required_evidence": [
+        "visual",
+        "behavior"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.numbers"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.keynote",
+      "required_evidence": [
+        "visual",
+        "behavior"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.keynote"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "NOT_PRIMARY_EVIDENCE",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "OPTIONAL_APP"
+    },
+    {
+      "component_id": "app.airport-utility",
+      "required_evidence": [
+        "visual",
+        "behavior",
+        "architecture"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.airport-utility"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "OPEN",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "LEGACY_UPGRADE_RETAINED"
+    },
+    {
+      "component_id": "app.boot-camp-assistant",
+      "required_evidence": [
+        "visual",
+        "behavior",
+        "architecture"
+      ],
+      "classification": "PROVISIONAL_REVIEW_REQUIRED",
+      "claim_ids": [
+        "g27-16.boot-camp-assistant"
+      ],
+      "visual_ids": [],
+      "visual_requirement": "MISSING",
+      "architecture_requirement": "OPEN",
+      "behavior_requirement": "OPEN",
+      "instrumented_requirement": "NOT_PRIMARY_EVIDENCE",
+      "acceptance": "OPEN",
+      "availability": "LEGACY_INTEL_ONLY"
     }
   ]
 }
