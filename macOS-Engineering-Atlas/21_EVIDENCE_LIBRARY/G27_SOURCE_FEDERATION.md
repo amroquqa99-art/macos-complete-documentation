@@ -7,7 +7,7 @@ Join the exact component ID in [component evidence routes](g27-component-evidenc
 
 | Metric | Count |
 |---|---:|
-| source routes | 240 |
+| source routes | 242 |
 | direct_images | 27 |
 | gallery_selectors | 156 |
 | components | 390 |
