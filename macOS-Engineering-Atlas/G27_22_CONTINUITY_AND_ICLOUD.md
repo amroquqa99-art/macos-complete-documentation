@@ -121,6 +121,13 @@ These are **reference links**, not calibrated 26B131 screenshots. Release scope 
 - [macOS 27 Sidecar touch screenshot](https://images.macrumors.com/article-new/2026/06/macos-sidecar.jpg) — independent release-era image; exact point build unknown.
 - [macOS 27 iPhone Mirroring screenshot](https://images.macrumors.com/article-new/2026/01/iphone-mirroring-blue.jpg) — independent release-era image; exact point build unknown.
 - [Apple AirDrop support illustration](https://help.apple.com/assets/693899389D19086B5004838C/69389944B6DF764AE804D048/en_US/135f5cc6115c8e76af0d2cb9aa96fd23.png) — official guide image; exact point release unspecified.
+- [Apple Universal Clipboard transfer illustration](https://cdsassets.apple.com/live/7WUAS350/images/macos/ventura/macos-ventura-macbook-air-m2-ios-16-iphone-14-pro-universal-control-copy-paste.png) — macOS Ventura 13/iOS 16; legacy clipboard concept reference.
+- [Apple Universal Control overview image](https://cdsassets.apple.com/live/7WUAS350/images/macos/ventura/macos-ventura-ios-16-macbook-pro-16in-ipad-pro-11-in-universal-control-hero.png) — macOS Ventura 13/iPadOS 16; legacy topology reference.
+- [Apple Universal Control pointer push-through image](https://cdsassets.apple.com/live/7WUAS350/images/macos/ventura/macos-ventura-ios-16-macbook-pro-16in-ipad-pro-11-in-universal-control-mouse-push-through.jpg) — macOS Ventura 13/iPadOS 16; legacy pointer-boundary reference.
+- [Apple Sidecar Move to iPad window menu](https://cdsassets.apple.com/live/7WUAS350/images/macos/sequoia/macos-sequoia-macbook-air-13in-full-screen-menu-move-to-ipad.png) — macOS Sequoia 15; legacy window-transfer UI reference.
+- [Apple iPhone notification-on-Mac screenshot](https://cdsassets.apple.com/live/7WUAS350/images/macos/tahoe/macos-tahoe-26-iphone-mirroring-notifications-health-fitness.png) — macOS Tahoe 26 support image; link verified in article, binary retrieval cache-missed.
+- [Apple iPhone Live Activity in menu-bar screenshot](https://cdsassets.apple.com/live/7WUAS350/images/macos/tahoe/macos-tahoe-26-iphone-%20mirroring-live-activity-from-iphone.png) — macOS Tahoe 26 support image; link verified in article, binary retrieval cache-missed.
+
 
 ## Benchmark and native capture protocol
 
