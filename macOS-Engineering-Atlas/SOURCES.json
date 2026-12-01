@@ -4183,6 +4183,90 @@
       "url": "https://support.apple.com/en-ie/guide/mac-help/mchl110b00b7/27/mac/27",
       "accessed": "2026-12-01",
       "version_scope": "LEGACY_INTEL_ONLY; official indexed text, direct retrieval not established; no runtime confirmation"
+    },
+    {
+      "id": "g27-17-source.tracking",
+      "url": "https://developer.apple.com/documentation/appkit/nstrackingarea?language=objc",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.release",
+      "url": "https://developer.apple.com/documentation/appkit/nscontrol",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.continuous",
+      "url": "https://developer.apple.com/documentation/appkit/nscontrol/sendaction%28on%3A%29?changes=_11",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.menu-validation",
+      "url": "https://developer.apple.com/documentation/appkit/nsmenudelegate/menuneedsupdate%28_%3A%29?changes=_1_5&language=objc",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.menu-state",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.context",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/context-menus",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.popover",
+      "url": "https://developer.apple.com/documentation/appkit/nspopover?changes=_1",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.text-input",
+      "url": "https://developer.apple.com/documentation/appkit/nstextinputclient?language=objc",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.key-routing",
+      "url": "https://developer.apple.com/documentation/appkit/nsresponder/interpretkeyevents%28_%3A%29?changes=_5_5&language=objc",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.tooltip",
+      "url": "https://developer.apple.com/documentation/appkit/nsview/addtooltip%28_%3Aowner%3Auserdata%3A%29",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.save-panel",
+      "url": "https://developer.apple.com/documentation/appkit/nssavepanel/allowedcontenttypes?changes=_8",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.outline",
+      "url": "https://developer.apple.com/documentation/appkit/nsoutlineview",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.disclosure",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
+    },
+    {
+      "id": "g27-17-source.progress",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators?changes=_6",
+      "accessed": "2026-12-01",
+      "version_scope": "Rolling Apple API or HIG; not measured 26B131 behavior; indexed excerpt"
     }
   ],
   "claims": [
@@ -14638,6 +14722,132 @@
       ],
       "locator": "Boot Camp Assistant entry",
       "statement": "Apple describes Boot Camp Assistant as a tool for using Windows on an Intel-based Mac."
+    },
+    {
+      "id": "g27-17.tracking",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.tracking"
+      ],
+      "locator": "Tracking options",
+      "statement": "Tracking has independently selected event types and activation scopes; visible-rectangle tracking and drag tracking are optional."
+    },
+    {
+      "id": "g27-17.release",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.release"
+      ],
+      "locator": "Mouse tracking",
+      "statement": "The documented ordinary control release outside its bounds does not send an action; continuous controls have separate semantics."
+    },
+    {
+      "id": "g27-17.continuous",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.continuous"
+      ],
+      "locator": "sendAction(on:)",
+      "statement": "Action events can be configured for mouse down, up, drag or periodic tracking; continuous delivery is configurable."
+    },
+    {
+      "id": "g27-17.menu-validation",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.menu-validation"
+      ],
+      "locator": "menuNeedsUpdate",
+      "statement": "AppKit validates menu items after the delegate update callback; incremental population is available for slow menus."
+    },
+    {
+      "id": "g27-17.menu-state",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.menu-state"
+      ],
+      "locator": "Menu types and selected state",
+      "statement": "Menu-bar commands, context actions and pop-up choices have different scopes; checkmarks may convey current formatting choices."
+    },
+    {
+      "id": "g27-17.context",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.context"
+      ],
+      "locator": "Context menu commands",
+      "statement": "Context menus provide actions related to the current item; guidance places destructive commands at the end and identifies their role."
+    },
+    {
+      "id": "g27-17.popover",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.popover"
+      ],
+      "locator": "Popover behavior",
+      "statement": "Transient, semitransient and application-defined popovers have different dismissal policies; exact AppKit closing interactions are not guaranteed."
+    },
+    {
+      "id": "g27-17.text-input",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.text-input"
+      ],
+      "locator": "Marked text and command binding",
+      "statement": "Custom text views can implement NSTextInputClient, including marked-text handling and command dispatch."
+    },
+    {
+      "id": "g27-17.key-routing",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.key-routing"
+      ],
+      "locator": "interpretKeyEvents",
+      "statement": "The input manager interprets keyboard input as inserted text or commands."
+    },
+    {
+      "id": "g27-17.tooltip",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.tooltip"
+      ],
+      "locator": "Tooltip region and owner",
+      "statement": "A tooltip can be registered for a region and its text obtained dynamically from the owner."
+    },
+    {
+      "id": "g27-17.save-panel",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.save-panel"
+      ],
+      "locator": "allowedContentTypes",
+      "statement": "Save panels can constrain content types and prompt about other extensions when configured to allow them."
+    },
+    {
+      "id": "g27-17.outline",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.outline"
+      ],
+      "locator": "Expansion and selection notifications",
+      "statement": "Outline views expose expansion state and may notify selection changes during mouse tracking."
+    },
+    {
+      "id": "g27-17.disclosure",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.disclosure"
+      ],
+      "locator": "Disclosure button example",
+      "statement": "Disclosure controls reveal related functionality; the save sheet is an example."
+    },
+    {
+      "id": "g27-17.progress",
+      "status": "SUPPORTED_SECONDARY",
+      "sources": [
+        "g27-17-source.progress"
+      ],
+      "locator": "Progress and activity indicators",
+      "statement": "Design guidance distinguishes spinners and progress bars and cautions against distracting shape changes."
     }
   ]
 }
