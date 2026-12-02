@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "stats": {
-    "sources": 242,
+    "sources": 275,
     "direct_images": 27,
     "gallery_selectors": 156,
-    "components": 390,
+    "components": 393,
     "component_direct": 41,
     "component_gallery": 73,
-    "component_missing": 270,
+    "component_missing": 273,
     "gallery_selectors_verified": 0,
     "gallery_selectors_unverified": 156,
     "component_gallery_verified": 0,
@@ -668,7 +668,8 @@
         "gallery",
         "guide",
         "macstories-design",
-        "macstories-other"
+        "macstories-other",
+        "g27-24.background-activity-27"
       ],
       "visual_ids": [
         "dock-background",
@@ -747,7 +748,8 @@
         "g27-21.widgetkit-controls",
         "gallery",
         "guide",
-        "macstories-design"
+        "macstories-design",
+        "g27-24.privacy-indicators-27"
       ],
       "visual_ids": [
         "gallery-021",
@@ -5832,7 +5834,9 @@
         "enterprise",
         "guide",
         "macstories-other",
-        "release-notes"
+        "release-notes",
+        "g27-24.background-activity-27",
+        "g27-24.login-items-27"
       ],
       "visual_ids": [
         "dock-background"
@@ -6662,7 +6666,9 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.security-releases",
+        "g27-24.startup-security-deployment"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6681,7 +6687,8 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.filevault-platform-security"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6700,7 +6707,11 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.gatekeeper-runtime",
+        "g27-24.code-signing-services",
+        "g27-24.notarization",
+        "g27-24.malware-defense"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6719,7 +6730,9 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.notarization",
+        "g27-24.malware-defense"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6738,7 +6751,8 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.system-integrity-protection"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6757,7 +6771,9 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.app-sandbox",
+        "g27-24.security-scoped-bookmarks"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6776,7 +6792,13 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.privacy-settings-27",
+        "g27-24.share-permissions-27",
+        "g27-24.media-capture-authorization",
+        "g27-24.app-sandbox",
+        "g27-24.security-scoped-bookmarks",
+        "g27-24.full-disk-access-warning"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6795,7 +6817,9 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.filevault-platform-security",
+        "g27-24.keychain-acl"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6814,7 +6838,9 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.gatekeeper-runtime",
+        "g27-24.code-signing-services"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6833,7 +6859,10 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.gatekeeper-runtime",
+        "g27-24.notarization",
+        "g27-24.malware-defense"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6852,7 +6881,11 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.filevault-platform-security",
+        "g27-24.startup-security-deployment",
+        "g27-24.secure-enclave",
+        "g27-24.keychain-acl"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6872,7 +6905,15 @@
         "gallery",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.privacy-settings-27",
+        "g27-24.share-permissions-27",
+        "g27-24.media-capture-authorization",
+        "g27-24.location-services-27",
+        "g27-24.background-activity-27",
+        "g27-24.login-items-27",
+        "g27-24.full-disk-access-warning",
+        "g27-24.device-control-beta"
       ],
       "visual_ids": [
         "gallery-028",
@@ -6894,7 +6935,10 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.location-services-27",
+        "g27-24.privacy-indicators-27",
+        "g27-24.background-activity-27"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6916,7 +6960,8 @@
         "g27-22.support-continuity-matrix",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.secure-enclave"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6935,7 +6980,10 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.security-releases",
+        "g27-24.release-27-2-1",
+        "g27-24.signed-system-volume"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6954,7 +7002,10 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.lockdown-overview",
+        "g27-24.filevault-platform-security",
+        "g27-24.startup-security-deployment"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -6973,7 +7024,9 @@
         "enterprise",
         "mscp",
         "release-notes",
-        "security"
+        "security",
+        "g27-24.signed-system-volume",
+        "g27-24.system-integrity-protection"
       ],
       "visual_ids": [],
       "visual_status": "NO_COMPONENT_IMAGE_YET",
@@ -8571,6 +8624,57 @@
       "reference_assets": [],
       "visual_audit_status": "MISSING",
       "visual_evidence_classes": []
+    },
+    {
+      "component_id": "security.full-disk-access",
+      "record": "14_SECURITY_AND_PRIVACY/full-disk-access.md",
+      "discovery_sources": [
+        "g27-24.full-disk-access-warning",
+        "g27-24.device-control-beta"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Capture native macOS 27.2.1 settings, prompts, state transitions, error and recovery paths; no measurement available.",
+      "visual_audit_status": "MISSING",
+      "reference_assets": []
+    },
+    {
+      "component_id": "security.lockdown-mode",
+      "record": "14_SECURITY_AND_PRIVACY/lockdown-mode.md",
+      "discovery_sources": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27",
+        "g27-24.device-control-beta",
+        "g27-24.full-disk-access-warning"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Capture native macOS 27.2.1 settings, prompts, state transitions, error and recovery paths; no measurement available.",
+      "visual_audit_status": "MISSING",
+      "reference_assets": []
+    },
+    {
+      "component_id": "security.application-firewall",
+      "record": "14_SECURITY_AND_PRIVACY/application-firewall.md",
+      "discovery_sources": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27",
+        "g27-24.firewall-platform-security"
+      ],
+      "visual_ids": [],
+      "visual_status": "NO_COMPONENT_IMAGE_YET",
+      "reference_build_capture": "MISSING",
+      "behavior_measurement": "OPEN",
+      "implementation_acceptance": "OPEN",
+      "next_capture": "Capture native macOS 27.2.1 settings, prompts, state transitions, error and recovery paths; no measurement available.",
+      "visual_audit_status": "MISSING",
+      "reference_assets": []
     }
   ],
   "claims": [
@@ -10756,6 +10860,578 @@
       "value": null,
       "reference_measurement": null,
       "scope": "macOS 27.2.1 (26B131) documentation target; no native Mac capture."
+    },
+    {
+      "id": "g27-24.stable-baseline",
+      "source_id": "g27-24.security-releases",
+      "source_ids": [
+        "g27-24.security-releases",
+        "g27-24.release-27-2-1"
+      ],
+      "locator": "Apple Security Releases; macOS 27.2.1 entry",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.system-updates",
+        "security.secure-boot"
+      ],
+      "statement": "On 2026-12-02 Apple lists macOS 27.2.1 (26B131), released November 9, 2026, as the latest macOS version found in the security-release index.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.point-update-scope",
+      "source_id": "g27-24.release-27-2-1",
+      "source_ids": [
+        "g27-24.release-27-2-1",
+        "g27-24.security-releases"
+      ],
+      "locator": "macOS 27.2.1 release entry",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.system-updates"
+      ],
+      "statement": "The 27.2.1 release note describes bug fixes and security updates; it does not establish 27.3 features for the 26B131 baseline.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.privacy-category-model",
+      "source_id": "g27-24.privacy-settings-27",
+      "source_ids": [
+        "g27-24.privacy-settings-27",
+        "g27-24.share-permissions-27"
+      ],
+      "locator": "Privacy & Security settings option table",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.app-permissions",
+        "security.tcc"
+      ],
+      "statement": "macOS exposes distinct privacy categories including Location Services, Calendars, Reminders, Accessibility, App Management, Automation, Bluetooth, Camera, Developer Tools, Files & Folders, Microphone and screen/system-audio recording.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.consent-lifecycle",
+      "source_id": "g27-24.share-permissions-27",
+      "source_ids": [
+        "g27-24.share-permissions-27",
+        "g27-24.privacy-settings-27"
+      ],
+      "locator": "Control what you share on Mac; permission introduction",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.tcc",
+        "security.app-permissions"
+      ],
+      "statement": "Apps request permission when first seeking protected resources; users can later manage the corresponding category in Privacy & Security. A settings switch is not evidence that an app successfully used the resource.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.media-permissions",
+      "source_id": "g27-24.media-capture-authorization",
+      "source_ids": [
+        "g27-24.media-capture-authorization",
+        "g27-24.screen-audio-recording-27"
+      ],
+      "locator": "Requesting Authorization for Media Capture; Screen & System Audio Recording",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.app-permissions",
+        "security.tcc"
+      ],
+      "statement": "Camera, microphone and Screen & System Audio Recording are separately authorized resources. Screen capture settings can allow screen plus audio or audio only; do not collapse them into one generic screen permission.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.location-services",
+      "source_id": "g27-24.location-services-27",
+      "source_ids": [
+        "g27-24.location-services-27",
+        "g27-24.privacy-indicators-27"
+      ],
+      "locator": "Control access to the location of your Mac; Location Services settings",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.app-permissions",
+        "security.privacy-indicators"
+      ],
+      "statement": "Location Services can be disabled globally or per app/system service. Significant Locations are encrypted. A menu-bar arrow indicates current location use; turning Location Services off does not prevent every third-party location inference method.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.privacy-indicator-state",
+      "source_id": "g27-24.privacy-indicators-27",
+      "source_ids": [
+        "g27-24.privacy-indicators-27"
+      ],
+      "locator": "Use Control Center on Mac; privacy indicators paragraph",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.privacy-indicators",
+        "shell.control-center"
+      ],
+      "statement": "Orange denotes microphone use, green camera use, purple system-audio recording, and an arrow location use. Only one privacy dot is shown at a time; Control Center may attribute active use to apps.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.lockdown-purpose",
+      "source_id": "g27-24.lockdown-overview",
+      "source_ids": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "About Lockdown Mode; overview",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.lockdown-mode"
+      ],
+      "statement": "Lockdown Mode is optional extreme protection for people who may face highly sophisticated targeted attacks; it deliberately restricts some apps, websites, messages and features and is not a normal default theme setting.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.lockdown-lifecycle",
+      "source_id": "g27-24.lockdown-overview",
+      "source_ids": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "Turn on/off Lockdown Mode on Mac",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.lockdown-mode",
+        "security.recovery-environment"
+      ],
+      "statement": "On Mac, Lockdown Mode is enabled and disabled in Privacy & Security and requires a restart; website exceptions can be managed in Safari. Model restart and exclusion as explicit state transitions.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.lockdown-contacts",
+      "source_id": "g27-24.lockdown-overview",
+      "source_ids": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "Customize contacts; version note",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.lockdown-mode"
+      ],
+      "statement": "Contact exclusions are documented as requiring OS version 27 or later. Removing an exclusion restores the normal messaging restrictions; changing contact identifiers can reset the exclusion.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.filevault-hardware-boundary",
+      "source_id": "g27-24.filevault-platform-security",
+      "source_ids": [
+        "g27-24.filevault-platform-security"
+      ],
+      "locator": "Volume encryption with FileVault; Apple silicon and removable storage sections",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.filevault",
+        "security.secure-enclave"
+      ],
+      "statement": "Apple silicon internal storage remains hardware-encrypted when FileVault is off; enabling FileVault adds user-credential protection to key access. Removable storage does not use the same Secure Enclave storage path.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.filevault-recovery",
+      "source_id": "g27-24.filevault-platform-security",
+      "source_ids": [
+        "g27-24.filevault-platform-security",
+        "g27-24.filevault-recovery-options",
+        "g27-24.filevault-login-recovery"
+      ],
+      "locator": "FileVault recovery; 24-character recovery key",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.filevault",
+        "security.keychain",
+        "security.recovery-environment"
+      ],
+      "statement": "FileVault recovery may use the user's Apple Account or a generated 24-character alphanumeric recovery key. This is distinct from the Apple Account recovery key; a managed Mac can have organization-specific recovery handling.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.startup-policy",
+      "source_id": "g27-24.startup-security-deployment",
+      "source_ids": [
+        "g27-24.startup-security-deployment",
+        "g27-24.startup-security-settings"
+      ],
+      "locator": "Startup Security Utility; Apple silicon security policies",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.secure-boot",
+        "security.recovery-environment"
+      ],
+      "statement": "Apple silicon supports Full Security (default), Reduced Security and Permissive Security; policies are associated with each installed macOS instance. Critical policy changes require entering Recovery and administrator authorization.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.startup-platform-difference",
+      "source_id": "g27-24.startup-security-deployment",
+      "source_ids": [
+        "g27-24.startup-security-deployment",
+        "g27-24.startup-security-settings"
+      ],
+      "locator": "Startup security; Apple silicon vs Intel/T2",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.secure-boot",
+        "security.secure-enclave"
+      ],
+      "statement": "Do not apply Apple-silicon Startup Security Utility policy semantics to every Intel Mac. Hardware, T2 presence and installed OS govern the boot chain and available controls.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.ssv-integrity",
+      "source_id": "g27-24.signed-system-volume",
+      "source_ids": [
+        "g27-24.signed-system-volume"
+      ],
+      "locator": "Signed system volume security; seal and boot verification",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.signed-system-volume",
+        "security.system-updates"
+      ],
+      "statement": "The Signed System Volume uses a cryptographic hash tree and Apple-signed seal to verify system-volume content; Apple silicon bootloader checks the seal before kernel handoff. APFS snapshots support rollback when updates fail.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.sip-boundary",
+      "source_id": "g27-24.system-integrity-protection",
+      "source_ids": [
+        "g27-24.system-integrity-protection",
+        "g27-24.startup-security-deployment"
+      ],
+      "locator": "System Integrity Protection; mandatory access controls",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.sip",
+        "security.signed-system-volume"
+      ],
+      "statement": "SIP restricts writes to protected system paths even for root. Apple silicon Kernel Integrity Protection is a separate in-memory protection; do not conflate SIP, KIP and SSV.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.gatekeeper-first-open",
+      "source_id": "g27-24.gatekeeper-runtime",
+      "source_ids": [
+        "g27-24.gatekeeper-runtime"
+      ],
+      "locator": "Gatekeeper and runtime protection; Gatekeeper section",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.gatekeeper",
+        "security.notarization",
+        "security.code-signing"
+      ],
+      "statement": "For downloaded software, Gatekeeper evaluates identified developer, notarization and whether signed content changed, and can request user approval at first open; provenance tracking is separate from visual app launch state.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.code-signing-limit",
+      "source_id": "g27-24.code-signing-services",
+      "source_ids": [
+        "g27-24.code-signing-services",
+        "g27-24.macos-security-overview"
+      ],
+      "locator": "Code Signing Services; overview and limitations",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.code-signing",
+        "security.gatekeeper"
+      ],
+      "statement": "Code signing identifies a signer and detects post-signing modification. It does not establish that code is vulnerability-free or safe; signing, notarization and runtime policy are separate checks.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.notarization-contract",
+      "source_id": "g27-24.notarization",
+      "source_ids": [
+        "g27-24.notarization",
+        "g27-24.gatekeeper-runtime"
+      ],
+      "locator": "Notarizing macOS software; Gatekeeper and runtime protection",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.notarization",
+        "security.gatekeeper",
+        "security.xprotect"
+      ],
+      "statement": "Notarization is an Apple malware-checking/ticket workflow for distribution; it does not replace a valid code signature or guarantee that software has no vulnerabilities.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.xprotect-layers",
+      "source_id": "g27-24.malware-defense",
+      "source_ids": [
+        "g27-24.malware-defense"
+      ],
+      "locator": "Protecting against malware; three layers",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.xprotect",
+        "security.gatekeeper",
+        "security.notarization"
+      ],
+      "statement": "Apple describes layered prevention, blocking and remediation. XProtect participates in blocking and remediation; it is not one interchangeable Gatekeeper prompt.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.secure-enclave-boundary",
+      "source_id": "g27-24.secure-enclave",
+      "source_ids": [
+        "g27-24.secure-enclave"
+      ],
+      "locator": "The Secure Enclave; hardware eligibility",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.secure-enclave",
+        "security.authentication-dialogs"
+      ],
+      "statement": "Secure Enclave is an isolated hardware subsystem on Apple silicon Macs and Intel Macs with T2; older Intel Macs without T2 do not have the same hardware boundary.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.sandbox-file-access",
+      "source_id": "g27-24.app-sandbox",
+      "source_ids": [
+        "g27-24.app-sandbox"
+      ],
+      "locator": "Accessing files from the macOS App Sandbox",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.app-sandbox",
+        "security.tcc"
+      ],
+      "statement": "App Sandbox restricts default file access; user-selected documents and App Groups extend access through explicit mechanisms, while POSIX ACLs and mandatory access controls can still deny an operation.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.security-scoped-bookmarks",
+      "source_id": "g27-24.security-scoped-bookmarks",
+      "source_ids": [
+        "g27-24.security-scoped-bookmarks",
+        "g27-24.app-sandbox"
+      ],
+      "locator": "Security-scoped bookmarks; resolve/start/stop lifecycle",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.app-sandbox",
+        "security.tcc"
+      ],
+      "statement": "A security-scoped bookmark can preserve a user's file-access grant across app launches. A resolved resource must be accessed within the documented start/stop scope; stale bookmarks need refresh and leaked access scopes can exhaust access capacity.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.keychain-acl",
+      "source_id": "g27-24.keychain-acl",
+      "source_ids": [
+        "g27-24.keychain-acl",
+        "g27-24.secure-enclave"
+      ],
+      "locator": "Keychain access control lists",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.keychain",
+        "security.secure-enclave"
+      ],
+      "statement": "macOS Keychain ACLs constrain which signed apps and operations can access protected items; access can require user presence or biometric authentication, and an absent matching ACL results in denial.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.firewall-inbound",
+      "source_id": "g27-24.firewall-guide-27",
+      "source_ids": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27"
+      ],
+      "locator": "Block connections to your Mac; Firewall settings",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.application-firewall"
+      ],
+      "statement": "The built-in application firewall controls inbound connection access by app/service. It is not a blanket claim about outbound filtering or a replacement for router/network policy.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.firewall-exceptions",
+      "source_id": "g27-24.firewall-guide-27",
+      "source_ids": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27",
+        "g27-24.firewall-platform-security"
+      ],
+      "locator": "Firewall allow/deny list and service exceptions",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.application-firewall"
+      ],
+      "statement": "Sharing services and some system or signed applications can have distinct firewall treatment; users can define per-app allow/deny rules and block all non-essential incoming connections.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.background-apps-after-quit",
+      "source_id": "g27-24.background-activity-27",
+      "source_ids": [
+        "g27-24.background-activity-27",
+        "g27-24.login-items-27"
+      ],
+      "locator": "If an app continues running in the background after you quit it",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.app-permissions",
+        "security.privacy-indicators",
+        "service.background-tasks",
+        "shell.dock"
+      ],
+      "statement": "macOS 27 can keep an app running after its window/app is quit to complete work; a notification and Dock indication can disclose this, and the background app may retain access to sensors or personal data previously granted.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.background-activity-settings",
+      "source_id": "g27-24.login-items-27",
+      "source_ids": [
+        "g27-24.login-items-27",
+        "g27-24.background-activity-27"
+      ],
+      "locator": "Login Items & Extensions; App Background Activity",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.app-permissions",
+        "service.background-tasks"
+      ],
+      "statement": "Login Items & Extensions separately manages apps that open at login and apps allowed to run background activity. Disabling background execution can affect update/sync features; it is not the same as quitting a visible window.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
+    },
+    {
+      "id": "g27-24.full-disk-access-risk",
+      "source_id": "g27-24.full-disk-access-warning",
+      "source_ids": [
+        "g27-24.full-disk-access-warning",
+        "g27-24.device-control-beta"
+      ],
+      "locator": "Full Disk Access risk statement",
+      "kind": "OFFICIAL_DEVELOPER_BETA",
+      "components": [
+        "security.full-disk-access",
+        "security.app-permissions",
+        "security.tcc"
+      ],
+      "statement": "Apple warns that Full Disk Access can expose messages, email, photos, video and data in other user accounts, including read/change/delete/export capability. Treat this as high-impact access, especially for autonomous agents; request the narrowest available folder scope.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.3 beta 2 only; excluded from stable-baseline fixtures."
+    },
+    {
+      "id": "g27-24.future-granular-access",
+      "source_id": "g27-24.device-control-beta",
+      "source_ids": [
+        "g27-24.device-control-beta",
+        "g27-24.full-disk-access-warning"
+      ],
+      "locator": "macOS 27.3 beta 2 permission changes",
+      "kind": "OFFICIAL_DEVELOPER_BETA",
+      "components": [
+        "security.full-disk-access",
+        "security.app-permissions",
+        "security.lockdown-mode"
+      ],
+      "statement": "macOS 27.3 beta 2 proposes per-folder Full Disk Access and per-app System & App Protection Override, an Ask Every Time option and an indicator when an app controls another app. These are beta-only and must not be represented as 27.2.1 behavior.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.3 beta 2 only; excluded from stable-baseline fixtures."
+    },
+    {
+      "id": "g27-24.future-preserved-grants",
+      "source_id": "g27-24.device-control-beta",
+      "source_ids": [
+        "g27-24.device-control-beta"
+      ],
+      "locator": "Existing permissions on upgrade to beta 2",
+      "kind": "OFFICIAL_DEVELOPER_BETA",
+      "components": [
+        "security.app-permissions",
+        "security.full-disk-access"
+      ],
+      "statement": "Apple says permissions already granted remain in effect when the new beta permission flow is introduced; migration tests must separate pre-existing grants from new consent flows.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "macOS 27.3 beta 2 only; excluded from stable-baseline fixtures."
+    },
+    {
+      "id": "g27-24.firewall-not-agent",
+      "source_id": "g27-24.firewall-guide-27",
+      "source_ids": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27"
+      ],
+      "locator": "Firewall settings scope",
+      "kind": "OFFICIAL_SUPPORT_HIG_API",
+      "components": [
+        "security.application-firewall"
+      ],
+      "statement": "Firewall controls incoming connection acceptance and application exceptions; a visual firewall toggle is not evidence that a Linux host or a network edge is protected.",
+      "value": null,
+      "reference_measurement": null,
+      "scope": "G27-24; stable 27.2.1 / 26B131 unless explicitly beta-only or other scope"
     }
   ]
 }

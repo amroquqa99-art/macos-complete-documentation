@@ -389,3 +389,6 @@ app.numbers,P1,10_NATIVE_APPLICATIONS/numbers.md,OPEN
 app.keynote,P1,10_NATIVE_APPLICATIONS/keynote.md,OPEN
 app.airport-utility,P2,10_NATIVE_APPLICATIONS/airport-utility.md,OPEN
 app.boot-camp-assistant,P2,10_NATIVE_APPLICATIONS/boot-camp-assistant.md,OPEN
+security.full-disk-access,P0,14_SECURITY_AND_PRIVACY/full-disk-access.md,OPEN
+security.lockdown-mode,P1,14_SECURITY_AND_PRIVACY/lockdown-mode.md,OPEN
+security.application-firewall,P1,14_SECURITY_AND_PRIVACY/application-firewall.md,OPEN

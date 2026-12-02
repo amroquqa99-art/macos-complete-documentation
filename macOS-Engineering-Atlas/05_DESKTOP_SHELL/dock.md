@@ -75,3 +75,9 @@ Candidate Linux contract: Keep pinned shortcut, open windows, foreground process
 - `g27-22.handoff-entry-points`: When a supported activity is available nearby, the Handoff affordance appears at the Dock's right end (or bottom when Dock is vertical); Command-Tab can switch to the app carrying the activity. On iPhone it appears in the App Switcher; on iPad at the Dock's right end.
 
 [Full feature matrix, image references and 84 acceptance fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+
+## G27-24 — Security and privacy evidence
+
+- `g27-24.background-apps-after-quit`: macOS 27 can keep an app running after its window/app is quit to complete work; a notification and Dock indication can disclose this, and the background app may retain access to sensors or personal data previously granted. **Sources:** [g27-24.background-activity-27](https://support.apple.com/en-us/125671) · [g27-24.login-items-27](https://support.apple.com/en-il/guide/mac-help/mh15189/27/mac/27) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+
+[Full specification](../G27_24_SECURITY_AND_PRIVACY.md) · [Machine-readable contracts and 53 fixtures](../23_DESIGN_TOKENS/g27-24-security-privacy-contracts.json). Acceptance remains OPEN.

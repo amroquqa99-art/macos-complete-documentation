@@ -60,3 +60,4 @@
 - [G27-21 Dock, Control Center, Notification Center, Spotlight and Siri AI](G27_21_DOCK_OVERLAYS_SPOTLIGHT.md) · [System overlay contracts and 67 fixtures](23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json)
 - [G27-22 Continuity, iCloud and cross-device behavior](G27_22_CONTINUITY_AND_ICLOUD.md) · [Feature contracts, compatibility matrix, exact image references and 66 fixtures](23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json)
 - [G27-23 native application workflows and macOS 27 deltas](G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts, exact image links and 68 fixtures](23_DESIGN_TOKENS/g27-23-native-app-contracts.json)
+- [G27-24 Security, privacy and trust boundaries](G27_24_SECURITY_AND_PRIVACY.md) · [Machine-readable contracts and 53 fixtures](23_DESIGN_TOKENS/g27-24-security-privacy-contracts.json)

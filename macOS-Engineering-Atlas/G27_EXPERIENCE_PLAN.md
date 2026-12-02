@@ -1,6 +1,6 @@
 # Golden Gate 27 — Experience parity / تطابق التجربة
 
-**Priority as of 2026-12-01:** Current macOS 27.2.1 (26B131), not historical completeness, is the active deliverable. Preserve prior research and L08/L09 gates. [Apple release](https://developer.apple.com/news/releases/?id=11092026d) · [Family guidance](https://support.apple.com/en-us/127257). Beta, server rollout, region, account, hardware and language-dependent features are separate configurations, not baseline promises.
+**Priority as of 2026-12-02:** Current macOS 27.2.1 (26B131), not historical completeness, is the active deliverable. Preserve prior research and L08/L09 gates. [Apple release](https://developer.apple.com/news/releases/?id=11092026d) · [Family guidance](https://support.apple.com/en-us/127257). Beta, server rollout, region, account, hardware and language-dependent features are separate configurations, not baseline promises.
 
 ## Execution order / ترتيب التنفيذ
 
@@ -124,3 +124,7 @@ Reference fixtures (unexecuted): glass over simple/complex backdrops across appe
 ## G27-23 — Native applications and macOS 27 workflows
 
 [G27-23 full specification and exact image references](G27_23_NATIVE_APP_WORKFLOWS.md) · [Machine-readable contracts and 68 fixtures](23_DESIGN_TOKENS/g27-23-native-app-contracts.json). Added 30 source routes, 28 typed claims, 35 relations and 12 direct image references. Global registries: 864 sources / 1316 claims / 1768 relations; 242 federated routes; 390 components. Extends Finder, Safari, Mail, Calendar, Notes, Photos, Preview and Activity Monitor. Distinguishes official marketing/support images, independent release/beta screenshots and legacy Tahoe 26 support captures. All 68 fixtures remain OPEN; no reference/target capture or measured result.
+
+## G27-24 — Security, privacy and trust boundaries
+
+[Security/privacy engineering atlas](G27_24_SECURITY_AND_PRIVACY.md) · [Machine-readable contracts and 53 fixtures](23_DESIGN_TOKENS/g27-24-security-privacy-contracts.json). Adds 33 scoped Apple source records, 32 claims, three new components (Full Disk Access, Lockdown Mode, Application Firewall) and 53 proposed fixtures. Global registries: **897 sources / 1348 claims / 1834 relations**; federated directory **275 sources**; component catalog **393**. The 27.3 beta 2 permission split and folder-level grants remain beta-only; stable baseline remains 27.2.1 / 26B131. Fixtures: 47 stable-scope, one synthetic-only, four beta-only, one policy-review-only. All are NOT RUN / OPEN; no reference or Fedora host tests have been executed. No host security controls were changed.
