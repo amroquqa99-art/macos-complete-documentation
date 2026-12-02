@@ -35,9 +35,9 @@ class SecurityPrivacyContracts(unittest.TestCase):
         self.assertEqual(d["stats"]["fixtures"], 53)
         self.assertEqual(len(d["sources"]), 33)
         self.assertEqual(len({x["id"] for x in d["sources"]}), 33)
-        self.assertEqual(len({x["id"] for x in d["claims"]), 32)
-        self.assertEqual(len({x["id"] for x in d["components"]), 3)
-        self.assertEqual(len({x["id"] for x in d["fixtures"]), 53)
+        self.assertEqual(len({x["id"] for x in d["claims"]}), 32)
+        self.assertEqual(len({x["id"] for x in d["components"]}), 3)
+        self.assertEqual(len({x["id"] for x in d["fixtures"]}), 53)
         self.assertEqual(d["stats"]["executed"], 0)
         self.assertEqual(d["stats"]["accepted"], 0)
 
