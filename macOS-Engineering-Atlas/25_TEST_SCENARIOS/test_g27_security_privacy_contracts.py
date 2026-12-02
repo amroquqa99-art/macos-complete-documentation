@@ -149,6 +149,8 @@ class SecurityPrivacyContracts(unittest.TestCase):
         for term in ("Full Disk Access", "Lockdown Mode", "Application Firewall"):
             self.assertIn(term, linux)
             self.assertIn(term, readme)
+        linked_records = [line for line in readme.splitlines() if line.startswith("- [")]
+        self.assertEqual(len(linked_records), 20)
         self.assertIn("has not been probed", linux)
         self.assertIn("G27_24_SECURITY_AND_PRIVACY.md", readme)
 
