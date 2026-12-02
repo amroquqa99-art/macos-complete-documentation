@@ -41,3 +41,11 @@ Flatpak portals and a user-selected document/folder workflow can provide narrowe
 Read the permission state on an authorized disposable Mac; inspect the explanatory text and app list; do not grant broad access, enumerate personal directories or run a backup. Test folder-specific scope only on a separate 27.3 beta snapshot after that release is independently confirmed.
 
 **Acceptance:** OPEN. No native 26B131 capture or access test is available.
+
+## G27-24 — Security and privacy evidence
+
+- `g27-24.full-disk-access-risk`: Apple warns that Full Disk Access can expose messages, email, photos, video and data in other user accounts, including read/change/delete/export capability. Treat this as high-impact access, especially for autonomous agents; request the narrowest available folder scope. **Sources:** [g27-24.full-disk-access-warning](https://support.apple.com/en-us/149699) · [g27-24.device-control-beta](https://developer.apple.com/news/?id=oqng0zjk) **Scope:** 27.3 beta 2 only; not stable 27.2.1
+- `g27-24.future-granular-access`: macOS 27.3 beta 2 proposes per-folder Full Disk Access and per-app System & App Protection Override, an Ask Every Time option and an indicator when an app controls another app. These are beta-only and must not be represented as 27.2.1 behavior. **Sources:** [g27-24.device-control-beta](https://developer.apple.com/news/?id=oqng0zjk) · [g27-24.full-disk-access-warning](https://support.apple.com/en-us/149699) **Scope:** 27.3 beta 2 only; not stable 27.2.1
+- `g27-24.future-preserved-grants`: Apple says permissions already granted remain in effect when the new beta permission flow is introduced; migration tests must separate pre-existing grants from new consent flows. **Sources:** [g27-24.device-control-beta](https://developer.apple.com/news/?id=oqng0zjk) **Scope:** 27.3 beta 2 only; not stable 27.2.1
+
+[Full specification](../G27_24_SECURITY_AND_PRIVACY.md) · [Machine-readable contracts and 53 fixtures](../23_DESIGN_TOKENS/g27-24-security-privacy-contracts.json). Acceptance remains OPEN.
