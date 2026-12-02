@@ -28,3 +28,12 @@ A Linux implementation may offer a separately named hardened profile, but it mus
 Use a disposable test Mac and synthetic contact/site data. Capture confirmation, restart boundary, active state, per-site exception and contact exception independently. Never enable this mode on the user's daily machine as part of research.
 
 **Acceptance:** OPEN. No native reference capture or measured visual state.
+
+## G27-24 — Security and privacy evidence
+
+- `g27-24.lockdown-purpose`: Lockdown Mode is optional extreme protection for people who may face highly sophisticated targeted attacks; it deliberately restricts some apps, websites, messages and features and is not a normal default theme setting. **Sources:** [g27-24.lockdown-overview](https://support.apple.com/en-gb/105120) · [g27-24.lockdown-mac-27](https://support.apple.com/en-ie/guide/mac-help/ibrw66f4e191/27/mac/27) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+- `g27-24.lockdown-lifecycle`: On Mac, Lockdown Mode is enabled and disabled in Privacy & Security and requires a restart; website exceptions can be managed in Safari. Model restart and exclusion as explicit state transitions. **Sources:** [g27-24.lockdown-overview](https://support.apple.com/en-gb/105120) · [g27-24.lockdown-mac-27](https://support.apple.com/en-ie/guide/mac-help/ibrw66f4e191/27/mac/27) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+- `g27-24.lockdown-contacts`: Contact exclusions are documented as requiring OS version 27 or later. Removing an exclusion restores the normal messaging restrictions; changing contact identifiers can reset the exclusion. **Sources:** [g27-24.lockdown-overview](https://support.apple.com/en-gb/105120) · [g27-24.lockdown-mac-27](https://support.apple.com/en-ie/guide/mac-help/ibrw66f4e191/27/mac/27) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+- `g27-24.future-granular-access`: macOS 27.3 beta 2 proposes per-folder Full Disk Access and per-app System & App Protection Override, an Ask Every Time option and an indicator when an app controls another app. These are beta-only and must not be represented as 27.2.1 behavior. **Sources:** [g27-24.device-control-beta](https://developer.apple.com/news/?id=oqng0zjk) · [g27-24.full-disk-access-warning](https://support.apple.com/en-us/149699) **Scope:** 27.3 beta 2 only; not stable 27.2.1
+
+[Full specification](../G27_24_SECURITY_AND_PRIVACY.md) · [Machine-readable contracts and 53 fixtures](../23_DESIGN_TOKENS/g27-24-security-privacy-contracts.json). Acceptance remains OPEN.
