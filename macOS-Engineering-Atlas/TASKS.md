@@ -20,7 +20,7 @@
 - [x] **السجلات الأولية للصوت / Initial sound records:** سبعة سجلات تربط الأحداث والمخرجات والإعدادات بالدليل. تسجيل الصوت والقياس ما زالا معلّقين. / Seven records tie triggers, routes and preferences to sources; capture is pending.
 - [x] **السجلات الأولية للعتاد / Initial hardware records:** 28 سجلًا تشمل الإقلاع والطاقة والعرض والأجهزة الخارجية، مع شروط العتاد حيث وثّقتها Apple. / 28 records with Apple-documented capability scope where available.
 - [x] **السجلات الأولية للمنظومة / Initial ecosystem records:** 19 سجلًا وخريطة بدائل وظيفية. / 19 records and a functional alternatives map.
-- [x] **السجلات الأولية للأمان والخصوصية / Initial security and privacy records:** 17 سجلًا تميّز الثقة وسلامة النظام والأذونات والمصادقة. / 17 records distinguish trust, system integrity, permissions and authentication.
+- [x] **السجلات الأولية للأمان والخصوصية / Initial security and privacy records:** 20 سجلًا تميّز الثقة وسلامة النظام والأذونات والمصادقة، مع عقود Full Disk Access وLockdown Mode والجدار الناري. / 20 records distinguish trust, system integrity, permissions and authentication, including Full Disk Access, Lockdown Mode and Application Firewall.
 - [x] **السجلات الأولية للحالات الطرفية / Initial edge-case records:** 18 مدخلًا تشمل سجل Close vs Quit السابق. / 18 entries including the existing Close vs Quit record.
 - [x] **السجلات التاريخية الأولية / Initial historical records:** تسعة من System 1.0 إلى Golden Gate. يغطي السجل الأولي الآن كل المداخل الـ378 في الفهرس. / Nine from System 1.0 through Golden Gate; all 378 catalogued entries now have an initial record.
 - [ ] **التاريخ والحالات الطرفية / History and edge cases:** حوّل التسلسل الزمني إلى فروق هندسية على مستوى المكوّنات، وثّق التعارضات، ووسّع حالات انقطاع الشاشة والأخطاء والنوافذ غير المستجيبة. / Turn the timeline into component-level deltas; document conflicts and failure paths.
@@ -43,3 +43,5 @@
 - [x] **السجلات الأولية للملفات / Initial filesystem records:** 26 سجلًا لسلوك الملفات والنسخ والوسائط الخارجية. / 26 initial filesystem, backup and external-storage records.
 - [x] **السجلات الأولية للخدمات / Initial services records:** 13 سجلًا لسلوك الخدمات العامة. / 13 initial system-services records with public behavior.
 - [x] **السجلات الأولية للمعمارية / Initial architecture records:** 27 سجلًا بنطاق وحدود موثقة. / 27 initial architecture records with documented scope and boundaries.
+
+- [ ] **تعميق الأمان والخصوصية / Security/privacy depth:** راجع 53 سيناريو G27-24 على جهاز Mac اختباري بإصدار معلوم، مع عزل 27.3 beta؛ اختبر الأذونات والرفض والاسترداد ومؤشرات الخصوصية والجدار الناري دون تعديل مضيف المستخدم. جميع السيناريوهات OPEN وغير منفذة.
