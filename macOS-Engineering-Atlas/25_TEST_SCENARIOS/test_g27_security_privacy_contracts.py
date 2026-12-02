@@ -120,7 +120,8 @@ class SecurityPrivacyContracts(unittest.TestCase):
         for claim_id in beta_claim_ids:
             self.assertIn("27.3 beta 2 only", route_claims[claim_id]["scope"])
             self.assertIn("27.3 beta 2 only", typed_claims[claim_id]["scope"])
-            self.assertNotIn("stable macOS 27.2.1", route_claims[claim_id]["scope"])
+            self.assertTrue(route_claims[claim_id]["scope"].startswith("macOS 27.3 beta 2 only"))
+            self.assertNotIn("26B131 stable", route_claims[claim_id]["scope"])
 
     def test_fixture_scopes_and_no_false_execution(self):
         fixtures = self.contract["fixtures"]
