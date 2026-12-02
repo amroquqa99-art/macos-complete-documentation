@@ -19,3 +19,9 @@
 - `g27-22.iphone-mirroring-biometric-companion`: The iPhone's Face ID and Touch ID sensors are not accessible from the Mac Mirroring session. Apps that need biometric-gated actions should use companion-device authentication policies or companion-enabled Keychain access rather than assuming the iPhone sensor is forwarded.
 
 [Full G27-22 developer contracts and test fixtures](../G27_22_CONTINUITY_AND_ICLOUD.md) · [Machine-readable contracts](../23_DESIGN_TOKENS/g27-22-continuity-icloud-contracts.json).
+
+## G27-24 — Security and privacy evidence
+
+- `g27-24.secure-enclave-boundary`: Secure Enclave is an isolated hardware subsystem on Apple silicon Macs and Intel Macs with T2; older Intel Macs without T2 do not have the same hardware boundary. **Sources:** [g27-24.secure-enclave](https://support.apple.com/en-gb/guide/security/sec59b0b31ff/web) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+
+[Full specification](../G27_24_SECURITY_AND_PRIVACY.md) · [Machine-readable contracts and 53 fixtures](../23_DESIGN_TOKENS/g27-24-security-privacy-contracts.json). Acceptance remains OPEN.
