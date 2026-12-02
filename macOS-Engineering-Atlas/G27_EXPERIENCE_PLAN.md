@@ -1,6 +1,6 @@
 # Golden Gate 27 — Experience parity / تطابق التجربة
 
-**Priority as of 2026-12-01:** Current macOS 27.2.1 (26B131), not historical completeness, is the active deliverable. Preserve prior research and L08/L09 gates. [Apple release](https://developer.apple.com/news/releases/?id=11092026d) · [Family guidance](https://support.apple.com/en-us/127257). Beta, server rollout, region, account, hardware and language-dependent features are separate configurations, not baseline promises.
+**Priority as of 2026-12-02:** Current macOS 27.2.1 (26B131), not historical completeness, is the active deliverable. Preserve prior research and L08/L09 gates. [Apple release](https://developer.apple.com/news/releases/?id=11092026d) · [Family guidance](https://support.apple.com/en-us/127257). Beta, server rollout, region, account, hardware and language-dependent features are separate configurations, not baseline promises.
 
 ## Execution order / ترتيب التنفيذ
 
