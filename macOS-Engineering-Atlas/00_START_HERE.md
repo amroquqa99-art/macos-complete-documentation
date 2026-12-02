@@ -11,3 +11,5 @@ python3 -B -m unittest discover -s macOS-Engineering-Atlas/25_TEST_SCENARIOS -v
 ```
 
 **أولوية التنفيذ الحالية / Current execution priority:** [Golden Gate 27 experience parity](G27_EXPERIENCE_PLAN.md) · [component queue](G27_EXPERIENCE_QUEUE.csv). Complete current experience and Linux implementation evidence before expanding history. Existing acceptance gates remain in force.
+
+[Security/privacy atlas G27-24](G27_24_SECURITY_AND_PRIVACY.md) — stable 27.2.1 versus 27.3 beta-only permission changes are version-scoped; all native fixtures remain open.
