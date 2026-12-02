@@ -1,7 +1,7 @@
-# حالة التنفيذ / Checkpoint — 2026-12-01
+# حالة التنفيذ / Checkpoint — 2026-12-02
 
-- ثُبّت بناء Golden Gate وفُصل الـ beta، وفُهرست 390 وحدة مرشحة في 16 نطاقاً. / Baseline and beta recorded separately; 390 candidate components cataloged across 16 sections.
-- 390 من 390 مدخلًا مفهرسًا لها سجل أولي، بعد إضافة تسعة سجلات تاريخية. هذا عدّ للسجلات الأولية؛ اكتمال المواصفات والقياس يتبع مصفوفة القبول. / All 390 catalogued entries have an initial record after nine historical additions. Specification depth and measurements are tracked separately in the acceptance matrix.
+- ثُبّت بناء Golden Gate وفُصل الـ beta، وفُهرست 390 وحدة مرشحة في 16 نطاقاً. / Baseline and beta recorded separately; 393 candidate components cataloged across 16 sections.
+- 393 من 393 مدخلًا مفهرسًا لها سجل أولي، بعد إضافة تسعة سجلات تاريخية. هذا عدّ للسجلات الأولية؛ اكتمال المواصفات والقياس يتبع مصفوفة القبول. / All 390 catalogued entries have an initial record after nine historical additions. Specification depth and measurements are tracked separately in the acceptance matrix.
 - لا تتوفر جلسة macOS لرصد `26B131`. / This environment cannot capture `26B131`.
 - نموذج `nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b` ظهر في فهرس المزوّد. لم يظهر مسار `delegate_task` في الجلسة، فلم يُشغّل النموذج ولم تُختبر قدراته. أسفرت محاولات التوكيل السابقة عن HTTP 429؛ لم تُنجز مراجعة مستقلة ولا عمل D_AI منفّذ. / The model was listed, but no delegation route was exposed and no capability run occurred. Earlier delegate attempts were rate-limited; no independent or D_AI review was completed.
 - جميع المداخل الـ390 لها سجل أولي، وكل سجل يربط حقل الأدلة بسجل SOURCES.json؛ جرى فرض ذلك آليًا. / All catalogued entries have an initial record, each tied to the evidence registry by contract.
