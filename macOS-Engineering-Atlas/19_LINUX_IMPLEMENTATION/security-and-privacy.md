@@ -19,3 +19,16 @@ Examples of dm-verity, measured boot and UEFI Secure Boot are illustrative host 
 Sources: [cryptsetup FAQ (LUKS concepts)](https://gitlab.com/cryptsetup/cryptsetup/-/wikis/FrequentlyAskedQuestions) · [Flatpak Sandbox Permissions](https://docs.flatpak.org/en/latest/sandbox-permissions.html) · [PipeWire Portal Access Control](https://docs.pipewire.org/page_portal.html) ·
 [WirePlumber Client Access Control](https://pipewire.pages.freedesktop.org/wireplumber/policies/client_access.html) ·
 [XDG Desktop Portal PipeWire module](https://flatpak.github.io/xdg-desktop-portal/docs/pipewire.html).
+
+## G27-24 independent Linux candidates / طبقة Linux المستقلة
+
+| macOS feature | Candidate Linux mechanism | Non-equivalence / constraint |
+|---|---|---|
+| Full Disk Access | Portals and explicit user-selected file/folder scopes; narrow Polkit actions only where required | Never grant an agent broad root or blanket filesystem access to mimic the name. A file chooser grant is scoped; it is not Full Disk Access. |
+| Lockdown Mode | Optional, separately named hardened profile with a declared threat model and reversible restrictions | No Linux profile is Apple's Lockdown Mode. Enumerate browser, network, accessory, profile and messaging restrictions and provide recovery. |
+| Application Firewall | The actual host firewall manager; potentially firewalld/nftables after inspection | The current Fedora host backend has not been probed. Do not assume its active service, zones or rules and do not mutate it. Firewall work is separate from portals and TCC-like consent. |
+| Background activity after Quit | Explicit application lifecycle and systemd user service policy | Window close, app quit, process exit and background task completion are separate states. A running service must disclose ongoing sensors/data access. |
+
+**Least privilege default for AI agents:** no Full Disk Access, no automatic location/camera/microphone/screen permission, no broad file scanning. Prefer user-selected resources, short-lived explicit grants, operation-specific confirmation, visible activity and read-back. This is the atlas implementation policy, not a claim that Apple prescribes a policy for AI agents.
+
+The existing candidate rows above remain architecture proposals only. The host was not inspected and no firewall, portal, SELinux, Flatpak or Polkit state was changed.
