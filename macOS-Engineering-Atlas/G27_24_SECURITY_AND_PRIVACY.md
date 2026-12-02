@@ -112,7 +112,7 @@ Do not turn it on for a user's daily machine during documentation. Test only on 
 
 ### Full Disk Access and least privilege
 
-Full Disk Access is exceptionally broad. Apple's warning describes the ability to read, change, delete or export protected user information, including Messages, email, photos/video and data belonging to other user accounts. It is not equivalent to choosing one file in an Open dialog or granting Screen Recording.
+Full Disk Access is an existing broad permission. Apple's explicit warning about the ability to read, change, delete or export protected user information (including Messages, email, photos/video and data belonging to other user accounts) was published in the 27.3 beta material reviewed for this round; treat that particular warning text as beta-scoped, not as a new 27.2.1 UI. The permission itself is not equivalent to choosing one file in an Open dialog or granting Screen Recording.
 
 **Agent architecture decision:** never request Full Disk Access by default for an AI agent. Prefer per-operation user consent, explicitly selected files/folders, narrow portal grants and an auditable data boundary. This is our least-privilege engineering recommendation derived from the documented risk, not a claim that Apple has an AI-agent-specific policy.
 
