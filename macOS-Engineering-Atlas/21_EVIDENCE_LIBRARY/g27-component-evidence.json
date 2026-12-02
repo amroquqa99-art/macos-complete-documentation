@@ -11378,7 +11378,7 @@
       "statement": "Apple warns that Full Disk Access can expose messages, email, photos, video and data in other user accounts, including read/change/delete/export capability. Treat this as high-impact access, especially for autonomous agents; request the narrowest available folder scope.",
       "value": null,
       "reference_measurement": null,
-      "scope": "macOS 27.3 beta 2 only; not stable macOS 27.2.1 / 26B131."
+      "scope": "macOS 27.3 beta 2 only; excluded from stable-baseline fixtures."
     },
     {
       "id": "g27-24.future-granular-access",
@@ -11397,7 +11397,7 @@
       "statement": "macOS 27.3 beta 2 proposes per-folder Full Disk Access and per-app System & App Protection Override, an Ask Every Time option and an indicator when an app controls another app. These are beta-only and must not be represented as 27.2.1 behavior.",
       "value": null,
       "reference_measurement": null,
-      "scope": "macOS 27.3 beta 2 only; not stable macOS 27.2.1 / 26B131."
+      "scope": "macOS 27.3 beta 2 only; excluded from stable-baseline fixtures."
     },
     {
       "id": "g27-24.future-preserved-grants",
@@ -11414,7 +11414,7 @@
       "statement": "Apple says permissions already granted remain in effect when the new beta permission flow is introduced; migration tests must separate pre-existing grants from new consent flows.",
       "value": null,
       "reference_measurement": null,
-      "scope": "macOS 27.3 beta 2 only; not stable macOS 27.2.1 / 26B131."
+      "scope": "macOS 27.3 beta 2 only; excluded from stable-baseline fixtures."
     },
     {
       "id": "g27-24.firewall-not-agent",
