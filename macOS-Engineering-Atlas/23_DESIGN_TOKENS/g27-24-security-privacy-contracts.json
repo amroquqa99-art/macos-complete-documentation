@@ -1,0 +1,1478 @@
+{
+  "schema_version": 1,
+  "baseline": {
+    "release": "macOS 27.2.1",
+    "build": "26B131",
+    "released": "2026-11-09",
+    "verified_as_latest_stable_on": "2026-12-02",
+    "source_ids": [
+      "g27-24.security-releases",
+      "g27-24.release-27-2-1"
+    ]
+  },
+  "sources": [
+    {
+      "id": "g27-24.security-releases",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/100100",
+      "access": "INDEXED",
+      "notes": "Apple security releases page reports macOS 27.2.1 as the latest macOS version on 2026-12-02; page lists release dates and security bulletins.",
+      "accessed": "2026-12-02",
+      "scope": "current release index; checked 2026-12-02"
+    },
+    {
+      "id": "g27-24.release-27-2-1",
+      "type": "official",
+      "url": "https://developer.apple.com/news/releases/release-20261109d/",
+      "access": "INDEXED",
+      "notes": "Apple Developer identifies macOS 27.2.1 (26B131), dated November 9, 2026.",
+      "accessed": "2026-12-02",
+      "scope": "stable release identity; no later stable build found on 2026-12-02"
+    },
+    {
+      "id": "g27-24.privacy-settings-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl211c911f/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Privacy & Security settings categories include Location Services, Calendars, Reminders, Accessibility, App Management, Automation, Bluetooth, Camera and Developer Tools.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.share-permissions-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl2b29231a/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Apps request access to user data, location, camera and microphone; users can later change permissions in Privacy & Security.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.location-services-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh35873/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Location Services can be enabled globally and per app/system service; Significant Locations are encrypted; menu-bar arrow indicates active location use.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.screen-audio-recording-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchld6aa7d23/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Screen & System Audio Recording permissions are configurable per app; user can authorize screen plus audio or audio only.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.media-capture-authorization",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/bundleresources/requesting-authorization-for-media-capture-on-macos",
+      "access": "INDEXED",
+      "notes": "Camera and microphone require explicit per-app authorization; initial response is remembered, subsequent requests do not necessarily show the same first-use alert.",
+      "accessed": "2026-12-02",
+      "scope": "Developer API guidance; page snippet indexed"
+    },
+    {
+      "id": "g27-24.privacy-indicators-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-ca/guide/mac-help/mchl50f94f8f/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Orange microphone, green camera, purple system-audio recording and location arrow; one privacy dot at a time; Control Center can attribute active use to apps.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.lockdown-overview",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/105120",
+      "access": "DIRECT_TEXT",
+      "notes": "Lockdown Mode is optional, extreme protection for people at risk of highly sophisticated targeted attacks; it deliberately limits apps, websites and features.",
+      "accessed": "2026-12-02",
+      "scope": "current support article; Mac, iOS and iPadOS coverage"
+    },
+    {
+      "id": "g27-24.lockdown-mac-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/ibrw66f4e191/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Mac Lockdown Mode is enabled/disabled through Privacy & Security and requires restart; Mac supports website exclusions and, in OS 27, contact customization.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.filevault-platform-security",
+      "type": "official",
+      "url": "https://support.apple.com/guide/security/volume-encryption-with-filevault-sec4c6dc1b6e/1/web/1",
+      "access": "DIRECT_TEXT",
+      "notes": "FileVault uses AES-XTS for volume encryption; Apple silicon internal storage has hardware encryption even when FileVault is off, while FileVault adds user-credential protection to key access; removable media differs.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Platform Security; published January 28, 2026"
+    },
+    {
+      "id": "g27-24.filevault-recovery-options",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh35881/mac",
+      "access": "INDEXED",
+      "notes": "FileVault can use Apple Account recovery or a generated recovery key; managed Macs may use organization recovery arrangements.",
+      "accessed": "2026-12-02",
+      "scope": "Mac user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.filevault-login-recovery",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/102633",
+      "access": "INDEXED",
+      "notes": "A FileVault recovery key is a 24-character alphanumeric code and is distinct from an Apple Account recovery key; on macOS Tahoe 26 or later it may be retrievable through Passwords on another signed-in device when configured.",
+      "accessed": "2026-12-02",
+      "scope": "support article; retrieved 2026-12-02"
+    },
+    {
+      "id": "g27-24.startup-security-deployment",
+      "type": "official",
+      "url": "https://support.apple.com/guide/deployment/startup-security-dep5810e849c/1/web/1.0",
+      "access": "INDEXED",
+      "notes": "Apple silicon startup security policies are configured per installed OS; changing critical security settings requires Recovery/physical presence; deployment also describes Recovery Lock.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Platform Deployment; page snippet indexed"
+    },
+    {
+      "id": "g27-24.startup-security-settings",
+      "type": "official",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl768f7291/mac",
+      "access": "INDEXED",
+      "notes": "Apple silicon defaults to Full Security; Reduced Security is required for legacy kernel extensions; policy changes are made in Startup Security Utility from Recovery.",
+      "accessed": "2026-12-02",
+      "scope": "Mac user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.signed-system-volume",
+      "type": "official",
+      "url": "https://support.apple.com/guide/security/signed-system-volume-security-secd698747c9/web",
+      "access": "DIRECT_TEXT",
+      "notes": "SSV uses cryptographic hashes and a signed root seal to verify system content at read/boot; APFS snapshots support rollback when updates fail.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Platform Security; page directly opened"
+    },
+    {
+      "id": "g27-24.system-integrity-protection",
+      "type": "official",
+      "url": "https://support.apple.com/en-ca/guide/security/secb7ea06b49/web",
+      "access": "INDEXED",
+      "notes": "SIP uses mandatory access controls to restrict critical system paths even for root; Apple silicon Kernel Integrity Protection is a separate protection.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Platform Security; page snippet indexed"
+    },
+    {
+      "id": "g27-24.gatekeeper-runtime",
+      "type": "official",
+      "url": "https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web",
+      "access": "DIRECT_TEXT",
+      "notes": "Gatekeeper evaluates downloaded apps, plug-ins and installer packages for identified developer, notarization and unchanged signature; it also tracks provenance and requests first-open user approval.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Platform Security; page directly opened"
+    },
+    {
+      "id": "g27-24.malware-defense",
+      "type": "official",
+      "url": "https://support.apple.com/en-lamr/guide/security/-sec469d47bd8/web",
+      "access": "DIRECT_TEXT",
+      "notes": "Apple describes three malware-defense layers: prevent launch, block malware from running, and remediate malware; XProtect participates in block/remediation.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Platform Security; page directly opened"
+    },
+    {
+      "id": "g27-24.secure-enclave",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/security/sec59b0b31ff/web",
+      "access": "DIRECT_TEXT",
+      "notes": "Secure Enclave is an isolated hardware subsystem; Apple silicon Macs and Intel Macs with T2 have it, but older Intel Macs without T2 do not.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Platform Security; page directly opened"
+    },
+    {
+      "id": "g27-24.app-sandbox",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/Security/accessing-files-from-the-macos-app-sandbox",
+      "access": "INDEXED",
+      "notes": "App Sandbox restricts default file access, with user-selected documents, app groups and security-scoped bookmarks; POSIX ACL and mandatory access controls can still deny operations.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.security-scoped-bookmarks",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/security/accessing-files-from-the-macos-app-sandbox?changes=_4",
+      "access": "INDEXED",
+      "notes": "A security-scoped bookmark persists user-authorized access across app relaunch; resolve, start access, use and stop access; stale bookmarks must be refreshed.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.keychain-acl",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/security/access-control-lists",
+      "access": "INDEXED",
+      "notes": "macOS Keychain ACLs specify which apps and operations may access a protected item; lack of matching permission denies access; ACL evaluation is associated with Secure Enclave protection.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.firewall-guide-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh34041/27/mac/27",
+      "access": "INDEXED",
+      "notes": "macOS firewall controls unwanted incoming connections; sharing services can open specific ports, and some signed/system software may be allowed separately.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.firewall-settings-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/-mh11783/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Firewall settings support block-all-incoming, service/app allow/deny list and per-app connection choices; some system/signed services may not appear in the list.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.firewall-platform-security",
+      "type": "official",
+      "url": "https://support.apple.com/en-ae/guide/security/seca0e83763f/web",
+      "access": "INDEXED",
+      "notes": "Apple describes application firewall controls for incoming connections, built-in software, signed downloaded software, user rules and stealth behavior.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Platform Security; page snippet indexed"
+    },
+    {
+      "id": "g27-24.background-activity-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/125671",
+      "access": "INDEXED",
+      "notes": "In macOS 27 an app may continue running after quit; first occurrence can notify, Dock hover explains it, and background app activity can retain sensor or personal-data access.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 support article; published September 14, 2026"
+    },
+    {
+      "id": "g27-24.login-items-27",
+      "type": "official",
+      "url": "https://support.apple.com/en-il/guide/mac-help/mh15189/27/mac/27",
+      "access": "INDEXED",
+      "notes": "Login Items & Extensions controls open-at-login and background app activity; background work can update or sync when the UI app is closed.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.full-disk-access-warning",
+      "type": "official",
+      "url": "https://support.apple.com/en-us/149699",
+      "access": "INDEXED_BETA_ONLY",
+      "notes": "Apple explains that Full Disk Access can read/change/delete/export files across the Mac and other user accounts; new granular options are explicitly macOS 27.3 beta scope.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27.3 future/beta article; not 27.2.1 behavior"
+    },
+    {
+      "id": "g27-24.device-control-beta",
+      "type": "official",
+      "url": "https://developer.apple.com/news/?id=oqng0zjk",
+      "access": "DIRECT_TEXT_BETA_ONLY",
+      "notes": "November 16 announcement describes macOS 27.3 beta 2: split Device Control/Data Access into System & App Protection Override and Accessibility; per-app/per-folder grants, Ask Every Time, transparency indicator, and retention of already-granted permissions.",
+      "accessed": "2026-12-02",
+      "scope": "macOS 27.3 beta 2 only; future behavior"
+    },
+    {
+      "id": "g27-24.code-signing-services",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/security/code-signing-services",
+      "access": "INDEXED",
+      "notes": "Code signing certifies publisher identity and detects post-signing changes; it does not guarantee software is vulnerability-free or safe.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.notarization",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution?changes=_9",
+      "access": "INDEXED",
+      "notes": "Notarization requires valid Developer ID signatures, hardened runtime and secure timestamps; a notarization ticket does not replace code signing.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.macos-security-overview",
+      "type": "official",
+      "url": "https://developer.apple.com/documentation/security",
+      "access": "INDEXED",
+      "notes": "Apple Security framework separates identity/authentication, resource authorization, data protection and code validity; developers should prefer high-level security APIs over custom cryptography.",
+      "accessed": "2026-12-02",
+      "scope": "Apple Developer documentation; page snippet indexed"
+    }
+  ],
+  "claims": [
+    {
+      "id": "g27-24.stable-baseline",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.security-releases",
+        "g27-24.release-27-2-1"
+      ],
+      "locator": "Apple Security Releases; macOS 27.2.1 entry",
+      "statement": "On 2026-12-02 Apple lists macOS 27.2.1 (26B131), released November 9, 2026, as the latest macOS version found in the security-release index.",
+      "components": [
+        "security.system-updates",
+        "security.secure-boot"
+      ]
+    },
+    {
+      "id": "g27-24.point-update-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.release-27-2-1",
+        "g27-24.security-releases"
+      ],
+      "locator": "macOS 27.2.1 release entry",
+      "statement": "The 27.2.1 release note describes bug fixes and security updates; it does not establish 27.3 features for the 26B131 baseline.",
+      "components": [
+        "security.system-updates"
+      ]
+    },
+    {
+      "id": "g27-24.privacy-category-model",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.privacy-settings-27",
+        "g27-24.share-permissions-27"
+      ],
+      "locator": "Privacy & Security settings option table",
+      "statement": "macOS exposes distinct privacy categories including Location Services, Calendars, Reminders, Accessibility, App Management, Automation, Bluetooth, Camera, Developer Tools, Files & Folders, Microphone and screen/system-audio recording.",
+      "components": [
+        "security.app-permissions",
+        "security.tcc"
+      ]
+    },
+    {
+      "id": "g27-24.consent-lifecycle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.share-permissions-27",
+        "g27-24.privacy-settings-27"
+      ],
+      "locator": "Control what you share on Mac; permission introduction",
+      "statement": "Apps request permission when first seeking protected resources; users can later manage the corresponding category in Privacy & Security. A settings switch is not evidence that an app successfully used the resource.",
+      "components": [
+        "security.tcc",
+        "security.app-permissions"
+      ]
+    },
+    {
+      "id": "g27-24.media-permissions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.media-capture-authorization",
+        "g27-24.screen-audio-recording-27"
+      ],
+      "locator": "Requesting Authorization for Media Capture; Screen & System Audio Recording",
+      "statement": "Camera, microphone and Screen & System Audio Recording are separately authorized resources. Screen capture settings can allow screen plus audio or audio only; do not collapse them into one generic screen permission.",
+      "components": [
+        "security.app-permissions",
+        "security.tcc"
+      ]
+    },
+    {
+      "id": "g27-24.location-services",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.location-services-27",
+        "g27-24.privacy-indicators-27"
+      ],
+      "locator": "Control access to the location of your Mac; Location Services settings",
+      "statement": "Location Services can be disabled globally or per app/system service. Significant Locations are encrypted. A menu-bar arrow indicates current location use; turning Location Services off does not prevent every third-party location inference method.",
+      "components": [
+        "security.app-permissions",
+        "security.privacy-indicators"
+      ]
+    },
+    {
+      "id": "g27-24.privacy-indicator-state",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.privacy-indicators-27"
+      ],
+      "locator": "Use Control Center on Mac; privacy indicators paragraph",
+      "statement": "Orange denotes microphone use, green camera use, purple system-audio recording, and an arrow location use. Only one privacy dot is shown at a time; Control Center may attribute active use to apps.",
+      "components": [
+        "security.privacy-indicators",
+        "shell.control-center"
+      ]
+    },
+    {
+      "id": "g27-24.lockdown-purpose",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "About Lockdown Mode; overview",
+      "statement": "Lockdown Mode is optional extreme protection for people who may face highly sophisticated targeted attacks; it deliberately restricts some apps, websites, messages and features and is not a normal default theme setting.",
+      "components": [
+        "security.lockdown-mode"
+      ]
+    },
+    {
+      "id": "g27-24.lockdown-lifecycle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "Turn on/off Lockdown Mode on Mac",
+      "statement": "On Mac, Lockdown Mode is enabled and disabled in Privacy & Security and requires a restart; website exceptions can be managed in Safari. Model restart and exclusion as explicit state transitions.",
+      "components": [
+        "security.lockdown-mode",
+        "security.recovery-environment"
+      ]
+    },
+    {
+      "id": "g27-24.lockdown-contacts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "Customize contacts; version note",
+      "statement": "Contact exclusions are documented as requiring OS version 27 or later. Removing an exclusion restores the normal messaging restrictions; changing contact identifiers can reset the exclusion.",
+      "components": [
+        "security.lockdown-mode"
+      ]
+    },
+    {
+      "id": "g27-24.filevault-hardware-boundary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.filevault-platform-security"
+      ],
+      "locator": "Volume encryption with FileVault; Apple silicon and removable storage sections",
+      "statement": "Apple silicon internal storage remains hardware-encrypted when FileVault is off; enabling FileVault adds user-credential protection to key access. Removable storage does not use the same Secure Enclave storage path.",
+      "components": [
+        "security.filevault",
+        "security.secure-enclave"
+      ]
+    },
+    {
+      "id": "g27-24.filevault-recovery",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.filevault-platform-security",
+        "g27-24.filevault-recovery-options",
+        "g27-24.filevault-login-recovery"
+      ],
+      "locator": "FileVault recovery; 24-character recovery key",
+      "statement": "FileVault recovery may use the user's Apple Account or a generated 24-character alphanumeric recovery key. This is distinct from the Apple Account recovery key; a managed Mac can have organization-specific recovery handling.",
+      "components": [
+        "security.filevault",
+        "security.keychain",
+        "security.recovery-environment"
+      ]
+    },
+    {
+      "id": "g27-24.startup-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.startup-security-deployment",
+        "g27-24.startup-security-settings"
+      ],
+      "locator": "Startup Security Utility; Apple silicon security policies",
+      "statement": "Apple silicon supports Full Security (default), Reduced Security and Permissive Security; policies are associated with each installed macOS instance. Critical policy changes require entering Recovery and administrator authorization.",
+      "components": [
+        "security.secure-boot",
+        "security.recovery-environment"
+      ]
+    },
+    {
+      "id": "g27-24.startup-platform-difference",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.startup-security-deployment",
+        "g27-24.startup-security-settings"
+      ],
+      "locator": "Startup security; Apple silicon vs Intel/T2",
+      "statement": "Do not apply Apple-silicon Startup Security Utility policy semantics to every Intel Mac. Hardware, T2 presence and installed OS govern the boot chain and available controls.",
+      "components": [
+        "security.secure-boot",
+        "security.secure-enclave"
+      ]
+    },
+    {
+      "id": "g27-24.ssv-integrity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.signed-system-volume"
+      ],
+      "locator": "Signed system volume security; seal and boot verification",
+      "statement": "The Signed System Volume uses a cryptographic hash tree and Apple-signed seal to verify system-volume content; Apple silicon bootloader checks the seal before kernel handoff. APFS snapshots support rollback when updates fail.",
+      "components": [
+        "security.signed-system-volume",
+        "security.system-updates"
+      ]
+    },
+    {
+      "id": "g27-24.sip-boundary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.system-integrity-protection",
+        "g27-24.startup-security-deployment"
+      ],
+      "locator": "System Integrity Protection; mandatory access controls",
+      "statement": "SIP restricts writes to protected system paths even for root. Apple silicon Kernel Integrity Protection is a separate in-memory protection; do not conflate SIP, KIP and SSV.",
+      "components": [
+        "security.sip",
+        "security.signed-system-volume"
+      ]
+    },
+    {
+      "id": "g27-24.gatekeeper-first-open",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.gatekeeper-runtime"
+      ],
+      "locator": "Gatekeeper and runtime protection; Gatekeeper section",
+      "statement": "For downloaded software, Gatekeeper evaluates identified developer, notarization and whether signed content changed, and can request user approval at first open; provenance tracking is separate from visual app launch state.",
+      "components": [
+        "security.gatekeeper",
+        "security.notarization",
+        "security.code-signing"
+      ]
+    },
+    {
+      "id": "g27-24.code-signing-limit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.code-signing-services",
+        "g27-24.macos-security-overview"
+      ],
+      "locator": "Code Signing Services; overview and limitations",
+      "statement": "Code signing identifies a signer and detects post-signing modification. It does not establish that code is vulnerability-free or safe; signing, notarization and runtime policy are separate checks.",
+      "components": [
+        "security.code-signing",
+        "security.gatekeeper"
+      ]
+    },
+    {
+      "id": "g27-24.notarization-contract",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.notarization",
+        "g27-24.gatekeeper-runtime"
+      ],
+      "locator": "Notarizing macOS software; Gatekeeper and runtime protection",
+      "statement": "Notarization is an Apple malware-checking/ticket workflow for distribution; it does not replace a valid code signature or guarantee that software has no vulnerabilities.",
+      "components": [
+        "security.notarization",
+        "security.gatekeeper",
+        "security.xprotect"
+      ]
+    },
+    {
+      "id": "g27-24.xprotect-layers",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.malware-defense"
+      ],
+      "locator": "Protecting against malware; three layers",
+      "statement": "Apple describes layered prevention, blocking and remediation. XProtect participates in blocking and remediation; it is not one interchangeable Gatekeeper prompt.",
+      "components": [
+        "security.xprotect",
+        "security.gatekeeper",
+        "security.notarization"
+      ]
+    },
+    {
+      "id": "g27-24.secure-enclave-boundary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.secure-enclave"
+      ],
+      "locator": "The Secure Enclave; hardware eligibility",
+      "statement": "Secure Enclave is an isolated hardware subsystem on Apple silicon Macs and Intel Macs with T2; older Intel Macs without T2 do not have the same hardware boundary.",
+      "components": [
+        "security.secure-enclave",
+        "security.authentication-dialogs"
+      ]
+    },
+    {
+      "id": "g27-24.sandbox-file-access",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.app-sandbox"
+      ],
+      "locator": "Accessing files from the macOS App Sandbox",
+      "statement": "App Sandbox restricts default file access; user-selected documents and App Groups extend access through explicit mechanisms, while POSIX ACLs and mandatory access controls can still deny an operation.",
+      "components": [
+        "security.app-sandbox",
+        "security.tcc"
+      ]
+    },
+    {
+      "id": "g27-24.security-scoped-bookmarks",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.security-scoped-bookmarks",
+        "g27-24.app-sandbox"
+      ],
+      "locator": "Security-scoped bookmarks; resolve/start/stop lifecycle",
+      "statement": "A security-scoped bookmark can preserve a user's file-access grant across app launches. A resolved resource must be accessed within the documented start/stop scope; stale bookmarks need refresh and leaked access scopes can exhaust access capacity.",
+      "components": [
+        "security.app-sandbox",
+        "security.tcc"
+      ]
+    },
+    {
+      "id": "g27-24.keychain-acl",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.keychain-acl",
+        "g27-24.secure-enclave"
+      ],
+      "locator": "Keychain access control lists",
+      "statement": "macOS Keychain ACLs constrain which signed apps and operations can access protected items; access can require user presence or biometric authentication, and an absent matching ACL results in denial.",
+      "components": [
+        "security.keychain",
+        "security.secure-enclave"
+      ]
+    },
+    {
+      "id": "g27-24.firewall-inbound",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27"
+      ],
+      "locator": "Block connections to your Mac; Firewall settings",
+      "statement": "The built-in application firewall controls inbound connection access by app/service. It is not a blanket claim about outbound filtering or a replacement for router/network policy.",
+      "components": [
+        "security.application-firewall"
+      ]
+    },
+    {
+      "id": "g27-24.firewall-exceptions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27",
+        "g27-24.firewall-platform-security"
+      ],
+      "locator": "Firewall allow/deny list and service exceptions",
+      "statement": "Sharing services and some system or signed applications can have distinct firewall treatment; users can define per-app allow/deny rules and block all non-essential incoming connections.",
+      "components": [
+        "security.application-firewall"
+      ]
+    },
+    {
+      "id": "g27-24.background-apps-after-quit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.background-activity-27",
+        "g27-24.login-items-27"
+      ],
+      "locator": "If an app continues running in the background after you quit it",
+      "statement": "macOS 27 can keep an app running after its window/app is quit to complete work; a notification and Dock indication can disclose this, and the background app may retain access to sensors or personal data previously granted.",
+      "components": [
+        "security.app-permissions",
+        "security.privacy-indicators",
+        "service.background-tasks",
+        "shell.dock"
+      ]
+    },
+    {
+      "id": "g27-24.background-activity-settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.login-items-27",
+        "g27-24.background-activity-27"
+      ],
+      "locator": "Login Items & Extensions; App Background Activity",
+      "statement": "Login Items & Extensions separately manages apps that open at login and apps allowed to run background activity. Disabling background execution can affect update/sync features; it is not the same as quitting a visible window.",
+      "components": [
+        "security.app-permissions",
+        "service.background-tasks"
+      ]
+    },
+    {
+      "id": "g27-24.full-disk-access-risk",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.full-disk-access-warning",
+        "g27-24.device-control-beta"
+      ],
+      "locator": "Full Disk Access risk statement",
+      "statement": "Apple warns that Full Disk Access can expose messages, email, photos, video and data in other user accounts, including read/change/delete/export capability. Treat this as high-impact access, especially for autonomous agents; request the narrowest available folder scope.",
+      "components": [
+        "security.full-disk-access",
+        "security.app-permissions",
+        "security.tcc"
+      ]
+    },
+    {
+      "id": "g27-24.future-granular-access",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.device-control-beta",
+        "g27-24.full-disk-access-warning"
+      ],
+      "locator": "macOS 27.3 beta 2 permission changes",
+      "statement": "macOS 27.3 beta 2 proposes per-folder Full Disk Access and per-app System & App Protection Override, an Ask Every Time option and an indicator when an app controls another app. These are beta-only and must not be represented as 27.2.1 behavior.",
+      "components": [
+        "security.full-disk-access",
+        "security.app-permissions",
+        "security.lockdown-mode"
+      ]
+    },
+    {
+      "id": "g27-24.future-preserved-grants",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.device-control-beta"
+      ],
+      "locator": "Existing permissions on upgrade to beta 2",
+      "statement": "Apple says permissions already granted remain in effect when the new beta permission flow is introduced; migration tests must separate pre-existing grants from new consent flows.",
+      "components": [
+        "security.app-permissions",
+        "security.full-disk-access"
+      ]
+    },
+    {
+      "id": "g27-24.firewall-not-agent",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27"
+      ],
+      "locator": "Firewall settings scope",
+      "statement": "Firewall controls incoming connection acceptance and application exceptions; a visual firewall toggle is not evidence that a Linux host or a network edge is protected.",
+      "components": [
+        "security.application-firewall"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": "security.full-disk-access",
+      "name": "Full Disk Access",
+      "priority": "P0",
+      "record": "14_SECURITY_AND_PRIVACY/full-disk-access.md",
+      "description": "High-impact access to protected user data, distinct from ordinary file pickers and from the future macOS 27.3 per-folder beta flow.",
+      "required_evidence": [
+        "visual",
+        "behavior",
+        "architecture"
+      ],
+      "status": "specified"
+    },
+    {
+      "id": "security.lockdown-mode",
+      "name": "Lockdown Mode",
+      "priority": "P1",
+      "record": "14_SECURITY_AND_PRIVACY/lockdown-mode.md",
+      "description": "Optional extreme targeted-attack protection, website/contact exclusions and restart lifecycle.",
+      "required_evidence": [
+        "visual",
+        "behavior",
+        "architecture"
+      ],
+      "status": "specified"
+    },
+    {
+      "id": "security.application-firewall",
+      "name": "Application Firewall",
+      "priority": "P1",
+      "record": "14_SECURITY_AND_PRIVACY/application-firewall.md",
+      "description": "Per-application and service inbound connection policy, allow/deny exceptions and block-all-incoming behavior.",
+      "required_evidence": [
+        "visual",
+        "behavior",
+        "architecture"
+      ],
+      "status": "specified"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "g27-24.stable-release",
+      "component_id": "security.system-updates",
+      "release_scope": "STABLE_26B131",
+      "action": "Read-only inspect software version and compare with official release index",
+      "oracle": "Reports 27.2.1 (26B131); do not infer beta or newer build.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.privacy-category-list",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Enumerate user-facing Privacy & Security categories without changing settings",
+      "oracle": "Separate categories remain individually addressable.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.camera-first-request",
+      "component_id": "security.tcc",
+      "release_scope": "STABLE_26B131",
+      "action": "Disposable app requests camera for first time; allow",
+      "oracle": "Grant is resource/app scoped; record prompt and subsequent access.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.camera-deny",
+      "component_id": "security.tcc",
+      "release_scope": "STABLE_26B131",
+      "action": "Fresh disposable context; deny camera request",
+      "oracle": "Camera access fails; microphone permission unchanged.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.microphone-separate",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Request microphone without requesting camera",
+      "oracle": "Microphone grant does not imply camera grant.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.screen-audio-both",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Test app requests screen plus system audio",
+      "oracle": "Record whether screen and audio capabilities are jointly enabled.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.screen-audio-only",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Test app requests system audio only",
+      "oracle": "Audio-only authorization does not imply screen pixels are available.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.location-global",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Toggle Location Services in disposable test account; restore initial state",
+      "oracle": "Global control distinct from per-app rows.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.location-per-app",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Deny location to one test app; verify another remains unchanged",
+      "oracle": "Per-app permission isolated.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.location-system-service",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Inspect System Services and Significant Locations without exposing real location history",
+      "oracle": "Details and privacy state available; never copy actual location data.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.indicator-microphone",
+      "component_id": "security.privacy-indicators",
+      "release_scope": "STABLE_26B131",
+      "action": "Synthetic app begins mic use and releases it",
+      "oracle": "Orange mic indicator appears and clears after capture stops.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.indicator-camera",
+      "component_id": "security.privacy-indicators",
+      "release_scope": "STABLE_26B131",
+      "action": "Synthetic app begins camera use",
+      "oracle": "Green camera indicator appears.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.indicator-camera-mic",
+      "component_id": "security.privacy-indicators",
+      "release_scope": "STABLE_26B131",
+      "action": "Synthetic app uses camera and microphone simultaneously",
+      "oracle": "Only one green privacy dot is displayed; Control Center attribution is checked separately.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.indicator-system-audio",
+      "component_id": "security.privacy-indicators",
+      "release_scope": "STABLE_26B131",
+      "action": "Synthetic app records system audio",
+      "oracle": "Purple indicator appears while system-audio capture is active.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.indicator-location",
+      "component_id": "security.privacy-indicators",
+      "release_scope": "STABLE_26B131",
+      "action": "Test app requests location, then releases it",
+      "oracle": "Location arrow reflects active use; avoid real GPS values.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.indicator-attribution",
+      "component_id": "shell.control-center",
+      "release_scope": "STABLE_26B131",
+      "action": "Open Control Center while a test app uses a protected resource",
+      "oracle": "The active app may be attributed; indicator alone is not assumed to enumerate all resources.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.lockdown-enable",
+      "component_id": "security.lockdown-mode",
+      "release_scope": "STABLE_26B131",
+      "action": "Enable Lockdown Mode on a disposable lab Mac and restart",
+      "oracle": "Protection state active only after required restart; do not enable on the user's host.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.lockdown-site-exclusion",
+      "component_id": "security.lockdown-mode",
+      "release_scope": "STABLE_26B131",
+      "action": "Exclude one disposable test website, then restore protection",
+      "oracle": "Per-site exception is visible and reversible; document loss of protection.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.lockdown-contact-exclusion",
+      "component_id": "security.lockdown-mode",
+      "release_scope": "STABLE_26B131",
+      "action": "Add then remove synthetic contact exclusion",
+      "oracle": "macOS 27 contact customization behavior; avoid real contact data.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.lockdown-disable",
+      "component_id": "security.lockdown-mode",
+      "release_scope": "STABLE_26B131",
+      "action": "Disable on disposable reference and restart",
+      "oracle": "Mode transition is explicit; verify no residual website/contact exceptions.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.filevault-state",
+      "component_id": "security.filevault",
+      "release_scope": "STABLE_26B131",
+      "action": "Read FileVault state on an already-configured lab Mac",
+      "oracle": "Do not toggle encryption or wait for conversion on production data.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.filevault-unlock",
+      "component_id": "security.filevault",
+      "release_scope": "STABLE_26B131",
+      "action": "Observe boot unlock flow on test disk without recording credentials",
+      "oracle": "Unlock prompt separated from system login UI; no secrets retained.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.filevault-recovery-key",
+      "component_id": "security.filevault",
+      "release_scope": "STABLE_26B131",
+      "action": "Verify recovery option using a synthetic/lab key metadata record",
+      "oracle": "Do not capture or store the actual recovery key.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.filevault-recovery-distinction",
+      "component_id": "security.filevault",
+      "release_scope": "STABLE_26B131",
+      "action": "Compare labels for FileVault recovery key and Apple Account recovery key",
+      "oracle": "The two recovery keys must not be conflated.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.startup-security-default",
+      "component_id": "security.secure-boot",
+      "release_scope": "STABLE_26B131",
+      "action": "Read current startup security policy on reference Mac; do not change it",
+      "oracle": "Record Full/Reduced/Permissive only when exposed by hardware-specific tool.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.startup-security-multi-os",
+      "component_id": "security.secure-boot",
+      "release_scope": "STABLE_26B131",
+      "action": "Lab Mac with multiple installed macOS systems; inspect selected OS policy",
+      "oracle": "Policy is associated with selected installed OS, not assumed global.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.startup-recovery-auth",
+      "component_id": "security.recovery-environment",
+      "release_scope": "STABLE_26B131",
+      "action": "Inspect recovery entry and authorization prompt; exit without changing policy",
+      "oracle": "Physical/recovery gate and admin authorization visible; no disk change.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.ssv-readonly",
+      "component_id": "security.signed-system-volume",
+      "release_scope": "STABLE_26B131",
+      "action": "Read-only inspect system/data volume arrangement and seal state if exposed",
+      "oracle": "Read-only mount evidence does not prove tamper rejection.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.ssv-failure-model",
+      "component_id": "security.signed-system-volume",
+      "release_scope": "SYNTHETIC_ONLY",
+      "action": "Model invalid seal outcome in an isolated non-bootable fixture, never alter live SSV",
+      "oracle": "Expected boot refusal/reinstall path documented as a model, not an observed native test.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.sip-readonly",
+      "component_id": "security.sip",
+      "release_scope": "STABLE_26B131",
+      "action": "Read-only inspect SIP state; never disable it",
+      "oracle": "Record state without changing host security.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.gatekeeper-known-good",
+      "component_id": "security.gatekeeper",
+      "release_scope": "STABLE_26B131",
+      "action": "Open a known signed and notarized disposable test app",
+      "oracle": "Record first-open path, provenance and policy decision.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.gatekeeper-altered",
+      "component_id": "security.gatekeeper",
+      "release_scope": "STABLE_26B131",
+      "action": "Inspect signature of a test artifact deliberately altered after signing; do not execute it",
+      "oracle": "Signature verification fails; launch never attempted.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.code-signing-versus-notary",
+      "component_id": "security.code-signing",
+      "release_scope": "STABLE_26B131",
+      "action": "Inspect signing validity and notarization ticket as two separate artifacts",
+      "oracle": "Do not treat one as proof of the other.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.xprotect-update-metadata",
+      "component_id": "security.xprotect",
+      "release_scope": "STABLE_26B131",
+      "action": "Read available XProtect/security data metadata only",
+      "oracle": "No malware samples or destructive detections used.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.sandbox-user-selected-file",
+      "component_id": "security.app-sandbox",
+      "release_scope": "STABLE_26B131",
+      "action": "Sandboxed app opens a synthetic file through user selection",
+      "oracle": "Only selected resource scope is available unless more access is explicitly granted.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.sandbox-bookmark-relaunch",
+      "component_id": "security.app-sandbox",
+      "release_scope": "STABLE_26B131",
+      "action": "Create a test security-scoped bookmark, relaunch app, resolve, start/use/stop",
+      "oracle": "Access is preserved by explicit scope and relinquished after use.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.sandbox-stale-bookmark",
+      "component_id": "security.app-sandbox",
+      "release_scope": "STABLE_26B131",
+      "action": "Move/rename synthetic resource and resolve old bookmark",
+      "oracle": "Detect stale flag and update bookmark; do not widen scope.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.keychain-trusted-app",
+      "component_id": "security.keychain",
+      "release_scope": "STABLE_26B131",
+      "action": "Synthetic keychain item with allow-listed test signer",
+      "oracle": "Only permitted operation and signer gain access.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.keychain-untrusted-app",
+      "component_id": "security.keychain",
+      "release_scope": "STABLE_26B131",
+      "action": "Different test signer requests same synthetic item",
+      "oracle": "Access denied or explicit authorization; no secret value logged.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.keychain-user-presence",
+      "component_id": "security.keychain",
+      "release_scope": "STABLE_26B131",
+      "action": "Synthetic ACL requires user presence/Touch ID; test cancel path",
+      "oracle": "Cancelled authentication never releases protected secret.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.firewall-enable",
+      "component_id": "security.application-firewall",
+      "release_scope": "STABLE_26B131",
+      "action": "Read firewall state then toggle only on disposable reference Mac and restore",
+      "oracle": "State and UI option parity recorded; never alter user's firewall.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.firewall-block-all",
+      "component_id": "security.application-firewall",
+      "release_scope": "STABLE_26B131",
+      "action": "Inspect block-all-incoming option; test only isolated lab network",
+      "oracle": "Essential services exception distinguished from non-essential inbound traffic.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.firewall-app-allow-deny",
+      "component_id": "security.application-firewall",
+      "release_scope": "STABLE_26B131",
+      "action": "Use local test server/app, add allow then deny rule",
+      "oracle": "Inbound rule changes affect that service; outgoing behavior not inferred.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.firewall-first-connection",
+      "component_id": "security.application-firewall",
+      "release_scope": "STABLE_26B131",
+      "action": "Synthetic unsigned local app attempts a first inbound connection",
+      "oracle": "Prompt/deny state recorded; no external network scanning.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.background-after-quit",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Test app uses synthetic background task after quit while using a mock sensor provider",
+      "oracle": "Dock/notification state and resource lifecycle distinguished from window close.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.background-permission-toggle",
+      "component_id": "security.app-permissions",
+      "release_scope": "STABLE_26B131",
+      "action": "Disable background activity for a test app and restart its task",
+      "oracle": "Background work stops or is denied; UI launch item remains a separate state.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.full-disk-access-risk",
+      "component_id": "security.full-disk-access",
+      "release_scope": "STABLE_26B131",
+      "action": "Inspect Full Disk Access description and app list; do not grant broad access",
+      "oracle": "Record breadth and warning; do not read personal files.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.fda-folder-grant",
+      "component_id": "security.full-disk-access",
+      "release_scope": "BETA_27_3_ONLY",
+      "action": "In disposable macOS 27.3 beta 2, grant only a synthetic folder",
+      "oracle": "Per-folder access only; not available in stable 26B131 unless later release confirms.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.system-app-protection-override",
+      "component_id": "security.full-disk-access",
+      "release_scope": "BETA_27_3_ONLY",
+      "action": "In disposable 27.3 beta 2, test one listed app-control grant and revoke",
+      "oracle": "System & App Protection Override is beta-only in this atlas.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.ask-every-time-permission",
+      "component_id": "security.full-disk-access",
+      "release_scope": "BETA_27_3_ONLY",
+      "action": "In disposable 27.3 beta 2, set permission to Ask Every Time and exercise two requests",
+      "oracle": "Each request surfaces consent; no assumption about 26B131.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.beta-existing-grants",
+      "component_id": "security.app-permissions",
+      "release_scope": "BETA_27_3_ONLY",
+      "action": "Upgrade lab snapshot with existing grants to 27.3 beta 2; inspect preserved permission",
+      "oracle": "Apple says existing granted permissions remain; validate exact beta build.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.least-privilege-agent",
+      "component_id": "security.full-disk-access",
+      "release_scope": "POLICY_REVIEW_ONLY",
+      "action": "Review agent design against specific user-selected folders versus Full Disk Access",
+      "oracle": "Default architecture must not request broad disk access; use explicit scope and visible consent.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    },
+    {
+      "id": "g27-24.firewall-sharing-exception",
+      "component_id": "security.application-firewall",
+      "release_scope": "STABLE_26B131",
+      "action": "Inspect a file-sharing service rule in isolated lab; stop service and restore",
+      "oracle": "Service-specific listening behavior distinct from generic firewall enabled state.",
+      "setup": "Disposable test account/device and synthetic data; restore initial state",
+      "execution_status": "NOT_RUN",
+      "reference_result": null,
+      "target_result": null,
+      "acceptance": "OPEN"
+    }
+  ],
+  "future_tracks": [
+    {
+      "id": "macos-27.3-beta2-privacy",
+      "release": "macOS 27.3 beta 2",
+      "announced": "2026-11-16",
+      "source_ids": [
+        "g27-24.device-control-beta",
+        "g27-24.full-disk-access-warning"
+      ],
+      "not_stable_baseline": true,
+      "changes": [
+        "System & App Protection Override separated from Accessibility",
+        "per-app and per-folder permissions",
+        "Ask Every Time permission option",
+        "transparency indicator when one app controls another",
+        "existing previously granted permissions preserved"
+      ],
+      "fixtures": [
+        "g27-24.fda-folder-grant",
+        "g27-24.system-app-protection-override",
+        "g27-24.ask-every-time-permission",
+        "g27-24.beta-existing-grants"
+      ]
+    }
+  ],
+  "known_unknowns": [
+    "Exact 26B131 dialog strings, dimensions, focus order, animation timing and layout are not captured.",
+    "No actual Mac reference or Fedora target session was available for runtime testing.",
+    "Full Disk Access and Accessibility granularity in 27.3 beta 2 is not stable 27.2.1 behavior; later final behavior must be rechecked.",
+    "Firewall implementation details and exact signed-service exceptions depend on macOS release and app signature; no packet-level test performed.",
+    "TCC internal storage format and direct database schema are not documented here and must not be inferred.",
+    "Intel without T2, Intel with T2 and Apple silicon have materially different boot/security capabilities."
+  ],
+  "stats": {
+    "sources": 33,
+    "claims": 32,
+    "components": 3,
+    "fixtures": 53,
+    "executed": 0,
+    "accepted": 0
+  }
+}
