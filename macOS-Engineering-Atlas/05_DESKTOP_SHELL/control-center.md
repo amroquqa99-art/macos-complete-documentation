@@ -30,3 +30,9 @@ Candidate Linux contract: Control layout must not change service values. Use ser
 - `g27-21.system-ui-integration-boundary`: Public APIs customize app integrations (Dock tile/menu, Control widgets, notification content/actions, Spotlight indexing), not the complete system Dock/Control Center/Notification Center/Spotlight UI. Exact shell geometry requires native reference captures.
 
 [System surface contracts](../23_DESIGN_TOKENS/g27-21-system-overlays-contracts.json) · [Full system-surface specification](../G27_21_DOCK_OVERLAYS_SPOTLIGHT.md). All UI geometry and motion remain unmeasured; 27.3+ features are version-gated.
+
+## G27-24 — Security and privacy evidence
+
+- `g27-24.privacy-indicator-state`: Orange denotes microphone use, green camera use, purple system-audio recording, and an arrow location use. Only one privacy dot is shown at a time; Control Center may attribute active use to apps. **Sources:** [g27-24.privacy-indicators-27](https://support.apple.com/en-ca/guide/mac-help/mchl50f94f8f/27/mac/27) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+
+[Full specification](../G27_24_SECURITY_AND_PRIVACY.md) · [Machine-readable contracts and 53 fixtures](../23_DESIGN_TOKENS/g27-24-security-privacy-contracts.json). Acceptance remains OPEN.
