@@ -26,3 +26,11 @@ Never silently allow unknown inbound connections. Dismissal of the prompt is not
 Fedora may use firewalld/nftables depending on the live host configuration. No target host was inspected here. A future adapter must identify its active backend, zone, interface and policy before proposing changes. Do not write firewall rules, expose ports, scan networks or modify the user's machine as part of this documentation task.
 
 **Acceptance:** OPEN. No 26B131 packet-level test, firewall dialog capture or Fedora host probe has been performed.
+
+## G27-24 — Security and privacy evidence
+
+- `g27-24.firewall-inbound`: The built-in application firewall controls inbound connection access by app/service. It is not a blanket claim about outbound filtering or a replacement for router/network policy. **Sources:** [g27-24.firewall-guide-27](https://support.apple.com/en-gb/guide/mac-help/mh34041/27/mac/27) · [g27-24.firewall-settings-27](https://support.apple.com/en-gb/guide/mac-help/-mh11783/27/mac/27) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+- `g27-24.firewall-exceptions`: Sharing services and some system or signed applications can have distinct firewall treatment; users can define per-app allow/deny rules and block all non-essential incoming connections. **Sources:** [g27-24.firewall-guide-27](https://support.apple.com/en-gb/guide/mac-help/mh34041/27/mac/27) · [g27-24.firewall-settings-27](https://support.apple.com/en-gb/guide/mac-help/-mh11783/27/mac/27) · [g27-24.firewall-platform-security](https://support.apple.com/en-ae/guide/security/seca0e83763f/web) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+- `g27-24.firewall-not-agent`: Firewall controls incoming connection acceptance and application exceptions; a visual firewall toggle is not evidence that a Linux host or a network edge is protected. **Sources:** [g27-24.firewall-guide-27](https://support.apple.com/en-gb/guide/mac-help/mh34041/27/mac/27) · [g27-24.firewall-settings-27](https://support.apple.com/en-gb/guide/mac-help/-mh11783/27/mac/27) **Scope:** 27.2.1 / 26B131 documentation; runtime not captured
+
+[Full specification](../G27_24_SECURITY_AND_PRIVACY.md) · [Machine-readable contracts and 53 fixtures](../23_DESIGN_TOKENS/g27-24-security-privacy-contracts.json). Acceptance remains OPEN.
