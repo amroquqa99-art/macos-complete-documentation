@@ -5179,6 +5179,204 @@
       "url": "https://www.macrumors.com/2026/09/17/new-features-changes-macos-27/",
       "accessed": "2026-12-01",
       "version_scope": "macOS 27 illustrated feature roundup; indexed; point build unknown"
+    },
+    {
+      "id": "g27-24.security-releases",
+      "url": "https://support.apple.com/en-us/100100",
+      "accessed": "2026-12-02",
+      "version_scope": "current release index; checked 2026-12-02"
+    },
+    {
+      "id": "g27-24.release-27-2-1",
+      "url": "https://developer.apple.com/news/releases/release-20261109d/",
+      "accessed": "2026-12-02",
+      "version_scope": "stable release identity; no later stable build found on 2026-12-02"
+    },
+    {
+      "id": "g27-24.privacy-settings-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchl211c911f/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.share-permissions-27",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchl2b29231a/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.location-services-27",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mh35873/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.screen-audio-recording-27",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchld6aa7d23/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.media-capture-authorization",
+      "url": "https://developer.apple.com/documentation/bundleresources/requesting-authorization-for-media-capture-on-macos",
+      "accessed": "2026-12-02",
+      "version_scope": "Developer API guidance; page snippet indexed"
+    },
+    {
+      "id": "g27-24.privacy-indicators-27",
+      "url": "https://support.apple.com/en-ca/guide/mac-help/mchl50f94f8f/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.lockdown-overview",
+      "url": "https://support.apple.com/en-gb/105120",
+      "accessed": "2026-12-02",
+      "version_scope": "current support article; Mac, iOS and iPadOS coverage"
+    },
+    {
+      "id": "g27-24.lockdown-mac-27",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/ibrw66f4e191/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.filevault-platform-security",
+      "url": "https://support.apple.com/guide/security/volume-encryption-with-filevault-sec4c6dc1b6e/1/web/1",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Platform Security; published January 28, 2026"
+    },
+    {
+      "id": "g27-24.filevault-recovery-options",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh35881/mac",
+      "accessed": "2026-12-02",
+      "version_scope": "Mac user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.filevault-login-recovery",
+      "url": "https://support.apple.com/en-us/102633",
+      "accessed": "2026-12-02",
+      "version_scope": "support article; retrieved 2026-12-02"
+    },
+    {
+      "id": "g27-24.startup-security-deployment",
+      "url": "https://support.apple.com/guide/deployment/startup-security-dep5810e849c/1/web/1.0",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Platform Deployment; page snippet indexed"
+    },
+    {
+      "id": "g27-24.startup-security-settings",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl768f7291/mac",
+      "accessed": "2026-12-02",
+      "version_scope": "Mac user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.signed-system-volume",
+      "url": "https://support.apple.com/guide/security/signed-system-volume-security-secd698747c9/web",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Platform Security; page directly opened"
+    },
+    {
+      "id": "g27-24.system-integrity-protection",
+      "url": "https://support.apple.com/en-ca/guide/security/secb7ea06b49/web",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Platform Security; page snippet indexed"
+    },
+    {
+      "id": "g27-24.gatekeeper-runtime",
+      "url": "https://support.apple.com/guide/security/gatekeeper-and-runtime-protection-sec5599b66df/web",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Platform Security; page directly opened"
+    },
+    {
+      "id": "g27-24.malware-defense",
+      "url": "https://support.apple.com/en-lamr/guide/security/-sec469d47bd8/web",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Platform Security; page directly opened"
+    },
+    {
+      "id": "g27-24.secure-enclave",
+      "url": "https://support.apple.com/en-gb/guide/security/sec59b0b31ff/web",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Platform Security; page directly opened"
+    },
+    {
+      "id": "g27-24.app-sandbox",
+      "url": "https://developer.apple.com/documentation/Security/accessing-files-from-the-macos-app-sandbox",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.security-scoped-bookmarks",
+      "url": "https://developer.apple.com/documentation/security/accessing-files-from-the-macos-app-sandbox?changes=_4",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.keychain-acl",
+      "url": "https://developer.apple.com/documentation/security/access-control-lists",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.firewall-guide-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mh34041/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.firewall-settings-27",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/-mh11783/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.firewall-platform-security",
+      "url": "https://support.apple.com/en-ae/guide/security/seca0e83763f/web",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Platform Security; page snippet indexed"
+    },
+    {
+      "id": "g27-24.background-activity-27",
+      "url": "https://support.apple.com/en-us/125671",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 support article; published September 14, 2026"
+    },
+    {
+      "id": "g27-24.login-items-27",
+      "url": "https://support.apple.com/en-il/guide/mac-help/mh15189/27/mac/27",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27 user guide; page snippet indexed"
+    },
+    {
+      "id": "g27-24.full-disk-access-warning",
+      "url": "https://support.apple.com/en-us/149699",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27.3 future/beta article; not 27.2.1 behavior"
+    },
+    {
+      "id": "g27-24.device-control-beta",
+      "url": "https://developer.apple.com/news/?id=oqng0zjk",
+      "accessed": "2026-12-02",
+      "version_scope": "macOS 27.3 beta 2 only; future behavior"
+    },
+    {
+      "id": "g27-24.code-signing-services",
+      "url": "https://developer.apple.com/documentation/security/code-signing-services",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.notarization",
+      "url": "https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution?changes=_9",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Developer documentation; page snippet indexed"
+    },
+    {
+      "id": "g27-24.macos-security-overview",
+      "url": "https://developer.apple.com/documentation/security",
+      "accessed": "2026-12-02",
+      "version_scope": "Apple Developer documentation; page snippet indexed"
     }
   ],
   "claims": [
@@ -17158,6 +17356,320 @@
       ],
       "locator": "Apple guide versus review: topic threshold",
       "statement": "Apple says two or more related tabs; Ars describes at least three. Unresolved pending 26B131 test."
+    },
+    {
+      "id": "g27-24.stable-baseline",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.security-releases",
+        "g27-24.release-27-2-1"
+      ],
+      "locator": "Apple Security Releases; macOS 27.2.1 entry",
+      "statement": "On 2026-12-02 Apple lists macOS 27.2.1 (26B131), released November 9, 2026, as the latest macOS version found in the security-release index."
+    },
+    {
+      "id": "g27-24.point-update-scope",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.release-27-2-1",
+        "g27-24.security-releases"
+      ],
+      "locator": "macOS 27.2.1 release entry",
+      "statement": "The 27.2.1 release note describes bug fixes and security updates; it does not establish 27.3 features for the 26B131 baseline."
+    },
+    {
+      "id": "g27-24.privacy-category-model",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.privacy-settings-27",
+        "g27-24.share-permissions-27"
+      ],
+      "locator": "Privacy & Security settings option table",
+      "statement": "macOS exposes distinct privacy categories including Location Services, Calendars, Reminders, Accessibility, App Management, Automation, Bluetooth, Camera, Developer Tools, Files & Folders, Microphone and screen/system-audio recording."
+    },
+    {
+      "id": "g27-24.consent-lifecycle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.share-permissions-27",
+        "g27-24.privacy-settings-27"
+      ],
+      "locator": "Control what you share on Mac; permission introduction",
+      "statement": "Apps request permission when first seeking protected resources; users can later manage the corresponding category in Privacy & Security. A settings switch is not evidence that an app successfully used the resource."
+    },
+    {
+      "id": "g27-24.media-permissions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.media-capture-authorization",
+        "g27-24.screen-audio-recording-27"
+      ],
+      "locator": "Requesting Authorization for Media Capture; Screen & System Audio Recording",
+      "statement": "Camera, microphone and Screen & System Audio Recording are separately authorized resources. Screen capture settings can allow screen plus audio or audio only; do not collapse them into one generic screen permission."
+    },
+    {
+      "id": "g27-24.location-services",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.location-services-27",
+        "g27-24.privacy-indicators-27"
+      ],
+      "locator": "Control access to the location of your Mac; Location Services settings",
+      "statement": "Location Services can be disabled globally or per app/system service. Significant Locations are encrypted. A menu-bar arrow indicates current location use; turning Location Services off does not prevent every third-party location inference method."
+    },
+    {
+      "id": "g27-24.privacy-indicator-state",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.privacy-indicators-27"
+      ],
+      "locator": "Use Control Center on Mac; privacy indicators paragraph",
+      "statement": "Orange denotes microphone use, green camera use, purple system-audio recording, and an arrow location use. Only one privacy dot is shown at a time; Control Center may attribute active use to apps."
+    },
+    {
+      "id": "g27-24.lockdown-purpose",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "About Lockdown Mode; overview",
+      "statement": "Lockdown Mode is optional extreme protection for people who may face highly sophisticated targeted attacks; it deliberately restricts some apps, websites, messages and features and is not a normal default theme setting."
+    },
+    {
+      "id": "g27-24.lockdown-lifecycle",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "Turn on/off Lockdown Mode on Mac",
+      "statement": "On Mac, Lockdown Mode is enabled and disabled in Privacy & Security and requires a restart; website exceptions can be managed in Safari. Model restart and exclusion as explicit state transitions."
+    },
+    {
+      "id": "g27-24.lockdown-contacts",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.lockdown-overview",
+        "g27-24.lockdown-mac-27"
+      ],
+      "locator": "Customize contacts; version note",
+      "statement": "Contact exclusions are documented as requiring OS version 27 or later. Removing an exclusion restores the normal messaging restrictions; changing contact identifiers can reset the exclusion."
+    },
+    {
+      "id": "g27-24.filevault-hardware-boundary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.filevault-platform-security"
+      ],
+      "locator": "Volume encryption with FileVault; Apple silicon and removable storage sections",
+      "statement": "Apple silicon internal storage remains hardware-encrypted when FileVault is off; enabling FileVault adds user-credential protection to key access. Removable storage does not use the same Secure Enclave storage path."
+    },
+    {
+      "id": "g27-24.filevault-recovery",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.filevault-platform-security",
+        "g27-24.filevault-recovery-options",
+        "g27-24.filevault-login-recovery"
+      ],
+      "locator": "FileVault recovery; 24-character recovery key",
+      "statement": "FileVault recovery may use the user's Apple Account or a generated 24-character alphanumeric recovery key. This is distinct from the Apple Account recovery key; a managed Mac can have organization-specific recovery handling."
+    },
+    {
+      "id": "g27-24.startup-policy",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.startup-security-deployment",
+        "g27-24.startup-security-settings"
+      ],
+      "locator": "Startup Security Utility; Apple silicon security policies",
+      "statement": "Apple silicon supports Full Security (default), Reduced Security and Permissive Security; policies are associated with each installed macOS instance. Critical policy changes require entering Recovery and administrator authorization."
+    },
+    {
+      "id": "g27-24.startup-platform-difference",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.startup-security-deployment",
+        "g27-24.startup-security-settings"
+      ],
+      "locator": "Startup security; Apple silicon vs Intel/T2",
+      "statement": "Do not apply Apple-silicon Startup Security Utility policy semantics to every Intel Mac. Hardware, T2 presence and installed OS govern the boot chain and available controls."
+    },
+    {
+      "id": "g27-24.ssv-integrity",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.signed-system-volume"
+      ],
+      "locator": "Signed system volume security; seal and boot verification",
+      "statement": "The Signed System Volume uses a cryptographic hash tree and Apple-signed seal to verify system-volume content; Apple silicon bootloader checks the seal before kernel handoff. APFS snapshots support rollback when updates fail."
+    },
+    {
+      "id": "g27-24.sip-boundary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.system-integrity-protection",
+        "g27-24.startup-security-deployment"
+      ],
+      "locator": "System Integrity Protection; mandatory access controls",
+      "statement": "SIP restricts writes to protected system paths even for root. Apple silicon Kernel Integrity Protection is a separate in-memory protection; do not conflate SIP, KIP and SSV."
+    },
+    {
+      "id": "g27-24.gatekeeper-first-open",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.gatekeeper-runtime"
+      ],
+      "locator": "Gatekeeper and runtime protection; Gatekeeper section",
+      "statement": "For downloaded software, Gatekeeper evaluates identified developer, notarization and whether signed content changed, and can request user approval at first open; provenance tracking is separate from visual app launch state."
+    },
+    {
+      "id": "g27-24.code-signing-limit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.code-signing-services",
+        "g27-24.macos-security-overview"
+      ],
+      "locator": "Code Signing Services; overview and limitations",
+      "statement": "Code signing identifies a signer and detects post-signing modification. It does not establish that code is vulnerability-free or safe; signing, notarization and runtime policy are separate checks."
+    },
+    {
+      "id": "g27-24.notarization-contract",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.notarization",
+        "g27-24.gatekeeper-runtime"
+      ],
+      "locator": "Notarizing macOS software; Gatekeeper and runtime protection",
+      "statement": "Notarization is an Apple malware-checking/ticket workflow for distribution; it does not replace a valid code signature or guarantee that software has no vulnerabilities."
+    },
+    {
+      "id": "g27-24.xprotect-layers",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.malware-defense"
+      ],
+      "locator": "Protecting against malware; three layers",
+      "statement": "Apple describes layered prevention, blocking and remediation. XProtect participates in blocking and remediation; it is not one interchangeable Gatekeeper prompt."
+    },
+    {
+      "id": "g27-24.secure-enclave-boundary",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.secure-enclave"
+      ],
+      "locator": "The Secure Enclave; hardware eligibility",
+      "statement": "Secure Enclave is an isolated hardware subsystem on Apple silicon Macs and Intel Macs with T2; older Intel Macs without T2 do not have the same hardware boundary."
+    },
+    {
+      "id": "g27-24.sandbox-file-access",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.app-sandbox"
+      ],
+      "locator": "Accessing files from the macOS App Sandbox",
+      "statement": "App Sandbox restricts default file access; user-selected documents and App Groups extend access through explicit mechanisms, while POSIX ACLs and mandatory access controls can still deny an operation."
+    },
+    {
+      "id": "g27-24.security-scoped-bookmarks",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.security-scoped-bookmarks",
+        "g27-24.app-sandbox"
+      ],
+      "locator": "Security-scoped bookmarks; resolve/start/stop lifecycle",
+      "statement": "A security-scoped bookmark can preserve a user's file-access grant across app launches. A resolved resource must be accessed within the documented start/stop scope; stale bookmarks need refresh and leaked access scopes can exhaust access capacity."
+    },
+    {
+      "id": "g27-24.keychain-acl",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.keychain-acl",
+        "g27-24.secure-enclave"
+      ],
+      "locator": "Keychain access control lists",
+      "statement": "macOS Keychain ACLs constrain which signed apps and operations can access protected items; access can require user presence or biometric authentication, and an absent matching ACL results in denial."
+    },
+    {
+      "id": "g27-24.firewall-inbound",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27"
+      ],
+      "locator": "Block connections to your Mac; Firewall settings",
+      "statement": "The built-in application firewall controls inbound connection access by app/service. It is not a blanket claim about outbound filtering or a replacement for router/network policy."
+    },
+    {
+      "id": "g27-24.firewall-exceptions",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27",
+        "g27-24.firewall-platform-security"
+      ],
+      "locator": "Firewall allow/deny list and service exceptions",
+      "statement": "Sharing services and some system or signed applications can have distinct firewall treatment; users can define per-app allow/deny rules and block all non-essential incoming connections."
+    },
+    {
+      "id": "g27-24.background-apps-after-quit",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.background-activity-27",
+        "g27-24.login-items-27"
+      ],
+      "locator": "If an app continues running in the background after you quit it",
+      "statement": "macOS 27 can keep an app running after its window/app is quit to complete work; a notification and Dock indication can disclose this, and the background app may retain access to sensors or personal data previously granted."
+    },
+    {
+      "id": "g27-24.background-activity-settings",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.login-items-27",
+        "g27-24.background-activity-27"
+      ],
+      "locator": "Login Items & Extensions; App Background Activity",
+      "statement": "Login Items & Extensions separately manages apps that open at login and apps allowed to run background activity. Disabling background execution can affect update/sync features; it is not the same as quitting a visible window."
+    },
+    {
+      "id": "g27-24.full-disk-access-risk",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.full-disk-access-warning",
+        "g27-24.device-control-beta"
+      ],
+      "locator": "Full Disk Access risk statement",
+      "statement": "Apple warns that Full Disk Access can expose messages, email, photos, video and data in other user accounts, including read/change/delete/export capability. Treat this as high-impact access, especially for autonomous agents; request the narrowest available folder scope."
+    },
+    {
+      "id": "g27-24.future-granular-access",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.device-control-beta",
+        "g27-24.full-disk-access-warning"
+      ],
+      "locator": "macOS 27.3 beta 2 permission changes",
+      "statement": "macOS 27.3 beta 2 proposes per-folder Full Disk Access and per-app System & App Protection Override, an Ask Every Time option and an indicator when an app controls another app. These are beta-only and must not be represented as 27.2.1 behavior."
+    },
+    {
+      "id": "g27-24.future-preserved-grants",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.device-control-beta"
+      ],
+      "locator": "Existing permissions on upgrade to beta 2",
+      "statement": "Apple says permissions already granted remain in effect when the new beta permission flow is introduced; migration tests must separate pre-existing grants from new consent flows."
+    },
+    {
+      "id": "g27-24.firewall-not-agent",
+      "status": "VERIFIED_OFFICIAL",
+      "sources": [
+        "g27-24.firewall-guide-27",
+        "g27-24.firewall-settings-27"
+      ],
+      "locator": "Firewall settings scope",
+      "statement": "Firewall controls incoming connection acceptance and application exceptions; a visual firewall toggle is not evidence that a Linux host or a network edge is protected."
     }
   ]
 }
